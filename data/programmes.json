@@ -1,0 +1,152 @@
+{
+  "maj": "2026-12-18",
+  "candidats": [
+    {
+      "id": "attal",
+      "nom": "Gabriel Attal",
+      "nom_famille": "Attal",
+      "parti": "Renaissance",
+      "couleur": "#5B5F97",
+      "programme_publie": false,
+      "url_programme": null,
+      "date_programme": null,
+      "date_candidature": null,
+      "source_candidature": null
+    },
+    {
+      "id": "glucksmann",
+      "nom": "Raphaël Glucksmann",
+      "nom_famille": "Glucksmann",
+      "parti": "Place publique",
+      "couleur": "#2A7A5E",
+      "programme_publie": false,
+      "url_programme": null,
+      "date_programme": null,
+      "date_candidature": null,
+      "source_candidature": null
+    },
+    {
+      "id": "lepen",
+      "nom": "Marine Le Pen",
+      "nom_famille": "Le Pen",
+      "parti": "Rassemblement national",
+      "couleur": "#7F6200",
+      "programme_publie": false,
+      "url_programme": null,
+      "date_programme": null,
+      "date_candidature": null,
+      "source_candidature": null
+    },
+    {
+      "id": "lisnard",
+      "nom": "David Lisnard",
+      "nom_famille": "Lisnard",
+      "parti": "Nouvelle Énergie",
+      "couleur": "#A1442A",
+      "programme_publie": false,
+      "url_programme": null,
+      "date_programme": null,
+      "date_candidature": null,
+      "source_candidature": null
+    },
+    {
+      "id": "melenchon",
+      "nom": "Jean-Luc Mélenchon",
+      "nom_famille": "Mélenchon",
+      "parti": "La France insoumise",
+      "couleur": "#46636D",
+      "programme_publie": false,
+      "url_programme": null,
+      "date_programme": null,
+      "date_candidature": null,
+      "source_candidature": null
+    },
+    {
+      "id": "philippe",
+      "nom": "Édouard Philippe",
+      "nom_famille": "Philippe",
+      "parti": "Horizons",
+      "couleur": "#5F6B12",
+      "programme_publie": false,
+      "url_programme": null,
+      "date_programme": null,
+      "date_candidature": null,
+      "source_candidature": null
+    },
+    {
+      "id": "retailleau",
+      "nom": "Bruno Retailleau",
+      "nom_famille": "Retailleau",
+      "parti": "Les Républicains",
+      "couleur": "#8A4579",
+      "programme_publie": false,
+      "url_programme": null,
+      "date_programme": null,
+      "date_candidature": null,
+      "source_candidature": null
+    },
+    {
+      "id": "villepin",
+      "nom": "Dominique de Villepin",
+      "nom_famille": "Villepin",
+      "parti": "La France humaniste",
+      "couleur": "#4D4D4D",
+      "programme_publie": false,
+      "url_programme": null,
+      "date_programme": null,
+      "date_candidature": null,
+      "source_candidature": null
+    }
+  ],
+  "themes": [
+    {
+      "id": "economie_fiscalite",
+      "libelle": "Économie et fiscalité"
+    },
+    {
+      "id": "travail_retraites",
+      "libelle": "Travail et retraites"
+    },
+    {
+      "id": "pouvoir_achat",
+      "libelle": "Pouvoir d'achat"
+    },
+    {
+      "id": "sante",
+      "libelle": "Santé"
+    },
+    {
+      "id": "education",
+      "libelle": "Éducation"
+    },
+    {
+      "id": "securite_justice",
+      "libelle": "Sécurité et justice"
+    },
+    {
+      "id": "immigration",
+      "libelle": "Immigration"
+    },
+    {
+      "id": "ecologie_energie",
+      "libelle": "Écologie et énergie"
+    },
+    {
+      "id": "logement",
+      "libelle": "Logement"
+    },
+    {
+      "id": "agriculture",
+      "libelle": "Agriculture"
+    },
+    {
+      "id": "europe_international_defense",
+      "libelle": "Europe, international et défense"
+    },
+    {
+      "id": "institutions_democratie",
+      "libelle": "Institutions et démocratie"
+    }
+  ],
+  "propositions": []
+}
