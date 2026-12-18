@@ -123,7 +123,9 @@
       var txt = "Programme complet publié le " + dateFr(c.date_programme);
       return '<span class="badge-prog">' + (lien ? '<a href="' + esc(lien) + '" rel="noopener">' + txt + "</a>" : txt) + "</span>";
     }
-    return '<span class="badge-prog">Programme complet pas encore publié</span>';
+    var partiel = urlSure(c.url_programme);
+    return '<span class="badge-prog">Programme complet pas encore publié' +
+      (partiel ? ' · <a href="' + esc(partiel) + '" rel="noopener">programme partiel en ligne</a>' : "") + "</span>";
   }
 
   function carte(p, c) {
