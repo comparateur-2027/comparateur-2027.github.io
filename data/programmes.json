@@ -20,7 +20,7 @@
       "parti": "Place publique",
       "couleur": "#2A7A5E",
       "programme_publie": false,
-      "url_programme": null,
+      "url_programme": "https://glucks2027.fr/revolution-ecologique/",
       "date_programme": null,
       "date_candidature": "2026-08-23",
       "source_candidature": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la"
@@ -165,7 +165,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-economie_fiscalite-002",
@@ -183,7 +183,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-economie_fiscalite-003",
@@ -203,7 +203,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-economie_fiscalite-004",
@@ -221,7 +221,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-economie_fiscalite-005",
@@ -230,7 +230,7 @@
       "themes_secondaires": [],
       "niveau": "mesure",
       "texte": "Supprimer 100 000 postes dans l'État et les collectivités locales, par départs volontaires et non-remplacements.",
-      "chiffrage": "150 Md€ d'économies sur le quinquennat (ensemble du volet finances publiques, selon le programme)",
+      "chiffrage": null,
       "source_url": "https://attalpresident.fr/programme",
       "archive_url": "http://web.archive.org/web/20261215171123/https://attalpresident.fr/programme",
       "archive_note": null,
@@ -274,7 +274,7 @@
       "theme_principal": "travail_retraites",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Supprimer l'âge légal de départ à la retraite au profit de la seule durée de cotisation, avec une part de capitalisation.",
+      "texte": "Supprimer l'âge légal de départ à la retraite au profit de la seule durée de cotisation.",
       "chiffrage": null,
       "source_url": "https://attalpresident.fr/programme",
       "archive_url": "http://web.archive.org/web/20261215171123/https://attalpresident.fr/programme",
@@ -302,7 +302,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-travail_retraites-003",
@@ -322,7 +322,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-travail_retraites-004",
@@ -340,7 +340,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-travail_retraites-005",
@@ -358,7 +358,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-travail_retraites-006",
@@ -376,7 +376,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-pouvoir_achat-001",
@@ -396,7 +396,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-pouvoir_achat-002",
@@ -416,7 +416,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-pouvoir_achat-003",
@@ -434,7 +434,7 @@
       "porte_parole": null,
       "date": "2026-08-28",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-pouvoir_achat-004",
@@ -452,7 +452,7 @@
       "porte_parole": null,
       "date": "2026-08-28",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-pouvoir_achat-005",
@@ -492,7 +492,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-sante-001",
@@ -510,7 +510,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-sante-002",
@@ -528,7 +528,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-sante-003",
@@ -546,7 +546,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-sante-004",
@@ -564,7 +564,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-sante-005",
@@ -584,7 +584,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-sante-006",
@@ -602,7 +602,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-education-001",
@@ -620,7 +620,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-education-002",
@@ -674,7 +674,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-education-005",
@@ -692,7 +692,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-education-006",
@@ -730,7 +730,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-securite_justice-002",
@@ -748,7 +748,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-securite_justice-003",
@@ -766,7 +766,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-securite_justice-004",
@@ -784,7 +784,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-securite_justice-005",
@@ -802,7 +802,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-securite_justice-006",
@@ -820,7 +820,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-immigration-001",
@@ -876,7 +876,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-immigration-004",
@@ -896,7 +896,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-immigration-005",
@@ -914,7 +914,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-immigration-006",
@@ -934,7 +934,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-001",
@@ -952,7 +952,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-002",
@@ -970,7 +970,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-003",
@@ -978,8 +978,8 @@
       "theme_principal": "ecologie_energie",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Économiser 1 000 milliards de litres d'eau par an d'ici 2035 en réparant en priorité les réseaux des 500 services les moins performants.",
-      "chiffrage": "Financement par redéploiement : 400 M€ du plan eau, 200 M€ du fonds vert, prêts de la Banque des Territoires",
+      "texte": "Récupérer 1 000 milliards de litres d'eau d'ici 2035 en accélérant en priorité les travaux des 500 services d'eau les moins performants.",
+      "chiffrage": "Financement de l'ensemble du plan eau par redéploiement : 400 M€ du Plan eau, 200 M€ du fonds vert, prêts de la Banque des Territoires",
       "source_url": "https://www.connaissancedesenergies.org/afp/chasse-au-gaspillage-bouclier-tarifaire-attal-promet-un-plan-massif-sur-leau-sil-est-elu-260809",
       "archive_url": "https://web.archive.org/web/20261218081739/https://www.connaissancedesenergies.org/afp/chasse-au-gaspillage-bouclier-tarifaire-attal-promet-un-plan-massif-sur-leau-sil-est-elu-260809",
       "archive_note": null,
@@ -1044,7 +1044,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-logement-001",
@@ -1062,7 +1062,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-logement-002",
@@ -1082,7 +1082,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-logement-003",
@@ -1100,7 +1100,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-logement-004",
@@ -1118,7 +1118,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-logement-005",
@@ -1136,7 +1136,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-agriculture-001",
@@ -1156,7 +1156,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-agriculture-002",
@@ -1174,7 +1174,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-agriculture-003",
@@ -1192,7 +1192,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-agriculture-004",
@@ -1212,7 +1212,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-agriculture-005",
@@ -1270,7 +1270,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-europe_international_defense-002",
@@ -1288,7 +1288,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-europe_international_defense-003",
@@ -1306,7 +1306,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-europe_international_defense-004",
@@ -1344,7 +1344,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-europe_international_defense-006",
@@ -1362,7 +1362,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-institutions_democratie-001",
@@ -1380,7 +1380,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-institutions_democratie-002",
@@ -1398,7 +1398,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-institutions_democratie-003",
@@ -1418,7 +1418,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-institutions_democratie-004",
@@ -1436,7 +1436,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-institutions_democratie-005",
@@ -1454,7 +1454,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-institutions_democratie-006",
@@ -1474,6 +1474,24 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "attal-travail_retraites-007",
+      "candidat": "attal",
+      "theme_principal": "travail_retraites",
+      "themes_secondaires": [],
+      "niveau": "orientation",
+      "texte": "Introduire une part de capitalisation dans les retraites, fléchée vers l'innovation.",
+      "chiffrage": null,
+      "source_url": "https://attalpresident.fr/programme",
+      "archive_url": "http://web.archive.org/web/20261215171123/https://attalpresident.fr/programme",
+      "archive_note": null,
+      "source_titre": "Mon programme pour la présidentielle – Prenons un temps d'avance (attalpresident.fr)",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-12-02",
+      "historique": [],
       "verifie": false
     },
     {
@@ -1484,8 +1502,8 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Créer une contribution exceptionnelle pour l'investissement climatique de 5 % sur les patrimoines supérieurs à 100 millions d'euros, prélevée une seule année et versée à un fonds climat.",
-      "chiffrage": "Environ 50 milliards d'euros de recettes (annoncé par la campagne)",
+      "texte": "Créer une contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines, prélevée une seule année et affectée à un fonds dédié à la transition climatique.",
+      "chiffrage": "50 milliards d'euros de recettes",
       "source_url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
       "archive_url": "https://web.archive.org/web/20261211061443/https://glucks2027.fr/revolution-ecologique/200-milliards/",
       "archive_note": null,
@@ -1534,7 +1552,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-004",
@@ -1555,7 +1573,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-005",
@@ -1573,7 +1591,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-006",
@@ -1629,7 +1647,7 @@
       "porte_parole": null,
       "date": "2026-08-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-003",
@@ -1649,7 +1667,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-004",
@@ -1667,7 +1685,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-005",
@@ -1743,7 +1761,7 @@
           "archive_url": "https://web.archive.org/web/20261109163741/https://www.parlons-politique.fr/economie-societe/cheque-energie-a-500-euros-la-promesse-de-glucksmann-face-au-defi-du-financement-public-et-des-classes-moyennes_27452/"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-003",
@@ -1753,7 +1771,7 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Proposer en leasing social un million de voitures électriques compactes sur cinq ans, à 100 euros par mois sans apport, dont 100 000 réservées d'emblée aux aides à domicile et soignants en zone rurale.",
+      "texte": "Proposer en leasing social un million de voitures électriques sur cinq ans, à 100 euros par mois sans apport, dont 100 000 mises immédiatement à disposition des auxiliaires de vie et professionnels du soin en zone rurale.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/vie-chere/",
       "archive_url": "https://web.archive.org/web/20261212131701/https://glucks2027.fr/revolution-ecologique/vie-chere/",
@@ -1783,7 +1801,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-005",
@@ -1803,7 +1821,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-006",
@@ -1812,7 +1830,7 @@
       "themes_secondaires": [
         "ecologie_energie"
       ],
-      "niveau": "orientation",
+      "niveau": "mesure",
       "texte": "Garantir que le prix de l'électricité n'augmente pas plus vite que l'inflation.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
@@ -1841,7 +1859,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-sante-002",
@@ -1855,7 +1873,7 @@
       "archive_url": "https://web.archive.org/web/20261217120313/https://www.place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
       "archive_note": null,
       "source_titre": "Place publique - Raphaël Glucksmann : sa lettre aux Français",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
@@ -1925,7 +1943,7 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Rénover 4 000 écoles primaires par an et plus de 2 800 collèges et lycées, en commençant par les établissements fermés pendant l'été.",
+      "texte": "Viser la rénovation de 4 000 écoles primaires par an et de plus de 2 800 collèges et lycées, en commençant par les établissements fermés pendant l'été.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/adaptation/",
       "archive_url": "https://web.archive.org/web/20261212053952/https://glucks2027.fr/revolution-ecologique/adaptation/",
@@ -1967,7 +1985,7 @@
       "archive_url": "https://web.archive.org/web/20261217120313/https://www.place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
       "archive_note": null,
       "source_titre": "Place publique - Raphaël Glucksmann : sa lettre aux Français",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
@@ -1991,7 +2009,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-securite_justice-002",
@@ -2011,7 +2029,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-immigration-001",
@@ -2042,7 +2060,7 @@
         "pouvoir_achat"
       ],
       "niveau": "mesure",
-      "texte": "Vendre à tarif social un million de pompes à chaleur à environ 1 euro par jour, en priorité aux logements chauffés au fioul ou au gaz et aux plus exposés aux fortes chaleurs.",
+      "texte": "Proposer un million de pompes à chaleur à 1 euro par jour, en priorité pour les logements chauffés au fioul ou au gaz et les plus exposés aux fortes chaleurs.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/vie-chere/",
       "archive_url": "https://web.archive.org/web/20261212131701/https://glucks2027.fr/revolution-ecologique/vie-chere/",
@@ -2070,7 +2088,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-001",
@@ -2090,7 +2108,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-002",
@@ -2130,7 +2148,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-004",
@@ -2138,7 +2156,7 @@
       "theme_principal": "ecologie_energie",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Au moins doubler d'ici 2035 les capacités installées de production d'énergie renouvelable.",
+      "texte": "Doubler au moins d'ici 2035 les capacités installées de production d'énergie renouvelable.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
       "archive_url": "https://web.archive.org/web/20261212010948/https://glucks2027.fr/revolution-ecologique/souverainete/",
@@ -2156,13 +2174,13 @@
       "theme_principal": "ecologie_energie",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Prolonger et sécuriser les réacteurs nucléaires existants et envisager de nouveaux réacteurs dont l'ampleur dépendrait d'une expertise de la Cour des comptes.",
+      "texte": "Prolonger et sécuriser les réacteurs nucléaires existants.",
       "chiffrage": null,
-      "source_url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/glucksmann-veut-plus-que-doubler-les-renouvelables-dici-2035-sans-lacher-le-nucleaire-2522/",
-      "archive_url": "https://web.archive.org/web/20261126210322/https://www.les-energies-renouvelables.eu/article/actualites/energies/glucksmann-veut-plus-que-doubler-les-renouvelables-dici-2035-sans-lacher-le-nucleaire-2522/",
+      "source_url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+      "archive_url": "https://web.archive.org/web/20261212010948/https://glucks2027.fr/revolution-ecologique/souverainete/",
       "archive_note": null,
-      "source_titre": "Les Énergies renouvelables - Glucksmann veut plus que doubler les renouvelables d'ici 2035, sans lâcher le nucléaire",
-      "type_source": "presse_citation",
+      "source_titre": "Glucks2027 - Révolution écologique, les 100 premiers jours : souveraineté énergétique",
+      "type_source": "programme_officiel",
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [
@@ -2193,7 +2211,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-001",
@@ -2214,7 +2232,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-002",
@@ -2224,7 +2242,7 @@
         "ecologie_energie"
       ],
       "niveau": "orientation",
-      "texte": "Proposer avec des partenaires européens un grand emprunt européen pour la transition écologique.",
+      "texte": "Lancer avec les partenaires européens un grand emprunt pour financer la transition écologique au niveau européen.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
       "archive_url": "https://web.archive.org/web/20261211061443/https://glucks2027.fr/revolution-ecologique/200-milliards/",
@@ -2233,24 +2251,6 @@
       "type_source": "programme_officiel",
       "porte_parole": null,
       "date": "2026-11-09",
-      "historique": [],
-      "verifie": false
-    },
-    {
-      "id": "glucksmann-europe_international_defense-003",
-      "candidat": "glucksmann",
-      "theme_principal": "europe_international_defense",
-      "themes_secondaires": [],
-      "niveau": "orientation",
-      "texte": "Proposer un pacte de souveraineté européenne pour mettre fin aux dépendances de l'Europe.",
-      "chiffrage": null,
-      "source_url": "https://www.latintimes.com/glucksmann-paris-rally-2027-campaign-pay-raise-602331",
-      "archive_url": "https://web.archive.org/web/20261208021539/https://www.latintimes.com/glucksmann-paris-rally-2027-campaign-pay-raise-602331",
-      "archive_note": null,
-      "source_titre": "Latin Times - Glucksmann Paris rally, 2027 campaign pay raise",
-      "type_source": "presse_citation",
-      "porte_parole": null,
-      "date": "2026-12-06",
       "historique": [],
       "verifie": false
     },
@@ -2344,7 +2344,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-003",
@@ -2426,13 +2426,13 @@
       "theme_principal": "economie_fiscalite",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Réaliser 140 milliards d'euros d'économies nettes en 2032 par rapport à 2026 et ramener la dépense publique sous 50 % du PIB.",
+      "texte": "Réaliser 140 milliards d'euros d'économies nettes en 2032 par rapport à 2026.",
       "chiffrage": "140 Md€ d'économies nettes en 2032 (annoncé par la candidate)",
       "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
@@ -2452,11 +2452,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-003",
@@ -2470,11 +2470,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-004",
@@ -2488,11 +2488,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-005",
@@ -2506,11 +2506,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-006",
@@ -2528,7 +2528,7 @@
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-001",
@@ -2542,11 +2542,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-002",
@@ -2564,7 +2564,7 @@
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-003",
@@ -2578,11 +2578,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-004",
@@ -2596,11 +2596,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-005",
@@ -2614,11 +2614,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-006",
@@ -2632,11 +2632,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-001",
@@ -2690,11 +2690,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-004",
@@ -2728,11 +2728,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-006",
@@ -2814,13 +2814,13 @@
       "theme_principal": "sante",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Revaloriser les carrières des soignants dans les Outre-mer et moderniser leurs infrastructures de santé.",
+      "texte": "Revaloriser les carrières des soignants locaux dans les Outre-mer.",
       "chiffrage": null,
       "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
@@ -2838,11 +2838,11 @@
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-sante-006",
@@ -2856,11 +2856,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-education-001",
@@ -2955,11 +2955,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-education-006",
@@ -3049,11 +3049,11 @@
       "archive_url": "https://web.archive.org/web/20261214002333/https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
       "archive_note": null,
       "source_titre": "Protection de l'enfance : à Moissac, Marine Le Pen annonce une grande cause nationale (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-securite_justice-005",
@@ -3067,11 +3067,11 @@
       "archive_url": "https://web.archive.org/web/20261214002333/https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
       "archive_note": null,
       "source_titre": "Protection de l'enfance : à Moissac, Marine Le Pen annonce une grande cause nationale (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-securite_justice-006",
@@ -3194,11 +3194,11 @@
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-immigration-006",
@@ -3212,11 +3212,11 @@
       "archive_url": "https://web.archive.org/web/20261214002333/https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
       "archive_note": null,
       "source_titre": "Protection de l'enfance : à Moissac, Marine Le Pen annonce une grande cause nationale (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-001",
@@ -3268,18 +3268,18 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-004",
       "candidat": "lepen",
       "theme_principal": "ecologie_energie",
       "themes_secondaires": [],
-      "niveau": "mesure",
+      "niveau": "orientation",
       "texte": "Cesser de subventionner à perte les énergies intermittentes (solaire, éolien).",
       "chiffrage": null,
       "source_url": "https://lepetitjournal.com/fil-afp/140-milliards-deconomies-ce-quil-faut-retenir-de-lintervention-de-marine-le-pen-455533",
@@ -3307,11 +3307,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-006",
@@ -3327,11 +3327,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-001",
@@ -3345,11 +3345,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-002",
@@ -3365,11 +3365,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-003",
@@ -3383,11 +3383,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-004",
@@ -3401,11 +3401,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-005",
@@ -3419,11 +3419,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-006",
@@ -3481,7 +3481,7 @@
       "porte_parole": null,
       "date": "2026-10-07",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-003",
@@ -3499,7 +3499,7 @@
       "porte_parole": null,
       "date": "2026-10-07",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-004",
@@ -3515,11 +3515,11 @@
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-005",
@@ -3535,11 +3535,11 @@
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-006",
@@ -3553,11 +3553,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-001",
@@ -3567,13 +3567,13 @@
         "economie_fiscalite"
       ],
       "niveau": "mesure",
-      "texte": "Plafonner la contribution française au budget de l'Union européenne à 5 milliards d'euros par an.",
+      "texte": "Plafonner la contribution nette de la France au budget de l'Union européenne à 5 milliards d'euros par an.",
       "chiffrage": null,
       "source_url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
@@ -3609,11 +3609,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-004",
@@ -3629,11 +3629,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-005",
@@ -3643,13 +3643,13 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Transformer le mécanisme d'ajustement carbone aux frontières en taxe sur les importations des pays les plus polluants.",
+      "texte": "Transformer le mécanisme d'ajustement carbone aux frontières en taxe carbone sur les importations des pays pollueurs.",
       "chiffrage": null,
       "source_url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
@@ -3689,7 +3689,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-institutions_democratie-002",
@@ -3785,6 +3785,24 @@
       "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-25",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "lepen-economie_fiscalite-007",
+      "candidat": "lepen",
+      "theme_principal": "economie_fiscalite",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Ramener la dépense publique sous 50 % du PIB d'ici 2032.",
+      "chiffrage": null,
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "archive_note": null,
+      "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
+      "type_source": "discours",
+      "porte_parole": null,
+      "date": "2026-10-06",
       "historique": [],
       "verifie": false
     },
@@ -3904,7 +3922,7 @@
       "theme_principal": "travail_retraites",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Instaurer un contrat de travail unique pour les nouvelles embauches, en maintenant l'exigence d'une cause réelle et sérieuse de licenciement.",
+      "texte": "Instaurer un contrat de travail unique destiné à faciliter l'embauche, en maintenant l'exigence d'une cause réelle et sérieuse de licenciement.",
       "chiffrage": null,
       "source_url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
       "archive_url": "http://web.archive.org/web/20261214010211/https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
@@ -4073,7 +4091,7 @@
       "porte_parole": null,
       "date": "2026-12-01",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-pouvoir_achat-004",
@@ -4129,7 +4147,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-003",
@@ -4167,7 +4185,7 @@
       "porte_parole": null,
       "date": "2026-05-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-005",
@@ -4187,7 +4205,7 @@
       "porte_parole": null,
       "date": "2026-05-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-006",
@@ -4535,7 +4553,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-002",
@@ -4705,7 +4723,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-003",
@@ -4801,7 +4819,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-003",
@@ -4995,7 +5013,7 @@
       "theme_principal": "economie_fiscalite",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Rétablir l'impôt de solidarité sur la fortune sous la forme d'un « ISF climatique » visant aussi les gros pollueurs.",
+      "texte": "Rétablir l'impôt de solidarité sur la fortune sous la forme d'un « ISF climatique ».",
       "chiffrage": "10 milliards d'euros de recettes annuelles annoncés dans le budget rectificatif 2027",
       "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
       "archive_url": "https://web.archive.org/web/20261208080918/https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
@@ -5059,7 +5077,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-economie_fiscalite-005",
@@ -5077,7 +5095,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-economie_fiscalite-006",
@@ -5113,7 +5131,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-travail_retraites-002",
@@ -5121,7 +5139,7 @@
       "theme_principal": "travail_retraites",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Abaisser ensuite l'âge de départ jusqu'à la retraite à 60 ans à taux plein après 40 annuités de cotisation.",
+      "texte": "Abaisser l'âge de départ, après l'abrogation de la réforme à 64 ans, jusqu'à rétablir la retraite à 60 ans à taux plein pour 40 annuités de cotisation.",
       "chiffrage": null,
       "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
       "archive_url": "https://web.archive.org/web/20261217121835/https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
@@ -5149,7 +5167,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-travail_retraites-004",
@@ -5167,7 +5185,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-travail_retraites-005",
@@ -5185,7 +5203,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-travail_retraites-006",
@@ -5203,7 +5221,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-pouvoir_achat-001",
@@ -5223,7 +5241,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-pouvoir_achat-002",
@@ -5243,7 +5261,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-pouvoir_achat-003",
@@ -5263,7 +5281,7 @@
       "porte_parole": null,
       "date": "2026-09-23",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-pouvoir_achat-004",
@@ -5281,7 +5299,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-pouvoir_achat-005",
@@ -5301,7 +5319,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-pouvoir_achat-006",
@@ -5341,7 +5359,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-sante-002",
@@ -5361,7 +5379,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-sante-003",
@@ -5379,7 +5397,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-sante-004",
@@ -5415,7 +5433,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-sante-006",
@@ -5433,7 +5451,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-education-001",
@@ -5453,7 +5471,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-education-002",
@@ -5471,7 +5489,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-education-003",
@@ -5489,7 +5507,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-education-004",
@@ -5507,7 +5525,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-education-005",
@@ -5525,7 +5543,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-education-006",
@@ -5534,7 +5552,7 @@
       "themes_secondaires": [
         "pouvoir_achat"
       ],
-      "niveau": "orientation",
+      "niveau": "mesure",
       "texte": "Rattraper le gel du point d'indice depuis 2010 et revaloriser les grilles salariales des personnels de l'éducation après négociation syndicale.",
       "chiffrage": null,
       "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
@@ -5563,7 +5581,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-securite_justice-002",
@@ -5581,7 +5599,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-securite_justice-003",
@@ -5601,7 +5619,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-securite_justice-004",
@@ -5619,7 +5637,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-securite_justice-005",
@@ -5637,7 +5655,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-securite_justice-006",
@@ -5655,7 +5673,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-immigration-001",
@@ -5673,7 +5691,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-immigration-002",
@@ -5691,7 +5709,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-immigration-003",
@@ -5709,7 +5727,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-immigration-004",
@@ -5729,7 +5747,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-immigration-005",
@@ -5749,7 +5767,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-immigration-006",
@@ -5769,7 +5787,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-ecologie_energie-001",
@@ -5789,7 +5807,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-ecologie_energie-002",
@@ -5807,7 +5825,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-ecologie_energie-003",
@@ -5825,7 +5843,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-ecologie_energie-004",
@@ -5843,7 +5861,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-ecologie_energie-005",
@@ -5861,7 +5879,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-ecologie_energie-006",
@@ -5881,7 +5899,7 @@
       "porte_parole": null,
       "date": "2026-08-23",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-logement-001",
@@ -5901,7 +5919,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-logement-002",
@@ -5919,7 +5937,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-logement-003",
@@ -5937,7 +5955,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-logement-004",
@@ -5955,7 +5973,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-logement-005",
@@ -5975,7 +5993,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-logement-006",
@@ -5993,7 +6011,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-agriculture-001",
@@ -6011,7 +6029,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-agriculture-002",
@@ -6031,7 +6049,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-agriculture-003",
@@ -6051,7 +6069,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-agriculture-004",
@@ -6071,7 +6089,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-agriculture-005",
@@ -6089,7 +6107,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-agriculture-006",
@@ -6107,7 +6125,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-europe_international_defense-001",
@@ -6125,7 +6143,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-europe_international_defense-002",
@@ -6143,7 +6161,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-europe_international_defense-003",
@@ -6163,7 +6181,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-europe_international_defense-004",
@@ -6183,7 +6201,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-europe_international_defense-005",
@@ -6201,7 +6219,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-europe_international_defense-006",
@@ -6219,7 +6237,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-institutions_democratie-001",
@@ -6237,7 +6255,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-institutions_democratie-002",
@@ -6255,7 +6273,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-institutions_democratie-003",
@@ -6273,7 +6291,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-institutions_democratie-004",
@@ -6291,7 +6309,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-institutions_democratie-005",
@@ -6309,7 +6327,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-institutions_democratie-006",
@@ -6329,7 +6347,7 @@
       "porte_parole": null,
       "date": "2026-08-23",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-001",
@@ -6347,7 +6365,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-002",
@@ -6367,7 +6385,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-003",
@@ -6385,7 +6403,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-004",
@@ -6403,7 +6421,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-005",
@@ -6423,7 +6441,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-006",
@@ -6443,7 +6461,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-001",
@@ -6461,7 +6479,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-002",
@@ -6479,7 +6497,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-003",
@@ -6497,7 +6515,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-004",
@@ -6515,7 +6533,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-005",
@@ -6535,7 +6553,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-006",
@@ -6555,7 +6573,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-001",
@@ -6575,7 +6593,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-002",
@@ -6593,7 +6611,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-003",
@@ -6613,7 +6631,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-004",
@@ -6633,14 +6651,14 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
-      "id": "philippe-pouvoir_achat-005",
+      "id": "philippe-travail_retraites-007",
       "candidat": "philippe",
-      "theme_principal": "pouvoir_achat",
+      "theme_principal": "travail_retraites",
       "themes_secondaires": [
-        "travail_retraites"
+        "pouvoir_achat"
       ],
       "niveau": "mesure",
       "texte": "Permettre, après un congé parental, un temps partiel à 80 % payé à 100 % pendant deux mois.",
@@ -6673,7 +6691,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-001",
@@ -6691,7 +6709,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-002",
@@ -6709,7 +6727,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-003",
@@ -6729,7 +6747,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-004",
@@ -6747,7 +6765,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-005",
@@ -6755,7 +6773,7 @@
       "theme_principal": "sante",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Rendre obligatoire la vaccination contre la grippe pour les soignants.",
+      "texte": "Rendre obligatoire la vaccination contre la grippe pour les soignants et les résidents d'Ehpad.",
       "chiffrage": null,
       "source_url": "https://www.edouardphilippe.fr/programme/sante",
       "archive_url": "https://web.archive.org/web/20261214014613/https://www.edouardphilippe.fr/programme/sante",
@@ -6785,7 +6803,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-001",
@@ -6803,7 +6821,7 @@
       "porte_parole": null,
       "date": "2026-08-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-002",
@@ -6821,7 +6839,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-003",
@@ -6839,7 +6857,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-004",
@@ -6857,7 +6875,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-005",
@@ -6867,7 +6885,7 @@
         "securite_justice"
       ],
       "niveau": "mesure",
-      "texte": "Instaurer une « amende de responsabilisation scolaire » visant les parents d'enfants harceleurs, perturbateurs, absentéistes ou violents, prononcée par le maire.",
+      "texte": "Instaurer une « amende de responsabilisation scolaire », prononcée par le maire sur proposition de l'équipe pédagogique, visant les parents d'enfants harceleurs, perturbateurs ou absentéistes et les parents violents.",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose",
       "archive_url": "https://web.archive.org/web/20261116161542/https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose",
@@ -6895,7 +6913,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-001",
@@ -6913,7 +6931,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-002",
@@ -6931,7 +6949,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-003",
@@ -6949,7 +6967,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-004",
@@ -6967,7 +6985,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-005",
@@ -6987,7 +7005,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-006",
@@ -7007,7 +7025,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-001",
@@ -7025,7 +7043,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-002",
@@ -7043,7 +7061,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-003",
@@ -7063,7 +7081,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-004",
@@ -7083,7 +7101,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-005",
@@ -7103,7 +7121,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-006",
@@ -7123,7 +7141,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-001",
@@ -7141,7 +7159,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-002",
@@ -7159,7 +7177,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-003",
@@ -7177,7 +7195,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-004",
@@ -7197,7 +7215,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-005",
@@ -7217,7 +7235,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-006",
@@ -7235,7 +7253,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-001",
@@ -7253,7 +7271,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-002",
@@ -7273,7 +7291,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-003",
@@ -7293,7 +7311,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-004",
@@ -7311,7 +7329,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-005",
@@ -7331,7 +7349,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-006",
@@ -7351,7 +7369,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-001",
@@ -7372,7 +7390,7 @@
       "porte_parole": null,
       "date": "2026-06-03",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-002",
@@ -7392,7 +7410,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-003",
@@ -7410,7 +7428,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-004",
@@ -7428,7 +7446,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-005",
@@ -7448,7 +7466,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-006",
@@ -7466,7 +7484,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-001",
@@ -7484,7 +7502,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-002",
@@ -7502,7 +7520,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-003",
@@ -7522,7 +7540,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-004",
@@ -7540,7 +7558,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-005",
@@ -7558,7 +7576,7 @@
       "porte_parole": null,
       "date": "2026-05-26",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-006",
@@ -7568,7 +7586,7 @@
         "economie_fiscalite"
       ],
       "niveau": "orientation",
-      "texte": "Achever en priorité l'Union européenne des marchés de capitaux et le marché unique.",
+      "texte": "Achever en priorité l'Union européenne des marchés de capitaux.",
       "chiffrage": null,
       "source_url": "https://www.edouardphilippe.fr/programme/entreprises",
       "archive_url": "https://web.archive.org/web/20261218032009/https://www.edouardphilippe.fr/programme/entreprises",
@@ -7596,7 +7614,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-institutions_democratie-002",
@@ -7613,6 +7631,26 @@
       "type_source": "presse_citation",
       "porte_parole": null,
       "date": "2026-10-08",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "philippe-europe_international_defense-007",
+      "candidat": "philippe",
+      "theme_principal": "europe_international_defense",
+      "themes_secondaires": [
+        "economie_fiscalite"
+      ],
+      "niveau": "orientation",
+      "texte": "Achever le marché unique européen en supprimant les spécifications nationales.",
+      "chiffrage": null,
+      "source_url": "https://www.edouardphilippe.fr/programme/entreprises",
+      "archive_url": "https://web.archive.org/web/20261218032009/https://www.edouardphilippe.fr/programme/entreprises",
+      "archive_note": null,
+      "source_titre": "Programme « Croire en nous » (volume 1), page « Entreprises et industrie », site de campagne edouardphilippe.fr (dernière mise à jour 2026-11-18)",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-18",
       "historique": [],
       "verifie": false
     },
@@ -7632,7 +7670,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-002",
@@ -7652,7 +7690,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-003",
@@ -7672,7 +7710,7 @@
       "porte_parole": null,
       "date": "2026-11-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-004",
@@ -7690,7 +7728,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-005",
@@ -7708,7 +7746,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-006",
@@ -7728,7 +7766,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-001",
@@ -7746,7 +7784,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-002",
@@ -7764,7 +7802,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-003",
@@ -7784,7 +7822,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-004",
@@ -7802,7 +7840,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-005",
@@ -7820,7 +7858,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-006",
@@ -7840,7 +7878,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-001",
@@ -7860,7 +7898,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-002",
@@ -7878,7 +7916,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-003",
@@ -7896,7 +7934,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-004",
@@ -7906,12 +7944,12 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Supprimer les certificats d'économies d'énergie sur les carburants, présentés par le candidat comme pesant environ 15 centimes par litre.",
+      "texte": "Supprimer les certificats d'économies d'énergie sur les carburants pour en baisser le prix.",
       "chiffrage": null,
       "source_url": "https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants",
       "archive_url": "https://web.archive.org/web/20261218082422/https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants",
       "archive_note": null,
-      "source_titre": "Public Sénat – « Essence, énergie, logement, travail : Bruno Retailleau promet d'augmenter le pouvoir d'achat des Français sans un euro de dette en plus » (conférence de presse)",
+      "source_titre": "Public Sénat - Logement : Bruno Retailleau propose de déduire de l'impôt, les intérêts d'emprunt pour un prêt immobilier, en fonction du nombre d'enfants",
       "type_source": "presse_citation",
       "porte_parole": null,
       "date": "2026-09-15",
@@ -7936,7 +7974,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-sante-001",
@@ -7954,7 +7992,7 @@
       "porte_parole": null,
       "date": "2026-10-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-sante-002",
@@ -7972,7 +8010,7 @@
       "porte_parole": null,
       "date": "2026-10-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-sante-003",
@@ -7990,7 +8028,7 @@
       "porte_parole": null,
       "date": "2026-10-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-sante-004",
@@ -8010,7 +8048,7 @@
       "porte_parole": null,
       "date": "2026-05-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-001",
@@ -8028,7 +8066,7 @@
       "porte_parole": null,
       "date": "2026-12-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-002",
@@ -8046,7 +8084,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-003",
@@ -8064,7 +8102,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-004",
@@ -8082,7 +8120,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-005",
@@ -8090,7 +8128,7 @@
       "theme_principal": "education",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Rétablir la note chiffrée et faire du brevet un palier conditionnant l'entrée au lycée.",
+      "texte": "Rétablir la note chiffrée.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
       "archive_url": "https://web.archive.org/web/20261216024536/https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
@@ -8120,7 +8158,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-001",
@@ -8140,7 +8178,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-002",
@@ -8158,7 +8196,7 @@
       "porte_parole": null,
       "date": "2026-10-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-003",
@@ -8176,7 +8214,7 @@
       "porte_parole": null,
       "date": "2026-04-23",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-004",
@@ -8194,7 +8232,7 @@
       "porte_parole": null,
       "date": "2026-12-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-005",
@@ -8212,7 +8250,7 @@
       "porte_parole": null,
       "date": "2026-12-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-006",
@@ -8220,7 +8258,7 @@
       "theme_principal": "securite_justice",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Étendre la convention judiciaire d'intérêt public aux plateformes numériques, avec une amende pouvant atteindre 30 % du chiffre d'affaires, et créer un délit pour les dirigeants inactifs après signalement PHAROS.",
+      "texte": "Étendre la convention judiciaire d'intérêt public aux plateformes numériques, avec une amende pouvant atteindre 30 % du chiffre d'affaires.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
       "archive_url": "https://web.archive.org/web/20261218082402/https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
@@ -8240,7 +8278,7 @@
         "institutions_democratie"
       ],
       "niveau": "mesure",
-      "texte": "Supprimer le droit du sol sous toutes ses formes et porter à dix ans de vie en France la condition d'accès à la nationalité par décret.",
+      "texte": "Supprimer le droit du sol sous toutes ses formes.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
       "archive_url": "https://web.archive.org/web/20261217044743/https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
@@ -8270,7 +8308,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-003",
@@ -8290,7 +8328,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-004",
@@ -8298,7 +8336,7 @@
       "theme_principal": "immigration",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Porter à deux ans la durée de présence requise avant le regroupement familial et exiger un « passeport républicain » pour tout membre de famille.",
+      "texte": "Porter à deux ans la durée de présence requise avant le regroupement familial.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
       "archive_url": "https://web.archive.org/web/20261217044744/https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
@@ -8318,7 +8356,7 @@
         "europe_international_defense"
       ],
       "niveau": "mesure",
-      "texte": "Négocier dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte, puis un second pour la Guyane.",
+      "texte": "Négocier dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte et un second pour la Guyane.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/ouvrir-des-centres-de-retour-vers-des-pays-tiers-comme-d",
       "archive_url": "https://web.archive.org/web/20261217044749/https://www.avecretailleau.fr/projet/mesure/ouvrir-des-centres-de-retour-vers-des-pays-tiers-comme-d",
@@ -8336,7 +8374,7 @@
       "theme_principal": "immigration",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Porter les moyens de lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an et allonger jusqu'à 24 mois la rétention des sortants de prison et profils dangereux.",
+      "texte": "Porter les moyens de lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an.",
       "chiffrage": "De 1,6 à environ 4 Md€ par an – chiffrage du candidat",
       "source_url": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
       "archive_url": "https://web.archive.org/web/20261217044743/https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
@@ -8364,7 +8402,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-002",
@@ -8382,7 +8420,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-003",
@@ -8392,7 +8430,7 @@
         "pouvoir_achat"
       ],
       "niveau": "mesure",
-      "texte": "Abroger le volet électricité de la PPE 3 et supprimer les avantages fiscaux et tarifaires des installations photovoltaïques mises en service après la loi.",
+      "texte": "Abroger le volet électricité de la PPE 3.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
       "archive_url": "https://web.archive.org/web/20261216022532/https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
@@ -8420,7 +8458,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-005",
@@ -8431,7 +8469,7 @@
         "logement"
       ],
       "niveau": "mesure",
-      "texte": "Sortir l'électricité des certificats d'économies d'énergie et abaisser le coefficient d'énergie primaire du DPE de 1,9 à 1,2.",
+      "texte": "Sortir l'électricité du périmètre des certificats d'économies d'énergie.",
       "chiffrage": "Baisse des factures de 5 %, à coût budgétaire nul selon le candidat",
       "source_url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
       "archive_url": "https://web.archive.org/web/20261216022853/https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
@@ -8459,7 +8497,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-001",
@@ -8477,7 +8515,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-002",
@@ -8497,7 +8535,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-003",
@@ -8515,7 +8553,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-004",
@@ -8533,7 +8571,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-005",
@@ -8553,7 +8591,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-006",
@@ -8573,7 +8611,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-001",
@@ -8593,7 +8631,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-002",
@@ -8614,7 +8652,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-003",
@@ -8634,7 +8672,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-004",
@@ -8652,7 +8690,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-005",
@@ -8670,7 +8708,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-006",
@@ -8680,7 +8718,7 @@
         "europe_international_defense"
       ],
       "niveau": "mesure",
-      "texte": "Porter le forfait petit agriculteur de la PAC de 1 250 à 3 000 euros et relever le seuil de dégressivité de 52 à 100 hectares.",
+      "texte": "Porter le forfait petit agriculteur de la PAC de 1 250 à 3 000 euros.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
       "archive_url": "https://web.archive.org/web/20261203153843/https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
@@ -8710,7 +8748,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-europe_international_defense-002",
@@ -8726,7 +8764,7 @@
       "source_titre": "Public Sénat – « Aide à l'Ukraine : que proposent les candidats à la présidentielle ? » (propos tenus sur BFMTV)",
       "type_source": "presse_citation",
       "porte_parole": null,
-      "date": "2026-11-03",
+      "date": "2026-11-16",
       "historique": [],
       "verifie": false
     },
@@ -8746,7 +8784,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-europe_international_defense-004",
@@ -8766,7 +8804,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-europe_international_defense-005",
@@ -8787,7 +8825,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-001",
@@ -8805,7 +8843,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-002",
@@ -8825,7 +8863,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-003",
@@ -8843,7 +8881,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-004",
@@ -8863,7 +8901,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-005",
@@ -8881,7 +8919,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-006",
@@ -8898,6 +8936,159 @@
       "type_source": "interview",
       "porte_parole": null,
       "date": "2026-12-14",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "retailleau-education-007",
+      "candidat": "retailleau",
+      "theme_principal": "education",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Faire du brevet un palier d'orientation conditionnant l'entrée au lycée.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
+      "archive_url": "https://web.archive.org/web/20261216024536/https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Rétablir les notes chiffrées »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-09-24",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-securite_justice-007",
+      "candidat": "retailleau",
+      "theme_principal": "securite_justice",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Créer un délit pour les dirigeants de plateformes restés inactifs après un signalement PHAROS.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
+      "archive_url": "https://web.archive.org/web/20261218082402/https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Sanctionner les patrons de plateformes qui savaient et n'ont pas agi »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-12-15",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-immigration-007",
+      "candidat": "retailleau",
+      "theme_principal": "immigration",
+      "themes_secondaires": [
+        "institutions_democratie"
+      ],
+      "niveau": "mesure",
+      "texte": "Porter à dix ans de vie en France la condition d'acquisition de la nationalité par décret.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+      "archive_url": "https://web.archive.org/web/20261217044743/https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Supprimer le droit du sol »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-30",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-immigration-008",
+      "candidat": "retailleau",
+      "theme_principal": "immigration",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Exiger un « passeport républicain » pour tout membre de famille rejoignant un étranger.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
+      "archive_url": "https://web.archive.org/web/20261217044744/https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Rendre l'immigration familiale exceptionnelle »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-30",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-immigration-009",
+      "candidat": "retailleau",
+      "theme_principal": "immigration",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Maintenir en rétention jusqu'à 24 mois les sortants de prison et profils dangereux.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
+      "archive_url": "https://web.archive.org/web/20261217044743/https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Faire du départ forcé et immédiat la règle »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-30",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-ecologie_energie-007",
+      "candidat": "retailleau",
+      "theme_principal": "ecologie_energie",
+      "themes_secondaires": [
+        "pouvoir_achat"
+      ],
+      "niveau": "mesure",
+      "texte": "Supprimer les avantages fiscaux et tarifaires des installations photovoltaïques mises en service après la promulgation de la loi.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
+      "archive_url": "https://web.archive.org/web/20261216022532/https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Cesser de subventionner les éoliennes qui font monter la facture »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-09-22",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-ecologie_energie-008",
+      "candidat": "retailleau",
+      "theme_principal": "ecologie_energie",
+      "themes_secondaires": [
+        "pouvoir_achat",
+        "logement"
+      ],
+      "niveau": "mesure",
+      "texte": "Abaisser le coefficient d'énergie primaire du DPE de 1,9 à 1,2.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
+      "archive_url": "https://web.archive.org/web/20261216022853/https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Réduire les charges sur l'électricité et revoir le DPE »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-09-22",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-agriculture-007",
+      "candidat": "retailleau",
+      "theme_principal": "agriculture",
+      "themes_secondaires": [
+        "europe_international_defense"
+      ],
+      "niveau": "mesure",
+      "texte": "Relever le seuil de dégressivité des aides PAC de 52 à 100 hectares.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
+      "archive_url": "https://web.archive.org/web/20261203153843/https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Garantir le budget agricole européen sur sept ans »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-09-12",
       "historique": [],
       "verifie": false
     },
@@ -8917,7 +9108,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-economie_fiscalite-002",
@@ -8935,7 +9126,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-economie_fiscalite-003",
@@ -8953,7 +9144,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-economie_fiscalite-004",
@@ -8971,7 +9162,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-economie_fiscalite-005",
@@ -8989,7 +9180,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-economie_fiscalite-006",
@@ -8997,7 +9188,7 @@
       "theme_principal": "economie_fiscalite",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Rendre l'impôt sur le revenu plus progressif et plus redistributif.",
+      "texte": "Rendre l'impôt plus progressif et plus redistributif, notamment sur l'héritage.",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
       "archive_url": "https://web.archive.org/web/20261205043728/https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
@@ -9027,7 +9218,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-travail_retraites-002",
@@ -9035,7 +9226,7 @@
       "theme_principal": "travail_retraites",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Créer un étage de retraite professionnel par points et en répartition, regroupant régime général et Agirc-Arrco, avec un âge de départ choisi selon les points acquis.",
+      "texte": "Créer pour les salariés du privé un étage de retraite professionnel par points et en répartition, regroupant régime général et Agirc-Arrco, avec un âge de départ libre et une pension calculée selon les points acquis, la valeur du point et l'espérance de vie.",
       "chiffrage": null,
       "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
       "archive_url": "https://web.archive.org/web/20261128221244/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
@@ -9065,7 +9256,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-travail_retraites-004",
@@ -9083,7 +9274,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-travail_retraites-005",
@@ -9101,7 +9292,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-travail_retraites-006",
@@ -9121,7 +9312,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-pouvoir_achat-001",
@@ -9142,7 +9333,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-pouvoir_achat-002",
@@ -9162,7 +9353,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-pouvoir_achat-003",
@@ -9172,7 +9363,7 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Garantir aux ménages, par des contrats pour différence, un prix de l'électricité proche du coût de production du parc français, avec un objectif de baisse de 15 % de la facture.",
+      "texte": "Garantir des contrats d'électricité universels au coût réel de production du parc français et supprimer les quasi-taxes, avec un objectif de baisse de 15 % de la facture.",
       "chiffrage": null,
       "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
       "archive_url": "https://web.archive.org/web/20261206124115/https://lafrancehumaniste.fr/programme/economie.html",
@@ -9200,7 +9391,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-pouvoir_achat-005",
@@ -9220,7 +9411,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-pouvoir_achat-006",
@@ -9240,7 +9431,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-sante-001",
@@ -9249,8 +9440,8 @@
       "themes_secondaires": [
         "pouvoir_achat"
       ],
-      "niveau": "mesure",
-      "texte": "Plafonner le reste à charge annuel des assurés en fonction de leur revenu et clarifier les rôles de l'assurance maladie et des complémentaires.",
+      "niveau": "orientation",
+      "texte": "Plafonner le reste à charge annuel des assurés en fonction de leur revenu.",
       "chiffrage": null,
       "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
       "archive_url": "https://web.archive.org/web/20261207061841/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
@@ -9278,7 +9469,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-sante-003",
@@ -9296,7 +9487,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-sante-004",
@@ -9314,7 +9505,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-sante-005",
@@ -9332,7 +9523,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-sante-006",
@@ -9350,7 +9541,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-001",
@@ -9358,7 +9549,7 @@
       "theme_principal": "education",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Revaloriser d'au moins 10 % les métiers pédagogiques et organiser une conférence sociale de ces métiers.",
+      "texte": "Revaloriser d'au moins 10 % les métiers pédagogiques.",
       "chiffrage": null,
       "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
       "archive_url": "https://web.archive.org/web/20261207111129/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
@@ -9386,7 +9577,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-003",
@@ -9404,7 +9595,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-004",
@@ -9422,7 +9613,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-005",
@@ -9440,7 +9631,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-006",
@@ -9458,7 +9649,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-securite_justice-001",
@@ -9476,7 +9667,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-securite_justice-002",
@@ -9494,7 +9685,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-securite_justice-003",
@@ -9512,7 +9703,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-securite_justice-004",
@@ -9530,7 +9721,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-securite_justice-005",
@@ -9548,7 +9739,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-securite_justice-006",
@@ -9566,7 +9757,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-immigration-001",
@@ -9586,7 +9777,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-immigration-002",
@@ -9606,7 +9797,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-immigration-003",
@@ -9624,7 +9815,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-immigration-004",
@@ -9642,7 +9833,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-immigration-005",
@@ -9660,7 +9851,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-immigration-006",
@@ -9678,7 +9869,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-ecologie_energie-001",
@@ -9698,7 +9889,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-ecologie_energie-002",
@@ -9716,7 +9907,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-ecologie_energie-003",
@@ -9736,7 +9927,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-ecologie_energie-004",
@@ -9754,7 +9945,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-ecologie_energie-005",
@@ -9772,7 +9963,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-ecologie_energie-006",
@@ -9792,7 +9983,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-logement-001",
@@ -9810,7 +10001,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-logement-002",
@@ -9828,7 +10019,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-logement-003",
@@ -9846,7 +10037,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-logement-004",
@@ -9864,7 +10055,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-logement-005",
@@ -9882,7 +10073,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-logement-006",
@@ -9900,7 +10091,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-001",
@@ -9918,7 +10109,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-002",
@@ -9936,7 +10127,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-003",
@@ -9956,7 +10147,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-004",
@@ -9966,7 +10157,7 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Réduire de moitié l'usage des produits phytosanitaires d'ici 2030 et restaurer haies, bandes enherbées et mares.",
+      "texte": "Réduire de moitié l'usage des produits phytosanitaires d'ici 2030.",
       "chiffrage": null,
       "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
       "archive_url": "https://web.archive.org/web/20261203235557/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
@@ -9994,7 +10185,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-006",
@@ -10012,7 +10203,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-europe_international_defense-001",
@@ -10020,7 +10211,7 @@
       "theme_principal": "europe_international_defense",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Créer un conseil de sécurité européen réunissant la France, l'Allemagne, l'Espagne, l'Italie et la Pologne dans un Pacte de souveraineté européen.",
+      "texte": "Créer, par un Pacte de souveraineté européen, un conseil de sécurité européen réunissant la France et des États volontaires, en principe l'Allemagne, l'Espagne, l'Italie et la Pologne.",
       "chiffrage": null,
       "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
       "archive_url": "https://web.archive.org/web/20261128221244/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
@@ -10048,7 +10239,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-europe_international_defense-003",
@@ -10066,7 +10257,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-europe_international_defense-004",
@@ -10084,7 +10275,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-europe_international_defense-005",
@@ -10102,7 +10293,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-europe_international_defense-006",
@@ -10120,7 +10311,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-institutions_democratie-001",
@@ -10138,7 +10329,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-institutions_democratie-002",
@@ -10156,7 +10347,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-institutions_democratie-003",
@@ -10174,7 +10365,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-institutions_democratie-004",
@@ -10192,7 +10383,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-institutions_democratie-005",
@@ -10210,7 +10401,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-institutions_democratie-006",
@@ -10224,6 +10415,64 @@
       "archive_url": "https://web.archive.org/web/20261208073827/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
       "archive_note": null,
       "source_titre": "Programme « Réussir à nouveau », chapitre 6 « La République courageuse », proposition(s) 62",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-20",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "villepin-sante-007",
+      "candidat": "villepin",
+      "theme_principal": "sante",
+      "themes_secondaires": [
+        "pouvoir_achat"
+      ],
+      "niveau": "orientation",
+      "texte": "Clarifier les rôles de l'assurance maladie et des complémentaires santé.",
+      "chiffrage": null,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+      "archive_url": "https://web.archive.org/web/20261207061841/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+      "archive_note": null,
+      "source_titre": "Programme « Réussir à nouveau », chapitre 13 « La santé en partage », proposition(s) 126",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-20",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "villepin-education-007",
+      "candidat": "villepin",
+      "theme_principal": "education",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Organiser une conférence sociale des métiers pédagogiques.",
+      "chiffrage": null,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "archive_url": "https://web.archive.org/web/20261207111129/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "archive_note": null,
+      "source_titre": "Programme « Réussir à nouveau », chapitre 20 « Deuxième fondation de l'avenir : l'éducation et la démocratie des savoirs », proposition(s) 189",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-20",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "villepin-agriculture-007",
+      "candidat": "villepin",
+      "theme_principal": "agriculture",
+      "themes_secondaires": [
+        "ecologie_energie"
+      ],
+      "niveau": "orientation",
+      "texte": "Restaurer les haies, bandes enherbées et mares.",
+      "chiffrage": null,
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+      "archive_url": "https://web.archive.org/web/20261203235557/https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+      "archive_note": null,
+      "source_titre": "Programme « Réussir à nouveau », chapitre 22 « Et si on redescendait sur Terre ? », proposition(s) 219",
       "type_source": "programme_officiel",
       "porte_parole": null,
       "date": "2026-11-20",

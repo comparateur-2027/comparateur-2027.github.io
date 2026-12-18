@@ -2,7 +2,7 @@
   "candidat": {
     "id": "glucksmann",
     "programme_publie": false,
-    "url_programme": null,
+    "url_programme": "https://glucks2027.fr/revolution-ecologique/",
     "date_programme": null,
     "date_candidature": "2026-08-23",
     "source_candidature": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la"
@@ -16,8 +16,8 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Créer une contribution exceptionnelle pour l'investissement climatique de 5 % sur les patrimoines supérieurs à 100 millions d'euros, prélevée une seule année et versée à un fonds climat.",
-      "chiffrage": "Environ 50 milliards d'euros de recettes (annoncé par la campagne)",
+      "texte": "Créer une contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines, prélevée une seule année et affectée à un fonds dédié à la transition climatique.",
+      "chiffrage": "50 milliards d'euros de recettes",
       "source_url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
       "archive_url": "https://web.archive.org/web/20261211061443/https://glucks2027.fr/revolution-ecologique/200-milliards/",
       "archive_note": null,
@@ -66,7 +66,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-004",
@@ -87,7 +87,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-005",
@@ -105,7 +105,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-006",
@@ -161,7 +161,7 @@
       "porte_parole": null,
       "date": "2026-08-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-003",
@@ -181,7 +181,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-004",
@@ -199,7 +199,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-005",
@@ -275,7 +275,7 @@
           "archive_url": "https://web.archive.org/web/20261109163741/https://www.parlons-politique.fr/economie-societe/cheque-energie-a-500-euros-la-promesse-de-glucksmann-face-au-defi-du-financement-public-et-des-classes-moyennes_27452/"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-003",
@@ -285,7 +285,7 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Proposer en leasing social un million de voitures électriques compactes sur cinq ans, à 100 euros par mois sans apport, dont 100 000 réservées d'emblée aux aides à domicile et soignants en zone rurale.",
+      "texte": "Proposer en leasing social un million de voitures électriques sur cinq ans, à 100 euros par mois sans apport, dont 100 000 mises immédiatement à disposition des auxiliaires de vie et professionnels du soin en zone rurale.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/vie-chere/",
       "archive_url": "https://web.archive.org/web/20261212131701/https://glucks2027.fr/revolution-ecologique/vie-chere/",
@@ -315,7 +315,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-005",
@@ -335,7 +335,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-006",
@@ -344,7 +344,7 @@
       "themes_secondaires": [
         "ecologie_energie"
       ],
-      "niveau": "orientation",
+      "niveau": "mesure",
       "texte": "Garantir que le prix de l'électricité n'augmente pas plus vite que l'inflation.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
@@ -373,7 +373,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-sante-002",
@@ -387,7 +387,7 @@
       "archive_url": "https://web.archive.org/web/20261217120313/https://www.place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
       "archive_note": null,
       "source_titre": "Place publique - Raphaël Glucksmann : sa lettre aux Français",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
@@ -457,7 +457,7 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Rénover 4 000 écoles primaires par an et plus de 2 800 collèges et lycées, en commençant par les établissements fermés pendant l'été.",
+      "texte": "Viser la rénovation de 4 000 écoles primaires par an et de plus de 2 800 collèges et lycées, en commençant par les établissements fermés pendant l'été.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/adaptation/",
       "archive_url": "https://web.archive.org/web/20261212053952/https://glucks2027.fr/revolution-ecologique/adaptation/",
@@ -499,7 +499,7 @@
       "archive_url": "https://web.archive.org/web/20261217120313/https://www.place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
       "archive_note": null,
       "source_titre": "Place publique - Raphaël Glucksmann : sa lettre aux Français",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
@@ -523,7 +523,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-securite_justice-002",
@@ -543,7 +543,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-immigration-001",
@@ -574,7 +574,7 @@
         "pouvoir_achat"
       ],
       "niveau": "mesure",
-      "texte": "Vendre à tarif social un million de pompes à chaleur à environ 1 euro par jour, en priorité aux logements chauffés au fioul ou au gaz et aux plus exposés aux fortes chaleurs.",
+      "texte": "Proposer un million de pompes à chaleur à 1 euro par jour, en priorité pour les logements chauffés au fioul ou au gaz et les plus exposés aux fortes chaleurs.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/vie-chere/",
       "archive_url": "https://web.archive.org/web/20261212131701/https://glucks2027.fr/revolution-ecologique/vie-chere/",
@@ -602,7 +602,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-001",
@@ -622,7 +622,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-002",
@@ -662,7 +662,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-004",
@@ -670,7 +670,7 @@
       "theme_principal": "ecologie_energie",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Au moins doubler d'ici 2035 les capacités installées de production d'énergie renouvelable.",
+      "texte": "Doubler au moins d'ici 2035 les capacités installées de production d'énergie renouvelable.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
       "archive_url": "https://web.archive.org/web/20261212010948/https://glucks2027.fr/revolution-ecologique/souverainete/",
@@ -688,13 +688,13 @@
       "theme_principal": "ecologie_energie",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Prolonger et sécuriser les réacteurs nucléaires existants et envisager de nouveaux réacteurs dont l'ampleur dépendrait d'une expertise de la Cour des comptes.",
+      "texte": "Prolonger et sécuriser les réacteurs nucléaires existants.",
       "chiffrage": null,
-      "source_url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/glucksmann-veut-plus-que-doubler-les-renouvelables-dici-2035-sans-lacher-le-nucleaire-2522/",
-      "archive_url": "https://web.archive.org/web/20261126210322/https://www.les-energies-renouvelables.eu/article/actualites/energies/glucksmann-veut-plus-que-doubler-les-renouvelables-dici-2035-sans-lacher-le-nucleaire-2522/",
+      "source_url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+      "archive_url": "https://web.archive.org/web/20261212010948/https://glucks2027.fr/revolution-ecologique/souverainete/",
       "archive_note": null,
-      "source_titre": "Les Énergies renouvelables - Glucksmann veut plus que doubler les renouvelables d'ici 2035, sans lâcher le nucléaire",
-      "type_source": "presse_citation",
+      "source_titre": "Glucks2027 - Révolution écologique, les 100 premiers jours : souveraineté énergétique",
+      "type_source": "programme_officiel",
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [
@@ -725,7 +725,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-001",
@@ -746,7 +746,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-002",
@@ -756,7 +756,7 @@
         "ecologie_energie"
       ],
       "niveau": "orientation",
-      "texte": "Proposer avec des partenaires européens un grand emprunt européen pour la transition écologique.",
+      "texte": "Lancer avec les partenaires européens un grand emprunt pour financer la transition écologique au niveau européen.",
       "chiffrage": null,
       "source_url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
       "archive_url": "https://web.archive.org/web/20261211061443/https://glucks2027.fr/revolution-ecologique/200-milliards/",
@@ -765,24 +765,6 @@
       "type_source": "programme_officiel",
       "porte_parole": null,
       "date": "2026-11-09",
-      "historique": [],
-      "verifie": false
-    },
-    {
-      "id": "glucksmann-europe_international_defense-003",
-      "candidat": "glucksmann",
-      "theme_principal": "europe_international_defense",
-      "themes_secondaires": [],
-      "niveau": "orientation",
-      "texte": "Proposer un pacte de souveraineté européenne pour mettre fin aux dépendances de l'Europe.",
-      "chiffrage": null,
-      "source_url": "https://www.latintimes.com/glucksmann-paris-rally-2027-campaign-pay-raise-602331",
-      "archive_url": "https://web.archive.org/web/20261208021539/https://www.latintimes.com/glucksmann-paris-rally-2027-campaign-pay-raise-602331",
-      "archive_note": null,
-      "source_titre": "Latin Times - Glucksmann Paris rally, 2027 campaign pay raise",
-      "type_source": "presse_citation",
-      "porte_parole": null,
-      "date": "2026-12-06",
       "historique": [],
       "verifie": false
     },
@@ -876,7 +858,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-003",

@@ -56,6 +56,13 @@ Champs ajoutés au gabarit initial (documentés ici) :
 - `date_candidature`, `source_candidature` : bornent la période de collecte.
 - `archive_note` : explication si l'archivage a échoué (`archive_url` vaut alors `null`).
 
+### Statut du programme (critère unique pour tous les candidats)
+- `programme_publie = true` : le candidat a présenté un document comme son programme présidentiel, et aucun volet n'est annoncé comme « à venir ». Des compléments ultérieurs ne changent pas ce statut.
+- `programme_publie = false` : pas de programme, ou programme partiel avec des volets annoncés à venir (ex. volume 2 annoncé, thèmes marqués « à venir »). `url_programme` et `date_programme` peuvent alors pointer vers la partie déjà publiée ; la page affiche « programme partiel en ligne ».
+
+### Type de source `programme_officiel`
+Document programmatique publié par la campagne : programme, livret thématique, pages « projet » ou « mesures » du site de campagne, même partiels. Les comptes rendus de conférences de presse ou de déplacements publiés sur le site de campagne (« journal de campagne ») sont des `discours`. Une lettre de candidature est un `discours`. Les pages programme d'un parti ne sont retenues que si elles ont été publiées ou réaffirmées depuis la candidature, et ce point est documenté dans le fichier sources.
+
 ### Détail des champs d'une proposition
 - `id` : `<candidat>-<theme_principal>-<numéro sur 3 chiffres>`, unique.
 - `chiffrage` : chaîne ou `null`. Uniquement le chiffrage annoncé par le candidat lui-même.

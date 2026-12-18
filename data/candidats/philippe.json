@@ -24,7 +24,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-002",
@@ -44,7 +44,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-003",
@@ -62,7 +62,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-004",
@@ -80,7 +80,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-005",
@@ -100,7 +100,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-economie_fiscalite-006",
@@ -120,7 +120,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-001",
@@ -138,7 +138,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-002",
@@ -156,7 +156,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-003",
@@ -174,7 +174,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-004",
@@ -192,7 +192,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-005",
@@ -212,7 +212,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-travail_retraites-006",
@@ -232,7 +232,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-001",
@@ -252,7 +252,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-002",
@@ -270,7 +270,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-003",
@@ -290,7 +290,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-004",
@@ -310,14 +310,14 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
-      "id": "philippe-pouvoir_achat-005",
+      "id": "philippe-travail_retraites-007",
       "candidat": "philippe",
-      "theme_principal": "pouvoir_achat",
+      "theme_principal": "travail_retraites",
       "themes_secondaires": [
-        "travail_retraites"
+        "pouvoir_achat"
       ],
       "niveau": "mesure",
       "texte": "Permettre, après un congé parental, un temps partiel à 80 % payé à 100 % pendant deux mois.",
@@ -350,7 +350,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-001",
@@ -368,7 +368,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-002",
@@ -386,7 +386,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-003",
@@ -406,7 +406,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-004",
@@ -424,7 +424,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-005",
@@ -432,7 +432,7 @@
       "theme_principal": "sante",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Rendre obligatoire la vaccination contre la grippe pour les soignants.",
+      "texte": "Rendre obligatoire la vaccination contre la grippe pour les soignants et les résidents d'Ehpad.",
       "chiffrage": null,
       "source_url": "https://www.edouardphilippe.fr/programme/sante",
       "archive_url": "https://web.archive.org/web/20261214014613/https://www.edouardphilippe.fr/programme/sante",
@@ -462,7 +462,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-001",
@@ -480,7 +480,7 @@
       "porte_parole": null,
       "date": "2026-08-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-002",
@@ -498,7 +498,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-003",
@@ -516,7 +516,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-004",
@@ -534,7 +534,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-005",
@@ -544,7 +544,7 @@
         "securite_justice"
       ],
       "niveau": "mesure",
-      "texte": "Instaurer une « amende de responsabilisation scolaire » visant les parents d'enfants harceleurs, perturbateurs, absentéistes ou violents, prononcée par le maire.",
+      "texte": "Instaurer une « amende de responsabilisation scolaire », prononcée par le maire sur proposition de l'équipe pédagogique, visant les parents d'enfants harceleurs, perturbateurs ou absentéistes et les parents violents.",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose",
       "archive_url": "https://web.archive.org/web/20261116161542/https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose",
@@ -572,7 +572,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-001",
@@ -590,7 +590,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-002",
@@ -608,7 +608,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-003",
@@ -626,7 +626,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-004",
@@ -644,7 +644,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-005",
@@ -664,7 +664,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-securite_justice-006",
@@ -684,7 +684,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-001",
@@ -702,7 +702,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-002",
@@ -720,7 +720,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-003",
@@ -740,7 +740,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-004",
@@ -760,7 +760,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-005",
@@ -780,7 +780,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-immigration-006",
@@ -800,7 +800,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-001",
@@ -818,7 +818,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-002",
@@ -836,7 +836,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-003",
@@ -854,7 +854,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-004",
@@ -874,7 +874,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-005",
@@ -894,7 +894,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-ecologie_energie-006",
@@ -912,7 +912,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-001",
@@ -930,7 +930,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-002",
@@ -950,7 +950,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-003",
@@ -970,7 +970,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-004",
@@ -988,7 +988,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-005",
@@ -1008,7 +1008,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-logement-006",
@@ -1028,7 +1028,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-001",
@@ -1049,7 +1049,7 @@
       "porte_parole": null,
       "date": "2026-06-03",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-002",
@@ -1069,7 +1069,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-003",
@@ -1087,7 +1087,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-004",
@@ -1105,7 +1105,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-005",
@@ -1125,7 +1125,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-agriculture-006",
@@ -1143,7 +1143,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-001",
@@ -1161,7 +1161,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-002",
@@ -1179,7 +1179,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-003",
@@ -1199,7 +1199,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-004",
@@ -1217,7 +1217,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-005",
@@ -1235,7 +1235,7 @@
       "porte_parole": null,
       "date": "2026-05-26",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-europe_international_defense-006",
@@ -1245,7 +1245,7 @@
         "economie_fiscalite"
       ],
       "niveau": "orientation",
-      "texte": "Achever en priorité l'Union européenne des marchés de capitaux et le marché unique.",
+      "texte": "Achever en priorité l'Union européenne des marchés de capitaux.",
       "chiffrage": null,
       "source_url": "https://www.edouardphilippe.fr/programme/entreprises",
       "archive_url": "https://web.archive.org/web/20261218032009/https://www.edouardphilippe.fr/programme/entreprises",
@@ -1273,7 +1273,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-institutions_democratie-002",
@@ -1290,6 +1290,26 @@
       "type_source": "presse_citation",
       "porte_parole": null,
       "date": "2026-10-08",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "philippe-europe_international_defense-007",
+      "candidat": "philippe",
+      "theme_principal": "europe_international_defense",
+      "themes_secondaires": [
+        "economie_fiscalite"
+      ],
+      "niveau": "orientation",
+      "texte": "Achever le marché unique européen en supprimant les spécifications nationales.",
+      "chiffrage": null,
+      "source_url": "https://www.edouardphilippe.fr/programme/entreprises",
+      "archive_url": "https://web.archive.org/web/20261218032009/https://www.edouardphilippe.fr/programme/entreprises",
+      "archive_note": null,
+      "source_titre": "Programme « Croire en nous » (volume 1), page « Entreprises et industrie », site de campagne edouardphilippe.fr (dernière mise à jour 2026-11-18)",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-18",
       "historique": [],
       "verifie": false
     }

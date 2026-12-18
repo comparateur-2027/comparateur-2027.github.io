@@ -24,7 +24,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-002",
@@ -44,7 +44,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-003",
@@ -64,7 +64,7 @@
       "porte_parole": null,
       "date": "2026-11-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-004",
@@ -82,7 +82,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-005",
@@ -100,7 +100,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-006",
@@ -120,7 +120,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-001",
@@ -138,7 +138,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-002",
@@ -156,7 +156,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-003",
@@ -176,7 +176,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-004",
@@ -194,7 +194,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-005",
@@ -212,7 +212,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-travail_retraites-006",
@@ -232,7 +232,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-001",
@@ -252,7 +252,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-002",
@@ -270,7 +270,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-003",
@@ -288,7 +288,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-004",
@@ -298,12 +298,12 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Supprimer les certificats d'économies d'énergie sur les carburants, présentés par le candidat comme pesant environ 15 centimes par litre.",
+      "texte": "Supprimer les certificats d'économies d'énergie sur les carburants pour en baisser le prix.",
       "chiffrage": null,
       "source_url": "https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants",
       "archive_url": "https://web.archive.org/web/20261218082422/https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants",
       "archive_note": null,
-      "source_titre": "Public Sénat – « Essence, énergie, logement, travail : Bruno Retailleau promet d'augmenter le pouvoir d'achat des Français sans un euro de dette en plus » (conférence de presse)",
+      "source_titre": "Public Sénat - Logement : Bruno Retailleau propose de déduire de l'impôt, les intérêts d'emprunt pour un prêt immobilier, en fonction du nombre d'enfants",
       "type_source": "presse_citation",
       "porte_parole": null,
       "date": "2026-09-15",
@@ -328,7 +328,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-sante-001",
@@ -346,7 +346,7 @@
       "porte_parole": null,
       "date": "2026-10-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-sante-002",
@@ -364,7 +364,7 @@
       "porte_parole": null,
       "date": "2026-10-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-sante-003",
@@ -382,7 +382,7 @@
       "porte_parole": null,
       "date": "2026-10-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-sante-004",
@@ -402,7 +402,7 @@
       "porte_parole": null,
       "date": "2026-05-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-001",
@@ -420,7 +420,7 @@
       "porte_parole": null,
       "date": "2026-12-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-002",
@@ -438,7 +438,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-003",
@@ -456,7 +456,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-004",
@@ -474,7 +474,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-005",
@@ -482,7 +482,7 @@
       "theme_principal": "education",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Rétablir la note chiffrée et faire du brevet un palier conditionnant l'entrée au lycée.",
+      "texte": "Rétablir la note chiffrée.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
       "archive_url": "https://web.archive.org/web/20261216024536/https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
@@ -512,7 +512,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-001",
@@ -532,7 +532,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-002",
@@ -550,7 +550,7 @@
       "porte_parole": null,
       "date": "2026-10-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-003",
@@ -568,7 +568,7 @@
       "porte_parole": null,
       "date": "2026-04-23",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-004",
@@ -586,7 +586,7 @@
       "porte_parole": null,
       "date": "2026-12-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-005",
@@ -604,7 +604,7 @@
       "porte_parole": null,
       "date": "2026-12-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-006",
@@ -612,7 +612,7 @@
       "theme_principal": "securite_justice",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Étendre la convention judiciaire d'intérêt public aux plateformes numériques, avec une amende pouvant atteindre 30 % du chiffre d'affaires, et créer un délit pour les dirigeants inactifs après signalement PHAROS.",
+      "texte": "Étendre la convention judiciaire d'intérêt public aux plateformes numériques, avec une amende pouvant atteindre 30 % du chiffre d'affaires.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
       "archive_url": "https://web.archive.org/web/20261218082402/https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
@@ -632,7 +632,7 @@
         "institutions_democratie"
       ],
       "niveau": "mesure",
-      "texte": "Supprimer le droit du sol sous toutes ses formes et porter à dix ans de vie en France la condition d'accès à la nationalité par décret.",
+      "texte": "Supprimer le droit du sol sous toutes ses formes.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
       "archive_url": "https://web.archive.org/web/20261217044743/https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
@@ -662,7 +662,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-003",
@@ -682,7 +682,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-004",
@@ -690,7 +690,7 @@
       "theme_principal": "immigration",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Porter à deux ans la durée de présence requise avant le regroupement familial et exiger un « passeport républicain » pour tout membre de famille.",
+      "texte": "Porter à deux ans la durée de présence requise avant le regroupement familial.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
       "archive_url": "https://web.archive.org/web/20261217044744/https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
@@ -710,7 +710,7 @@
         "europe_international_defense"
       ],
       "niveau": "mesure",
-      "texte": "Négocier dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte, puis un second pour la Guyane.",
+      "texte": "Négocier dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte et un second pour la Guyane.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/ouvrir-des-centres-de-retour-vers-des-pays-tiers-comme-d",
       "archive_url": "https://web.archive.org/web/20261217044749/https://www.avecretailleau.fr/projet/mesure/ouvrir-des-centres-de-retour-vers-des-pays-tiers-comme-d",
@@ -728,7 +728,7 @@
       "theme_principal": "immigration",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Porter les moyens de lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an et allonger jusqu'à 24 mois la rétention des sortants de prison et profils dangereux.",
+      "texte": "Porter les moyens de lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an.",
       "chiffrage": "De 1,6 à environ 4 Md€ par an – chiffrage du candidat",
       "source_url": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
       "archive_url": "https://web.archive.org/web/20261217044743/https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
@@ -756,7 +756,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-002",
@@ -774,7 +774,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-003",
@@ -784,7 +784,7 @@
         "pouvoir_achat"
       ],
       "niveau": "mesure",
-      "texte": "Abroger le volet électricité de la PPE 3 et supprimer les avantages fiscaux et tarifaires des installations photovoltaïques mises en service après la loi.",
+      "texte": "Abroger le volet électricité de la PPE 3.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
       "archive_url": "https://web.archive.org/web/20261216022532/https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
@@ -812,7 +812,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-005",
@@ -823,7 +823,7 @@
         "logement"
       ],
       "niveau": "mesure",
-      "texte": "Sortir l'électricité des certificats d'économies d'énergie et abaisser le coefficient d'énergie primaire du DPE de 1,9 à 1,2.",
+      "texte": "Sortir l'électricité du périmètre des certificats d'économies d'énergie.",
       "chiffrage": "Baisse des factures de 5 %, à coût budgétaire nul selon le candidat",
       "source_url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
       "archive_url": "https://web.archive.org/web/20261216022853/https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
@@ -851,7 +851,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-001",
@@ -869,7 +869,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-002",
@@ -889,7 +889,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-003",
@@ -907,7 +907,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-004",
@@ -925,7 +925,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-005",
@@ -945,7 +945,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-logement-006",
@@ -965,7 +965,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-001",
@@ -985,7 +985,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-002",
@@ -1006,7 +1006,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-003",
@@ -1026,7 +1026,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-004",
@@ -1044,7 +1044,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-005",
@@ -1062,7 +1062,7 @@
       "porte_parole": null,
       "date": "2026-09-11",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-006",
@@ -1072,7 +1072,7 @@
         "europe_international_defense"
       ],
       "niveau": "mesure",
-      "texte": "Porter le forfait petit agriculteur de la PAC de 1 250 à 3 000 euros et relever le seuil de dégressivité de 52 à 100 hectares.",
+      "texte": "Porter le forfait petit agriculteur de la PAC de 1 250 à 3 000 euros.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
       "archive_url": "https://web.archive.org/web/20261203153843/https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
@@ -1102,7 +1102,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-europe_international_defense-002",
@@ -1118,7 +1118,7 @@
       "source_titre": "Public Sénat – « Aide à l'Ukraine : que proposent les candidats à la présidentielle ? » (propos tenus sur BFMTV)",
       "type_source": "presse_citation",
       "porte_parole": null,
-      "date": "2026-11-03",
+      "date": "2026-11-16",
       "historique": [],
       "verifie": false
     },
@@ -1138,7 +1138,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-europe_international_defense-004",
@@ -1158,7 +1158,7 @@
       "porte_parole": null,
       "date": "2026-10-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-europe_international_defense-005",
@@ -1179,7 +1179,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-001",
@@ -1197,7 +1197,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-002",
@@ -1217,7 +1217,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-003",
@@ -1235,7 +1235,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-004",
@@ -1255,7 +1255,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-005",
@@ -1273,7 +1273,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-institutions_democratie-006",
@@ -1290,6 +1290,159 @@
       "type_source": "interview",
       "porte_parole": null,
       "date": "2026-12-14",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "retailleau-education-007",
+      "candidat": "retailleau",
+      "theme_principal": "education",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Faire du brevet un palier d'orientation conditionnant l'entrée au lycée.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
+      "archive_url": "https://web.archive.org/web/20261216024536/https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Rétablir les notes chiffrées »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-09-24",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-securite_justice-007",
+      "candidat": "retailleau",
+      "theme_principal": "securite_justice",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Créer un délit pour les dirigeants de plateformes restés inactifs après un signalement PHAROS.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
+      "archive_url": "https://web.archive.org/web/20261218082402/https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Sanctionner les patrons de plateformes qui savaient et n'ont pas agi »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-12-15",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-immigration-007",
+      "candidat": "retailleau",
+      "theme_principal": "immigration",
+      "themes_secondaires": [
+        "institutions_democratie"
+      ],
+      "niveau": "mesure",
+      "texte": "Porter à dix ans de vie en France la condition d'acquisition de la nationalité par décret.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+      "archive_url": "https://web.archive.org/web/20261217044743/https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Supprimer le droit du sol »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-30",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-immigration-008",
+      "candidat": "retailleau",
+      "theme_principal": "immigration",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Exiger un « passeport républicain » pour tout membre de famille rejoignant un étranger.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
+      "archive_url": "https://web.archive.org/web/20261217044744/https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Rendre l'immigration familiale exceptionnelle »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-30",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-immigration-009",
+      "candidat": "retailleau",
+      "theme_principal": "immigration",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Maintenir en rétention jusqu'à 24 mois les sortants de prison et profils dangereux.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
+      "archive_url": "https://web.archive.org/web/20261217044743/https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Faire du départ forcé et immédiat la règle »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-11-30",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-ecologie_energie-007",
+      "candidat": "retailleau",
+      "theme_principal": "ecologie_energie",
+      "themes_secondaires": [
+        "pouvoir_achat"
+      ],
+      "niveau": "mesure",
+      "texte": "Supprimer les avantages fiscaux et tarifaires des installations photovoltaïques mises en service après la promulgation de la loi.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
+      "archive_url": "https://web.archive.org/web/20261216022532/https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Cesser de subventionner les éoliennes qui font monter la facture »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-09-22",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-ecologie_energie-008",
+      "candidat": "retailleau",
+      "theme_principal": "ecologie_energie",
+      "themes_secondaires": [
+        "pouvoir_achat",
+        "logement"
+      ],
+      "niveau": "mesure",
+      "texte": "Abaisser le coefficient d'énergie primaire du DPE de 1,9 à 1,2.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
+      "archive_url": "https://web.archive.org/web/20261216022853/https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Réduire les charges sur l'électricité et revoir le DPE »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-09-22",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "retailleau-agriculture-007",
+      "candidat": "retailleau",
+      "theme_principal": "agriculture",
+      "themes_secondaires": [
+        "europe_international_defense"
+      ],
+      "niveau": "mesure",
+      "texte": "Relever le seuil de dégressivité des aides PAC de 52 à 100 hectares.",
+      "chiffrage": null,
+      "source_url": "https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
+      "archive_url": "https://web.archive.org/web/20261203153843/https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
+      "archive_note": null,
+      "source_titre": "Site de campagne avecretailleau.fr – mesure « Garantir le budget agricole européen sur sept ans »",
+      "type_source": "programme_officiel",
+      "porte_parole": null,
+      "date": "2026-09-12",
       "historique": [],
       "verifie": false
     }

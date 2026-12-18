@@ -14,13 +14,13 @@
       "theme_principal": "economie_fiscalite",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Réaliser 140 milliards d'euros d'économies nettes en 2032 par rapport à 2026 et ramener la dépense publique sous 50 % du PIB.",
+      "texte": "Réaliser 140 milliards d'euros d'économies nettes en 2032 par rapport à 2026.",
       "chiffrage": "140 Md€ d'économies nettes en 2032 (annoncé par la candidate)",
       "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
@@ -40,11 +40,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-003",
@@ -58,11 +58,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-004",
@@ -76,11 +76,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-005",
@@ -94,11 +94,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-006",
@@ -116,7 +116,7 @@
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-001",
@@ -130,11 +130,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-002",
@@ -152,7 +152,7 @@
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-003",
@@ -166,11 +166,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-004",
@@ -184,11 +184,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-005",
@@ -202,11 +202,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-travail_retraites-006",
@@ -220,11 +220,11 @@
       "archive_url": "https://web.archive.org/web/20261214003043/https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-001",
@@ -278,11 +278,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-004",
@@ -316,11 +316,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-006",
@@ -402,13 +402,13 @@
       "theme_principal": "sante",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Revaloriser les carrières des soignants dans les Outre-mer et moderniser leurs infrastructures de santé.",
+      "texte": "Revaloriser les carrières des soignants locaux dans les Outre-mer.",
       "chiffrage": null,
       "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
@@ -426,11 +426,11 @@
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-sante-006",
@@ -444,11 +444,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-education-001",
@@ -543,11 +543,11 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-education-006",
@@ -637,11 +637,11 @@
       "archive_url": "https://web.archive.org/web/20261214002333/https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
       "archive_note": null,
       "source_titre": "Protection de l'enfance : à Moissac, Marine Le Pen annonce une grande cause nationale (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-securite_justice-005",
@@ -655,11 +655,11 @@
       "archive_url": "https://web.archive.org/web/20261214002333/https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
       "archive_note": null,
       "source_titre": "Protection de l'enfance : à Moissac, Marine Le Pen annonce une grande cause nationale (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-securite_justice-006",
@@ -782,11 +782,11 @@
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-immigration-006",
@@ -800,11 +800,11 @@
       "archive_url": "https://web.archive.org/web/20261214002333/https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
       "archive_note": null,
       "source_titre": "Protection de l'enfance : à Moissac, Marine Le Pen annonce une grande cause nationale (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-001",
@@ -856,18 +856,18 @@
       "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
       "archive_note": null,
       "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-004",
       "candidat": "lepen",
       "theme_principal": "ecologie_energie",
       "themes_secondaires": [],
-      "niveau": "mesure",
+      "niveau": "orientation",
       "texte": "Cesser de subventionner à perte les énergies intermittentes (solaire, éolien).",
       "chiffrage": null,
       "source_url": "https://lepetitjournal.com/fil-afp/140-milliards-deconomies-ce-quil-faut-retenir-de-lintervention-de-marine-le-pen-455533",
@@ -895,11 +895,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-006",
@@ -915,11 +915,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-001",
@@ -933,11 +933,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-002",
@@ -953,11 +953,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-003",
@@ -971,11 +971,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-004",
@@ -989,11 +989,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-005",
@@ -1007,11 +1007,11 @@
       "archive_url": "https://web.archive.org/web/20261214002948/https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
       "archive_note": null,
       "source_titre": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-19",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-logement-006",
@@ -1069,7 +1069,7 @@
       "porte_parole": null,
       "date": "2026-10-07",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-003",
@@ -1087,7 +1087,7 @@
       "porte_parole": null,
       "date": "2026-10-07",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-004",
@@ -1103,11 +1103,11 @@
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-005",
@@ -1123,11 +1123,11 @@
       "archive_url": "https://web.archive.org/web/20261218081908/https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
       "archive_note": null,
       "source_titre": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-006",
@@ -1141,11 +1141,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-001",
@@ -1155,13 +1155,13 @@
         "economie_fiscalite"
       ],
       "niveau": "mesure",
-      "texte": "Plafonner la contribution française au budget de l'Union européenne à 5 milliards d'euros par an.",
+      "texte": "Plafonner la contribution nette de la France au budget de l'Union européenne à 5 milliards d'euros par an.",
       "chiffrage": null,
       "source_url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
@@ -1197,11 +1197,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-004",
@@ -1217,11 +1217,11 @@
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-005",
@@ -1231,13 +1231,13 @@
         "ecologie_energie"
       ],
       "niveau": "mesure",
-      "texte": "Transformer le mécanisme d'ajustement carbone aux frontières en taxe sur les importations des pays les plus polluants.",
+      "texte": "Transformer le mécanisme d'ajustement carbone aux frontières en taxe carbone sur les importations des pays pollueurs.",
       "chiffrage": null,
       "source_url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_url": "https://web.archive.org/web/20261214002454/https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
       "archive_note": null,
       "source_titre": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
-      "type_source": "programme_officiel",
+      "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
@@ -1277,7 +1277,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-institutions_democratie-002",
@@ -1373,6 +1373,24 @@
       "type_source": "discours",
       "porte_parole": null,
       "date": "2026-10-25",
+      "historique": [],
+      "verifie": false
+    },
+    {
+      "id": "lepen-economie_fiscalite-007",
+      "candidat": "lepen",
+      "theme_principal": "economie_fiscalite",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Ramener la dépense publique sous 50 % du PIB d'ici 2032.",
+      "chiffrage": null,
+      "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "archive_url": "https://web.archive.org/web/20261214002255/https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "archive_note": null,
+      "source_titre": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
+      "type_source": "discours",
+      "porte_parole": null,
+      "date": "2026-10-06",
       "historique": [],
       "verifie": false
     }

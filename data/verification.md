@@ -1,0 +1,453 @@
+# Rapport du vérificateur indépendant
+
+Date : 18 décembre 2026. Fichier contrôlé : `data/programmes.json` (maj 2026-12-18, 535 propositions, 8 candidats). Résultats détaillés par entrée : `data/verification_resultats.json`.
+
+Le vérificateur n'a pas participé à la collecte et n'a modifié aucun fichier de données. Les corrections sont des **propositions** ; aucun champ `verifie` n'a été basculé.
+
+## Méthode
+
+- **Relecture contre la source** (`controle = "relecture_source"`) : les 370 entrées `programme_officiel`, sans exception, ont été relues contre leur page source. La relecture a été répartie entre 8 relecteurs (un par candidat), qui n'ont pas participé à la collecte et ont suivi la même grille : fidélité du texte, chiffrage, niveau mesure/orientation, thème principal, une mesure par entrée, gabarit. Sources lues en entier par téléchargement direct (curl) ou WebFetch, l'archive Wayback n'ayant servi que pour quelques pages qui bloquent les robots (Euronews 406, Times of Israel 403).
+- **Échantillon hors programme** : 6 entrées non-programme tirées au hasard par candidat (toutes celles qui existent quand il y en a moins : 5 pour Retailleau, 1 pour Villepin), soit 42 entrées, ouvertes et relues (type_source, citation directe, date, porte-parole).
+- **Contrôles automatiques** sur les 535 entrées : mots interdits et variantes (sans accents, toutes flexions), adjectifs évaluatifs, gabarit (verbe à l'infinitif initial, ≤ 2 phrases, citation < 15 mots), regroupements probables, cohérence des identifiants, dates (≥ date de candidature, pas de date future), archive_url pointant vers la même URL d'origine, archive_note si archive absente, porte_parole, doublons (similarité lexicale ≥ 0,5).
+- **Liens** : chaque URL distincte (372 : sources, archives, historiques, candidatures, programmes) testée avec `curl -sIL -m 20 -A "Mozilla/5.0"`, puis en GET si HEAD ≠ 200 ; les archives ont été retestées une à une à faible débit, archive.org ayant renvoyé des 429 (limitation de débit) et des délais dépassés pendant la première passe parallèle.
+- Les 123 entrées non-programme hors échantillon (statut `ok`, `controle = "automatique"`) n'ont **pas** été relues contre leur source : leur statut ne signifie que l'absence d'anomalie détectable automatiquement. **Reste non relu** : 56 entrées Lisnard, 31 Le Pen, 19 Glucksmann, 12 Attal, 5 Mélenchon (Philippe, Retailleau, Villepin : tout relu). Vu le taux d'écart observé dans l'échantillon presse (10/42), une relecture complète de ces 123 entrées est recommandée avant de passer `verifie` à `true`.
+
+## 1. Résumé chiffré
+
+| Candidat | Entrées | Relues contre la source | ok (relu) | écart | non vérifiable | ok (contrôle automatique seul) |
+|---|---|---|---|---|---|---|
+| attal | 71 | 59 | 56 | 3 | 0 | 12 |
+| glucksmann | 48 | 29 | 18 | 11 | 0 | 19 |
+| lepen | 72 | 41 | 36 | 5 | 0 | 31 |
+| lisnard | 64 | 8 | 7 | 1 | 0 | 56 |
+| melenchon | 72 | 67 | 64 | 3 | 0 | 5 |
+| philippe | 68 | 68 | 64 | 4 | 0 | 0 |
+| retailleau | 68 | 68 | 57 | 11 | 0 | 0 |
+| villepin | 72 | 72 | 65 | 7 | 0 | 0 |
+| **Total** | **535** | **412** | **367** | **45** | **0** | **123** |
+
+## 2. Liste des écarts et corrections proposées
+
+### attal (3)
+
+- **attal-economie_fiscalite-005** (programme_officiel) — texte actuel : « Supprimer 100 000 postes dans l'État et les collectivités locales, par départs volontaires et non-remplacements. »
+  - Problème : Chiffrage : les 150 Md€ d'économies sont l'objectif global du volet Finances publiques (déficit, assurance chômage, année blanche 2028, etc.), pas le chiffrage de la suppression des 100 000 postes ; la mention « sur le quinquennat » est absente de la source.
+  - Correction proposée : chiffrage: null
+- **attal-travail_retraites-001** (programme_officiel) — texte actuel : « Supprimer l'âge légal de départ à la retraite au profit de la seule durée de cotisation, avec une part de capitalisation. »
+  - Problème : Deux mesures regroupées : la source distingue « Retraites : supprimer l'âge légal au profit de la durée de cotisation » et « Retraite : une part de capitalisation fléchée vers l'innovation » (deux fiches distinctes).
+  - Correction proposée : Supprimer l'âge légal de départ à la retraite au profit de la seule durée de cotisation. (Créer une entrée distincte : Introduire une part de capitalisation dans les retraites, fléchée vers l'innovation.)
+- **attal-ecologie_energie-003** (presse_citation) — texte actuel : « Économiser 1 000 milliards de litres d'eau par an d'ici 2035 en réparant en priorité les réseaux des 500 services les moins performants. »
+  - Problème : « par an » absent de la source citée : la dépêche AFP parle de récupérer « d'ici 2035 un volume de 1 000 milliards de litres » (le « par an » figure sur la page programme, pas dans cette source). ; Chiffrage : les redéploiements (400 M€ Plan eau, 200 M€ fonds vert, prêts Banque des Territoires) financent l'ensemble du plan eau annoncé, pas la seule mesure réseaux ; à préciser. ; Nuance : selon l'AFP, l'État proposerait aux 500 services les moins performants un diagnostic et un plan de financement (« réparer » est une reformulation acceptable).
+  - Correction proposée : Texte : « Récupérer 1 000 milliards de litres d'eau d'ici 2035 en accélérant en priorité les travaux des 500 services d'eau les moins performants. » ; chiffrage : « Financement de l'ensemble du plan eau par redéploiement : 400 M€ du Plan eau, 200 M€ du fonds vert, prêts de la Banque des Territoires »
+
+### glucksmann (11)
+
+- **glucksmann-economie_fiscalite-001** (programme_officiel) — texte actuel : « Créer une contribution exceptionnelle pour l'investissement climatique de 5 % sur les patrimoines supérieurs à 100 millions d'euros, prélevée une seule année et versée à un fonds climat. »
+  - Problème : Le taux de 5 % et le seuil de 100 millions d'euros ne figurent pas dans la source citée (ni dans les autres parties du livret en ligne) ; ils proviennent d'un article de presse (les-energies-renouvelables.eu, citant France 24) qui les attribue à Yannick Jadot. ; Chiffrage : la source dit « rapportera 50 milliards d'euros », sans « environ ». ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+  - Correction proposée : Créer une contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines, prélevée une seule année et affectée à un fonds dédié à la transition climatique. | chiffrage: "50 milliards d'euros de recettes"
+- **glucksmann-pouvoir_achat-003** (programme_officiel) — texte actuel : « Proposer en leasing social un million de voitures électriques compactes sur cinq ans, à 100 euros par mois sans apport, dont 100 000 réservées d'emblée aux aides à domicile et soignants en zone rurale. »
+  - Problème : « compactes » absent de la source officielle (vient de l'article les-energies-renouvelables.eu) ; ajout.
+  - Correction proposée : Proposer en leasing social un million de voitures électriques sur cinq ans, à 100 euros par mois sans apport, dont 100 000 mises immédiatement à disposition des auxiliaires de vie et professionnels du soin en zone rurale.
+- **glucksmann-pouvoir_achat-006** (programme_officiel) — texte actuel : « Garantir que le prix de l'électricité n'augmente pas plus vite que l'inflation. »
+  - Problème : Niveau : règle précise et vérifiable (hausse du prix de l'électricité plafonnée à l'inflation) ; relève plutôt de « mesure ». Écart mineur.
+  - Correction proposée : niveau: mesure
+- **glucksmann-sante-002** (programme_officiel) — texte actuel : « Sortir les Ehpad de la logique marchande. »
+  - Problème : Type de source : lettre de candidature, pas un programme officiel (programme_publie=false). ; Contenu fidèle (« Nous démarchandiserons les EHPAD et les crèches »). ; Nature de la source : lettre de déclaration de candidature (25/08/2026) publiée sur le site du parti Place publique, pas un programme ; type_source plus juste : discours (déclaration du candidat).
+  - Correction proposée : type_source: discours
+- **glucksmann-education-003** (programme_officiel) — texte actuel : « Rénover 4 000 écoles primaires par an et plus de 2 800 collèges et lycées, en commençant par les établissements fermés pendant l'été. »
+  - Problème : La source formule un objectif (« nous viserons la rénovation de 4 000 écoles primaires chaque année... ») ; le texte en fait un engagement ferme. Écart mineur de nuance.
+  - Correction proposée : Viser la rénovation de 4 000 écoles primaires par an et de plus de 2 800 collèges et lycées, en commençant par les établissements fermés pendant l'été.
+- **glucksmann-education-005** (programme_officiel) — texte actuel : « Sortir les crèches de la logique marchande. »
+  - Problème : Type de source : lettre de candidature, pas un programme officiel. ; Contenu fidèle ; même phrase que sante-002 (Ehpad et crèches) découpée en deux entrées, découpage correct. ; Nature de la source : lettre de déclaration de candidature (25/08/2026) publiée sur le site du parti Place publique, pas un programme ; type_source plus juste : discours (déclaration du candidat).
+  - Correction proposée : type_source: discours
+- **glucksmann-logement-001** (programme_officiel) — texte actuel : « Vendre à tarif social un million de pompes à chaleur à environ 1 euro par jour, en priorité aux logements chauffés au fioul ou au gaz et aux plus exposés aux fortes chaleurs. »
+  - Problème : La source dit « 1 million de pompes à chaleur à 1 € par jour » : « vendre », « tarif social » et « environ » sont des ajouts (la modalité vente/location n'est pas précisée).
+  - Correction proposée : Proposer un million de pompes à chaleur à 1 euro par jour, réversibles avec climatisation si pertinent, en priorité pour les logements chauffés au fioul ou au gaz et les plus exposés aux fortes chaleurs.
+- **glucksmann-ecologie_energie-004** (programme_officiel) — texte actuel : « Au moins doubler d'ici 2035 les capacités installées de production d'énergie renouvelable. »
+  - Problème : Source : « au moins doubler, d'ici 2035... les capacités installées de production d'énergie renouvelable », via un contrat État-régions. ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027). ; gabarit : commence par « Au moins » au lieu d'un verbe à l'infinitif
+  - Correction proposée : Doubler au moins d'ici 2035 les capacités installées de production d'énergie renouvelable.
+- **glucksmann-ecologie_energie-005** (presse_citation) — texte actuel : « Prolonger et sécuriser les réacteurs nucléaires existants et envisager de nouveaux réacteurs dont l'ampleur dépendrait d'une expertise de la Cour des comptes. »
+  - Problème : Article de média sectoriel mêlant compte rendu et analyse ; la position nucléaire y est paraphrasée, sans citation directe du candidat. ; Entrée regroupant deux mesures (prolongation du parc existant / nouveaux réacteurs conditionnés à une expertise de la Cour des comptes). ; La partie « prolonger et sécuriser les réacteurs existants » figure dans le livret officiel (glucks2027.fr/revolution-ecologique/souverainete/), à citer à la place ; les nouveaux réacteurs et la Cour des comptes n'y figurent pas et demandent une source avec citation directe.
+  - Correction proposée : Scinder : (1) « Prolonger et sécuriser les réacteurs nucléaires existants. » source glucks2027.fr/revolution-ecologique/souverainete/, type programme_officiel (livret) ; (2) nouveaux réacteurs conditionnés à une expertise de la Cour des comptes : trouver une source citant directement le candidat ou supprimer.
+- **glucksmann-europe_international_defense-002** (programme_officiel) — texte actuel : « Proposer avec des partenaires européens un grand emprunt européen pour la transition écologique. »
+  - Problème : La source dit « nous lancerons avec nos partenaires européens un grand emprunt » (et mobiliser les financements européens sans attendre) : « Proposer » affaiblit l'engagement. Écart mineur.
+  - Correction proposée : Lancer avec les partenaires européens un grand emprunt pour financer la transition écologique au niveau européen.
+- **glucksmann-europe_international_defense-003** (presse_citation) — texte actuel : « Proposer un pacte de souveraineté européenne pour mettre fin aux dépendances de l'Europe. »
+  - Problème : L'article (en anglais) paraphrase seulement : « He pitched a new European sovereignty pact » ; pas de citation directe sur cette mesure. ; « pour mettre fin aux dépendances de l'Europe » n'est pas dans la source (ajout). ; Le compte rendu AFP (Times of Israël) cite les dépendances « énergétique », « industrielle », « numérique » mais au sujet de la France, sans « pacte ».
+  - Correction proposée : Remplacer par une source citant directement le candidat (vidéo du meeting du 6/12 ou dépêche AFP), sinon : « Proposer un nouveau pacte de souveraineté européenne. »
+
+### lepen (5)
+
+- **lepen-economie_fiscalite-001** (programme_officiel) — texte actuel : « Réaliser 140 milliards d'euros d'économies nettes en 2032 par rapport à 2026 et ramener la dépense publique sous 50 % du PIB. »
+  - Problème : Deux mesures distinctes dans une entrée : 140 Md€ d'économies nettes en 2032 vs 2026 ET dépenses publiques sous 50 % du PIB d'ici 2032 (objectifs listés séparément dans la source). Contenu et chiffrage conformes.
+  - Correction proposée : Découper : « Réaliser 140 milliards d'euros d'économies nettes en 2032 par rapport à 2026. » + nouvelle entrée « Ramener la dépense publique sous 50 % du PIB d'ici 2032. »
+- **lepen-sante-004** (programme_officiel) — texte actuel : « Revaloriser les carrières des soignants dans les Outre-mer et moderniser leurs infrastructures de santé. »
+  - Problème : Deux mesures regroupées (revalorisation des carrières des soignants ; modernisation des infrastructures). ; La source dit « Les infrastructures seront modernisées » sans préciser « de santé » (contexte : paragraphe logement/eau/santé) : précision ajoutée par interprétation.
+  - Correction proposée : Revaloriser les carrières des soignants locaux dans les Outre-mer. (la modernisation des infrastructures, non spécifiée, à retirer ou à formuler séparément sans « de santé »)
+- **lepen-ecologie_energie-004** (presse_citation) — texte actuel : « Cesser de subventionner à perte les énergies intermittentes (solaire, éolien). »
+  - Problème : Niveau : intention sans montant, taux, date ni dispositif nommé → orientation, pas mesure. Citation directe de la candidate bien présente (presse_citation cohérent).
+  - Correction proposée : niveau: orientation
+- **lepen-europe_international_defense-001** (programme_officiel) — texte actuel : « Plafonner la contribution française au budget de l'Union européenne à 5 milliards d'euros par an. »
+  - Problème : La source vise la contribution NETTE (près de 10 Md€ aujourd'hui, plafonnée à 5 Md€) ; le texte dit « contribution au budget » sans « nette », ce qui laisse entendre la contribution brute.
+  - Correction proposée : Plafonner la contribution nette de la France au budget de l'Union européenne à 5 milliards d'euros par an.
+- **lepen-europe_international_defense-005** (programme_officiel) — texte actuel : « Transformer le mécanisme d'ajustement carbone aux frontières en taxe sur les importations des pays les plus polluants. »
+  - Problème : La source parle des importations « des pays pollueurs » ; « les plus polluants » n'y figure pas (glissement de sens).
+  - Correction proposée : Transformer le mécanisme d'ajustement carbone aux frontières en taxe carbone sur les importations des pays pollueurs.
+
+### lisnard (1)
+
+- **lisnard-travail_retraites-001** (interview) — texte actuel : « Instaurer un contrat de travail unique pour les nouvelles embauches, en maintenant l'exigence d'une cause réelle et sérieuse de licenciement. »
+  - Problème : Ajout absent de la source : « pour les nouvelles embauches ». Le compte rendu parle d'un contrat de travail unique « destiné à faciliter l'embauche, notamment celle des jeunes », sans le restreindre aux nouvelles embauches.
+  - Correction proposée : Instaurer un contrat de travail unique destiné à faciliter l'embauche, en maintenant l'exigence d'une cause réelle et sérieuse de licenciement.
+
+### melenchon (3)
+
+- **melenchon-economie_fiscalite-001** (presse_citation) — texte actuel : « Rétablir l'impôt de solidarité sur la fortune sous la forme d'un « ISF climatique » visant aussi les gros pollueurs. »
+  - Problème : Texte : « visant aussi les gros pollueurs » ne figure pas dans l'article Public Sénat cité (qui mentionne seulement un « ISF climatique » évalué à 10 milliards) ; la précision vient du programme (partie 2, chap. 2). Chiffrage et type_source conformes. Détail : les montants sont présentés par Éric Coquerel aux côtés du candidat (porte_parole null acceptable puisque le document est présenté par le candidat).
+  - Correction proposée : Rétablir l'impôt de solidarité sur la fortune sous la forme d'un « ISF climatique ». (ou ajouter la page du programme partie 2 chap. 2 comme source de la précision sur les gros pollueurs)
+- **melenchon-travail_retraites-002** (programme_officiel) — texte actuel : « Abaisser ensuite l'âge de départ jusqu'à la retraite à 60 ans à taux plein après 40 annuités de cotisation. »
+  - Problème : Formulation : « ensuite » et « jusqu'à la retraite à 60 ans » rendent l'entrée dépendante d'une autre (abrogation de la réforme) et grammaticalement bancale ; le contenu (60 ans à taux plein pour 40 annuités, après abrogation de la réforme à 64 ans) est conforme à la source.
+  - Correction proposée : Abaisser l'âge de départ, après l'abrogation de la réforme à 64 ans, jusqu'à rétablir la retraite à 60 ans à taux plein pour 40 annuités de cotisation.
+- **melenchon-education-006** (programme_officiel) — texte actuel : « Rattraper le gel du point d'indice depuis 2010 et revaloriser les grilles salariales des personnels de l'éducation après négociation syndicale. »
+  - Problème : Niveau : le rattrapage du gel du point d'indice depuis 2010 est daté et vérifiable, ce qui relève de « mesure » plutôt que d'« orientation » (écart mineur). Texte conforme à la source.
+  - Correction proposée : niveau: mesure
+
+### philippe (4)
+
+- **philippe-pouvoir_achat-005** (programme_officiel) — texte actuel : « Permettre, après un congé parental, un temps partiel à 80 % payé à 100 % pendant deux mois. »
+  - Problème : theme_principal discutable : la mesure vise d'abord la reprise du travail des parents salariés après un congé parental (la source la présente sous « retour au travail »), pas le pouvoir d'achat (écart mineur).
+  - Correction proposée : theme_principal: travail_retraites (themes_secondaires: pouvoir_achat)
+- **philippe-sante-005** (programme_officiel) — texte actuel : « Rendre obligatoire la vaccination contre la grippe pour les soignants. »
+  - Problème : Mesure incomplète : la source (page Santé, phares et Q/R) prévoit la vaccination obligatoire contre la grippe « pour les soignants et les résidents d'Ehpad » ; les résidents d'Ehpad sont omis (écart mineur).
+  - Correction proposée : Rendre obligatoire la vaccination contre la grippe pour les soignants et les résidents d'Ehpad.
+- **philippe-education-005** (presse_citation) — texte actuel : « Instaurer une « amende de responsabilisation scolaire » visant les parents d'enfants harceleurs, perturbateurs, absentéistes ou violents, prononcée par le maire. »
+  - Problème : Déformation : la source vise les « parents d'enfants harceleurs, perturbateurs ou absentéistes et les parents violents » ; l'entrée fait de « violents » un qualificatif des enfants. Le maire sanctionne « sur proposition de l'équipe pédagogique » (modalité omise).
+  - Correction proposée : Instaurer une « amende de responsabilisation scolaire », prononcée par le maire sur proposition de l'équipe pédagogique, visant les parents d'enfants harceleurs, perturbateurs ou absentéistes et les parents violents.
+- **philippe-europe_international_defense-006** (programme_officiel) — texte actuel : « Achever en priorité l'Union européenne des marchés de capitaux et le marché unique. »
+  - Problème : Deux mesures dans une entrée : achèvement de l'Union des marchés de capitaux (seule qualifiée « en priorité » par la source) et achèvement du marché unique par suppression des spécifications nationales ; « en priorité » est étendu à tort au marché unique.
+  - Correction proposée : Achever en priorité l'Union européenne des marchés de capitaux. (Entrée distincte éventuelle : Achever le marché unique européen en supprimant les spécifications nationales.)
+
+### retailleau (11)
+
+- **retailleau-pouvoir_achat-004** (presse_citation) — texte actuel : « Supprimer les certificats d'économies d'énergie sur les carburants, présentés par le candidat comme pesant environ 15 centimes par litre. »
+  - Problème : Le chiffre « environ 15 centimes par litre » est écrit par le journaliste, pas attribué au candidat ; le texte dit « présentés par le candidat comme pesant environ 15 centimes ». ; source_titre ne correspond pas au titre actuel de la page : « Logement : Bruno Retailleau propose de déduire de l'impôt, les intérêts d'emprunt pour un prêt immobilier, en fonction du nombre d'enfants » (Public Sénat, 15/09/2026).
+  - Correction proposée : Texte : « Supprimer les certificats d'économies d'énergie sur les carburants pour en baisser le prix. » ; source_titre corrigé selon le titre de la page.
+- **retailleau-education-005** (programme_officiel) — texte actuel : « Rétablir la note chiffrée et faire du brevet un palier conditionnant l'entrée au lycée. »
+  - Problème : Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Note chiffrée et brevet conditionnant l'entrée au lycée.
+  - Correction proposée : Scinder : « Rétablir la note chiffrée. » / « Faire du brevet un palier d'orientation conditionnant l'entrée au lycée. »
+- **retailleau-securite_justice-006** (programme_officiel) — texte actuel : « Étendre la convention judiciaire d'intérêt public aux plateformes numériques, avec une amende pouvant atteindre 30 % du chiffre d'affaires, et créer un délit pour les dirigeants inactifs après signalement PHAROS. »
+  - Problème : Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Extension de la CJIP aux plateformes et création d'un délit pour les dirigeants.
+  - Correction proposée : Scinder : « Étendre la convention judiciaire d'intérêt public aux plateformes numériques, avec une amende pouvant atteindre 30 % du chiffre d'affaires. » / « Créer un délit pour les dirigeants de plateformes restés inactifs après un signalement PHAROS. »
+- **retailleau-immigration-001** (programme_officiel) — texte actuel : « Supprimer le droit du sol sous toutes ses formes et porter à dix ans de vie en France la condition d'accès à la nationalité par décret. »
+  - Problème : Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Suppression du droit du sol et durée de résidence de dix ans pour la naturalisation.
+  - Correction proposée : Scinder : « Supprimer le droit du sol sous toutes ses formes. » / « Porter à dix ans de vie en France la condition d'acquisition de la nationalité par décret. »
+- **retailleau-immigration-004** (programme_officiel) — texte actuel : « Porter à deux ans la durée de présence requise avant le regroupement familial et exiger un « passeport républicain » pour tout membre de famille. »
+  - Problème : Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Délai de deux ans avant regroupement familial et passeport républicain.
+  - Correction proposée : Scinder : « Porter à deux ans la durée de présence requise avant le regroupement familial. » / « Exiger un passeport républicain pour tout membre de famille rejoignant un étranger. »
+- **retailleau-immigration-005** (programme_officiel) — texte actuel : « Négocier dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte, puis un second pour la Guyane. »
+  - Problème : Écart mineur : la source prévoit de négocier les deux centres (Mayotte et Guyane) dans les cent premiers jours ; « puis » suggère que le second viendrait ensuite.
+  - Correction proposée : Négocier dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte et un second pour la Guyane.
+- **retailleau-immigration-006** (programme_officiel) — texte actuel : « Porter les moyens de lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an et allonger jusqu'à 24 mois la rétention des sortants de prison et profils dangereux. »
+  - Problème : Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Hausse des moyens (1,6 à ~4 Md€) et rétention jusqu'à 24 mois. ; Le chiffrage ne concerne que la hausse des moyens.
+  - Correction proposée : Scinder : « Porter les moyens de lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an. » (chiffrage conservé) / « Maintenir en rétention jusqu'à 24 mois les sortants de prison et profils dangereux. » (chiffrage: null)
+- **retailleau-ecologie_energie-003** (programme_officiel) — texte actuel : « Abroger le volet électricité de la PPE 3 et supprimer les avantages fiscaux et tarifaires des installations photovoltaïques mises en service après la loi. »
+  - Problème : Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Abrogation du volet électricité de la PPE 3 et suppression des avantages fiscaux et tarifaires du photovoltaïque.
+  - Correction proposée : Scinder : « Abroger le volet électricité de la PPE 3. » / « Supprimer les avantages fiscaux et tarifaires des installations photovoltaïques mises en service après la promulgation de la loi. »
+- **retailleau-ecologie_energie-005** (programme_officiel) — texte actuel : « Sortir l'électricité des certificats d'économies d'énergie et abaisser le coefficient d'énergie primaire du DPE de 1,9 à 1,2. »
+  - Problème : Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Sortie de l'électricité des CEE et coefficient d'énergie primaire du DPE. ; La baisse de 5 % des factures est attribuée par la source à la seule sortie des CEE.
+  - Correction proposée : Scinder : « Sortir l'électricité du périmètre des certificats d'économies d'énergie. » (chiffrage : baisse des factures de 5 %, coût budgétaire nul) / « Abaisser le coefficient d'énergie primaire du DPE de 1,9 à 1,2. » (chiffrage: null ou « coût budgétaire nul »)
+- **retailleau-agriculture-006** (programme_officiel) — texte actuel : « Porter le forfait petit agriculteur de la PAC de 1 250 à 3 000 euros et relever le seuil de dégressivité de 52 à 100 hectares. »
+  - Problème : Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Forfait petit agriculteur et seuil de dégressivité.
+  - Correction proposée : Scinder : « Porter le forfait petit agriculteur de la PAC de 1 250 à 3 000 euros. » / « Relever le seuil de dégressivité des aides PAC de 52 à 100 hectares. »
+- **retailleau-europe_international_defense-002** (presse_citation) — texte actuel : « Maintenir l'aide française à l'Ukraine à son niveau actuel. »
+  - Problème : Date 2026-11-03 non établie par la source : l'article (publié le 16/11/2026) parle de propos tenus « début novembre » sur BFMTV, sans date précise. ; Le maintien de l'aide est rapporté au style indirect ; les guillemets de l'article portent sur les négociations de paix (citation directe du candidat présente, donc presse_citation recevable).
+  - Correction proposée : date : retrouver la date exacte de l'émission BFMTV, sinon 2026-11-16 (date de publication) avec mention « propos tenus début novembre ».
+
+### villepin (7)
+
+- **villepin-economie_fiscalite-006** (presse_citation) — texte actuel : « Rendre l'impôt sur le revenu plus progressif et plus redistributif. »
+  - Problème : Ajout : l'article cite Villepin défendant un impôt « beaucoup plus progressif et beaucoup plus redistributif » dans un échange sur l'héritage et les inégalités ; il ne précise pas qu'il s'agit de l'impôt sur le revenu. ; type_source presse_citation cohérent (article LCP citant directement le candidat, interview dans « Conversation française ») ; date 2026-12-01 conforme à la publication (1er décembre 2026, 17:41) ; porte_parole null correct.
+  - Correction proposée : Rendre l'impôt plus progressif et plus redistributif, en lien avec la question de l'héritage.
+- **villepin-travail_retraites-002** (programme_officiel) — texte actuel : « Créer un étage de retraite professionnel par points et en répartition, regroupant régime général et Agirc-Arrco, avec un âge de départ choisi selon les points acquis. »
+  - Problème : Déformation légère : la proposition 162 dit que chacun part à l'âge qu'il souhaite, la pension étant calculée par une formule universelle (points acquis, valeur du point au départ, espérance de vie selon le métier) ; l'âge n'est pas « choisi selon les points acquis ». Le régime vise les salariés de droit privé.
+  - Correction proposée : Créer pour les salariés du privé un étage de retraite professionnel par points et en répartition, regroupant régime général et Agirc-Arrco, avec un âge de départ libre et une pension calculée selon les points acquis, la valeur du point et l'espérance de vie.
+- **villepin-pouvoir_achat-003** (programme_officiel) — texte actuel : « Garantir aux ménages, par des contrats pour différence, un prix de l'électricité proche du coût de production du parc français, avec un objectif de baisse de 15 % de la facture. »
+  - Problème : La page citée (economie.html, proposition 3) parle de « contrats universels au coût réel de production » et de la « fin des quasi-taxes » pour obtenir −15 % ; l'expression « contrats pour différence » n'y figure pas (elle vient du chapitre 12, proposition 116, qui vise ménages et entreprises). ; La baisse de 15 % est attribuée par la source à la combinaison contrats + suppression de quasi-taxes, pas aux seuls contrats.
+  - Correction proposée : Garantir des contrats d'électricité universels au coût réel de production du parc français et supprimer les quasi-taxes, avec un objectif de baisse de 15 % de la facture. (ou citer en plus chapitre-12.html, proposition 116, pour les contrats pour différence)
+- **villepin-sante-001** (programme_officiel) — texte actuel : « Plafonner le reste à charge annuel des assurés en fonction de leur revenu et clarifier les rôles de l'assurance maladie et des complémentaires. »
+  - Problème : Deux mesures dans une entrée : plafonnement du reste à charge et clarification des rôles assurance maladie / complémentaires (proposition 126). ; Niveau : aucun montant ni taux de plafond dans la source ; « orientation » plus adapté que « mesure ».
+  - Correction proposée : Plafonner le reste à charge annuel des assurés en fonction de leur revenu. ; niveau: orientation
+- **villepin-education-001** (programme_officiel) — texte actuel : « Revaloriser d'au moins 10 % les métiers pédagogiques et organiser une conférence sociale de ces métiers. »
+  - Problème : Deux mesures dans une entrée : revalorisation d'au moins 10 % et organisation d'une conférence sociale des métiers pédagogiques (proposition 189).
+  - Correction proposée : Revaloriser d'au moins 10 % les métiers pédagogiques.
+- **villepin-agriculture-004** (programme_officiel) — texte actuel : « Réduire de moitié l'usage des produits phytosanitaires d'ici 2030 et restaurer haies, bandes enherbées et mares. »
+  - Problème : Deux mesures dans une entrée (proposition 219) : réduction de moitié des phytosanitaires d'ici 2030 et restauration des haies, bandes enherbées et mares.
+  - Correction proposée : Réduire de moitié l'usage des produits phytosanitaires d'ici 2030.
+- **villepin-europe_international_defense-001** (programme_officiel) — texte actuel : « Créer un conseil de sécurité européen réunissant la France, l'Allemagne, l'Espagne, l'Italie et la Pologne dans un Pacte de souveraineté européen. »
+  - Problème : Nuance perdue : la proposition 87 vise « les États membres volontaires et en principe » l'Allemagne, l'Espagne, l'Italie et la Pologne ; le texte présente la composition comme arrêtée.
+  - Correction proposée : Créer, par un Pacte de souveraineté européen, un conseil de sécurité européen réunissant la France et des États volontaires, en principe l'Allemagne, l'Espagne, l'Italie et la Pologne.
+
+## 2 bis. Remarques non bloquantes relevées en relecture (statut ok)
+
+- glucksmann-economie_fiscalite-003 : Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-economie_fiscalite-004 : Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-economie_fiscalite-005 : Présenté comme objectif du plan (« vise à permettre... la stabilisation de la dette à l'horizon 2032 ») ; formulation acceptable. ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-travail_retraites-002 : Citations directes devant le Medef fin août 2026 (« la fonder sur la pénibilité », « On ne peut pas donner une réponse universelle ») ; date 27/08 postérieure à la candidature.
+- glucksmann-travail_retraites-003 : Source : « chaleurs extrêmes » ; reformulation fidèle. ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-travail_retraites-004 : Mention incidente (« en renforçant leur pouvoir dans les entreprises ») dans un passage sur la mobilisation pour la transition ; orientation correcte. ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-pouvoir_achat-002 : Source : « familles » plutôt que « foyers » ; sens identique. ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-pouvoir_achat-004 : Nom exact dans la source : « Pass Mobilité Durable Jeunes » (correction cosmétique possible). ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-pouvoir_achat-005 : Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-sante-001 : Citation directe « une loi d'égalité d'accès aux soins » parmi les « grands chantiers du quinquennat ».
+- glucksmann-securite_justice-001 : Source : « en allouant 1 Md € d'investissement, dès juin 2027, à la sécurité civile ». ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-securite_justice-002 : Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-logement-002 : Citation directe « le plan de relance du logement social » (AFP, meeting du 6/12/2026).
+- glucksmann-ecologie_energie-001 : Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-ecologie_energie-003 : Aussi mentionnée dans la partie « 200 milliards ». ; Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-ecologie_energie-006 : Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-europe_international_defense-001 : Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).
+- glucksmann-institutions_democratie-002 : Citation directe (« obligatoire ») lors du meeting du 6/12/2026 rapportée par LCP ; date correcte.
+- lepen-economie_fiscalite-006 : Remarque : l'objectif « sous 3 % dès 2030 » est une paraphrase AFP (non entre guillemets), dans un article qui cite par ailleurs directement la candidate ; non repris sur la page du site de campagne du même jour.
+- lepen-travail_retraites-002 : Remarque : les détails (cinq catégories, 60-62 ans, 160-168 trimestres) sont cités par l'article dans la bouche de Jordan Bardella (président du RN) lors de la conférence de presse de la candidate ; l'âge 60/62 ans est aussi attribué à la candidate. Le site de campagne (réforme des retraites) confirme le critère du premier emploi stable et le minimum de 160 trimestres.
+- lepen-travail_retraites-005 : Remarque mineure : la source précise « pour les mères 2028 » (application à partir de 2028) ; ajout possible de la date, non bloquant.
+- lepen-agriculture-003 : Remarque : formulation reprise d'une paraphrase AFP avec fragment cité (« transmission des exploitations familiales »).
+- lepen-institutions_democratie-001 : Remarque : la question de l'intervieweur signale un changement de position (proportionnelle intégrale auparavant) ; un champ historique pourrait être renseigné si une source datée de l'ancienne position est retenue.
+- melenchon-travail_retraites-001 : Observation : détails chiffrés présentés par Éric Coquerel lors de la conférence de presse commune avec le candidat ; contenu, chiffrage, date (mercredi 14/10/2026) et type presse_citation cohérents.
+- melenchon-pouvoir_achat-003 : Observation : le prix maximal de 1,70 €/l et l'article L410-2 sont rapportés en discours indirect, avec citations directes du candidat ailleurs dans l'article ; presse_citation acceptable. L'article annonce une convention programme le 7 novembre, alors que date_programme vaut 2026-11-06 (à vérifier, hors champ de cette entrée).
+- melenchon-education-002 : Observation : détails chiffrés présentés par Éric Coquerel lors de la conférence de presse commune avec le candidat ; contenu, chiffrage, date (mercredi 14/10/2026) et type presse_citation cohérents.
+- philippe-europe_international_defense-005 : Remarque (non bloquante) : seule « meilleure garantie de sécurité » est citée entre guillemets ; l'engagement à œuvrer pour l'adhésion est paraphrasé. Mesure confirmée aussi par la page programme Défense (« l'Ukraine a vocation à intégrer l'OTAN »).
+- philippe-institutions_democratie-002 : Remarque (non bloquante) : la « vingtaine d'ordonnances » en juillet 2027 est une paraphrase du journaliste rapportant l'interview de France 2 (jeudi 8 oct. 2026), pas une citation entre guillemets ; type presse_citation acceptable.
+- retailleau-economie_fiscalite-006 : Remarque (sans écart) : la source dit « toutes les autres relèveront de l'ordonnance » ; le rattachement du relèvement du seuil à l'ordonnance est une lecture plausible.
+- retailleau-sante-001 : Remarque : page FAQ non datée ; date = première capture Wayback, plausible. Le thème Santé du projet est marqué « À venir » sur le site.
+- retailleau-sante-002 : Remarque : page FAQ non datée ; date = première capture Wayback, plausible. Le thème Santé du projet est marqué « À venir » sur le site.
+- retailleau-sante-003 : Remarque : page FAQ non datée ; date = première capture Wayback, plausible. Le thème Santé du projet est marqué « À venir » sur le site.
+- retailleau-securite_justice-002 : Remarque : page FAQ non datée ; date = première capture Wayback, plausible. Le thème Santé du projet est marqué « À venir » sur le site.
+
+## 3. Liens sources et archives
+
+372 URL distinctes testées (192 sources/pages d'origine, 180 captures Wayback).
+
+- **Liens morts (404/410/DNS) : 0.**
+- **Sites qui bloquent les robots : 6 URL sources** (aucune n'est un lien mort ; les pages ont été lues par WebFetch ou via leur archive, qui répond 200) :
+  - HTTP 406 — https://fr.euronews.com/2026/05/26/edouard-philippe-a-rencontre-volodymyr-zelensky-a-kyiv → philippe-europe_international_defense-005
+  - HTTP 406 — https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ → philippe-institutions_democratie-002
+  - HTTP 406 — https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite → lepen-travail_retraites-002
+  - HTTP 406 — https://fr.euronews.com/2026/12/08/cette-derive-doit-cesser-marine-le-pen-sattaque-aux-frais-abusifs-des-banques → lepen-pouvoir_achat-002, lepen-pouvoir_achat-004
+  - HTTP 403 — https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/ → glucksmann-sante-001, glucksmann-sante-003, glucksmann-education-004, glucksmann-logement-002
+  - HTTP 406 — https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny → glucksmann-europe_international_defense-004, glucksmann-europe_international_defense-005, glucksmann-europe_international_defense-006
+- **Archives** : les 180 `archive_url` répondent **200** et pointent toutes vers la même URL d'origine que `source_url` (contrôle automatique sur les 534 entrées archivées ; une capture Euronews redirige vers un horodatage voisin, même URL d'origine). Pendant la première passe parallèle, archive.org a renvoyé des 429 (limitation de débit), des 503 et des délais dépassés ; toutes les captures ont répondu 200 lors des passes séquentielles suivantes : **aucune archive défaillante**.
+- **Archive absente** : 1 entrée (glucksmann-travail_retraites-005), avec `archive_note` conforme (capture inexistante, /save/ refusé HTTP 520).
+- Fragilité : URL avecretailleau.fr réutilisées par le site (voir section 9).
+
+## 4. Répartition des entrées par thème
+
+| Candidat | economie_fiscalite | travail_retraites | pouvoir_achat | sante | education | securite_justice | immigration | ecologie_energie | logement | agriculture | europe_international_defense | institutions_democratie | mesure | orientation |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| attal | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 6 | 6 | 6 | 57 | 14 |
+| glucksmann | 6 | 5 | 6 | 3 | 5 | 2 | 1 | 6 | 2 | 0 | 6 | 6 | 27 | 21 |
+| lepen | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 57 | 15 |
+| lisnard | 6 | 6 | 4 | 6 | 5 | 6 | 6 | 6 | 2 | 5 | 6 | 6 | 32 | 32 |
+| melenchon | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 69 | 3 |
+| philippe | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 2 | 62 | 6 |
+| retailleau | 6 | 6 | 5 | 4 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 6 | 62 | 6 |
+| villepin | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 69 | 3 |
+
+| Candidat | programme_officiel | discours | interview | presse_citation | proposition_loi |
+|---|---|---|---|---|---|
+| attal | 53 | 0 | 0 | 18 | 0 |
+| glucksmann | 23 | 0 | 3 | 22 | 0 |
+| lepen | 35 | 8 | 6 | 23 | 0 |
+| lisnard | 2 | 11 | 25 | 26 | 0 |
+| melenchon | 61 | 0 | 0 | 11 | 0 |
+| philippe | 62 | 0 | 0 | 6 | 0 |
+| retailleau | 63 | 0 | 1 | 4 | 0 |
+| villepin | 71 | 0 | 0 | 1 | 0 |
+## 5. Mots interdits, formulation et gabarit
+
+- **Mots interdits** (liste du schéma et variantes) : **aucune occurrence** dans les 535 textes.
+- **Termes possiblement évaluatifs** (non bloquants, à l'appréciation de l'équipe) :
+  - glucksmann-economie_fiscalite-002 : « très gros héritages » → proposer « plus gros héritages » ou le seuil chiffré s'il existe.
+  - philippe-europe_international_defense-001 : « massification » (entre guillemets, terme de la source : acceptable).
+  - lepen-securite_justice-006 : « idéologies islamistes » (entre guillemets, terme de la source : acceptable).
+  - attal-pouvoir_achat-005 (« premiers litres essentiels »), lepen-pouvoir_achat-002 (« services bancaires essentiels »), retailleau-agriculture-005 (« intérêt général majeur ») : termes juridiques ou repris de la source, acceptables.
+- **Gabarit** : 534/535 commencent par un verbe à l'infinitif (« Se retirer », « Mieux rémunérer » acceptés). Écart : glucksmann-ecologie_energie-004 commence par « Au moins doubler » → « Doubler au moins d'ici 2035… ». Aucune entrée ne dépasse 2 phrases ; aucune citation ≥ 15 mots.
+- Formulations bancales signalées en relecture : melenchon-travail_retraites-002 (dépend d'une autre entrée).
+
+## 6. Une seule mesure par entrée
+
+16 entrées relues regroupent au moins deux mesures distinctes et doivent être découpées (détail et découpage proposé en section 2) : attal-travail_retraites-001 ; lepen-economie_fiscalite-001, lepen-sante-004 ; philippe-europe_international_defense-006 ; retailleau-education-005, -securite_justice-006, -immigration-001, -immigration-004, -immigration-006, -ecologie_energie-003, -ecologie_energie-005, -agriculture-006 ; villepin-sante-001, -education-001, -agriculture-004 ; glucksmann-ecologie_energie-005. Le contrôle automatique signale en plus, sans que la relecture l'ait retenu comme écart, des entrées longues à énumération (retailleau-economie_fiscalite-001, retailleau-pouvoir_achat-002, philippe-economie_fiscalite-006, philippe-education-002, villepin-travail_retraites-001, glucksmann-economie_fiscalite-004) : à revoir au cas par cas. Retailleau concentre la majorité des regroupements (8).
+
+## 7. Cohérence (dates, types de source, porte-parole)
+
+- **Dates** : aucune date de proposition antérieure à la date de candidature ; aucune date future. Les positions antérieures (ex. RIC 2022 de Le Pen) figurent seulement dans `historique`, ce qui est conforme. Écart : retailleau-europe_international_defense-002 (date 2026-11-03 non établie par la source ; l'article du 16/11 dit « début novembre »).
+- **Dates de candidature** : les 8 dates ont été contrôlées sur la page `source_candidature` (date de publication et texte) : toutes concordent. Lisnard : article publié le 01/04/2026, annonce faite « mardi 31 mars » (conforme). Philippe : 03/09/2024 (conforme ; période de collecte très longue par rapport aux autres, à garder en tête).
+- **type_source** :
+  - **Le Pen** : les 35 entrées `programme_officiel` proviennent de 6 articles du « journal de campagne » de marinelepen.com (conférences de presse, déplacements, 06/10–27/11/2026), pas d'un programme (marinelepen.com/programme et /projet → 404). `programme_publie = false` est exact, mais le type `programme_officiel` est un abus de libellé : retyper en `discours` (comptes rendus de déclarations de la candidate) ou documenter dans le schéma une catégorie « site de campagne ».
+  - **Glucksmann** : 21 entrées viennent du livret « Révolution écologique, les premiers 100 jours » (document officiel de campagne, partiel, cosigné avec Y. Jadot le 09/11/2026) ; 2 entrées (sante-002, education-005) viennent de la lettre de candidature du 25/08 → `discours`. Deux entrées `presse_citation` ne contiennent pas de citation directe sur la mesure (ecologie_energie-005, europe_international_defense-003).
+  - **Lisnard** : les 2 entrées `programme_officiel` viennent des pages programme du parti Nouvelle Énergie (programme de parti, pas présidentiel) : acceptable si documenté.
+  - Échantillon hors programme (42 entrées) : aucune source n'est un éditorial, une tribune ou une analyse ; `presse_citation` justifié dans 39/42 cas (exceptions : glucksmann-ecologie_energie-005 et -europe_international_defense-003, paraphrase sans citation ; retailleau-pouvoir_achat-004, chiffre écrit par le journaliste).
+- **porte_parole** : `null` sur les 535 entrées. Conforme aux journaux (aucune déclaration de porte-parole retenue). Point d'attention : lepen-travail_retraites-002 repose en partie sur des détails énoncés par Jordan Bardella (non désigné porte-parole) lors de la conférence de presse de la candidate ; le site de campagne en confirme l'essentiel — acceptable, mais la source la plus sûre serait la page du site. melenchon-economie_fiscalite (conférence du 14/10) : montants présentés par Éric Coquerel aux côtés du candidat, porte_parole null acceptable.
+
+## 8. Équité
+
+### Effort de recherche (d'après les `*_sources.md`)
+
+| Candidat | Req. générales | Req. thématiques | ≥ 2 par thème | Types de sources consultés | Remarque |
+|---|---|---|---|---|---|
+| attal | 7 | 24 | oui | 4 (Assemblée : « rien de pertinent ») | 19 pages ouvertes |
+| glucksmann | 4 | 27 | oui, mais atteint en passe complémentaire | 6 (dont site du parti ; Assemblée via presse) | 1re passe interrompue (quota) ; 7 requêtes ajoutées le 18/12 |
+| lepen | 8 | 27 | oui (après second passage) | 5 | |
+| lisnard | 3 (+2 discours) | 25 | oui, mais seulement à la 3e passe | 5 | nombreuses requêtes échouées puis relancées ; agriculture, Europe, institutions couverts par des requêtes du 18/12 qui n'ont produit qu'une entrée nouvelle |
+| melenchon | 6 | 24 (+3 sur l'accord LFI-Écologistes) | oui | 5 | |
+| philippe | 8 | 24 | oui | 5 | |
+| retailleau | 5 | 32 (+3 relancées) | oui | 5 | santé 4, sécurité 4, Europe 6 requêtes |
+| villepin | 6 | 24 | oui | 5 | |
+
+Constats :
+- **Le minimum de 2 requêtes par thème est atteint pour les 8 candidats**, mais pour Glucksmann et Lisnard il n'a été atteint qu'en passes complémentaires après épuisement de quotas d'outils ; leurs journaux le documentent honnêtement. Pour Lisnard, les requêtes de rattrapage ont surtout renvoyé des agrégateurs/analyses : la couverture réelle des thèmes agriculture, Europe et institutions reste moins profonde que pour les autres (entrées tirées de pages primaires repérées autrement).
+- **Requêtes générales** : de 3 (Lisnard) à 8 (Le Pen, Philippe) : écart modéré, à harmoniser (viser 6 minimum).
+- **Plafond ~6/thème** respecté partout (maximum 6). Les journaux signalent les mesures non retenues pour cause de plafond (Attal, Le Pen, Lisnard, Philippe, Retailleau, Villepin, Glucksmann).
+
+### Données (répartition)
+
+Voir les tableaux de la section 4. 5 candidats ont 68–72 entrées et 6 par thème ou presque ; Lisnard 64 ; **Glucksmann 48**, avec 0 en agriculture, 1 en immigration, 2 en sécurité-justice et logement, 3 en santé. Le ratio mesure/orientation varie fortement (Mélenchon et Villepin 69/3, Lisnard 32/32, Glucksmann 27/21).
+
+**Ce qui relève de l'avancement des programmes, et non de l'effort de recherche** : Glucksmann n'a publié que le premier volet thématique (écologie, programme complet annoncé pour janvier 2027) ; Lisnard n'a pas de programme présidentiel publié ; Philippe n'a pas encore publié le volet Institutions (2 entrées) ; Retailleau a ses thèmes Santé et Sécurité « À venir » sur son site. Ces creux sont cohérents avec l'état réel des programmes, et la mention « Pas de proposition identifiée à ce jour » est appropriée pour Glucksmann/agriculture.
+
+**Ce qui relève de l'effort ou de la méthode** : (1) la profondeur de recherche plus faible pour Lisnard et Glucksmann (passes tronquées) ; (2) l'hétérogénéité des sources : les candidats à programme publié sont presque entièrement sourcés sur leur programme (Villepin 71/72, Retailleau 63/68, Philippe 62/68), les autres sur la presse — mécaniquement, ces derniers ont plus d'orientations et un risque d'écart plus élevé (taux d'écart relu : Glucksmann le plus élevé) ; (3) l'usage inégal du type `programme_officiel` (Le Pen : articles de site de campagne ; Glucksmann : lettre de candidature).
+
+## 9. Autres points (doublons, contradictions, contexte)
+
+- **Doublons** : aucun identifiant dupliqué ; aucun doublon de contenu. Paires proches vérifiées et légitimes (découpage d'une même phrase) : glucksmann-sante-002 / glucksmann-education-005 (Ehpad / crèches) ; philippe-sante-004 / -005 (deux vaccinations distinctes).
+- **Contradictions internes** : aucune entre entrées d'un même candidat. Contradiction **dans la source** signalée par la relecture Villepin : le chapitre 16 réserve 30 % des sièges des conseils d'administration aux salariés, la page « justice sociale » « un tiers » (villepin-travail_retraites-004 suit fidèlement sa source, 30 %) — à mentionner éventuellement.
+- **Statut `programme_publie` incohérent entre candidats** (à corriger dans le bloc `candidats`) :
+  - **Philippe** : `programme_publie = false` alors que `url_programme` et `date_programme` sont renseignés et que la page /programme présente 18 thématiques (« Mise à jour le 30 novembre 2026 », livret volume 1) → passer à `true` (programme publié par volets).
+  - **Retailleau** : `false` alors que avecretailleau.fr/projet publie ~145 mesures numérotées (`date_programme` null) → soit `true` avec date de première publication, soit documenter le critère retenu.
+  - **Attal** : `true`, alors que la page indique « Programme en construction, complété au fil de la campagne » ; la date 2026-12-02 n'apparaît pas sur la page (non vérifiable).
+  - **Mélenchon** : `date_programme` 2026-11-06 alors que Public Sénat annonçait une convention programme le 7 novembre : à vérifier.
+  - Il faut un critère unique (par ex. « programme publié, même partiel, sur le site officiel du candidat ») appliqué à tous.
+- **URL instables (Retailleau)** : plusieurs URL avecretailleau.fr ne correspondent plus à leur contenu (ex. /mesure/d ; entrées education-001 à 006), le site semblant réutiliser ses adresses : les archives Wayback sont dans ce cas la seule preuve fiable.
+- **Dates Retailleau** : les dates retenues sont les « Mis à jour le » des pages, pas la date de première publication.
+- **Changement de position non documenté** : l'entretien du Grand Continent (09/12/2026) signale que Le Pen défendait auparavant la proportionnelle intégrale : un `historique` pourrait être ajouté à l'entrée institutions correspondante.
+- **Archive manquante** : 1 entrée (glucksmann-travail_retraites-005) sans archive, avec `archive_note` (capture refusée, HTTP 520) : conforme ; à retenter.
+
+## 10. Corrections appliquées (18 décembre 2026)
+
+Corrections faites par le coordinateur après ce rapport, avec `scripts/corrections_2026-12-18.py`. Résultat : 548 propositions (535 − 1 retrait + 14 découpages).
+
+**Règles appliquées à `verifie` :**
+- `true` pour les 367 entrées relues contre leur source et jugées conformes.
+- `false` pour les 45 entrées corrigées et les 14 entrées issues d'un découpage : leur nouvelle formulation n'a pas encore été relue de façon indépendante.
+- `false` pour les 123 entrées contrôlées automatiquement seulement.
+Les deux derniers groupes seront relus à la prochaine mise à jour hebdomadaire.
+
+**Décisions sur les points généraux :**
+- **Le Pen :** 35 entrées passent de `programme_officiel` à `discours`. Ce sont des comptes rendus du journal de campagne. La règle est désormais écrite dans `schema.md`.
+- **Glucksmann :** le livret « Révolution écologique » reste en `programme_officiel` (document programmatique officiel, partiel). La lettre de candidature passe en `discours`. `url_programme` pointe vers le livret.
+- **Lisnard :** les 2 entrées tirées des pages programme du parti sont conservées. Le critère est écrit dans `schema.md`.
+- **`programme_publie` :** il y a désormais un critère unique, écrit dans `schema.md`. Le programme est « publié » s'il est présenté comme le programme et qu'aucun volet n'est annoncé à venir. Résultat par candidat :
+  - Attal reste à `true` : son livret de 74 engagements a été présenté comme le programme, et « complété au fil de la campagne » n'annonce pas de volet manquant.
+  - Philippe reste à `false` : son volume 2 est annoncé.
+  - Retailleau reste à `false` : six thèmes sont marqués « à venir ».
+  - La page affiche « programme partiel en ligne » quand une partie est publiée.
+- **Mélenchon, date du programme (6 ou 7 novembre) :** non tranché, à revérifier.
+- **Le Pen, ancienne position sur la proportionnelle :** non ajoutée à `historique`. La source citée est un entretien du Grand Continent ; à examiner à la prochaine mise à jour.
+- **Retailleau, adresses réutilisées sur avecretailleau.fr :** les archives Wayback font foi.
+- **Plafond d'environ 6 entrées par thème :** il est dépassé dans quelques thèmes à cause des découpages (une entrée = une mesure). Aucune nouvelle mesure n'a été ajoutée.
+
+**Journal détaillé :**
+- attal-travail_retraites-001 scindée → attal-travail_retraites-007
+- glucksmann-europe_international_defense-003 retirée : Article en anglais qui paraphrase le candidat sans le citer directement sur la mesure (règle : presse acceptée seulement avec citation directe).
+- lepen-economie_fiscalite-001 : type_source programme_officiel → discours (journal de campagne)
+- lepen-economie_fiscalite-002 : type_source programme_officiel → discours (journal de campagne)
+- lepen-economie_fiscalite-003 : type_source programme_officiel → discours (journal de campagne)
+- lepen-economie_fiscalite-004 : type_source programme_officiel → discours (journal de campagne)
+- lepen-economie_fiscalite-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-travail_retraites-001 : type_source programme_officiel → discours (journal de campagne)
+- lepen-travail_retraites-003 : type_source programme_officiel → discours (journal de campagne)
+- lepen-travail_retraites-004 : type_source programme_officiel → discours (journal de campagne)
+- lepen-travail_retraites-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-travail_retraites-006 : type_source programme_officiel → discours (journal de campagne)
+- lepen-pouvoir_achat-003 : type_source programme_officiel → discours (journal de campagne)
+- lepen-pouvoir_achat-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-sante-004 : type_source programme_officiel → discours (journal de campagne)
+- lepen-sante-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-sante-006 : type_source programme_officiel → discours (journal de campagne)
+- lepen-education-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-securite_justice-004 : type_source programme_officiel → discours (journal de campagne)
+- lepen-securite_justice-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-immigration-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-immigration-006 : type_source programme_officiel → discours (journal de campagne)
+- lepen-ecologie_energie-003 : type_source programme_officiel → discours (journal de campagne)
+- lepen-ecologie_energie-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-ecologie_energie-006 : type_source programme_officiel → discours (journal de campagne)
+- lepen-logement-001 : type_source programme_officiel → discours (journal de campagne)
+- lepen-logement-002 : type_source programme_officiel → discours (journal de campagne)
+- lepen-logement-003 : type_source programme_officiel → discours (journal de campagne)
+- lepen-logement-004 : type_source programme_officiel → discours (journal de campagne)
+- lepen-logement-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-agriculture-004 : type_source programme_officiel → discours (journal de campagne)
+- lepen-agriculture-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-agriculture-006 : type_source programme_officiel → discours (journal de campagne)
+- lepen-europe_international_defense-001 : type_source programme_officiel → discours (journal de campagne)
+- lepen-europe_international_defense-003 : type_source programme_officiel → discours (journal de campagne)
+- lepen-europe_international_defense-004 : type_source programme_officiel → discours (journal de campagne)
+- lepen-europe_international_defense-005 : type_source programme_officiel → discours (journal de campagne)
+- lepen-economie_fiscalite-001 scindée → lepen-economie_fiscalite-007
+- philippe-europe_international_defense-006 scindée → philippe-europe_international_defense-007
+- retailleau-education-005 scindée → retailleau-education-007
+- retailleau-securite_justice-006 scindée → retailleau-securite_justice-007
+- retailleau-immigration-001 scindée → retailleau-immigration-007
+- retailleau-immigration-004 scindée → retailleau-immigration-008
+- retailleau-immigration-006 scindée → retailleau-immigration-009
+- retailleau-ecologie_energie-003 scindée → retailleau-ecologie_energie-007
+- retailleau-ecologie_energie-005 scindée → retailleau-ecologie_energie-008
+- retailleau-agriculture-006 scindée → retailleau-agriculture-007
+- villepin-sante-001 scindée → villepin-sante-007
+- villepin-education-001 scindée → villepin-education-007
+- villepin-agriculture-004 scindée → villepin-agriculture-007
+- attal-economie_fiscalite-005 corrigée (chiffrage)
+- attal-travail_retraites-001 corrigée (texte)
+- attal-ecologie_energie-003 corrigée (texte, chiffrage)
+- glucksmann-economie_fiscalite-001 corrigée (texte, chiffrage)
+- glucksmann-pouvoir_achat-003 corrigée (texte)
+- glucksmann-pouvoir_achat-006 corrigée (niveau)
+- glucksmann-sante-002 corrigée (type_source)
+- glucksmann-education-003 corrigée (texte)
+- glucksmann-education-005 corrigée (type_source)
+- glucksmann-logement-001 corrigée (texte)
+- glucksmann-ecologie_energie-004 corrigée (texte)
+- glucksmann-ecologie_energie-005 corrigée (texte, type_source, source_url, archive_url, archive_note, source_titre, date)
+- glucksmann-europe_international_defense-002 corrigée (texte)
+- lepen-economie_fiscalite-001 corrigée (texte)
+- lepen-sante-004 corrigée (texte)
+- lepen-ecologie_energie-004 corrigée (niveau)
+- lepen-europe_international_defense-001 corrigée (texte)
+- lepen-europe_international_defense-005 corrigée (texte)
+- lisnard-travail_retraites-001 corrigée (texte)
+- melenchon-economie_fiscalite-001 corrigée (texte)
+- melenchon-travail_retraites-002 corrigée (texte)
+- melenchon-education-006 corrigée (niveau)
+- philippe-pouvoir_achat-005 corrigée (theme_principal, themes_secondaires)
+- philippe-sante-005 corrigée (texte)
+- philippe-education-005 corrigée (texte)
+- philippe-europe_international_defense-006 corrigée (texte)
+- retailleau-pouvoir_achat-004 corrigée (texte, source_titre)
+- retailleau-education-005 corrigée (texte)
+- retailleau-securite_justice-006 corrigée (texte)
+- retailleau-immigration-001 corrigée (texte)
+- retailleau-immigration-004 corrigée (texte)
+- retailleau-immigration-005 corrigée (texte)
+- retailleau-immigration-006 corrigée (texte)
+- retailleau-ecologie_energie-003 corrigée (texte)
+- retailleau-ecologie_energie-005 corrigée (texte, chiffrage)
+- retailleau-agriculture-006 corrigée (texte)
+- retailleau-europe_international_defense-002 corrigée (date)
+- villepin-economie_fiscalite-006 corrigée (texte)
+- villepin-travail_retraites-002 corrigée (texte)
+- villepin-pouvoir_achat-003 corrigée (texte)
+- villepin-sante-001 corrigée (texte, niveau)
+- villepin-education-001 corrigée (texte)
+- villepin-agriculture-004 corrigée (texte)
+- villepin-europe_international_defense-001 corrigée (texte)
+- philippe-pouvoir_achat-005 renommée philippe-travail_retraites-007 après changement de thème principal

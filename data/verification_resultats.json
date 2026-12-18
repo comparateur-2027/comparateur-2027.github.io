@@ -1,0 +1,3416 @@
+{
+ "attal-economie_fiscalite-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-economie_fiscalite-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-economie_fiscalite-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-economie_fiscalite-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-economie_fiscalite-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Chiffrage : les 150 Md€ d'économies sont l'objectif global du volet Finances publiques (déficit, assurance chômage, année blanche 2028, etc.), pas le chiffrage de la suppression des 100 000 postes ; la mention « sur le quinquennat » est absente de la source."
+  ],
+  "correction_proposee": "chiffrage: null"
+ },
+ "attal-economie_fiscalite-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-travail_retraites-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures regroupées : la source distingue « Retraites : supprimer l'âge légal au profit de la durée de cotisation » et « Retraite : une part de capitalisation fléchée vers l'innovation » (deux fiches distinctes)."
+  ],
+  "correction_proposee": "Supprimer l'âge légal de départ à la retraite au profit de la seule durée de cotisation. (Créer une entrée distincte : Introduire une part de capitalisation dans les retraites, fléchée vers l'innovation.)"
+ },
+ "attal-travail_retraites-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-travail_retraites-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-travail_retraites-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-travail_retraites-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-travail_retraites-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-pouvoir_achat-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-pouvoir_achat-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-pouvoir_achat-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-pouvoir_achat-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-pouvoir_achat-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-pouvoir_achat-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-sante-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-sante-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-sante-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-sante-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-sante-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-sante-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-education-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-education-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-education-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-education-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-education-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-education-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-securite_justice-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-securite_justice-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-securite_justice-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-securite_justice-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-securite_justice-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-securite_justice-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-immigration-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-immigration-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-immigration-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-immigration-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-immigration-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-immigration-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-ecologie_energie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-ecologie_energie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-ecologie_energie-003": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "« par an » absent de la source citée : la dépêche AFP parle de récupérer « d'ici 2035 un volume de 1 000 milliards de litres » (le « par an » figure sur la page programme, pas dans cette source).",
+   "Chiffrage : les redéploiements (400 M€ Plan eau, 200 M€ fonds vert, prêts Banque des Territoires) financent l'ensemble du plan eau annoncé, pas la seule mesure réseaux ; à préciser.",
+   "Nuance : selon l'AFP, l'État proposerait aux 500 services les moins performants un diagnostic et un plan de financement (« réparer » est une reformulation acceptable)."
+  ],
+  "correction_proposee": "Texte : « Récupérer 1 000 milliards de litres d'eau d'ici 2035 en accélérant en priorité les travaux des 500 services d'eau les moins performants. » ; chiffrage : « Financement de l'ensemble du plan eau par redéploiement : 400 M€ du Plan eau, 200 M€ du fonds vert, prêts de la Banque des Territoires »"
+ },
+ "attal-ecologie_energie-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-ecologie_energie-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-ecologie_energie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-logement-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-logement-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-logement-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-logement-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-logement-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-agriculture-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-agriculture-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-agriculture-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-agriculture-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-agriculture-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-agriculture-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-europe_international_defense-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-europe_international_defense-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-europe_international_defense-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-europe_international_defense-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-europe_international_defense-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-europe_international_defense-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-institutions_democratie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-institutions_democratie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-institutions_democratie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-institutions_democratie-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-institutions_democratie-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "attal-institutions_democratie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-economie_fiscalite-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Le taux de 5 % et le seuil de 100 millions d'euros ne figurent pas dans la source citée (ni dans les autres parties du livret en ligne) ; ils proviennent d'un article de presse (les-energies-renouvelables.eu, citant France 24) qui les attribue à Yannick Jadot.",
+   "Chiffrage : la source dit « rapportera 50 milliards d'euros », sans « environ ».",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": "Créer une contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines, prélevée une seule année et affectée à un fonds dédié à la transition climatique. | chiffrage: \"50 milliards d'euros de recettes\""
+ },
+ "glucksmann-economie_fiscalite-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-economie_fiscalite-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-economie_fiscalite-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-economie_fiscalite-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Présenté comme objectif du plan (« vise à permettre... la stabilisation de la dette à l'horizon 2032 ») ; formulation acceptable.",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-economie_fiscalite-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-travail_retraites-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-travail_retraites-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Citations directes devant le Medef fin août 2026 (« la fonder sur la pénibilité », « On ne peut pas donner une réponse universelle ») ; date 27/08 postérieure à la candidature."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-travail_retraites-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Source : « chaleurs extrêmes » ; reformulation fidèle.",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-travail_retraites-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Mention incidente (« en renforçant leur pouvoir dans les entreprises ») dans un passage sur la mobilisation pour la transition ; orientation correcte.",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-travail_retraites-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-pouvoir_achat-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-pouvoir_achat-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Source : « familles » plutôt que « foyers » ; sens identique.",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-pouvoir_achat-003": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "« compactes » absent de la source officielle (vient de l'article les-energies-renouvelables.eu) ; ajout."
+  ],
+  "correction_proposee": "Proposer en leasing social un million de voitures électriques sur cinq ans, à 100 euros par mois sans apport, dont 100 000 mises immédiatement à disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+ },
+ "glucksmann-pouvoir_achat-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nom exact dans la source : « Pass Mobilité Durable Jeunes » (correction cosmétique possible).",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-pouvoir_achat-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-pouvoir_achat-006": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Niveau : règle précise et vérifiable (hausse du prix de l'électricité plafonnée à l'inflation) ; relève plutôt de « mesure ». Écart mineur."
+  ],
+  "correction_proposee": "niveau: mesure"
+ },
+ "glucksmann-sante-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Citation directe « une loi d'égalité d'accès aux soins » parmi les « grands chantiers du quinquennat ».",
+   "source_url : HTTP 403 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-sante-002": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Type de source : lettre de candidature, pas un programme officiel (programme_publie=false).",
+   "Contenu fidèle (« Nous démarchandiserons les EHPAD et les crèches »).",
+   "Nature de la source : lettre de déclaration de candidature (25/08/2026) publiée sur le site du parti Place publique, pas un programme ; type_source plus juste : discours (déclaration du candidat)."
+  ],
+  "correction_proposee": "type_source: discours"
+ },
+ "glucksmann-sante-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [
+   "source_url : HTTP 403 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-education-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-education-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-education-003": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "La source formule un objectif (« nous viserons la rénovation de 4 000 écoles primaires chaque année... ») ; le texte en fait un engagement ferme. Écart mineur de nuance."
+  ],
+  "correction_proposee": "Viser la rénovation de 4 000 écoles primaires par an et de plus de 2 800 collèges et lycées, en commençant par les établissements fermés pendant l'été."
+ },
+ "glucksmann-education-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [
+   "source_url : HTTP 403 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-education-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Type de source : lettre de candidature, pas un programme officiel.",
+   "Contenu fidèle ; même phrase que sante-002 (Ehpad et crèches) découpée en deux entrées, découpage correct.",
+   "Nature de la source : lettre de déclaration de candidature (25/08/2026) publiée sur le site du parti Place publique, pas un programme ; type_source plus juste : discours (déclaration du candidat)."
+  ],
+  "correction_proposee": "type_source: discours"
+ },
+ "glucksmann-securite_justice-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Source : « en allouant 1 Md € d'investissement, dès juin 2027, à la sécurité civile ».",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-securite_justice-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-immigration-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-logement-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "La source dit « 1 million de pompes à chaleur à 1 € par jour » : « vendre », « tarif social » et « environ » sont des ajouts (la modalité vente/location n'est pas précisée)."
+  ],
+  "correction_proposee": "Proposer un million de pompes à chaleur à 1 euro par jour, réversibles avec climatisation si pertinent, en priorité pour les logements chauffés au fioul ou au gaz et les plus exposés aux fortes chaleurs."
+ },
+ "glucksmann-logement-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Citation directe « le plan de relance du logement social » (AFP, meeting du 6/12/2026).",
+   "source_url : HTTP 403 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-ecologie_energie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-ecologie_energie-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-ecologie_energie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Aussi mentionnée dans la partie « 200 milliards ».",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-ecologie_energie-004": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Source : « au moins doubler, d'ici 2035... les capacités installées de production d'énergie renouvelable », via un contrat État-régions.",
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027).",
+   "gabarit : commence par « Au moins » au lieu d'un verbe à l'infinitif"
+  ],
+  "correction_proposee": "Doubler au moins d'ici 2035 les capacités installées de production d'énergie renouvelable."
+ },
+ "glucksmann-ecologie_energie-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Article de média sectoriel mêlant compte rendu et analyse ; la position nucléaire y est paraphrasée, sans citation directe du candidat.",
+   "Entrée regroupant deux mesures (prolongation du parc existant / nouveaux réacteurs conditionnés à une expertise de la Cour des comptes).",
+   "La partie « prolonger et sécuriser les réacteurs existants » figure dans le livret officiel (glucks2027.fr/revolution-ecologique/souverainete/), à citer à la place ; les nouveaux réacteurs et la Cour des comptes n'y figurent pas et demandent une source avec citation directe."
+  ],
+  "correction_proposee": "Scinder : (1) « Prolonger et sécuriser les réacteurs nucléaires existants. » source glucks2027.fr/revolution-ecologique/souverainete/, type programme_officiel (livret) ; (2) nouveaux réacteurs conditionnés à une expertise de la Cour des comptes : trouver une source citant directement le candidat ou supprimer."
+ },
+ "glucksmann-ecologie_energie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-europe_international_defense-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nature de la source : livret thématique « Révolution écologique, les premiers 100 jours » (1re partie, cosigné avec Y. Jadot, présenté le 9/11/2026) sur le site de campagne ; document officiel de campagne mais pas le programme complet (annoncé pour janvier 2027)."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-europe_international_defense-002": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "La source dit « nous lancerons avec nos partenaires européens un grand emprunt » (et mobiliser les financements européens sans attendre) : « Proposer » affaiblit l'engagement. Écart mineur."
+  ],
+  "correction_proposee": "Lancer avec les partenaires européens un grand emprunt pour financer la transition écologique au niveau européen."
+ },
+ "glucksmann-europe_international_defense-003": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "L'article (en anglais) paraphrase seulement : « He pitched a new European sovereignty pact » ; pas de citation directe sur cette mesure.",
+   "« pour mettre fin aux dépendances de l'Europe » n'est pas dans la source (ajout).",
+   "Le compte rendu AFP (Times of Israël) cite les dépendances « énergétique », « industrielle », « numérique » mais au sujet de la France, sans « pacte »."
+  ],
+  "correction_proposee": "Remplacer par une source citant directement le candidat (vidéo du meeting du 6/12 ou dépêche AFP), sinon : « Proposer un nouveau pacte de souveraineté européenne. »"
+ },
+ "glucksmann-europe_international_defense-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [
+   "source_url : HTTP 406 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-europe_international_defense-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [
+   "source_url : HTTP 406 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-europe_international_defense-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [
+   "source_url : HTTP 406 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-institutions_democratie-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-institutions_democratie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Citation directe (« obligatoire ») lors du meeting du 6/12/2026 rapportée par LCP ; date correcte."
+  ],
+  "correction_proposee": null
+ },
+ "glucksmann-institutions_democratie-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-institutions_democratie-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-institutions_democratie-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "glucksmann-institutions_democratie-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-economie_fiscalite-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une entrée : 140 Md€ d'économies nettes en 2032 vs 2026 ET dépenses publiques sous 50 % du PIB d'ici 2032 (objectifs listés séparément dans la source). Contenu et chiffrage conformes."
+  ],
+  "correction_proposee": "Découper : « Réaliser 140 milliards d'euros d'économies nettes en 2032 par rapport à 2026. » + nouvelle entrée « Ramener la dépense publique sous 50 % du PIB d'ici 2032. »"
+ },
+ "lepen-economie_fiscalite-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-economie_fiscalite-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-economie_fiscalite-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-economie_fiscalite-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-economie_fiscalite-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque : l'objectif « sous 3 % dès 2030 » est une paraphrase AFP (non entre guillemets), dans un article qui cite par ailleurs directement la candidate ; non repris sur la page du site de campagne du même jour."
+  ],
+  "correction_proposee": null
+ },
+ "lepen-travail_retraites-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-travail_retraites-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque : les détails (cinq catégories, 60-62 ans, 160-168 trimestres) sont cités par l'article dans la bouche de Jordan Bardella (président du RN) lors de la conférence de presse de la candidate ; l'âge 60/62 ans est aussi attribué à la candidate. Le site de campagne (réforme des retraites) confirme le critère du premier emploi stable et le minimum de 160 trimestres.",
+   "source_url : HTTP 406 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "lepen-travail_retraites-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-travail_retraites-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-travail_retraites-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque mineure : la source précise « pour les mères 2028 » (application à partir de 2028) ; ajout possible de la date, non bloquant."
+  ],
+  "correction_proposee": null
+ },
+ "lepen-travail_retraites-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-pouvoir_achat-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-pouvoir_achat-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [
+   "source_url : HTTP 406 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "lepen-pouvoir_achat-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-pouvoir_achat-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [
+   "source_url : HTTP 406 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "lepen-pouvoir_achat-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-pouvoir_achat-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-sante-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-sante-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-sante-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-sante-004": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures regroupées (revalorisation des carrières des soignants ; modernisation des infrastructures).",
+   "La source dit « Les infrastructures seront modernisées » sans préciser « de santé » (contexte : paragraphe logement/eau/santé) : précision ajoutée par interprétation."
+  ],
+  "correction_proposee": "Revaloriser les carrières des soignants locaux dans les Outre-mer. (la modernisation des infrastructures, non spécifiée, à retirer ou à formuler séparément sans « de santé »)"
+ },
+ "lepen-sante-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-sante-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-education-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-education-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-education-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-education-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-education-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-education-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-securite_justice-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-securite_justice-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-securite_justice-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-securite_justice-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-securite_justice-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-securite_justice-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-immigration-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-immigration-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-immigration-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-immigration-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-immigration-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-immigration-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-ecologie_energie-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-ecologie_energie-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-ecologie_energie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-ecologie_energie-004": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Niveau : intention sans montant, taux, date ni dispositif nommé → orientation, pas mesure. Citation directe de la candidate bien présente (presse_citation cohérent)."
+  ],
+  "correction_proposee": "niveau: orientation"
+ },
+ "lepen-ecologie_energie-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-ecologie_energie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-logement-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-logement-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-logement-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-logement-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-logement-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-logement-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-agriculture-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-agriculture-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-agriculture-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque : formulation reprise d'une paraphrase AFP avec fragment cité (« transmission des exploitations familiales »)."
+  ],
+  "correction_proposee": null
+ },
+ "lepen-agriculture-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-agriculture-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-agriculture-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-europe_international_defense-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "La source vise la contribution NETTE (près de 10 Md€ aujourd'hui, plafonnée à 5 Md€) ; le texte dit « contribution au budget » sans « nette », ce qui laisse entendre la contribution brute."
+  ],
+  "correction_proposee": "Plafonner la contribution nette de la France au budget de l'Union européenne à 5 milliards d'euros par an."
+ },
+ "lepen-europe_international_defense-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-europe_international_defense-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-europe_international_defense-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-europe_international_defense-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "La source parle des importations « des pays pollueurs » ; « les plus polluants » n'y figure pas (glissement de sens)."
+  ],
+  "correction_proposee": "Transformer le mécanisme d'ajustement carbone aux frontières en taxe carbone sur les importations des pays pollueurs."
+ },
+ "lepen-europe_international_defense-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-institutions_democratie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque : la question de l'intervieweur signale un changement de position (proportionnelle intégrale auparavant) ; un champ historique pourrait être renseigné si une source datée de l'ancienne position est retenue."
+  ],
+  "correction_proposee": null
+ },
+ "lepen-institutions_democratie-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-institutions_democratie-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-institutions_democratie-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-institutions_democratie-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lepen-institutions_democratie-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-economie_fiscalite-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-economie_fiscalite-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-economie_fiscalite-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-economie_fiscalite-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-economie_fiscalite-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-economie_fiscalite-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-travail_retraites-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Ajout absent de la source : « pour les nouvelles embauches ». Le compte rendu parle d'un contrat de travail unique « destiné à faciliter l'embauche, notamment celle des jeunes », sans le restreindre aux nouvelles embauches."
+  ],
+  "correction_proposee": "Instaurer un contrat de travail unique destiné à faciliter l'embauche, en maintenant l'exigence d'une cause réelle et sérieuse de licenciement."
+ },
+ "lisnard-travail_retraites-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-travail_retraites-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-travail_retraites-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-travail_retraites-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-travail_retraites-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-pouvoir_achat-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-pouvoir_achat-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-pouvoir_achat-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-pouvoir_achat-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-sante-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-sante-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-sante-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-sante-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-sante-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-sante-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-education-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-education-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-education-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-education-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-education-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-securite_justice-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-securite_justice-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-securite_justice-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-securite_justice-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-securite_justice-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-securite_justice-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-immigration-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-immigration-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-immigration-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-immigration-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-immigration-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-immigration-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-ecologie_energie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-ecologie_energie-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-ecologie_energie-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-ecologie_energie-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-ecologie_energie-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-ecologie_energie-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-logement-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-logement-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-agriculture-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-agriculture-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-agriculture-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-agriculture-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-agriculture-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-europe_international_defense-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-europe_international_defense-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-europe_international_defense-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-europe_international_defense-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-europe_international_defense-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-europe_international_defense-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-institutions_democratie-001": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-institutions_democratie-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-institutions_democratie-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-institutions_democratie-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-institutions_democratie-005": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "lisnard-institutions_democratie-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-economie_fiscalite-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Texte : « visant aussi les gros pollueurs » ne figure pas dans l'article Public Sénat cité (qui mentionne seulement un « ISF climatique » évalué à 10 milliards) ; la précision vient du programme (partie 2, chap. 2). Chiffrage et type_source conformes. Détail : les montants sont présentés par Éric Coquerel aux côtés du candidat (porte_parole null acceptable puisque le document est présenté par le candidat)."
+  ],
+  "correction_proposee": "Rétablir l'impôt de solidarité sur la fortune sous la forme d'un « ISF climatique ». (ou ajouter la page du programme partie 2 chap. 2 comme source de la précision sur les gros pollueurs)"
+ },
+ "melenchon-economie_fiscalite-002": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-economie_fiscalite-003": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-economie_fiscalite-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-economie_fiscalite-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-economie_fiscalite-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-travail_retraites-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Observation : détails chiffrés présentés par Éric Coquerel lors de la conférence de presse commune avec le candidat ; contenu, chiffrage, date (mercredi 14/10/2026) et type presse_citation cohérents."
+  ],
+  "correction_proposee": null
+ },
+ "melenchon-travail_retraites-002": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Formulation : « ensuite » et « jusqu'à la retraite à 60 ans » rendent l'entrée dépendante d'une autre (abrogation de la réforme) et grammaticalement bancale ; le contenu (60 ans à taux plein pour 40 annuités, après abrogation de la réforme à 64 ans) est conforme à la source."
+  ],
+  "correction_proposee": "Abaisser l'âge de départ, après l'abrogation de la réforme à 64 ans, jusqu'à rétablir la retraite à 60 ans à taux plein pour 40 annuités de cotisation."
+ },
+ "melenchon-travail_retraites-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-travail_retraites-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-travail_retraites-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-travail_retraites-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-pouvoir_achat-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-pouvoir_achat-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-pouvoir_achat-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Observation : le prix maximal de 1,70 €/l et l'article L410-2 sont rapportés en discours indirect, avec citations directes du candidat ailleurs dans l'article ; presse_citation acceptable. L'article annonce une convention programme le 7 novembre, alors que date_programme vaut 2026-11-06 (à vérifier, hors champ de cette entrée)."
+  ],
+  "correction_proposee": null
+ },
+ "melenchon-pouvoir_achat-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-pouvoir_achat-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-pouvoir_achat-006": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-sante-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-sante-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-sante-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-sante-004": {
+  "statut": "ok",
+  "controle": "automatique",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-sante-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-sante-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-education-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-education-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Observation : détails chiffrés présentés par Éric Coquerel lors de la conférence de presse commune avec le candidat ; contenu, chiffrage, date (mercredi 14/10/2026) et type presse_citation cohérents."
+  ],
+  "correction_proposee": null
+ },
+ "melenchon-education-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-education-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-education-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-education-006": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Niveau : le rattrapage du gel du point d'indice depuis 2010 est daté et vérifiable, ce qui relève de « mesure » plutôt que d'« orientation » (écart mineur). Texte conforme à la source."
+  ],
+  "correction_proposee": "niveau: mesure"
+ },
+ "melenchon-securite_justice-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-securite_justice-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-securite_justice-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-securite_justice-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-securite_justice-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-securite_justice-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-immigration-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-immigration-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-immigration-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-immigration-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-immigration-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-immigration-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-ecologie_energie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-ecologie_energie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-ecologie_energie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-ecologie_energie-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-ecologie_energie-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-ecologie_energie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-logement-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-logement-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-logement-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-logement-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-logement-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-logement-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-agriculture-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-agriculture-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-agriculture-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-agriculture-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-agriculture-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-agriculture-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-europe_international_defense-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-europe_international_defense-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-europe_international_defense-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-europe_international_defense-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-europe_international_defense-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-europe_international_defense-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-institutions_democratie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-institutions_democratie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-institutions_democratie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-institutions_democratie-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-institutions_democratie-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "melenchon-institutions_democratie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-economie_fiscalite-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-economie_fiscalite-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-economie_fiscalite-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-economie_fiscalite-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-economie_fiscalite-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-economie_fiscalite-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-travail_retraites-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-travail_retraites-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-travail_retraites-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-travail_retraites-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-travail_retraites-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-travail_retraites-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-pouvoir_achat-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-pouvoir_achat-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-pouvoir_achat-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-pouvoir_achat-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-pouvoir_achat-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "theme_principal discutable : la mesure vise d'abord la reprise du travail des parents salariés après un congé parental (la source la présente sous « retour au travail »), pas le pouvoir d'achat (écart mineur)."
+  ],
+  "correction_proposee": "theme_principal: travail_retraites (themes_secondaires: pouvoir_achat)"
+ },
+ "philippe-pouvoir_achat-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-sante-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-sante-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-sante-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-sante-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-sante-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Mesure incomplète : la source (page Santé, phares et Q/R) prévoit la vaccination obligatoire contre la grippe « pour les soignants et les résidents d'Ehpad » ; les résidents d'Ehpad sont omis (écart mineur)."
+  ],
+  "correction_proposee": "Rendre obligatoire la vaccination contre la grippe pour les soignants et les résidents d'Ehpad."
+ },
+ "philippe-sante-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-education-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-education-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-education-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-education-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-education-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Déformation : la source vise les « parents d'enfants harceleurs, perturbateurs ou absentéistes et les parents violents » ; l'entrée fait de « violents » un qualificatif des enfants. Le maire sanctionne « sur proposition de l'équipe pédagogique » (modalité omise)."
+  ],
+  "correction_proposee": "Instaurer une « amende de responsabilisation scolaire », prononcée par le maire sur proposition de l'équipe pédagogique, visant les parents d'enfants harceleurs, perturbateurs ou absentéistes et les parents violents."
+ },
+ "philippe-education-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-securite_justice-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-securite_justice-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-securite_justice-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-securite_justice-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-securite_justice-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-securite_justice-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-immigration-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-immigration-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-immigration-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-immigration-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-immigration-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-immigration-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-ecologie_energie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-ecologie_energie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-ecologie_energie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-ecologie_energie-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-ecologie_energie-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-ecologie_energie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-logement-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-logement-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-logement-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-logement-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-logement-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-logement-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-agriculture-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-agriculture-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-agriculture-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-agriculture-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-agriculture-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-agriculture-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-europe_international_defense-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-europe_international_defense-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-europe_international_defense-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-europe_international_defense-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-europe_international_defense-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque (non bloquante) : seule « meilleure garantie de sécurité » est citée entre guillemets ; l'engagement à œuvrer pour l'adhésion est paraphrasé. Mesure confirmée aussi par la page programme Défense (« l'Ukraine a vocation à intégrer l'OTAN »).",
+   "source_url : HTTP 406 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "philippe-europe_international_defense-006": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures dans une entrée : achèvement de l'Union des marchés de capitaux (seule qualifiée « en priorité » par la source) et achèvement du marché unique par suppression des spécifications nationales ; « en priorité » est étendu à tort au marché unique."
+  ],
+  "correction_proposee": "Achever en priorité l'Union européenne des marchés de capitaux. (Entrée distincte éventuelle : Achever le marché unique européen en supprimant les spécifications nationales.)"
+ },
+ "philippe-institutions_democratie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "philippe-institutions_democratie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque (non bloquante) : la « vingtaine d'ordonnances » en juillet 2027 est une paraphrase du journaliste rapportant l'interview de France 2 (jeudi 8 oct. 2026), pas une citation entre guillemets ; type presse_citation acceptable.",
+   "source_url : HTTP 406 (bloque robots) au test curl du 2026-12-18"
+  ],
+  "correction_proposee": null
+ },
+ "retailleau-economie_fiscalite-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-economie_fiscalite-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-economie_fiscalite-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-economie_fiscalite-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-economie_fiscalite-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-economie_fiscalite-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque (sans écart) : la source dit « toutes les autres relèveront de l'ordonnance » ; le rattachement du relèvement du seuil à l'ordonnance est une lecture plausible."
+  ],
+  "correction_proposee": null
+ },
+ "retailleau-travail_retraites-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-travail_retraites-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-travail_retraites-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-travail_retraites-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-travail_retraites-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-travail_retraites-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-pouvoir_achat-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-pouvoir_achat-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-pouvoir_achat-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-pouvoir_achat-004": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Le chiffre « environ 15 centimes par litre » est écrit par le journaliste, pas attribué au candidat ; le texte dit « présentés par le candidat comme pesant environ 15 centimes ».",
+   "source_titre ne correspond pas au titre actuel de la page : « Logement : Bruno Retailleau propose de déduire de l'impôt, les intérêts d'emprunt pour un prêt immobilier, en fonction du nombre d'enfants » (Public Sénat, 15/09/2026)."
+  ],
+  "correction_proposee": "Texte : « Supprimer les certificats d'économies d'énergie sur les carburants pour en baisser le prix. » ; source_titre corrigé selon le titre de la page."
+ },
+ "retailleau-pouvoir_achat-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-sante-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque : page FAQ non datée ; date = première capture Wayback, plausible. Le thème Santé du projet est marqué « À venir » sur le site."
+  ],
+  "correction_proposee": null
+ },
+ "retailleau-sante-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque : page FAQ non datée ; date = première capture Wayback, plausible. Le thème Santé du projet est marqué « À venir » sur le site."
+  ],
+  "correction_proposee": null
+ },
+ "retailleau-sante-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque : page FAQ non datée ; date = première capture Wayback, plausible. Le thème Santé du projet est marqué « À venir » sur le site."
+  ],
+  "correction_proposee": null
+ },
+ "retailleau-sante-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-education-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-education-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-education-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-education-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-education-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Note chiffrée et brevet conditionnant l'entrée au lycée."
+  ],
+  "correction_proposee": "Scinder : « Rétablir la note chiffrée. » / « Faire du brevet un palier d'orientation conditionnant l'entrée au lycée. »"
+ },
+ "retailleau-education-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-securite_justice-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-securite_justice-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [
+   "Remarque : page FAQ non datée ; date = première capture Wayback, plausible. Le thème Santé du projet est marqué « À venir » sur le site."
+  ],
+  "correction_proposee": null
+ },
+ "retailleau-securite_justice-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-securite_justice-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-securite_justice-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-securite_justice-006": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Extension de la CJIP aux plateformes et création d'un délit pour les dirigeants."
+  ],
+  "correction_proposee": "Scinder : « Étendre la convention judiciaire d'intérêt public aux plateformes numériques, avec une amende pouvant atteindre 30 % du chiffre d'affaires. » / « Créer un délit pour les dirigeants de plateformes restés inactifs après un signalement PHAROS. »"
+ },
+ "retailleau-immigration-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Suppression du droit du sol et durée de résidence de dix ans pour la naturalisation."
+  ],
+  "correction_proposee": "Scinder : « Supprimer le droit du sol sous toutes ses formes. » / « Porter à dix ans de vie en France la condition d'acquisition de la nationalité par décret. »"
+ },
+ "retailleau-immigration-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-immigration-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-immigration-004": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Délai de deux ans avant regroupement familial et passeport républicain."
+  ],
+  "correction_proposee": "Scinder : « Porter à deux ans la durée de présence requise avant le regroupement familial. » / « Exiger un passeport républicain pour tout membre de famille rejoignant un étranger. »"
+ },
+ "retailleau-immigration-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Écart mineur : la source prévoit de négocier les deux centres (Mayotte et Guyane) dans les cent premiers jours ; « puis » suggère que le second viendrait ensuite."
+  ],
+  "correction_proposee": "Négocier dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte et un second pour la Guyane."
+ },
+ "retailleau-immigration-006": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Hausse des moyens (1,6 à ~4 Md€) et rétention jusqu'à 24 mois.",
+   "Le chiffrage ne concerne que la hausse des moyens."
+  ],
+  "correction_proposee": "Scinder : « Porter les moyens de lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an. » (chiffrage conservé) / « Maintenir en rétention jusqu'à 24 mois les sortants de prison et profils dangereux. » (chiffrage: null)"
+ },
+ "retailleau-ecologie_energie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-ecologie_energie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-ecologie_energie-003": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Abrogation du volet électricité de la PPE 3 et suppression des avantages fiscaux et tarifaires du photovoltaïque."
+  ],
+  "correction_proposee": "Scinder : « Abroger le volet électricité de la PPE 3. » / « Supprimer les avantages fiscaux et tarifaires des installations photovoltaïques mises en service après la promulgation de la loi. »"
+ },
+ "retailleau-ecologie_energie-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-ecologie_energie-005": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Sortie de l'électricité des CEE et coefficient d'énergie primaire du DPE.",
+   "La baisse de 5 % des factures est attribuée par la source à la seule sortie des CEE."
+  ],
+  "correction_proposee": "Scinder : « Sortir l'électricité du périmètre des certificats d'économies d'énergie. » (chiffrage : baisse des factures de 5 %, coût budgétaire nul) / « Abaisser le coefficient d'énergie primaire du DPE de 1,9 à 1,2. » (chiffrage: null ou « coût budgétaire nul »)"
+ },
+ "retailleau-ecologie_energie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-logement-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-logement-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-logement-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-logement-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-logement-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-logement-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-agriculture-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-agriculture-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-agriculture-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-agriculture-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-agriculture-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-agriculture-006": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures distinctes dans une seule entrée (règle « une entrée = une seule mesure »). Forfait petit agriculteur et seuil de dégressivité."
+  ],
+  "correction_proposee": "Scinder : « Porter le forfait petit agriculteur de la PAC de 1 250 à 3 000 euros. » / « Relever le seuil de dégressivité des aides PAC de 52 à 100 hectares. »"
+ },
+ "retailleau-europe_international_defense-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-europe_international_defense-002": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Date 2026-11-03 non établie par la source : l'article (publié le 16/11/2026) parle de propos tenus « début novembre » sur BFMTV, sans date précise.",
+   "Le maintien de l'aide est rapporté au style indirect ; les guillemets de l'article portent sur les négociations de paix (citation directe du candidat présente, donc presse_citation recevable)."
+  ],
+  "correction_proposee": "date : retrouver la date exacte de l'émission BFMTV, sinon 2026-11-16 (date de publication) avec mention « propos tenus début novembre »."
+ },
+ "retailleau-europe_international_defense-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-europe_international_defense-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-europe_international_defense-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-institutions_democratie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-institutions_democratie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-institutions_democratie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-institutions_democratie-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-institutions_democratie-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "retailleau-institutions_democratie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-economie_fiscalite-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-economie_fiscalite-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-economie_fiscalite-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-economie_fiscalite-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-economie_fiscalite-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-economie_fiscalite-006": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Ajout : l'article cite Villepin défendant un impôt « beaucoup plus progressif et beaucoup plus redistributif » dans un échange sur l'héritage et les inégalités ; il ne précise pas qu'il s'agit de l'impôt sur le revenu.",
+   "type_source presse_citation cohérent (article LCP citant directement le candidat, interview dans « Conversation française ») ; date 2026-12-01 conforme à la publication (1er décembre 2026, 17:41) ; porte_parole null correct."
+  ],
+  "correction_proposee": "Rendre l'impôt plus progressif et plus redistributif, en lien avec la question de l'héritage."
+ },
+ "villepin-travail_retraites-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-travail_retraites-002": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Déformation légère : la proposition 162 dit que chacun part à l'âge qu'il souhaite, la pension étant calculée par une formule universelle (points acquis, valeur du point au départ, espérance de vie selon le métier) ; l'âge n'est pas « choisi selon les points acquis ». Le régime vise les salariés de droit privé."
+  ],
+  "correction_proposee": "Créer pour les salariés du privé un étage de retraite professionnel par points et en répartition, regroupant régime général et Agirc-Arrco, avec un âge de départ libre et une pension calculée selon les points acquis, la valeur du point et l'espérance de vie."
+ },
+ "villepin-travail_retraites-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-travail_retraites-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-travail_retraites-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-travail_retraites-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-pouvoir_achat-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-pouvoir_achat-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-pouvoir_achat-003": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "La page citée (economie.html, proposition 3) parle de « contrats universels au coût réel de production » et de la « fin des quasi-taxes » pour obtenir −15 % ; l'expression « contrats pour différence » n'y figure pas (elle vient du chapitre 12, proposition 116, qui vise ménages et entreprises).",
+   "La baisse de 15 % est attribuée par la source à la combinaison contrats + suppression de quasi-taxes, pas aux seuls contrats."
+  ],
+  "correction_proposee": "Garantir des contrats d'électricité universels au coût réel de production du parc français et supprimer les quasi-taxes, avec un objectif de baisse de 15 % de la facture. (ou citer en plus chapitre-12.html, proposition 116, pour les contrats pour différence)"
+ },
+ "villepin-pouvoir_achat-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-pouvoir_achat-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-pouvoir_achat-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-sante-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures dans une entrée : plafonnement du reste à charge et clarification des rôles assurance maladie / complémentaires (proposition 126).",
+   "Niveau : aucun montant ni taux de plafond dans la source ; « orientation » plus adapté que « mesure »."
+  ],
+  "correction_proposee": "Plafonner le reste à charge annuel des assurés en fonction de leur revenu. ; niveau: orientation"
+ },
+ "villepin-sante-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-sante-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-sante-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-sante-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-sante-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-education-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures dans une entrée : revalorisation d'au moins 10 % et organisation d'une conférence sociale des métiers pédagogiques (proposition 189)."
+  ],
+  "correction_proposee": "Revaloriser d'au moins 10 % les métiers pédagogiques."
+ },
+ "villepin-education-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-education-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-education-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-education-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-education-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-securite_justice-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-securite_justice-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-securite_justice-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-securite_justice-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-securite_justice-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-securite_justice-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-immigration-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-immigration-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-immigration-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-immigration-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-immigration-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-immigration-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-ecologie_energie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-ecologie_energie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-ecologie_energie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-ecologie_energie-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-ecologie_energie-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-ecologie_energie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-logement-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-logement-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-logement-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-logement-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-logement-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-logement-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-agriculture-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-agriculture-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-agriculture-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-agriculture-004": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Deux mesures dans une entrée (proposition 219) : réduction de moitié des phytosanitaires d'ici 2030 et restauration des haies, bandes enherbées et mares."
+  ],
+  "correction_proposee": "Réduire de moitié l'usage des produits phytosanitaires d'ici 2030."
+ },
+ "villepin-agriculture-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-agriculture-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-europe_international_defense-001": {
+  "statut": "ecart",
+  "controle": "relecture_source",
+  "problemes": [
+   "Nuance perdue : la proposition 87 vise « les États membres volontaires et en principe » l'Allemagne, l'Espagne, l'Italie et la Pologne ; le texte présente la composition comme arrêtée."
+  ],
+  "correction_proposee": "Créer, par un Pacte de souveraineté européen, un conseil de sécurité européen réunissant la France et des États volontaires, en principe l'Allemagne, l'Espagne, l'Italie et la Pologne."
+ },
+ "villepin-europe_international_defense-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-europe_international_defense-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-europe_international_defense-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-europe_international_defense-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-europe_international_defense-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-institutions_democratie-001": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-institutions_democratie-002": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-institutions_democratie-003": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-institutions_democratie-004": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-institutions_democratie-005": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ },
+ "villepin-institutions_democratie-006": {
+  "statut": "ok",
+  "controle": "relecture_source",
+  "problemes": [],
+  "correction_proposee": null
+ }
+}
