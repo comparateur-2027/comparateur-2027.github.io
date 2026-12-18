@@ -1,0 +1,116 @@
+# Raphaël Glucksmann (`glucksmann`) : journal de recherche
+
+Collecte du 2026-12-18. Règles appliquées : `data/schema.md`.
+
+## Candidature et période
+- **Déclaration de candidature : 2026-08-23**, au 20 h de TF1 : candidature à la présidentielle et participation à la primaire sociale-démocrate PS-Place publique. Source : https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la (archive : https://web.archive.org/web/20261213235653/https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la)
+- **Primaire PS-Place publique** : le vote a ouvert le vendredi 9 octobre 2026. Il a été prolongé jusqu'au dimanche **11 octobre 2026** à 18 h après une cyberattaque. Victoire au premier tour avec 66,17 % des voix ; Faure 14,46 %, Royal 7,62 %, Maurel 5,92 %, Guedj 5,83 %. Source : https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66 ; confirmé par https://fr.euronews.com/2026/10/12/primaire-sociale-democrate-large-victoire-de-raphael-glucksmann-des-le-premier-tour
+- **Période retenue** : à partir du 2026-08-23.
+- **Programme** : aucun programme complet n'a été publié (`programme_publie = false`). Public Sénat (6/12) et l'AFP (7/12) annoncent sa présentation pour janvier 2027. Le seul document programmatique officiel est le livret « Révolution écologique : les 100 premiers jours », présenté le 2026-11-09 sur glucks2027.fr. Ce livret est partiel : une deuxième partie sur la biodiversité, l'eau, l'agriculture et la santé est annoncée.
+- **Porte-parole** : aucune déclaration de porte-parole de campagne n'a été retenue (`porte_parole = null` partout).
+
+## Requêtes effectuées (WebSearch)
+**Générales (4)**
+1. Glucksmann candidature présidentielle 2027 primaire Place publique PS
+2. Raphaël Glucksmann programme présidentielle 2027
+3. site de campagne Glucksmann 2027 place-publique.eu propositions
+4. Glucksmann meeting 6 décembre 2026 Paris propositions
+
+**Par thème (20 exécutées)**
+- economie_fiscalite (2) : 5. Glucksmann héritage taxe salaire net 15 milliards proposition ; 6. Glucksmann fiscalité impôt ultrariches interview 2026
+- travail_retraites (3) : 7. Glucksmann retraites proposition 2026 candidat ; 8. Glucksmann travail salaires SMIC interview novembre 2026 ; 9. Glucksmann Medef REF août 2026 retraites pénibilité débat
+- pouvoir_achat (3) : 10. Glucksmann pouvoir d'achat proposition salaire net CSG ; 11. Glucksmann vie chère pouvoir d'achat interview décembre 2026 ; 12. Glucksmann "1er septembre 2027" moins de 4000 euros CSG méga héritages meeting
+- sante (2) : 13. Glucksmann santé hôpital déserts médicaux proposition 2026 ; 14. Glucksmann santé interview candidat Ehpad soignants 2026
+- education (2) : 15. Glucksmann école enseignants proposition plan de sauvetage ; 16. Glucksmann éducation interview 2026 professeurs salaires classes
+- securite_justice (2) : 17. Glucksmann sécurité police narcotrafic proposition candidat 2026 ; 18. Glucksmann justice sécurité interview 2026 police de proximité
+- immigration (3) : 19. Glucksmann immigration convention citoyenne proposition candidat ; 20. Glucksmann immigration interview 2026 régularisation travailleurs ; 21. Glucksmann régularisation travailleurs sans-papiers France Inter Le Point 2026
+- ecologie_energie (1) : 22. Glucksmann 9 novembre 2026 programme écologique 100 jours
+- logement (2) : 23. Glucksmann logement proposition loyers HLM candidat 2026 ; 24. Glucksmann logement interview 2026 crise du logement
+- 25 à 27 (logement, agriculture) : non exécutées lors de la première passe (quota épuisé). Elles ont été remplacées par les requêtes de la passe complémentaire ci-dessous ; la requête logement n'a pas été refaite, le thème ayant déjà ses 2 requêtes.
+
+**Passe complémentaire (2026-12-18, quota WebSearch rétabli ; 7 requêtes)**
+- agriculture (2) : 28. Glucksmann agriculture agriculteurs proposition 2026 ; 29. Glucksmann agriculture interview candidat présidentielle Mercosur PAC décembre 2026
+- europe_international_defense (2) : 30. Glucksmann Europe défense parapluie nucléaire proposition candidat 2026 ; 31. Glucksmann Grand Continent interview octobre 2026 Europe
+- institutions_democratie (2) : 32. Glucksmann institutions VIe République proportionnelle proposition 2026 ; 33. Glucksmann décentralisation référendum vote à 16 ans interview candidat
+- ecologie_energie (1) : 34. Glucksmann nucléaire énergie interview candidat novembre 2026
+
+Le quota de recherche était revenu : les pages de recherche internes des sites de presse (LCP, Public Sénat, franceinfo) n'ont donc pas été utilisées. Elles n'auraient de toute façon pas été employées pour contourner une limite de recherche.
+
+**Équité : atteinte.** Il y a au moins 2 requêtes par thème, soit 27 requêtes thématiques au total.
+
+## Sites et pages consultés (WebFetch)
+- Site de campagne : https://glucks2027.fr/ ; /revolution-ecologique/ et ses sections 200-milliards, vie-chere, souverainete, adaptation, revolution-equitable ; /meeting-paris/ (replay, sans texte) ; monsalaire.glucks2027.fr et cahierdenoel.glucks2027.fr (sans contenu lisible)
+- Livret PDF : https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf. Seule la couverture est lisible : le fichier fait une page, sans texte extractible. On a donc utilisé les pages HTML des sections.
+- Site du parti : https://place-publique.eu (accueil ; lettre aux Français du 25/08/2026)
+- Pages ouvertes lors de la passe complémentaire : Euronews 26/11/2026 (entretien, retenu) ; LCP 11/12/2026 sur les modalités de la proportionnelle (aucune mesure nouvelle : le type de scrutin sera « détaillé en janvier ») ; Le Grand Continent 21/09/2026 (texte d'un tiers, Glucksmann n'y est pas mentionné : écarté) ; Terre-net 2019 (hors période : écarté)
+- Presse citant le candidat : LCP, Public Sénat, Times of Israel (dépêche AFP), Latin Times, Les Énergies renouvelables, Acteurs publics, Parlons-politique, Econostrum, Politis, Euronews, Sud Radio, Il Post, La Gazette France
+- Assemblée nationale : la proposition de loi PS sur la régularisation n'est pas déposée par le candidat. Elle a été lue via LCP, ce qui documente sa reprise par lui.
+- Types de sources consultés : site de campagne/programme, site du parti, discours (meetings des 6/12 et 9/11, via comptes rendus), interviews (TF1 23/08, Medef 27/08, entretien de Bram 19/09, via presse), presse citant directement, Assemblée (PPL PS via LCP).
+
+## Sources retenues
+| Source | Type | Usage |
+|---|---|---|
+| glucks2027.fr/revolution-ecologique/200-milliards/ | programme_officiel | CEPIC, kérosène, Livret, dette 2032, 200 Md€, taxe superprofits UE, grand emprunt UE |
+| glucks2027.fr/revolution-ecologique/vie-chere/ | programme_officiel | chèque énergie, leasing social, Pass Mobilité, pompes à chaleur, covoiturage |
+| glucks2027.fr/revolution-ecologique/souverainete/ | programme_officiel | renouvelables 2035, moratoire taxes électricité, prix ≤ inflation, MACF, mesures miroirs |
+| glucks2027.fr/revolution-ecologique/adaptation/ | programme_officiel | rénovation des écoles, sécurité civile 1 Md€, fonds d'indemnisation, loi de programmation écologique, chaleur au travail |
+| glucks2027.fr/revolution-ecologique/revolution-equitable/ | programme_officiel | pouvoir des salariés |
+| place-publique.eu, lettre aux Français (25/08) | programme_officiel | Ehpad et crèches |
+| Public Sénat 06/12 (meeting de Paris) | presse_citation | hausse du salaire net, méga-héritages, état d'urgence industriel, 49.3, finances locales |
+| LCP 07/12 (proportionnelle) | presse_citation | proportionnelle, vote de confiance, censure constructive, RIC |
+| Times of Israel / AFP 07/12 | presse_citation | loi d'accès aux soins, plan handicap, loi éducation-culture, logement social |
+| Latin Times 07/12 | presse_citation | pacte de souveraineté européenne |
+| Euronews 26/11 (entretien en marge du congrès des maires) | interview | soutien renforcé à l'Ukraine, saisie d'environ 210 Md€ d'avoirs russes gelés, protection de l'espace aérien ukrainien |
+| Public Sénat 09/11 | presse_citation | République écologique dans la Constitution |
+| Les Énergies renouvelables 10/11 | presse_citation | nucléaire (version actuelle) |
+| LCP 25/08 (100 jours) | presse_citation | nucléaire (historique : nouveaux EPR) |
+| Public Sénat 24/08 | presse_citation | classes en primaire (TF1, 23/08) ; historique du salaire net (15 Md€ sur les héritages) |
+| Public Sénat 31/08 (école) | presse_citation | salaires des enseignants (+10 à 25 %, 6 Md€) |
+| LCP 16/09 et Public Sénat 30/09 (retraites) | presse_citation | abrogation de la réforme de 2023, réforme fondée sur la pénibilité (propos devant le Medef le 27/08/2026, date tirée de Politis) |
+| LCP 09/11 (régularisation) | presse_citation | reprise par le candidat de la PPL PS (vidéo Instagram de fin octobre 2026, citée). Date de l'entrée = date de l'article. |
+| Parlons-politique 19/09 | presse_citation | historique du chèque énergie (entretien de Bram) |
+| Acteurs publics 10/12 | presse_citation | indexation du point d'indice |
+
+## Sources écartées
+- **Toute l'Europe**, « L'Europe puissante de R. Glucksmann » : article d'analyse avec commentaires de la rédaction. Il mêle des sources hors période (Le Monde, 02/2025 ; programme 2024 ; Acte I de 06/2025). Utilisé seulement pour repérer des pistes, qui n'ont pas été confirmées par une source primaire accessible : extension du parapluie nucléaire, CECA de la tech, avoirs russes.
+- **ÉlyséeScope** (pages multiples) : site agrégateur ou de synthèse générique, sans source primaire.
+- **votons-2027.fr** : agrégateur tiers. Les mesures renvoient à l'« Acte I » de Place publique (juin 2025), hors période.
+- **place-publique.eu « L'Acte I »** (juin 2025) : hors période. Seules les mesures réaffirmées pendant la campagne sont retenues, avec citation de la réaffirmation : proportionnelle, 200 Md€, abrogation de la réforme de 2023, etc. Les autres (SMIC à 1 600 €, prix planchers agricoles, fonds de défense de 500 Md€, réseaux sociaux interdits aux moins de 15 ans…) n'ont pas été retrouvées dans une source de campagne.
+- **LCP 26/05/2026** et **Public Sénat 13/06/2026** (meeting d'Aubervilliers) : hors période (avant le 23/08).
+- **Livre « Nous avons encore envie »** (mai 2026), cité par Public Sénat du 24/08 : service civique obligatoire de 10 mois, convention citoyenne sur l'immigration, colonies de vacances. Ces propositions sont antérieures à la candidature et aucune réaffirmation datée de la campagne n'a été trouvée.
+- **Public Sénat 19/11/2025** (narcotrafic) et **La Gazette France 29/01/2026** (immigration) : hors période.
+- **Il Post 27/10/2026** : article d'analyse. La reprise de la régularisation est sourcée par LCP.
+- **Sud Radio 20/11 et 03/09** : aucune citation directe du candidat.
+- **Econostrum 07/12** : relais de Capital. Il ne sert qu'à corroborer la date du 1er septembre 2027 et le mécanisme CSG, qui figurent aussi dans des sources retenues (Latin Times, AFP).
+- **Economie Matin, IFRAP** : billets critiques ou éditoriaux.
+- **Politis 27/08** : utilisé seulement pour dater le passage devant le Medef. Les propos sont rapportés sans citation directe sur les retraites.
+- **Euronews 12/10, LCP 23/08, Public Sénat 11/10** : aucune mesure (dates et résultats seulement).
+- **LCP 06/12 (meeting)** : remplacé par Euronews 26/11, plus précis sur l'Ukraine.
+- **Parapluie nucléaire français étendu** (meeting du 6/12) : la citation n'apparaît que dans Toute l'Europe (analyse) et dans les résumés de recherche. Aucune source primaire ou presse_citation n'a été ouverte qui la contienne : non retenu.
+- **Terre-net (2019), L'Info durable « dindon de la farce » (campagne européenne 2024)** : hors période.
+- **Le Grand Continent 21/09/2026** : texte d'un ancien major général des armées, sans lien avec le candidat.
+- **Entretien du Grand Continent du 6/10/2026** (vote à la majorité qualifiée) : connu seulement par Toute l'Europe ; la page originale n'a pas été retrouvée.
+- **Écart de chiffre** : l'AFP (Times of Israel) indique une hausse de « 80 à 150 € » ; Public Sénat, Latin Times et Econostrum indiquent « 85 à 150 € ». On retient 85 €, chiffre majoritaire et donné par Public Sénat.
+
+## Plafond d'environ 6 entrées par thème (consigne d'équité)
+Les sources contiennent davantage de mesures que les entrées retenues :
+- economie_fiscalite : hausse de la taxe sur les billets d'avion ; ciblage des jets privés et des yachts.
+- ecologie_energie : neutralité carbone en 2050 ; contrôle de la sûreté nucléaire de nouveau indépendant ; retrait d'EDF, Framatome et Orano des partenariats avec Rosatom ; heures creuses en journée ; filières batteries et PAC ; data centers et chaleur fatale ; droit à la fraîcheur ; flotte de l'État électrique ; train plutôt qu'avion pour les ministres ; contrats régions-État pour les renouvelables ; autoconsommation.
+- institutions_democratie : suppression des articles 16 et 40 ; réforme du Conseil constitutionnel ; convention citoyenne préparant une constituante ; vote à 16 ans ; nouvelle loi de décentralisation (« le maire ne sera plus l'obligé du préfet ») ; encadrement des cabinets de conseil ; observatoire de l'intégrité publique.
+- europe_international_defense : renforcement du MACF et du devoir de vigilance ; mesures miroirs dans les accords commerciaux ; sortie des logiques de libre-échange ; engagements de solidarité financière envers les pays du Sud. Ces mesures sont retirées au profit des mesures sur l'Ukraine, plus mises en avant dans la campagne.
+- pouvoir_achat : statut pour les mamans solos (simple mention dans la dépêche AFP).
+
+## Thèmes sans résultat
+- **agriculture** : aucune proposition identifiée dans la période. Les 2 requêtes dédiées ont été exécutées : elles ne renvoient que des positions de 2019 et 2024, hors période. La partie agriculture du plan écologique est annoncée « dans les prochaines semaines » (Public Sénat, 09/11).
+- Thèmes faiblement couverts : immigration (1 entrée), securite_justice (2, uniquement sécurité civile ; rien sur la police ou la justice dans la période), logement (2).
+
+## Archives
+- 23 des 24 URL ont une capture Wayback existante (Euronews 26/11 comprise).
+- **Échec** : https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/. Aucune capture n'existe et `/save/` a renvoyé HTTP 520 ; l'entrée porte `archive_url = null` avec une `archive_note`.
+
+## Décompte
+- Requêtes générales : 4
+- Requêtes thématiques exécutées : 27. Par thème : economie 2, travail 3, pouvoir d'achat 3, santé 2, éducation 2, sécurité 2, immigration 3, écologie 2, logement 2, agriculture 2, europe 2, institutions 2. Le minimum de 2 par thème est atteint.
+- Total WebSearch : 31 (24 en première passe, 7 en passe complémentaire)
+- Types de sources consultés : 6 (site de campagne/programme, site du parti, discours, interviews, presse citant directement, Assemblée via presse)
+- Entrées : 48 (27 mesures, 21 orientations)

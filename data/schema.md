@@ -115,6 +115,7 @@ Un seul `theme_principal`, plus des `themes_secondaires` facultatifs. Le thème 
 
 ### Équité
 Même effort de recherche pour chaque candidat : mêmes types de sources consultés, même nombre minimal de requêtes par thème (au moins 2 requêtes par thème, soit au moins 24 requêtes thématiques, plus les requêtes générales sur le programme et la candidature). Chaque fichier `<id>_sources.md` le documente.
+Plafond commun : environ 6 entrées par thème et par candidat, en priorité les mesures mises en avant pendant la campagne ; le fichier sources signale quand la source en contient davantage.
 
 ## 4. Couleurs des candidats
 Couleurs neutres, distinctes entre elles, qui ne reprennent pas les couleurs des partis, et assez foncées pour un texte blanc lisible (contraste ≥ 4,5:1).
