@@ -1,0 +1,44 @@
+---
+description: Mise à jour hebdomadaire du comparateur des programmes présidentiels 2027
+---
+
+# Mise à jour hebdomadaire des programmes
+
+Tu mets à jour le comparateur neutre des programmes présidentiels 2027. Toutes les règles de collecte de `data/schema.md` s'appliquent sans exception (qui parle, période, alliances, sources, mesure/orientation, thèmes, formulation, mots interdits, chiffrage, équité, plafond d'environ 6 entrées par thème). Lis ce fichier en entier avant de commencer.
+
+Date du jour : utilise `date +%F` (notée AUJ ci-dessous). Date de la dernière mise à jour : champ `maj` de `data/programmes.json` (notée MAJ).
+
+## 1. Recherche des nouvelles annonces (un sous-agent par candidat, en parallèle)
+Lance un sous-agent par candidat listé dans `data/programmes.json` (ne modifie pas cette liste). Chacun :
+- lit `data/schema.md`, `data/candidats/<id>.json` et `data/candidats/<id>_sources.md` ;
+- cherche les annonces faites entre MAJ et AUJ, avec le même protocole qu'à la collecte initiale (requêtes générales + au moins 2 requêtes par thème, mêmes types de sources) ;
+- vérifie si le programme complet a été publié (met à jour `programme_publie`, `url_programme`, `date_programme`) ;
+- ajoute les nouvelles entrées à `data/candidats/<id>.json` (identifiants à la suite des existants, `verifie: false`), avec archive Wayback Machine (capture existante ou demandée ; sinon `archive_url: null` + `archive_note`) ;
+- en cas de changement de position sur une entrée existante : met la nouvelle position dans l'entrée, déplace l'ancienne version datée (date, texte, source_url, archive_url) dans `historique`, et repasse `verifie` à false ;
+- ajoute à `data/candidats/<id>_sources.md` une section « Mise à jour AUJ » (requêtes, sites consultés, sources retenues et écartées avec la raison) ;
+- signale (sans rien modifier) tout indice de retrait de candidature ;
+- renvoie la liste des ajouts et modifications.
+
+Lance aussi une recherche générale : nouveaux candidats crédibles déclarés (parrainages, sondages, investiture d'un parti représenté au Parlement) et retraits. Ne modifie PAS la liste des candidats : signale-le seulement.
+
+## 2. Fusion
+Exécute `python3 scripts/fusion.py --maj AUJ` et corrige toute ALERTE.
+
+## 3. Vérification des ajouts
+Lance un sous-agent vérificateur qui n'a pas participé à la recherche de cette semaine. Sur les entrées ajoutées ou modifiées cette semaine, ET sur toutes les entrées existantes encore à `verifie: false` (corrections et découpages non relus, entrées hors programme contrôlées seulement automatiquement) :
+- relire chaque entrée contre sa source (texte, chiffrage, niveau, thème ; pour `presse_citation`, présence d'une citation directe) et passer `verifie` à true, ou signaler l'écart. Priorité aux entrées `programme_officiel`, comme l'exige la règle ; relire aussi les autres autant que possible ;
+- retenter l'archivage des entrées où `archive_url` est null ;
+- toutes : tester le lien et l'archive (`curl -sIL`), chercher les mots interdits, contrôler le gabarit « [Verbe à l'infinitif] [objet] [modalité chiffrée éventuelle] » ;
+- comparer l'effort de recherche de la semaine entre candidats et signaler tout déséquilibre.
+Ajoute son rapport en tête de `data/verification.md` (section datée AUJ), corrige ce qui est signalé, puis relance `python3 scripts/fusion.py --maj AUJ`.
+
+## 4. Journal
+Écris `data/changelog/AUJ.md` :
+- une section par candidat (ordre alphabétique du nom de famille) : entrées ajoutées, positions modifiées, statut du programme, ou « Aucun changement » ;
+- une section « Signalements » : retraits, nouveaux candidats crédibles, points du vérificateur non résolus.
+
+## 5. Commit
+`git add data/programmes.json data/candidats data/verification.md data/changelog && git commit -m "MAJ AUJ"` (avec la date réelle ; n'indexe que ces chemins, pas d'autres fichiers du dossier). Ne pousse rien vers un dépôt distant sauf si l'utilisateur l'a explicitement autorisé pour cette exécution.
+
+## 6. Compte rendu
+Termine par un résumé court : nombre d'ajouts et de modifications par candidat, signalements, points en attente.
