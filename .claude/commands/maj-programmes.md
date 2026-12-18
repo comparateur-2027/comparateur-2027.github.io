@@ -8,6 +8,15 @@ Tu mets à jour le comparateur neutre des programmes présidentiels 2027. Toutes
 
 Date du jour : utilise `date +%F` (notée AUJ ci-dessous). Date de la dernière mise à jour : champ `maj` de `data/programmes.json` (notée MAJ).
 
+## 0. Choix des modèles (économie de tokens)
+Indique le modèle de chaque sous-agent avec le paramètre `model` de l'outil Agent. N'utilise jamais opus ni fable pour un sous-agent.
+- Recherche par candidat (étape 1) : `sonnet`. Il faut du jugement pour trier les sources, appliquer les règles et rédiger. Le même modèle pour tous les candidats, par équité.
+- Recherche générale de nouveaux candidats ou de retraits : `haiku` (repérage seulement, aucune entrée rédigée).
+- Vérificateur (étape 3) : `sonnet` (relecture fidèle des sources).
+- Tâches mécaniques (fusion, codes HTTP des liens, archives Wayback, mots interdits, dates, comptages, journal) : fais-les toi-même avec Bash et les scripts du dépôt, sans sous-agent ; si un sous-agent est vraiment nécessaire, `haiku`.
+- Coordination : ne relis pas toi-même les pages sources ; demande à chaque sous-agent un compte rendu final bref (chiffres et points à signaler), les données détaillées allant dans les fichiers. Ne relance pas un sous-agent qui n'a rien trouvé de nouveau.
+La qualité et les règles de collecte passent avant l'économie : si un modèle moins cher ne permet pas de les respecter, garde `sonnet` et signale-le dans le compte rendu.
+
 ## 1. Recherche des nouvelles annonces (un sous-agent par candidat, en parallèle)
 Lance un sous-agent par candidat listé dans `data/programmes.json` (ne modifie pas cette liste). Chacun :
 - lit `data/schema.md`, `data/candidats/<id>.json` et `data/candidats/<id>_sources.md` ;
@@ -41,4 +50,4 @@ Ajoute son rapport en tête de `data/verification.md` (section datée AUJ), corr
 `git add data/programmes.json data/candidats data/verification.md data/changelog && git commit -m "MAJ AUJ"` (avec la date réelle ; n'indexe que ces chemins, pas d'autres fichiers du dossier). Ne pousse rien vers un dépôt distant sauf si l'utilisateur l'a explicitement autorisé pour cette exécution.
 
 ## 6. Compte rendu
-Termine par un résumé court : nombre d'ajouts et de modifications par candidat, signalements, points en attente.
+Termine par un résumé court : nombre d'ajouts et de modifications par candidat, signalements, points en attente, modèles utilisés par sous-tâche.
