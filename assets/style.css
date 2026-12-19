@@ -183,3 +183,187 @@ footer { padding: 1rem 1.25rem 2rem; color: var(--texte-2); font-size: .9rem; }
   main { padding: .75rem .6rem 2rem; }
   .filtres-corps { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   Habillage « Journal » (adopté le 19 décembre 2026)
+   Surcharge la base ci-dessus : papier crème, titres à empattements, filets fins,
+   chapitres en chiffres romains, fleuron en pied de page.
+   ========================================================================== */
+:root {
+  --fond: #f6f1e7;
+  --carte: #fffdf8;
+  --texte: #1d1b17;
+  --texte-2: #57524a;
+  --bord: #d9d0bf;
+  --accent: #8c2f1b;
+  --focus: #1f4e79;
+  --mesure: #1f5d3f;
+  --orientation: #5b3a7e;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+}
+body { background: var(--fond); }
+
+header.site {
+  background: transparent;
+  border: 0;
+  text-align: center;
+  padding: 2.2rem 1.25rem 1.2rem;
+  max-width: 62rem;
+  margin: 0 auto;
+}
+header.site::before {
+  content: "Élection présidentielle · 18 avril et 2 mai 2027";
+  display: block;
+  font-size: .78rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--texte-2);
+  margin-bottom: .6rem;
+}
+header.site h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(1.9rem, 4.2vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -.01em;
+  margin: 0 0 .9rem;
+  padding-bottom: .9rem;
+  border-bottom: 3px double var(--texte);
+}
+.meta { font-size: .95rem; }
+.meta a { color: var(--accent); }
+.avertissement {
+  display: inline-block;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--bord);
+  border-bottom: 1px solid var(--bord);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1rem;
+  padding: .6rem .2rem;
+  margin-top: 1rem;
+}
+
+main { max-width: 100rem; margin: 0 auto; }
+
+.filtres {
+  background: var(--carte);
+  border: 1px solid var(--bord);
+  border-radius: 0;
+}
+.filtres > summary {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+}
+fieldset { border: 0; border-top: 1px solid var(--texte); border-radius: 0; padding: .5rem 0 0; }
+legend {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  padding: 0 .5rem 0 0;
+}
+button {
+  background: transparent;
+  border: 1px solid var(--texte);
+  border-radius: 0;
+  font-size: .85rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+button:hover { background: var(--texte); color: var(--carte); }
+select, input[type="search"] { border-radius: 0; border-color: var(--texte-2); background: var(--carte); }
+.liste-cases input, .radios input { accent-color: var(--texte); }
+.pastille { border-radius: 50%; }
+
+.etat { font-family: var(--serif); font-style: italic; }
+
+.defilement { border: 1px solid var(--texte); border-radius: 0; background: var(--carte); }
+
+/* En-têtes candidats : bandeau blanc, filet de couleur en haut */
+.entete-cand {
+  color: var(--texte);
+  border-right: 1px solid var(--bord);
+  border-bottom: 1px solid var(--texte);
+  padding: 1rem .9rem .7rem;
+}
+/* la couleur du candidat (fond en ligne) ne reste visible que sur 6 px en haut */
+.entete-cand::before {
+  content: "";
+  position: absolute; inset: 6px 0 0 0;
+  background: var(--carte);
+  z-index: -1;
+}
+.entete-cand h2 { font-family: var(--serif); font-size: 1.3rem; font-weight: 700; }
+.entete-cand .parti { color: var(--texte-2); font-style: italic; font-family: var(--serif); }
+.badge-prog { background: #f1eadb; border-radius: 0; font-size: .78rem; }
+
+/* Titres de thème numérotés */
+.grille { counter-reset: theme; }
+.titre-theme {
+  counter-increment: theme;
+  background: var(--fond);
+  border-top: 1px solid var(--texte);
+  border-bottom: 1px solid var(--bord);
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  padding: 1.1rem .9rem .6rem;
+}
+.titre-theme span::before {
+  content: counter(theme, decimal-leading-zero);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--accent);
+  margin-right: .7rem;
+  vertical-align: .25rem;
+}
+
+.cellule { padding: .4rem .9rem 1rem; gap: 0; }
+.prop {
+  border: 0;
+  border-bottom: 1px solid var(--bord);
+  border-radius: 0;
+  background: transparent;
+  padding: .85rem 0 .75rem;
+}
+.prop:last-child { border-bottom: 0; }
+.prop::before {
+  content: "";
+  position: absolute; left: 0; top: .85rem;
+  width: 1.6rem; height: 3px;
+  background: var(--c);
+}
+.prop .badges { padding-top: .6rem; }
+.prop > p:not(.chiffrage) { font-family: var(--serif); font-size: 1.04rem; line-height: 1.45; }
+.badge { border-radius: 0; text-transform: uppercase; font-size: .68rem; letter-spacing: .08em; }
+.verifie { font-size: .75rem; }
+.details a { color: var(--accent); }
+.vide { font-family: var(--serif); }
+
+footer { max-width: 62rem; margin: 0 auto; text-align: center; font-family: var(--serif); font-style: italic; border-top: 3px double var(--texte); }
+
+/* Chapitres en chiffres romains : « I. Santé » */
+.titre-theme span::before {
+  content: counter(theme, upper-roman) ".";
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  vertical-align: .12rem;
+}
+
+/* Fleuron en bas de page */
+footer::before {
+  content: "❦";
+  display: block;
+  font-style: normal;
+  font-size: 1.3rem;
+  color: var(--accent);
+  margin: .8rem 0 .4rem;
+}
+
+/* Page Méthode : intertitres à empattements */
+.contenu-texte h2 { font-family: var(--serif); font-size: 1.45rem; margin-top: 2rem; }
+.contenu-texte p, .contenu-texte li { line-height: 1.55; }
