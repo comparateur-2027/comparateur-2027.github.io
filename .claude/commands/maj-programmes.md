@@ -8,6 +8,8 @@ Tu mets à jour le comparateur neutre des programmes présidentiels 2027. Toutes
 
 Date du jour : utilise `date +%F` (notée AUJ ci-dessous). Date de la dernière mise à jour : champ `maj` de `data/programmes.json` (notée MAJ).
 
+**Période de réserve électorale (gel)** : si AUJ est le samedi 17 ou le dimanche 18 avril 2027, ou le samedi 1er ou le dimanche 2 mai 2027, ARRÊTE-TOI sans rien modifier et explique que la publication est gelée jusqu'au dimanche 20 h (veille et jour du scrutin). Si AUJ tombe dans les jours qui précèdent (du lundi au vendredi d'une semaine de scrutin), fais la mise à jour normalement mais rappelle dans le compte rendu qu'il faut publier (Push) avant le vendredi soir minuit, ou attendre le dimanche après 20 h.
+
 ## 0. Choix des modèles (économie de tokens)
 Indique le modèle de chaque sous-agent avec le paramètre `model` de l'outil Agent. N'utilise jamais opus ni fable pour un sous-agent.
 - Recherche par candidat (étape 1) : `sonnet`. Il faut du jugement pour trier les sources, appliquer les règles et rédiger. Le même modèle pour tous les candidats, par équité.
@@ -42,12 +44,14 @@ Lance un sous-agent vérificateur qui n'a pas participé à la recherche de cett
 Ajoute son rapport en tête de `data/verification.md` (section datée AUJ), corrige ce qui est signalé, puis relance `python3 scripts/fusion.py --maj AUJ`.
 
 ## 4. Journal
+Si une proposition **déjà publiée** a été corrigée sur le fond (texte, chiffrage, attribution, thème) ou retirée — à la suite d'un signalement ou de la vérification —, ajoute une ligne à `data/corrections.md` (date, identifiant, correction, raison). Les simples ajouts de nouvelles propositions n'y figurent pas.
+
 Écris `data/changelog/AUJ.md` :
 - une section par candidat (ordre alphabétique du nom de famille) : entrées ajoutées, positions modifiées, statut du programme, ou « Aucun changement » ;
 - une section « Signalements » : retraits, nouveaux candidats crédibles, points du vérificateur non résolus.
 
 ## 5. Commit
-`git add data/programmes.json data/candidats data/verification.md data/changelog && git commit -m "MAJ AUJ"` (avec la date réelle ; n'indexe que ces chemins, pas d'autres fichiers du dossier). Ne pousse rien vers un dépôt distant sauf si l'utilisateur l'a explicitement autorisé pour cette exécution.
+`git add data/programmes.json data/candidats data/verification.md data/changelog data/corrections.md && git commit -m "MAJ AUJ"` (avec la date réelle ; n'indexe que ces chemins, pas d'autres fichiers du dossier). Ne pousse rien vers un dépôt distant sauf si l'utilisateur l'a explicitement autorisé pour cette exécution.
 
 ## 6. Compte rendu
 Termine par un résumé court : nombre d'ajouts et de modifications par candidat, signalements, points en attente, modèles utilisés par sous-tâche.

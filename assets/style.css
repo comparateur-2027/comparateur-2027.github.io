@@ -367,3 +367,7 @@ footer::before {
 /* Page Méthode : intertitres à empattements */
 .contenu-texte h2 { font-family: var(--serif); font-size: 1.45rem; margin-top: 2rem; }
 .contenu-texte p, .contenu-texte li { line-height: 1.55; }
+
+/* Liens légaux en pied de page */
+.liens-legaux { margin-top: .6rem; font-style: normal; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .88rem; }
+footer p + .liens-legaux { margin-top: .8rem; }
