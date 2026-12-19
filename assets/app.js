@@ -178,6 +178,8 @@
       cands.forEach(function (c) {
         var toutes = donnees.propositions.filter(function (p) { return p.candidat === c.id && p.theme_principal === t.id; });
         var visibles = toutes.filter(correspond);
+        // Règle d'affichage : les propositions vérifiées d'abord ; l'ordre d'origine est conservé à l'intérieur de chaque groupe (tri stable).
+        visibles.sort(function (a, b) { return (b.verifie ? 1 : 0) - (a.verifie ? 1 : 0); });
         total += visibles.length;
         html += '<div class="cellule" role="group" aria-label="' + esc(c.nom + " – " + t.libelle) + '">';
         if (!toutes.length) html += '<p class="vide">' + VIDE + "</p>";
