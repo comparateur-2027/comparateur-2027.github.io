@@ -1,0 +1,1663 @@
+[
+ {
+  "proposition": "glucksmann-economie_fiscalite-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Une contribution exceptionnelle sur les patrimoines relève des lois de finances (assiette et taux des impositions).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a admis en 2012 une contribution exceptionnelle sur la fortune sans plafonnement, en raison de son caractère non renouvelable et limité à une seule année (2012-654 DC, cons. 33-34) ; il a en revanche censuré la même année une contribution exceptionnelle sur les très hauts revenus d'activité pour méconnaissance de l'égalité devant les charges publiques (2012-662 DC, cons. 71-74) ; la conformité dépend de la conception du prélèvement.",
+   "fondement": "Décision n° 2012-654 DC du 9 août 2012 (cons. 33-34) ; décision n° 2012-662 DC du 29 décembre 2012 (cons. 71-74) ; DDHC 1789, art. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2012/2012654DC.htm",
+   "archive_url": "http://web.archive.org/web/20261110052700/https://www.conseil-constitutionnel.fr/decision/2012/2012654DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 71 à 74 lus : l'art. 12 de la loi de finances pour 2013 (contribution exceptionnelle de solidarité de 18 % sur les revenus d'activité > 1 M€) est déclaré contraire à la Constitution pour méconnaissance de l'exigence de prise en compte des facultés contributives (égalité devant les charges publiques).",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : la décision 2012-654 DC (contribution exceptionnelle sur la fortune de 2012, cons. 33-34), lue, est plus directement pertinente que la 2012-662 DC (revenus d'activité) ; valeur « debattu » maintenue."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-economie_fiscalite-003",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "La suppression d'une exonération fiscale sur le carburant aérien relève d'une loi de finances.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive 2003/96/CE permet aux États membres de limiter l'exonération du carburant de la navigation aérienne aux transports internationaux et intracommunautaires.",
+   "fondement": "Directive 2003/96/CE, art. 14 § 1 b) et § 2",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32003L0096",
+   "archive_url": "http://web.archive.org/web/20251016220929/https://eur-lex.europa.eu/legal-content/fr/TXT/?uri=CELEX%3A32003L0096",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 14 §1 b) : exonération du carburant de la navigation aérienne autre que l'aviation de tourisme privée ; §2 : les États peuvent limiter cette exonération aux transports internationaux et intracommunautaires.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Le délai de 100 jours suppose une loi de finances rectificative ou une loi de finances en cours d'année ; son adoption dépend du calendrier parlementaire.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-economie_fiscalite-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Fusionner deux produits d'épargne réglementée suppose de modifier les dispositions législatives du code monétaire et financier ; le taux et le plafond relèvent ensuite de textes réglementaires.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-economie_fiscalite-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève des lois de finances et de financement de la sécurité sociale successives, dans le cadre des lois de programmation des finances publiques (art. 34, 21e alinéa).",
+   "fondement": "Constitution, art. 34 ; décision n° 2012-658 DC du 13 décembre 2012 (cons. 6)",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : lois de programmation et lois de financement prévues ; le texte restitué ne distingue pas les alinéas, la référence « al. 22-23 » n'est donc pas vérifiable.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le règlement (UE) 2024/1263 vise une trajectoire de dette descendante plausible en fin de période d'ajustement ; la compatibilité d'une stabilisation en 2032 dépend du plan budgétaire national, non détaillé.",
+   "fondement": "Règlement (UE) 2024/1263 (consid. 18 ; trajectoire de référence)",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261218135918/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le consid. 18 lu prévoit bien une trajectoire de dette publique descendante plausible ou maintenue à des niveaux prudents à la fin de la période d'ajustement.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Plusieurs lois de finances annuelles peuvent intervenir d'ici 2032.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : les lois de programmation des finances publiques figurent au 21e alinéa de l'art. 34 (décision 2012-658 DC, cons. 6, lue), et non aux alinéas 22-23."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-travail_retraites-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'âge d'ouverture des droits est fixé par la loi (art. L. 161-17-2 du code de la sécurité sociale, dont la version en vigueur résulte de la loi n° 2025-1403) ; l'abrogation relève d'une loi ou d'une loi de financement de la sécurité sociale.",
+   "fondement": "Code de la sécurité sociale, art. L. 161-17-2 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280889",
+   "archive_url": "http://web.archive.org/web/20261219113106/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280889",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L161-17-2 lu : âge d'ouverture fixé à 64 ans pour les assurés nés à partir du 1er janvier 1969, avec une montée progressive ; le texte dérive de la loi n° 2025-1403.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-travail_retraites-005",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le point d'indice est fixé par décret et peut être revalorisé chaque année par cette voie ; une indexation automatique sur les prix appellerait une disposition législative si l'interdiction de l'art. L. 112-2 du code monétaire et financier (« dispositions statutaires ») est jugée applicable au statut de la fonction publique.",
+   "fondement": "Code monétaire et financier, art. L. 112-2 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024039949",
+   "archive_url": "http://web.archive.org/web/20250118145137/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024039949",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L112-2 lu : est interdite, dans les dispositions statutaires ou conventionnelles, toute clause d'indexation sur le SMIC, le niveau général des prix ou des salaires ; une dérogation suppose un texte législatif.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "Deux lectures : le point d'indice est fixé et revalorisé par décret, ce qui permet une revalorisation annuelle par voie réglementaire ; une clause d'indexation automatique se heurterait à l'art. L. 112-2 du code monétaire et financier si l'on considère qu'il vise aussi les dispositions statutaires de la fonction publique. Véhicule ramené à « indetermine »."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-pouvoir_achat-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de financement de la sécurité sociale ou d'une loi de finances (taux de la CSG, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La décision n° 2000-437 DC a jugé contraire à l'art. 13 de la Déclaration de 1789 une réduction de CSG liée aux seuls revenus d'activité, sans prise en compte des autres revenus ni du foyer (cons. 9-10) ; la conformité dépend de la conception du dispositif.",
+   "fondement": "Décision n° 2000-437 DC du 19 décembre 2000, art. 3 ; DDHC 1789, art. 13",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017664409",
+   "archive_url": "http://web.archive.org/web/20251215142232/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017664409",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 9-10 lus : la réduction de CSG liée aux seuls revenus d'activité (art. 3 LFSS 2001) est jugée contraire à l'art. 13 de la Déclaration de 1789, faute de prendre en compte les autres revenus et le foyer.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Une application au 1er septembre 2027 suppose le vote d'une loi dans les premiers mois du mandat ; son adoption dépend du calendrier parlementaire.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-pouvoir_achat-002",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Le code de l'énergie renvoie à un décret en Conseil d'État les conditions d'application du chèque énergie (plafond de revenu fiscal de référence) ; le financement suppose des crédits en loi de finances.",
+   "fondement": "Code de l'énergie, art. L. 124-1",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051202233",
+   "archive_url": "http://web.archive.org/web/20261219113115/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051202233",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L124-1 lu : le chèque énergie est ouvert sous plafond de revenu fiscal de référence, émis par l'ASP, et un décret en Conseil d'État détermine les conditions d'application ; le financement en loi de finances ne figure pas dans l'article.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive (UE) 2019/944 prévoit la protection des clients vulnérables par une politique sociale plutôt que par des interventions sur les prix.",
+   "fondement": "Directive (UE) 2019/944, art. 5 § 2",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0944",
+   "archive_url": "http://web.archive.org/web/20261110125744/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32019L0944",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 5 §2 : protection des clients vulnérables par la politique sociale ou par d'autres moyens que des interventions sur les prix.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Le versement « sans attendre » dépend de l'ouverture de crédits, le cas échéant par une loi de finances rectificative, dont l'adoption dépend du calendrier parlementaire.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : « sans attendre » est une indication de délai ; le versement dépend de crédits ouverts (loi de finances rectificative le cas échéant), donc « indetermine », comme les autres mesures assorties d'un délai court."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-pouvoir_achat-003",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Un dispositif de location sociale de véhicules aidée par l'État relève des crédits votés en loi de finances.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Une aide publique à la location de véhicules relève du régime des aides d'État ; sa compatibilité dépend des modalités, non précisées.",
+   "fondement": "TFUE, art. 107 et 108",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 §1 : aides d'État incompatibles avec le marché intérieur sous conditions ; §2 et §3 : catégories compatibles ou pouvant l'être. Notification et contrôle : art. 108 (lu en complément, CELEX:12016E108) ; SIEG : art. 106 (lu en complément, CELEX:12016E106).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Le déploiement de cent mille véhicules immédiatement puis d'un million sur cinq ans dépend des crédits ouverts par les lois de finances successives.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-pouvoir_achat-004",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Un pass tarifaire national suppose des crédits et une compensation aux autorités organisatrices, relevant d'une loi de finances.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La compatibilité avec le droit de l'Union (aides d'État, compensations de service public) dépend des modalités, non précisées.",
+   "fondement": "TFUE, art. 107 et 108",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 §1 : aides d'État incompatibles avec le marché intérieur sous conditions ; §2 et §3 : catégories compatibles ou pouvant l'être. Notification et contrôle : art. 108 (lu en complément, CELEX:12016E108) ; SIEG : art. 106 (lu en complément, CELEX:12016E106).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Les tarifs des transports collectifs locaux sont fixés par les autorités organisatrices ; un tarif national imposé relève de la libre administration des collectivités, qui admet une compensation financière.",
+   "fondement": "Constitution, art. 72 et 72-2",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72, 72-2 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-pouvoir_achat-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Un gel des hausses de taxes sur l'électricité relève d'une loi de finances (accises et contributions).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive 2003/96/CE fixe des niveaux minima de taxation de l'électricité ; un moratoire sur les hausses ne les abaisse pas.",
+   "fondement": "Directive 2003/96/CE, art. 10 et annexe I",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32003L0096",
+   "archive_url": "http://web.archive.org/web/20251016220929/https://eur-lex.europa.eu/legal-content/fr/TXT/?uri=CELEX%3A32003L0096",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 10 §1 et annexe I tableau C : niveaux minima de taxation de l'électricité ; un moratoire sur les hausses ne modifie pas ces minima.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-pouvoir_achat-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'encadrement des prix de l'électricité relève de dispositions législatives du code de l'énergie (tarifs réglementés) et de leur financement.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La directive (UE) 2019/944 n'admet les interventions publiques sur les prix de fourniture que sous conditions (art. 5 § 3 à 7) ; la portée dépend du mécanisme, non précisé.",
+   "fondement": "Directive (UE) 2019/944, art. 5",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0944",
+   "archive_url": "http://web.archive.org/web/20261110125744/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32019L0944",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 5 §3 à §7 : interventions sur les prix admises sous conditions ; la portée dépend du dispositif.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-education-001",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les rémunérations des enseignants sont fixées par décrets statutaires ; la hausse suppose des crédits en loi de finances.",
+   "fondement": "Constitution, art. 34 (garanties fondamentales des fonctionnaires)",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : la loi fixe les garanties fondamentales des fonctionnaires civils et militaires de l'État ; les décrets statutaires et les montants ne figurent pas dans l'article.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-education-003",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Un programme de rénovation immobilière relève des crédits de loi de finances et de conventions avec les collectivités propriétaires.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Les bâtiments scolaires relèvent des communes, départements et régions : un programme financé par des aides incitatives ne soulève pas de difficulté identifiée, tandis qu'une obligation de travaux imposée aux collectivités mettrait en jeu leur libre administration (art. 72) et la compensation des charges (art. 72-2).",
+   "fondement": "Constitution, art. 72 et 72-2",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72, 72-2 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "Désaccord partiel : la mesure est formulée comme un objectif (« viser ») ; financée par des aides incitatives, elle ne soulève pas de question de libre administration. Valeur « debattu » maintenue, constat reformulé avec les deux lectures."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-securite_justice-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Des crédits de sécurité civile relèvent d'une loi de finances ou d'une loi de finances rectificative.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Un engagement à partir de juin 2027 suppose l'ouverture de crédits par une loi de finances rectificative ou, dans les limites fixées par la loi organique relative aux lois de finances, par redéploiement (virements, transferts, décret d'avance) ; le montant mobilisable par cette seconde voie est limité.",
+   "fondement": "Constitution, art. 34 ; loi organique n° 2001-692 du 1er août 2001, art. 12 et 13",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : l'ouverture de crédits en cours d'année ne suppose pas nécessairement une loi de finances rectificative ; la LOLF permet virements, transferts et décrets d'avance dans certaines limites (art. 12 et 13, non relus ici)."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-immigration-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Une régularisation de plein droit modifie le code de l'entrée et du séjour des étrangers, dont les conditions relèvent de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive 2008/115/CE laisse aux États membres la faculté d'accorder à tout moment un titre de séjour autonome à un ressortissant en séjour irrégulier.",
+   "fondement": "Directive 2008/115/CE, art. 6 § 4",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008L0115",
+   "archive_url": "http://web.archive.org/web/20261205150615/https://eur-lex.europa.eu/legal-content/fr/TXT/?uri=CELEX%3A32008L0115",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 §4 : les États membres peuvent à tout moment accorder un titre de séjour autonome ou une autre autorisation de séjour, auquel cas aucune décision de retour n'est prise.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-logement-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Une aide à l'acquisition d'équipements de chauffage relève des crédits de loi de finances et de dispositifs réglementaires d'application.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Une aide publique à l'équipement relève du régime des aides d'État ; sa compatibilité dépend des modalités, non précisées.",
+   "fondement": "TFUE, art. 107 et 108",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 §1 : aides d'État incompatibles avec le marché intérieur sous conditions ; §2 et §3 : catégories compatibles ou pouvant l'être. Notification et contrôle : art. 108 (lu en complément, CELEX:12016E108) ; SIEG : art. 106 (lu en complément, CELEX:12016E106).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-ecologie_energie-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Un engagement pluriannuel de dépenses relève des lois de finances annuelles et d'une loi de programmation.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le règlement (UE) 2024/1263 encadre la trajectoire des dépenses nettes des États membres ; la compatibilité dépend de la trajectoire globale, non précisée.",
+   "fondement": "Règlement (UE) 2024/1263",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261218135918/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le texte lu vise la valeur de référence de 3 % du PIB (art. 126 §2 TFUE, protocole n° 12, consid. 14) et encadre les trajectoires de dépenses nettes (art. 5) sans plafonner l'ampleur d'un effort d'économies.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Le quinquennat couvre plusieurs lois de finances annuelles.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-ecologie_energie-002",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Nécessite une révision constitutionnelle selon la procédure de l'article 89.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "L'art. 89 n'exclut de la révision que l'atteinte à l'intégrité du territoire et la forme républicaine du Gouvernement ; aucun obstacle n'a été identifié pour l'art. 1er.",
+   "fondement": "Constitution, art. 89 et art. 1er",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La révision exige un vote en termes identiques des deux assemblées, puis un référendum ou la majorité des trois cinquièmes en Congrès ; le délai de 100 jours dépend de ces majorités.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Source : le candidat prévoit « une révision de la Constitution pour inscrire la République écologique à l'article 1er ».",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "glucksmann-ecologie_energie-003",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Les lois de programmation relèvent de l'art. 34 ; un effet obligatoire chaque année sur les lois de finances supposerait une norme de niveau supérieur, non précisée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : « des lois de programmation déterminent les objectifs de l'action de l'État » ; l'article ne dit pas qu'elles lient les lois de finances ultérieures. Cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a jugé que les orientations d'une loi de programmation des finances publiques ne portent pas atteinte aux prérogatives du Parlement lors du vote des lois de finances et peuvent être modifiées par le législateur (2012-658 DC, cons. 12 et 14) ; un effet contraignant d'une loi de programmation ordinaire sur les lois de finances ultérieures supposerait une base organique ou constitutionnelle.",
+   "fondement": "Constitution, art. 34 ; décision n° 2012-658 DC du 13 décembre 2012 (cons. 12 et 14)",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2012/2012658DC.htm",
+   "archive_url": "http://web.archive.org/web/20261124003749/https://www.conseil-constitutionnel.fr/decision/2012/2012658DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : « des lois de programmation déterminent les objectifs de l'action de l'État » ; l'article ne dit pas qu'elles lient les lois de finances ultérieures. Cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "Précision : la décision 2012-658 DC (cons. 12 et 14, lue) juge que les orientations d'une loi de programmation des finances publiques ne portent pas atteinte aux prérogatives du Parlement lors du vote des lois de finances et que le législateur peut la modifier ; la décision 2023-863 DC (cons. 7) relève que le législateur ne peut imposer au Parlement la fixation d'objectifs chiffrés. Ces éléments vont dans le sens d'une portée non contraignante d'une loi ordinaire ; « debattu » maintenu car aucune décision ne porte sur une loi de programmation sectorielle."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-ecologie_energie-004",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Objectif de résultat ; les objectifs énergétiques sont fixés par la loi et la programmation pluriannuelle de l'énergie, sans instrument précisé par le candidat.",
+   "fondement": "Aucun fondement unique identifiable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive (UE) 2018/2001 modifiée fixe un objectif minimal de renouvelable pour l'Union ; elle n'interdit pas un objectif national supérieur.",
+   "fondement": "Directive (UE) 2018/2001 modifiée par la directive (UE) 2023/2413",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2023/2413/oj",
+   "archive_url": "http://web.archive.org/web/20261121135314/https://eur-lex.europa.eu/eli/dir/2023/2413/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Objectif de 42,5 % exprimé comme minimum collectif ; le texte lu ne contient pas d'interdiction d'objectif national supérieur.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "L'échéance de 2035 couvre plusieurs exercices budgétaires.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-ecologie_energie-006",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Un appel à projets et son financement relèvent de crédits de loi de finances ; les lignes sont exploitées par les autorités organisatrices.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La création de lignes de covoiturage relève des autorités organisatrices de la mobilité ; l'État peut financer et inciter sans imposer.",
+   "fondement": "Constitution, art. 72 et 72-2",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72, 72-2 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Un appel à projets relève de l'action administrative mais dépend de crédits disponibles dans les 100 premiers jours.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-europe_international_defense-005",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La mobilisation d'avoirs gelés relève de mesures restrictives de l'Union (décision du Conseil à l'unanimité, puis règlement), et non d'un acte national seul ; la France n'en détient qu'une partie.",
+   "fondement": "TUE, art. 29 ; TFUE, art. 215",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le cadre européen applicable aux avoirs gelés évolue ; il n'a pas été lu dans cette analyse.",
+   "fondement": "Aucun fondement unique identifiable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "Précision : la base des mesures restrictives de l'Union est connue (décision PESC à l'unanimité, art. 29 TUE, et règlement fondé sur l'art. 215 TFUE) ; ajoutée au fondement sans lecture (source_consultee null). Valeur « indetermine » maintenue."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Le régime électoral des assemblées parlementaires relève de la loi (art. 34) ; le nombre de membres et le régime des inéligibilités relèvent de lois organiques.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : la loi fixe le régime électoral des assemblées parlementaires ; art. 25 lu (lu par ailleurs) : loi organique pour le nombre de membres et les inéligibilités. Confirme.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La séquence annoncée (loi électorale avant dissolution) dépend du vote de la loi par l'Assemblée sortante, puis de la décision de dissolution du Président.",
+   "fondement": "Constitution, art. 12 et 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu (régime électoral) ; art. 12 lu : dissolution par le Président après consultation, pas de nouvelle dissolution dans l'année qui suit les élections. Cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-002",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "L'art. 49 al. 1 dispose que le Premier ministre « engage » la responsabilité du Gouvernement sur son programme ; lu comme une obligation que la pratique a rendue facultative, il ne suppose pas de révision, lu comme une faculté, l'obligation suppose une révision selon l'art. 89.",
+   "fondement": "Constitution, art. 49 et 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241062",
+   "archive_url": "http://web.archive.org/web/20250826191427/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241062",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 49 lu : le Premier ministre engage la responsabilité du Gouvernement sur son programme (« peut éventuellement ») ; aucun vote de confiance obligatoire n'est prévu ; art. 89 lu pour la révision.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "Deux lectures : l'art. 49 al. 1 dispose que le Premier ministre « engage » la responsabilité du Gouvernement sur son programme, le mot « éventuellement » ne visant que la déclaration de politique générale ; une partie de la doctrine y voit une obligation déjà inscrite, rendue facultative par la pratique, l'autre une faculté, auquel cas l'obligation suppose une révision. Véhicule ramené à « indetermine »."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-003",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "L'art. 49 prévoit une motion de censure adoptée à la majorité des membres de l'Assemblée ; exiger une majorité alternative modifie le texte constitutionnel.",
+   "fondement": "Constitution, art. 49 et 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241062",
+   "archive_url": "http://web.archive.org/web/20250826191427/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241062",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 49 lu : la motion de censure n'est adoptée qu'à la majorité des membres composant l'Assemblée ; modifier ce seuil suppose une révision (art. 89).",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Source : « Promettant de réformer la Constitution », le candidat veut une « motion de censure constructive » liée à la suppression du 49.3, article de la Constitution.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-004",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "La procédure de l'art. 49 al. 3 est inscrite dans la Constitution ; sa suppression nécessite une révision selon l'art. 89.",
+   "fondement": "Constitution, art. 49 et 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241062",
+   "archive_url": "http://web.archive.org/web/20250826191427/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241062",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 49 lu : la procédure d'engagement de responsabilité sur un projet de loi de finances ou de financement figure dans la Constitution ; sa suppression suppose une révision (art. 89).",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le candidat promet de « supprimer le 49.3 », article de la Constitution.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les ressources des collectivités relèvent de la loi (art. 34) ; une programmation pluriannuelle s'inscrit dans les lois de programmation des finances publiques.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : cohérent avec le constat (matières de la loi, lois de programmation) ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ }
+]

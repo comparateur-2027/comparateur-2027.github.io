@@ -1,0 +1,3381 @@
+[
+ {
+  "proposition": "attal-economie_fiscalite-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève des lois de finances et de financement de la sécurité sociale successives.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "L'objectif est conforme à la valeur de référence de 3 % du PIB fixée par le droit de l'Union.",
+   "fondement": "TFUE, art. 126 et protocole n° 12 ; règlement (UE) 2024/1263",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261214232203/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le texte lu vise la valeur de référence de 3 % du PIB (art. 126 §2 TFUE, protocole n° 12, consid. 14) et encadre les trajectoires de dépenses nettes (art. 5) sans plafonner l'ampleur d'un effort d'économies.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Plusieurs lois de finances annuelles peuvent intervenir d'ici 2032.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-economie_fiscalite-002",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève des lois de finances et de financement de la sécurité sociale successives.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Un solde nul se situe en deçà des valeurs de référence de l'Union.",
+   "fondement": "TFUE, art. 126 ; règlement (UE) 2024/1263",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261214232203/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le texte lu vise la valeur de référence de 3 % du PIB (art. 126 §2 TFUE, protocole n° 12, consid. 14) et encadre les trajectoires de dépenses nettes (art. 5) sans plafonner l'ampleur d'un effort d'économies.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Le délai couvre plusieurs exercices budgétaires et dépasse la durée d'un mandat.",
+   "fondement": "Constitution, art. 47 et art. 6",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 lu : président élu pour cinq ans ; art. 47 : lois de finances annuelles. Cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-economie_fiscalite-003",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Nécessite une révision constitutionnelle selon la procédure de l'article 89.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 89 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le traité sur la stabilité, la coordination et la gouvernance (art. 3) demande une règle d'équilibre de préférence constitutionnelle.",
+   "fondement": "TSCG, art. 3 ; règlement (UE) 2024/1263",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261214232203/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le règlement lu ne mentionne pas le TSCG ; seule la compatibilité avec le cadre budgétaire (3 % du PIB, trajectoire) est établie par ce texte, l'art. 3 du TSCG n'a pas été lu ici.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "La décision n° 2012-653 DC a jugé que la ratification du TSCG n'exigeait pas de révision, sans exclure une règle constitutionnelle.",
+   "fondement": "Décision n° 2012-653 DC du 9 août 2012",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le texte de la mesure dit « dans la Constitution » : le candidat annonce lui-même la révision constitutionnelle.",
+   "source_lue": false,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "attal-economie_fiscalite-004",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève de la fixation de l'assiette et du taux des impositions dans les lois de finances.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune règle constitutionnelle n'impose d'augmenter les impôts ; un engagement de législature ne lie pas juridiquement les lois de finances ultérieures.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Cinq lois de finances annuelles s'inscrivent dans la durée annoncée.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-economie_fiscalite-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Les plafonds d'emplois de l'État sont fixés en loi de finances ; les emplois des collectivités relèvent de leurs organes délibérants.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'État ne peut fixer directement les effectifs des collectivités, dont la libre administration est garantie ; une incitation financière reste possible.",
+   "fondement": "Constitution, art. 72",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-economie_fiscalite-006",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève de la loi de financement de la sécurité sociale et de la loi de finances, qui fixent la revalorisation des prestations.",
+   "fondement": "Constitution, art. 34 et 47-1 (loi de financement de la sécurité sociale)",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47-1 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel a admis une revalorisation limitée des prestations (décision n° 2018-776 DC) et une revalorisation différenciée selon le montant des pensions, compte tenu de son caractère exceptionnel et limité (décision n° 2019-795 DC, cons. 57 à 67).",
+   "fondement": "Décision n° 2018-776 DC du 21 décembre 2018 ; décision n° 2019-795 DC du 20 décembre 2019, cons. 57 à 67 ; Préambule de 1946, al. 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2018/2018776DC.htm",
+   "archive_url": "http://web.archive.org/web/20261108170351/https://www.conseil-constitutionnel.fr/decision/2018/2018776DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 45-46 : le législateur peut modifier des textes antérieurs sans priver de garantie légale des exigences constitutionnelles et la revalorisation de 0,3 % pour 2019 respecte l'al. 11 ; la censure (cons. 42) ne vise que les mots « et 2020 », pour un motif de domaine des LFSS.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Le premier budget de la législature peut porter cette mesure.",
+   "fondement": "Constitution, art. 47-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47-1 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : ajout de la décision n° 2019-795 DC, qui porte directement sur une revalorisation différenciée selon le montant des pensions (jugée conforme compte tenu de son caractère exceptionnel et limité, cons. 57 à 67) ; valeur inchangée, la mesure visant le seul premier budget."
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-travail_retraites-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Modifie le code de la sécurité sociale (âge d'ouverture des droits, art. L. 161-17-2), domaine de la loi ou de la LFSS.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Les régimes de retraite relèvent de la compétence nationale (TFUE, art. 153 § 4)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-travail_retraites-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Le contingent et les durées maximales de travail sont fixés par le code du travail.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "derogation_necessaire",
+   "constat": "La directive 2003/88/CE plafonne la durée hebdomadaire moyenne à 48 heures, heures supplémentaires comprises, sauf recours à la dérogation individuelle de l'article 22.",
+   "fondement": "Directive 2003/88/CE, art. 6 et 22",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2003/88/oj",
+   "archive_url": "http://web.archive.org/web/20261210131554/https://eur-lex.europa.eu/eli/dir/2003/88/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 (48 h) et art. 22 §1 (non-application de l'art. 6 sous condition d'accord individuel du travailleur) correspondent au constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; le droit au repos (Préambule de 1946, al. 11) encadre la mesure.",
+   "fondement": "Préambule de 1946, al. 11",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Préambule de 1946, al. 11) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le programme ne mentionne aucune dérogation au droit de l'Union pour cette mesure.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "attal-travail_retraites-003",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les règles d'indemnisation sont fixées par décret en l'absence d'accord des partenaires sociaux, ou après carence.",
+   "fondement": "Code du travail, art. L. 5422-20 et L. 5422-25",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code du travail, art. L. 5422-20 et L. 5422-25) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-travail_retraites-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La refonte du code du travail relève de la loi, éventuellement par ordonnances habilitées.",
+   "fondement": "Constitution, art. 34 et 38",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 38 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La portée dépend du maintien des règles transposant les directives sociales, non précisé.",
+   "fondement": "Directives 2003/88/CE et suivantes",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2003/88/oj",
+   "archive_url": "http://web.archive.org/web/20261210131554/https://eur-lex.europa.eu/eli/dir/2003/88/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "La directive 2003/88/CE existe bien ; le caractère indéterminé tient à la mesure, non au texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le législateur doit exercer pleinement sa compétence sur les principes fondamentaux du droit du travail ; l'incidence d'un texte court sur cette exigence reste à apprécier.",
+   "fondement": "Constitution, art. 34 (incompétence négative)",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu (matières du droit du travail) ; la notion d'incompétence négative est jurisprudentielle et ne figure pas dans le texte de l'article.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-travail_retraites-006",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Objectif de résultat, sans instrument juridique précisé.",
+   "fondement": "Aucun fondement unique identifiable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Le délai de dix ans dépend de mesures non précisées.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-pouvoir_achat-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "La CSG est une imposition de toute nature dont l'affectation relève de la LFSS et de la loi.",
+   "fondement": "Constitution, art. 34 et 47-1 (loi de financement de la sécurité sociale)",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47-1 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil a censuré une réduction de CSG réservée à certains revenus d'activité au regard de l'égalité devant les charges publiques ; une suppression générale sur les revenus du travail n'a pas été jugée.",
+   "fondement": "Décision n° 2000-437 DC du 19 décembre 2000 ; DDHC, art. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2000/2000437DC.htm",
+   "archive_url": "http://web.archive.org/web/20250218154951/https://www.conseil-constitutionnel.fr/decision/2000/2000437DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 9-10 : l'art. 3 (allègement de CSG réservé aux revenus d'activité) est censuré au regard de l'art. 13 DDHC, avec les art. 2 et 7 ; aucune suppression générale n'est examinée.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-pouvoir_achat-002",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "La création d'une dotation de l'État et du support d'épargne relève de la loi de finances.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-pouvoir_achat-003",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Modifie l'assiette de l'impôt sur le revenu (CGI).",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-pouvoir_achat-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La création d'un statut ouvrant des droits relève de la loi ; les avantages tarifaires locaux relèvent des autorités organisatrices.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; des avantages accordés aux collectivités sans leur accord touchent à leur libre administration.",
+   "fondement": "Constitution, art. 72",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-pouvoir_achat-005",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La tarification de l'eau relève des communes ; une tarification sociale obligatoire suppose une loi modifiant le CGCT.",
+   "fondement": "CGCT, art. L. 2224-12-4",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (CGCT, art. L. 2224-12-4) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La directive-cadre sur l'eau pose la récupération des coûts tout en permettant de tenir compte des effets sociaux ; la compatibilité dépend du mécanisme.",
+   "fondement": "Directive 2000/60/CE, art. 9",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2000/60/oj",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 9 : principe de récupération des coûts avec possibilité de tenir compte des effets sociaux, environnementaux et économiques ; art. 4 §7 : conditions encadrant les nouvelles modifications des masses d'eau.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; la mesure touche la libre administration des collectivités.",
+   "fondement": "Constitution, art. 72",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-pouvoir_achat-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La fixation de tarifs réglementés relève du code de l'énergie et de décisions de l'État et de la CRE.",
+   "fondement": "Code de l'énergie, art. L. 337-4 et suivants",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de l'énergie, art. L. 337-4 et suivants) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La directive (UE) 2019/944 n'admet l'intervention publique dans la fixation des prix que sous conditions ; la conformité dépend du dispositif.",
+   "fondement": "Directive (UE) 2019/944, art. 5",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+   "archive_url": "http://web.archive.org/web/20261202130740/https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 5 §4 impose notamment le caractère limité dans le temps et proportionné de l'intervention ; une garantie de cinq ans doit donc être appréciée au regard de ces conditions, ce qui correspond au constat. Modification 2024/1711 non lue.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La compatibilité d'une garantie de cinq ans avec les conditions de l'article 5 n'est pas établie.",
+   "fondement": "Directive (UE) 2019/944, art. 5",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+   "archive_url": "http://web.archive.org/web/20261202130740/https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 5 §4 impose notamment le caractère limité dans le temps et proportionné de l'intervention ; une garantie de cinq ans doit donc être appréciée au regard de ces conditions, ce qui correspond au constat. Modification 2024/1711 non lue.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-sante-001",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "La mise à disposition d'un service public numérique relève du pouvoir réglementaire et du budget.",
+   "fondement": "Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Un outil d'IA médicale entre dans la catégorie à haut risque, admise sous conditions de conformité.",
+   "fondement": "Règlement (UE) 2024/1689, art. 6 et annexe I ; règlement (UE) 2017/745",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "archive_url": "http://web.archive.org/web/20261218173531/https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 : classification à haut risque (composant de sécurité d'un produit couvert par la législation de l'annexe I soumis à évaluation par un tiers) ; l'annexe I vise le règlement (UE) 2017/745 sur les dispositifs médicaux. Dates d'application échelonnées non vérifiées ici.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-sante-002",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Objectif d'organisation des soins sans instrument juridique précisé.",
+   "fondement": "Aucun fondement unique identifiable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-sante-003",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les programmes de dépistage organisés sont fixés par arrêté.",
+   "fondement": "Code de la santé publique, art. L. 1411-6",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de la santé publique, art. L. 1411-6) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Un arrêté peut être pris avant 2030.",
+   "fondement": "Code de la santé publique, art. L. 1411-6",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-sante-004",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "La prise en charge intégrale par l'assurance maladie relève de la LFSS ou de mesures réglementaires.",
+   "fondement": "Constitution, art. 34 et 47-1 (loi de financement de la sécurité sociale)",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47-1 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-sante-005",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La liste des vaccinations obligatoires est fixée par la loi.",
+   "fondement": "Code de la santé publique, art. L. 3111-2",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de la santé publique, art. L. 3111-2) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel a jugé conformes des obligations vaccinales fixées par la loi.",
+   "fondement": "Décision n° 2015-458 QPC du 20 mars 2015",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2015/2015458QPC.htm",
+   "archive_url": "http://web.archive.org/web/20260526140227/https://www.conseil-constitutionnel.fr/decision/2015/2015458QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 9-11 et art. 1er du dispositif : les art. L. 3111-1 à L. 3111-3 CSP sont conformes ; la décision ne vise que les vaccinations antidiphtérique, antitétanique et antipoliomyélitique des enfants mineurs.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-sante-006",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Objectif sanitaire sans instrument juridique précisé.",
+   "fondement": "Aucun fondement unique identifiable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat annonce un délai de diagnostic, non un calendrier de mise en œuvre.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-education-001",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les grilles indiciaires des enseignants sont fixées par décret, les crédits par la loi de finances.",
+   "fondement": "Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-education-002",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "L'organisation des examens et du passage au collège relève du pouvoir réglementaire.",
+   "fondement": "Code de l'éducation, art. D. 331-1 et suivants",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de l'éducation, art. D. 331-1 et suivants) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; l'instruction obligatoire jusqu'à 16 ans et l'égal accès à l'instruction encadrent la mesure.",
+   "fondement": "Préambule de 1946, al. 13 ; code de l'éducation, art. L. 131-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Préambule de 1946, al. 13 ; code de l'éducation, art. L. 131-1) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-education-003",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les effectifs par classe relèvent de l'organisation du service et des moyens votés en loi de finances.",
+   "fondement": "Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-education-004",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "La fermeture d'un collège relève d'un arrêté préfectoral sur proposition du département.",
+   "fondement": "Code de l'éducation, art. L. 213-1 et R. 421-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de l'éducation, art. L. 213-1 et R. 421-1) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La compétence départementale sur les collèges conduit à une articulation entre l'État et le département, non précisée par la mesure.",
+   "fondement": "Constitution, art. 72",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-education-005",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les conditions de passage en seconde relèvent du pouvoir réglementaire.",
+   "fondement": "Code de l'éducation, art. D. 331-1 et suivants",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de l'éducation, art. D. 331-1 et suivants) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-education-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les lois de programmation sont prévues par la Constitution ; le maintien d'un ministre relève des articles 8 et 20, sans mécanisme juridique contraignant.",
+   "fondement": "Constitution, art. 8 et 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 8, 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La durée de cinq ans pour le ministre ne peut être garantie juridiquement, la nomination relevant du Président de la République sur proposition du Premier ministre.",
+   "fondement": "Constitution, art. 8",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 8 lu : le Président nomme le Premier ministre et, sur proposition de celui-ci, les autres membres du Gouvernement et met fin à leurs fonctions ; aucune durée garantie n'est prévue. Confirme.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-securite_justice-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Les créations d'emplois relèvent de la loi de finances ; le recrutement des magistrats suit l'ordonnance statutaire organique.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-securite_justice-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La procédure pénale et l'application des peines relèvent de la loi.",
+   "fondement": "Constitution, art. 34 ; code de procédure pénale, art. 712-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat. partie du fondement non lue ici : code de procédure pénale, art. 712-1.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le principe d'individualisation des peines, qui découle de l'article 8 de la Déclaration de 1789 (décision n° 2005-520 DC, cons. 3), et la garantie judiciaire de l'article 66 encadrent la nouvelle répartition des compétences du juge de l'application des peines, non précisée ; aucune décision portant sur la suppression de ce juge n'a été identifiée.",
+   "fondement": "DDHC, art. 8 (principe d'individualisation des peines, décision n° 2005-520 DC du 22 juillet 2005, cons. 3) ; Constitution, art. 66",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2005/2005520DC.htm",
+   "archive_url": "http://web.archive.org/web/20260306144503/https://www.conseil-constitutionnel.fr/decision/2005/2005520DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Mauvaise décision : la 2005-520 DC lue porte sur l'audience d'homologation de la comparution sur reconnaissance préalable de culpabilité (conforme, cons. 3 sur l'individualisation) ; ni l'art. 66 ni le JAP n'y figurent, la décision pertinente sur le transfert de compétences du JAP reste à identifier.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : la décision n° 2005-520 DC porte sur l'audience d'homologation de la comparution sur reconnaissance préalable de culpabilité ; elle n'est pertinente que pour le principe d'individualisation des peines (cons. 3, lu), non pour le juge de l'application des peines ni pour l'art. 66. Constat et fondement précisés ; valeur « debattu » maintenue, aucune décision sur la suppression de ce juge n'ayant été identifiée."
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-securite_justice-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'atténuation de la responsabilité pénale des mineurs est fixée par le code de la justice pénale des mineurs.",
+   "fondement": "Code de la justice pénale des mineurs, art. L. 121-7",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de la justice pénale des mineurs, art. L. 121-7) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "jurisprudence_contraire",
+   "constat": "La décision n° 2025-886 DC a censuré l'article 7 de la loi qui écartait par principe l'atténuation en cas de récidive et supprimait le caractère exceptionnel des dérogations.",
+   "fondement": "Décision n° 2025-886 DC du 19 juin 2025, § 49 à 58 ; PFRLR de la justice des mineurs",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+   "archive_url": "http://web.archive.org/web/20261210065313/https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "§ 49-58 : l'art. 7 est censuré (§ 54-55 : fin du caractère exceptionnel des dérogations et exclusion de l'atténuation pour les 16 ans et plus en récidive légale, § 56-58 : contraire au principe fondamental de la justice des mineurs).",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le programme annonce la mesure sans mentionner de révision constitutionnelle ni de décision du Conseil constitutionnel à surmonter.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "attal-securite_justice-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les procédures de jugement des mineurs relèvent de la loi.",
+   "fondement": "Code de la justice pénale des mineurs",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de la justice pénale des mineurs) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "jurisprudence_contraire",
+   "constat": "La décision n° 2025-886 DC a censuré une comparution immédiate des mineurs de 16 ans et plus non réservée à des infractions graves ou à des cas exceptionnels.",
+   "fondement": "Décision n° 2025-886 DC du 19 juin 2025, § 15 à 27",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+   "archive_url": "http://web.archive.org/web/20261210065313/https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "§ 15-27 : l'art. 4 (1°) est censuré (§ 25-27) car la procédure est ouverte à tout mineur de 16 ans et plus sans la réserver aux infractions graves ou cas exceptionnels.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le programme annonce la mesure sans mentionner de révision constitutionnelle ni de décision du Conseil constitutionnel à surmonter.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "attal-securite_justice-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "L'emploi des réservistes relève des crédits votés et du cadre légal existant des réserves.",
+   "fondement": "Code de la sécurité intérieure, art. L. 411-7 ; code de la défense, art. L. 4211-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de la sécurité intérieure, art. L. 411-7 ; code de la défense, art. L. 4211-1) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-securite_justice-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'armement des polices municipales est aujourd'hui subordonné à une demande du maire ; une obligation suppose une loi.",
+   "fondement": "Code de la sécurité intérieure, art. L. 511-5",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de la sécurité intérieure, art. L. 511-5) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Une obligation imposée aux communes touche à leur libre administration et à la compétence de police du maire ; aucune décision n'a tranché ce point.",
+   "fondement": "Constitution, art. 72",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-immigration-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les conditions d'entrée et de séjour relèvent de la loi (CESEDA).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le droit de l'Union régit plusieurs titres (carte bleue européenne, regroupement familial, asile) ; les États fixent librement les volumes d'admission de travailleurs, la compatibilité dépend du champ du système.",
+   "fondement": "TFUE, art. 79 § 5 ; directives (UE) 2021/1883 et 2003/86/CE",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-immigration-004",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La décision n° 2023-863 DC (cons. 7) juge que ni l'article 48 ni aucune autre exigence constitutionnelle ne permet au législateur d'imposer au Parlement un débat ou la fixation d'objectifs chiffrés ; un mécanisme périodique imposé au Parlement supposerait une base constitutionnelle, tandis que des quotas fixés directement par une loi n'ont pas été examinés par cette décision.",
+   "fondement": "Décision n° 2023-863 DC du 25 janvier 2024, cons. 7 et 8 ; Constitution, art. 48",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+   "archive_url": "http://web.archive.org/web/20261130220745/https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Formulation inexacte : cons. 7 juge qu'ni l'art. 48 ni aucune autre exigence constitutionnelle ne permet au législateur d'imposer au Parlement un débat ou des objectifs chiffrés (atteinte aux prérogatives du Gouvernement et des assemblées) ; la décision ne mentionne pas de base en loi organique.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Les États membres fixent les volumes d'admission de travailleurs ; des quotas par nationalité soulèvent la question de la non-discrimination et des accords d'association.",
+   "fondement": "TFUE, art. 79 § 5",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La décision n° 2023-863 DC (cons. 7-8) a censuré, pour un motif de procédure parlementaire, l'obligation faite au Parlement de débattre d'objectifs chiffrés d'immigration ; sa portée pour des quotas fixés par le Parlement reste discutée, comme pour les autres propositions de quotas.",
+   "fondement": "Décision n° 2023-863 DC du 25 janvier 2024, cons. 7 et 8",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+   "archive_url": "http://web.archive.org/web/20261130220745/https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 7-8 : le 2e al. du 1° et le 2° de l'art. 1er (débat annuel et objectifs chiffrés) sont censurés, le reste de l'art. 1er (rapport) est conforme (cons. 9) ; la décision ne précise pas le niveau de norme employé.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La révision tous les deux ans dépend du véhicule retenu (base constitutionnelle ou loi fixant directement les quotas), non déterminé.",
+   "fondement": "Constitution, art. 48",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 48 lu (ordre du jour fixé par chaque assemblée, deux semaines sur quatre réservées au Gouvernement) : n'impose aucun rythme de révision ; l'article ne règle pas directement le point.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : la décision n° 2023-863 DC (cons. 7) ne mentionne pas de base en loi organique ; elle juge que ni l'art. 48 ni aucune autre exigence constitutionnelle ne permet au législateur d'imposer au Parlement un débat ou des objectifs chiffrés. Constat du véhicule reformulé. Délai : la périodicité biennale dépend du véhicule retenu, valeur passée de « oui » à « indetermine ». Harmonisation 2026-12-20 : « décision contraire » remplacé par « débattu », comme pour retailleau-immigration-002 et philippe-immigration-004 : la censure de 2023 porte sur la procédure, non sur le principe des quotas."
+  },
+  "date_analyse": "2026-12-18",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le programme prévoit des quotas votés par le Parlement sans mentionner de révision constitutionnelle ni de décision du Conseil constitutionnel à surmonter.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "attal-immigration-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "La création de places relève de la loi de finances et d'arrêtés de création de centres.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive retour encadre les conditions de rétention, non le nombre de places.",
+   "fondement": "Directive 2008/115/CE, art. 15 et 16",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2008/115/oj",
+   "archive_url": "http://web.archive.org/web/20261110180026/https://eur-lex.europa.eu/eli/dir/2008/115/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 15 et 16 encadrent les motifs, la durée et les conditions de rétention (centres spécialisés) sans fixer de nombre de places.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Une programmation budgétaire avant 2030 est possible.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-ecologie_energie-001",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "La création de réacteurs nucléaires est autorisée par décret ; la programmation relève de la loi et de la programmation pluriannuelle de l'énergie.",
+   "fondement": "Code de l'environnement, art. L. 593-7 ; code de l'énergie, art. L. 100-1 A",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code de l'environnement, art. L. 593-7 ; code de l'énergie, art. L. 100-1 A) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Un financement public des réacteurs est soumis au contrôle des aides d'État par la Commission, dont l'issue n'est pas connue.",
+   "fondement": "TFUE, art. 107 et 108",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 et 108 lus : un financement public relève du contrôle des aides d'État ; l'issue d'un examen futur ne peut résulter du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Les délais de construction de réacteurs ne permettent pas d'établir la compatibilité avec l'échéance 2050 à partir des textes.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-ecologie_energie-002",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Les crédits de soutien relèvent de la loi de finances.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Les aides à la chaleur renouvelable sont admises sous le régime d'exemption ou de lignes directrices.",
+   "fondement": "TFUE, art. 107 § 3",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 §3 admet certaines aides comme compatibles (dont celles facilitant le développement de certaines activités) ; le régime d'exemption par catégorie (règlement) n'a pas été lu.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Une loi de finances rectificative ou la loi de finances pour 2028 peut porter la mesure ; pour 2027, une loi rectificative est requise.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-ecologie_energie-003",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Objectif d'investissement des services d'eau, compétence des collectivités, sans instrument précisé.",
+   "fondement": "Aucun fondement unique identifiable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "L'objectif s'inscrit dans le cadre de la directive-cadre sur l'eau.",
+   "fondement": "Directive 2000/60/CE",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2000/60/oj",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte lu : la directive-cadre fixe des objectifs de bon état des eaux ; le constat est général et ne contredit pas le texte (aucun article précis n'est cité).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; les services d'eau relèvent des collectivités (art. 72).",
+   "fondement": "Constitution, art. 72",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "L'échéance 2035 dépend de travaux locaux non précisés.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-ecologie_energie-004",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "La composition du Gouvernement et les attributions ministérielles sont fixées par décret.",
+   "fondement": "Constitution, art. 8 et 21",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 8 (nomination du Gouvernement) et art. 21 (le Premier ministre exerce le pouvoir réglementaire) lus ; cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-ecologie_energie-005",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Le montant maximal d'une contravention est de 1 500 € (3 000 € en récidive) ; des amendes supérieures supposent la création d'un délit par la loi.",
+   "fondement": "Constitution, art. 34 ; code pénal, art. 131-13 et 131-41",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : la loi détermine crimes, délits et peines ; les montants du code pénal (1 500 €, 3 000 €) n'ont pas été lus ici.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; le principe de proportionnalité des peines (DDHC, art. 8) s'applique.",
+   "fondement": "DDHC, art. 8",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (DDHC, art. 8) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-ecologie_energie-006",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Objectif de résultat reposant sur des instruments multiples non précisés.",
+   "fondement": "Aucun fondement unique identifiable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "L'objectif s'inscrit dans la trajectoire de la loi européenne sur le climat (- 55 % en 2030 par rapport à 1990).",
+   "fondement": "Règlement (UE) 2021/1119, art. 4",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/1119/oj",
+   "archive_url": "http://web.archive.org/web/20261205093710/https://eur-lex.europa.eu/eli/reg/2021/1119/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 2 : neutralité climatique de l'Union en 2050 ; art. 4 §1 : réduction nette d'au moins 55 % en 2030 par rapport à 1990. Texte de base de 2021 lu (modifications ultérieures, dont l'objectif 2040, non lues).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Le délai de dix ans dépend des instruments retenus.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-logement-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La création d'une garantie publique obligatoire relève de la loi.",
+   "fondement": "Loi n° 2014-366 du 24 mars 2014, art. 23 (garantie universelle des loyers non mise en œuvre)",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Loi n° 2014-366 du 24 mars 2014, art. 23 (garantie universelle des loyers non mise en œuvre)) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-logement-002",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Modifie le régime d'imposition des plus-values immobilières (CGI, art. 150 U).",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; une exonération temporaire doit reposer sur des critères objectifs et rationnels.",
+   "fondement": "DDHC, art. 13",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (DDHC, art. 13) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "La durée de deux ans peut être fixée par la loi de finances.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-logement-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les lois de programmation sont prévues par l'article 34.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "La durée de cinq ans correspond à un mandat.",
+   "fondement": "Constitution, art. 6",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 lu (mandat de cinq ans) : la durée de cinq ans correspond bien à un mandat ; le fondement exact est l'art. 6, non l'art. 34.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : la durée du mandat relève de l'art. 6 de la Constitution, non de l'art. 34 (relevé par la confirmation)."
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-agriculture-001",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "L'accord relève de la politique commerciale de l'Union, conclu par le Conseil, la position française s'exprimant par son vote.",
+   "fondement": "TFUE, art. 207 et 218",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E218",
+   "archive_url": "http://web.archive.org/web/20260222083435/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E218",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 218 §6 et §8 : décision de conclusion par le Conseil, majorité qualifiée en règle générale ; la position française s'exprime par son vote. L'état de la procédure Mercosur n'est pas dans le texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le volet commercial relève de la compétence exclusive de l'Union et peut être adopté à la majorité qualifiée ; l'état exact de la procédure au 18 décembre 2026 n'a pas été vérifié ici.",
+   "fondement": "TFUE, art. 3 § 1, 207 et 218",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "archive_url": "http://web.archive.org/web/20251018092314/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E207",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 207 §4 : majorité qualifiée en règle générale, unanimité pour certains domaines (services, propriété intellectuelle, investissements) ; la répartition entre volets de l'accord et l'état de la procédure ne figurent pas dans le texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; un accord mixte serait soumis à autorisation de ratification par la loi.",
+   "fondement": "Constitution, art. 53",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 53 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-agriculture-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La contractualisation écrite obligatoire est prévue par le code rural.",
+   "fondement": "Code rural et de la pêche maritime, art. L. 631-24",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (Code rural et de la pêche maritime, art. L. 631-24) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le règlement OCM autorise les États membres à rendre obligatoires les contrats écrits, d'une durée minimale.",
+   "fondement": "Règlement (UE) n° 1308/2013, art. 148 et 168",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2013/1308/oj",
+   "archive_url": "http://web.archive.org/web/20261215045550/https://eur-lex.europa.eu/eli/reg/2013/1308/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 148 (lait) et 168 (autres produits) : contrats écrits obligatoires au choix de l'État ; durée minimale d'au moins six mois (art. 168).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-agriculture-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Un prix minimal légal relève de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le règlement OCM et le droit de la concurrence encadrent la fixation des prix ; la compatibilité d'un prix plancher national dépend du mécanisme.",
+   "fondement": "Règlement (UE) n° 1308/2013, art. 148, 168 et 209",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2013/1308/oj",
+   "archive_url": "http://web.archive.org/web/20261215045550/https://eur-lex.europa.eu/eli/reg/2013/1308/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 209 §1 exclut du bénéfice de l'exemption les accords comportant une obligation de pratiquer un prix déterminé ; le règlement ne traite pas d'un prix plancher national, d'où l'appréciation selon le mécanisme.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La mesure touche la liberté d'entreprendre et la liberté contractuelle, dont l'atteinte doit être justifiée et proportionnée.",
+   "fondement": "DDHC, art. 4",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "non_lu",
+    "note": "Le fondement cité (DDHC, art. 4) n'est pas dans la Constitution lue ; ce texte n'a pas été lu dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-agriculture-004",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "Les clauses des accords commerciaux sont négociées par la Commission sur mandat du Conseil.",
+   "fondement": "TFUE, art. 207 et 218",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E218",
+   "archive_url": "http://web.archive.org/web/20260222083435/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E218",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 218 §3 et §4 : recommandation de la Commission, mandat et directives du Conseil.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "La politique commerciale relève de la compétence exclusive de l'Union ; l'inclusion de clauses miroirs dépend d'une décision de l'Union et de la renégociation des accords en vigueur.",
+   "fondement": "TFUE, art. 3 § 1 et 207",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "archive_url": "http://web.archive.org/web/20251018092314/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E207",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 3 §1 e) et 207 : compétence exclusive de l'Union ; l'inclusion de clauses miroirs passe par l'Union.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le programme parle de « clauses miroir dans tous les accords commerciaux » sans évoquer de renégociation au niveau européen.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "attal-europe_international_defense-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève des lois de finances et d'une loi de programmation militaire.",
+   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : LOLF.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Les dépenses de défense relèvent de la compétence nationale, dans le respect du cadre budgétaire de l'Union.",
+   "fondement": "Règlement (UE) 2024/1263",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261214232203/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le règlement liste le renforcement des capacités de défense parmi les priorités des plans (art. sur le contenu des plans) et prévoit une clause dérogatoire nationale (art. 26) ; la compétence nationale en matière de défense relève des traités (non lue dans cette source).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Les échéances 2032 et 2035 couvrent plusieurs exercices budgétaires.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-europe_international_defense-004",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "Suppose un nouveau traité entre États, avec ratification ; un référendum européen n'a pas de base dans les traités actuels.",
+   "fondement": "TUE, art. 48 ; Constitution, art. 52 à 55",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 52 (ratification par le Président), 53 (loi d'autorisation) et 55 (primauté des traités) lus ; l'art. 48 TUE n'a pas été lu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "Une union renforcée entre 8 à 10 États suppose une révision des traités (art. 48 TUE) ou une coopération renforcée (art. 20 TUE) dans les limites des traités.",
+   "fondement": "TUE, art. 20 et 48",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Un traité transférant des compétences touchant aux conditions essentielles d'exercice de la souveraineté nationale a nécessité une révision constitutionnelle préalable ; le contenu du traité n'étant pas précisé, la portée reste ouverte.",
+   "fondement": "Décision n° 92-308 DC du 9 avril 1992 ; Constitution, art. 54",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1992/92308DC.htm",
+   "archive_url": "http://web.archive.org/web/20260127225004/https://www.conseil-constitutionnel.fr/decision/1992/92308DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 36-45 et 46-50 : les transferts touchant aux « conditions essentielles d'exercice de la souveraineté nationale » sont contraires à la Constitution ; cons. 52 et art. 1er : ratification subordonnée à une révision préalable ; la portée pour un traité non précisé reste ouverte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le candidat propose « un traité de prospérité économique et d'urgence écologique » et « le premier référendum européen » : le nouveau traité est assumé.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "attal-europe_international_defense-005",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Les mesures relèvent du Conseil de l'Union (PESC) et non d'un acte national seul.",
+   "fondement": "TUE, art. 29 ; TFUE, art. 215",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2014/833/oj",
+   "archive_url": "http://web.archive.org/web/20261204083340/https://eur-lex.europa.eu/eli/reg/2014/833/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le texte fondé sur la PESC (TUE art. 29, lu en complément ; TFUE art. 215 lu en complément : Conseil à la majorité qualifiée sur proposition conjointe) correspond au constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Les avoirs de la Banque centrale de Russie sont immobilisés en vertu du règlement (UE) n° 833/2014 modifié et ceux des personnes désignées sont gelés en vertu du règlement (UE) n° 269/2014 ; l'utilisation du principal soulève des questions d'immunité des États et de droit international en discussion.",
+   "fondement": "Règlement (UE) n° 833/2014 modifié, art. 5 bis, § 4 (inséré par le règlement (UE) 2022/334) ; règlement (UE) n° 269/2014",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2014/833/oj",
+   "archive_url": "http://web.archive.org/web/20261204083340/https://eur-lex.europa.eu/eli/reg/2014/833/oj",
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Le texte de base 2014 lu ne contient pas de gel d'actifs ; le gel de fonds est donné à un autre acte, le règlement (UE) n° 269/2014 (cité dans le considérant 17 de ce texte). Fondement à compléter par le règlement 269/2014 et par les articles du règlement 833/2014 modifié non obtenus en version consolidée.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel identifiée.",
+   "fondement": "Constitution, art. 88-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 88-1 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : l'immobilisation des avoirs de la Banque centrale de Russie résulte de l'art. 5 bis, § 4, du règlement (UE) n° 833/2014, inséré par le règlement (UE) 2022/334 (d'où son absence du texte de base de 2014) ; le gel des avoirs des personnes désignées relève du règlement (UE) n° 269/2014. Fondement complété, non relu sur EUR-Lex."
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-institutions_democratie-001",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "Le référendum de l'article 11 est limité à certains domaines et déclenché par le Président sur proposition du Gouvernement ou des assemblées ; une journée annuelle obligatoire supposerait une révision.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 11 lu : référendum sur proposition du Gouvernement ou conjointe des deux assemblées, domaines limités ; l'initiative partagée (3e alinéa) existe aussi, non mentionnée par le constat. Une obligation annuelle supposerait de modifier le texte (art. 89).",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le champ restreint de l'article 11 limite les questions pouvant être soumises ; l'élargissement à « grands choix » n'est pas tranché.",
+   "fondement": "Constitution, art. 11",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 11 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Une périodicité annuelle est compatible avec les délais d'organisation d'un scrutin.",
+   "fondement": "Code électoral",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le programme annonce une « journée référendaire annuelle » sans mentionner de révision constitutionnelle ni d'article 11 ; la réforme institutionnelle soumise au vote est listée à part.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "attal-institutions_democratie-002",
+  "vehicule": {
+   "valeur": "loi_organique",
+   "constat": "L'article 24 fixe des plafonds (577 députés, 348 sénateurs) ; leur nombre est fixé par loi organique.",
+   "fondement": "Constitution, art. 24 et 25",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 24 lu : 577 députés et 348 sénateurs au plus ; art. 25 lu : une loi organique fixe le nombre de membres. Confirme.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision identifiée ; la délimitation des circonscriptions doit respecter l'égalité devant le suffrage.",
+   "fondement": "Constitution, art. 3 ; décision n° 86-208 DC des 1er et 2 juillet 1986",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 3 lu (suffrage universel, égal et secret) ; la décision 86-208 DC n'a pas été lue ici.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de calendrier.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ },
+ {
+  "proposition": "attal-institutions_democratie-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les sujétions imposées aux citoyens pour la défense nationale relèvent de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Une obligation non militaire imposée aux citoyens touche à la liberté personnelle ; sa base constitutionnelle (art. 34, sujétions de défense nationale) fait l'objet d'analyses divergentes.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 2 et 4",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte. partie du fondement non lue ici : DDHC, art. 2 et 4.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun calendrier de mise en œuvre n'est annoncé.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-18"
+ }
+]

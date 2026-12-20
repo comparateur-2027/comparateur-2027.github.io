@@ -1,0 +1,58 @@
+{
+ "glucksmann": {
+  "fichier": "assets/photos/glucksmann.jpg",
+  "auteur": "© Union européenne, source : Parlement européen",
+  "licence": "réutilisation autorisée",
+  "annee": "2024",
+  "page": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg"
+ },
+ "retailleau": {
+  "fichier": "assets/photos/retailleau.jpg",
+  "auteur": "Anthonymontardyfr",
+  "licence": "CC BY 4.0",
+  "annee": "2025",
+  "page": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg"
+ },
+ "lisnard": {
+  "fichier": "assets/photos/lisnard.jpg",
+  "auteur": "Grégor Sauvagère",
+  "licence": "CC BY-SA 4.0",
+  "annee": "2026",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg"
+ },
+ "villepin": {
+  "fichier": "assets/photos/villepin.jpg",
+  "auteur": "Georges Seguin (Okki)",
+  "licence": "CC BY-SA 3.0",
+  "annee": "2010",
+  "page": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg"
+ },
+ "philippe": {
+  "fichier": "assets/photos/philippe.jpg",
+  "auteur": "Wasasaq8",
+  "licence": "CC0",
+  "annee": "2024",
+  "page": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg"
+ },
+ "attal": {
+  "fichier": "assets/photos/attal.jpg",
+  "auteur": "Ismail Aissoub",
+  "licence": "CC BY 4.0",
+  "annee": "2025",
+  "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg"
+ },
+ "melenchon": {
+  "fichier": "assets/photos/melenchon.jpg",
+  "auteur": "jlm2017.fr",
+  "licence": "CC BY 4.0",
+  "annee": "2026",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg"
+ },
+ "lepen": {
+  "fichier": "assets/photos/lepen.jpg",
+  "auteur": "Vox España",
+  "licence": "CC0",
+  "annee": "2025",
+  "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg"
+ }
+}

@@ -1,0 +1,3428 @@
+[
+ {
+  "proposition": "lepen-economie_fiscalite-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève des lois de finances et de financement de la sécurité sociale successives jusqu'en 2032.",
+   "fondement": "Constitution, art. 34 et 47 ; lois de finances annuelles",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : lois de finances annuelles.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le cadre budgétaire de l'Union fixe des trajectoires de dépense nette et n'interdit pas un effort d'économies plus important.",
+   "fondement": "Règlement (UE) 2024/1263 ; TFUE, art. 126",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261218135918/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le texte lu vise la valeur de référence de 3 % du PIB (art. 126 §2 TFUE, protocole n° 12, consid. 14) et encadre les trajectoires de dépenses nettes (art. 5) sans plafonner l'ampleur d'un effort d'économies.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Plusieurs lois de finances annuelles peuvent être adoptées d'ici 2032.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-economie_fiscalite-002",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Une règle budgétaire de niveau constitutionnel relève d'une révision de la Constitution (art. 89) ; la candidate annonce un référendum sans préciser l'article.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le droit de l'Union demande des règles budgétaires nationales de moyen terme et ne s'oppose pas à une règle plus contraignante.",
+   "fondement": "Règlement (UE) 2024/1263 ; TFUE, art. 126",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261218135918/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le règlement renvoie aux cadres budgétaires nationaux et à la directive 2011/85/UE (art. 8, institutions budgétaires indépendantes) sans interdire une règle nationale plus stricte ; la directive 2011/85 elle-même n'a pas été lue.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'article 89 prévoit la voie de la révision ; le recours à l'article 11 pour réviser la Constitution est débattu, et le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum (décision 62-20 DC).",
+   "fondement": "Constitution, art. 11 et 89 ; décision 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 62-20 DC du 6/11/1962 lue : le Conseil constitutionnel se déclare incompétent pour apprécier une loi adoptée par référendum (art. 61, art. 11) ; elle ne traite pas de la révision de la Constitution par l'art. 11.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Source : « inscrire une règle d'or dans la Constitution, par référendum ».",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-economie_fiscalite-003",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances modifiant les impôts de production (CGI).",
+   "fondement": "Constitution, art. 34 et 47 ; lois de finances annuelles",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : lois de finances annuelles.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les impôts de production sont des impôts directs non harmonisés par le droit de l'Union.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 13 DDHC lu : contribution commune également répartie entre les citoyens en raison de leurs facultés ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-economie_fiscalite-004",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances modifiant l'impôt sur la fortune immobilière et créant un nouvel impôt (CGI).",
+   "fondement": "Constitution, art. 34 et 47 ; lois de finances annuelles",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : lois de finances annuelles.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La fiscalité directe du patrimoine n'est pas harmonisée, sous réserve de la libre circulation des capitaux ; l'incidence d'une assiette financière n'a pas été établie.",
+   "fondement": "TFUE, art. 63 ; TFUE, art. 110",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; le principe d'égalité devant les charges publiques s'applique à la définition de l'assiette.",
+   "fondement": "DDHC, art. 13 (égalité devant les charges publiques)",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 13 DDHC lu : contribution commune également répartie entre les citoyens en raison de leurs facultés ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-economie_fiscalite-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances ; son articulation avec les conventions fiscales bilatérales est à examiner.",
+   "fondement": "Constitution, art. 34 et 47 ; lois de finances annuelles",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : lois de finances annuelles.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Un impôt assis sur le chiffre d'affaires est examiné au regard de l'interdiction des taxes sur le chiffre d'affaires non conformes à la TVA et des règles fiscales internationales ; la conformité n'a pas été établie.",
+   "fondement": "Directive 2006/112/CE, art. 401 ; directive (UE) 2022/2523",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj",
+   "archive_url": "http://web.archive.org/web/20261208132058/https://eur-lex.europa.eu/eli/dir/2006/112/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 401 : la directive ne fait pas obstacle au maintien d'impôts n'ayant pas le caractère de taxes sur le chiffre d'affaires ; la qualification de l'impôt envisagé n'est pas dans le texte. La directive (UE) 2022/2523 n'a pas été lue.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le respect de l'égalité devant les charges publiques par un impôt assis sur le chiffre d'affaires de certaines entreprises est discuté ; aucune décision directement applicable n'a été identifiée.",
+   "fondement": "DDHC, art. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 13 DDHC lu : contribution commune également répartie entre les citoyens en raison de leurs facultés ; le caractère débattu est une appréciation que le texte lu ne contredit.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-economie_fiscalite-006",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève des lois de finances et de financement de la sécurité sociale successives jusqu'en 2030.",
+   "fondement": "Constitution, art. 34 et 47 ; lois de finances annuelles",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : lois de finances annuelles.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "L'objectif est conforme à la valeur de référence de 3 % du PIB fixée par le droit de l'Union.",
+   "fondement": "TFUE, art. 126 et protocole n° 12 ; règlement (UE) 2024/1263",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261218135918/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le texte lu vise la valeur de référence de 3 % du PIB (art. 126 §2 TFUE, protocole n° 12, consid. 14) et encadre les trajectoires de dépenses nettes (art. 5) sans plafonner l'ampleur d'un effort d'économies.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Plusieurs lois de finances annuelles peuvent être adoptées d'ici 2030.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-travail_retraites-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "La réforme de 2023 a été adoptée par une loi de financement rectificative de la sécurité sociale (décision 2023-849 DC) ; son abrogation relève du législateur.",
+   "fondement": "Constitution, art. 34 et 47-1 ; décision 2023-849 DC du 14 avril 2023",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000047482287",
+   "archive_url": "http://web.archive.org/web/20261219113028/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000047482287",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision lue : loi de financement rectificative de la sécurité sociale pour 2023, recours à ce type de loi examiné au regard de l'art. 47-1 (non-conformité partielle) ; la décision ne traite pas de l'abrogation de la réforme.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les régimes de retraite relèvent de la compétence nationale ; le droit de l'Union ne fait que coordonner les systèmes.",
+   "fondement": "Règlement (CE) n° 883/2004 ; TFUE, art. 153",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "archive_url": "http://web.archive.org/web/20261031003352/https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement de coordination ; l'art. 153 §4 TFUE (lu en complément) réserve aux États la définition des principes fondamentaux de leur système de sécurité sociale.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 47-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47-1 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "La loi de financement de la sécurité sociale pour 2028 est examinée à l'automne 2027, avant la date annoncée.",
+   "fondement": "Constitution, art. 47-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47-1 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-travail_retraites-002",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de financement de la sécurité sociale ou d'une loi ordinaire modifiant le code de la sécurité sociale.",
+   "fondement": "Constitution, art. 34 et 47-1 ; code de la sécurité sociale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189",
+   "archive_url": "http://web.archive.org/web/20230330043230/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 et 47-1 lus (loi de financement de la sécurité sociale). Code de la sécurité sociale non relu en entier.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les conditions d'âge de la retraite relèvent de la compétence nationale.",
+   "fondement": "Règlement (CE) n° 883/2004 ; TFUE, art. 153",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "archive_url": "http://web.archive.org/web/20261031003352/https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Idem : le règlement lu ne fixe aucun âge de la retraite ; art. 153 §4 TFUE.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; une différenciation selon l'âge du premier emploi doit respecter le principe d'égalité.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 DDHC lu : la loi est la même pour tous et les emplois publics sont accessibles selon la capacité ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-travail_retraites-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi fixant les principes fondamentaux de la sécurité sociale et créant un régime de retraite, avec une loi de financement pour les ressources.",
+   "fondement": "Constitution, art. 34 ; code de la sécurité sociale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189",
+   "archive_url": "http://web.archive.org/web/20230330043230/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu (la loi fixe notamment impositions, crimes et délits, procédure pénale, droit du travail et sécurité sociale, principes fondamentaux de l'enseignement). Code de la sécurité sociale non relu en entier.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "L'articulation d'un pilier obligatoire géré par un établissement public avec le droit de la concurrence et la directive sur les institutions de retraite professionnelle n'a pas été établie.",
+   "fondement": "TFUE, art. 106 ; directive (UE) 2016/2341",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; l'usage des ressources du Fonds de réserve est encadré par la loi.",
+   "fondement": "Constitution, art. 34 ; code de la sécurité sociale, art. L135-6 (Fonds de réserve pour les retraites)",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189",
+   "archive_url": "http://web.archive.org/web/20230330043230/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; l'art. L135-6 du code n'a pas été lu.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-travail_retraites-004",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de financement de la sécurité sociale (exonération de cotisations).",
+   "fondement": "Constitution, art. 34 et 47-1 ; code de la sécurité sociale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189",
+   "archive_url": "http://web.archive.org/web/20230330043230/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 et 47-1 lus. Code de la sécurité sociale non relu en entier.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les taux de cotisation relèvent de la compétence nationale ; le règlement (CE) n° 883/2004 ne les harmonise pas.",
+   "fondement": "Règlement (CE) n° 883/2004",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "archive_url": "http://web.archive.org/web/20261031003352/https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le règlement lu ne fixe aucun taux de cotisation.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 13 DDHC lu : contribution commune également répartie entre les citoyens en raison de leurs facultés ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-travail_retraites-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de financement de la sécurité sociale modifiant la majoration de pension (code de la sécurité sociale).",
+   "fondement": "Constitution, art. 34 et 47-1 ; code de la sécurité sociale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189",
+   "archive_url": "http://web.archive.org/web/20230330043230/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 et 47-1 lus. Code de la sécurité sociale non relu en entier.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La CJUE a jugé la directive 79/7/CEE contraire à un complément de pension réservé aux mères (C-450/18) ; la majoration actuelle est ouverte aux deux parents, et l'effet dépend de la rédaction retenue.",
+   "fondement": "Directive 79/7/CEE, art. 4 ; CJUE, 12 décembre 2019, WA, C-450/18 ; code de la sécurité sociale, art. L351-12 (non relu)",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62018CJ0450",
+   "archive_url": "http://web.archive.org/web/20260224214418/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62018CJ0450",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 4 §1 : interdiction de toute discrimination fondée sur le sexe, y compris pour le calcul des prestations et les majorations ; §2 : la protection de la femme en raison de la maternité n'est pas visée. Texte de base de 1979 lu.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 DDHC lu : la loi est la même pour tous et les emplois publics sont accessibles selon la capacité ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "interprétation : ajout de CJUE C-450/18 (lu), qui juge la directive 79/7/CEE contraire à un complément de pension réservé aux mères ; l'effet dépend de la rédaction (réservée aux mères ou ouverte aux deux parents), valeur indetermine maintenue."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-travail_retraites-006",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève des lois de financement de la sécurité sociale annuelles, qui fixent chaque année la revalorisation des pensions.",
+   "fondement": "Constitution, art. 47-1 ; code de la sécurité sociale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189",
+   "archive_url": "http://web.archive.org/web/20230330043230/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47-1 lu (LFSS annuelles). Code de la sécurité sociale non relu en entier.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'indexation des pensions relève de la compétence nationale.",
+   "fondement": "TFUE, art. 153",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "archive_url": "http://web.archive.org/web/20261031003352/https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Aucune règle d'indexation des pensions dans le règlement lu ; art. 153 §4 TFUE.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; une loi de financement ultérieure peut modifier une garantie fixée pour cinq ans.",
+   "fondement": "Constitution, art. 47-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47-1 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-pouvoir_achat-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances modifiant les taux de TVA (code général des impôts).",
+   "fondement": "Constitution, art. 34 et 47 ; code général des impôts",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577",
+   "archive_url": "http://web.archive.org/web/20261219112952/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 (impositions) et 47 (lois de finances) lus ; le code général des impôts n'a pas été relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La livraison d'électricité figure à l'annexe III (point 22) et celle de gaz naturel jusqu'au 1er janvier 2030 ; le fioul domestique n'y figure pas, et les taux réduits applicables aux combustibles fossiles cessent au plus tard le 1er janvier 2030.",
+   "fondement": "Directive 2006/112/CE, art. 98, 105 bis et annexe III, point 22, dans leur rédaction issue de la directive (UE) 2022/542",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2022/542/oj",
+   "archive_url": "http://web.archive.org/web/20261214200548/https://eur-lex.europa.eu/eli/dir/2022/542/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Les taux réduits pour le gaz naturel, l'électricité et le chauffage urbain relèvent de l'art. 102 (avec information préalable de la Commission), et non de l'art. 98 et de l'annexe III ; l'annexe III lue ne mentionne ni le fioul domestique ni les combustibles. Corriger le fondement en « art. 102 ; art. 98 et annexe III ».",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : l'art. 102 cité par la confirmation a été supprimé par la directive (UE) 2022/542 (art. 1er, point 12) ; électricité à l'annexe III, point 22, gaz naturel jusqu'au 1er janvier 2030, fioul absent de l'annexe III et taux réduits sur les combustibles fossiles limités au 1er janvier 2030 (art. 105 bis, § 4), texte lu."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-pouvoir_achat-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code monétaire et financier (tarification et sanctions).",
+   "fondement": "Constitution, art. 34 ; code monétaire et financier",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026",
+   "archive_url": "http://web.archive.org/web/20230128093018/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; le reste du code monétaire et financier n'a pas été relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La directive sur les comptes de paiement encadre les frais du compte de base ; la compatibilité d'une gratuité étendue n'a pas été établie.",
+   "fondement": "Directive 2014/92/UE, art. 17 et 18",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+   "archive_url": "http://web.archive.org/web/20261106002010/https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 17 : services du compte de paiement assorti de prestations de base ; art. 18 : fournis à titre gratuit ou moyennant des frais raisonnables ; la rémunération des comptes à vue n'est pas traitée par la directive.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; le principe de proportionnalité des sanctions s'applique aux amendes de 100 % à 200 %.",
+   "fondement": "DDHC, art. 8 (proportionnalité des sanctions)",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 8 DDHC lu : peines strictement et évidemment nécessaires et légalité des délits et peines ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-pouvoir_achat-003",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances modifiant le quotient familial (code général des impôts).",
+   "fondement": "Constitution, art. 34 et 47 ; code général des impôts",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577",
+   "archive_url": "http://web.archive.org/web/20261219112952/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 (impositions) et 47 (lois de finances) lus ; le code général des impôts n'a pas été relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'impôt sur le revenu des personnes physiques est un impôt direct non harmonisé.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 13 DDHC lu : contribution commune également répartie entre les citoyens en raison de leurs facultés ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-pouvoir_achat-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code monétaire et financier.",
+   "fondement": "Constitution, art. 34 ; code monétaire et financier",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026",
+   "archive_url": "http://web.archive.org/web/20230128093018/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; le reste du code monétaire et financier n'a pas été relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La rémunération des comptes à vue n'a pas été examinée au regard du droit bancaire de l'Union.",
+   "fondement": "Directive 2014/92/UE",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+   "archive_url": "http://web.archive.org/web/20261106002010/https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "La directive lue ne traite pas de la rémunération des comptes à vue ; le constat (non examiné) n'est pas contredit.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; une obligation imposée aux banques doit respecter la liberté d'entreprendre.",
+   "fondement": "DDHC, art. 4 (liberté contractuelle et d'entreprendre)",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 4 DDHC lu : la liberté s'exerce dans les limites fixées par la loi (la liberté d'entreprendre et contractuelle découle de la jurisprudence, cf. 2001-455 DC cons. 45) ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-pouvoir_achat-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances modifiant l'impôt sur le revenu (code général des impôts).",
+   "fondement": "Constitution, art. 34 et 47 ; code général des impôts",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577",
+   "archive_url": "http://web.archive.org/web/20261219112952/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 (impositions) et 47 (lois de finances) lus ; le code général des impôts n'a pas été relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'impôt sur le revenu des personnes physiques est un impôt direct non harmonisé.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; une exonération fondée sur l'âge doit respecter le principe d'égalité devant les charges publiques.",
+   "fondement": "DDHC, art. 6 et 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 DDHC lu : la loi est la même pour tous et les emplois publics sont accessibles selon la capacité; art. 13 DDHC lu : contribution commune également répartie entre les citoyens en raison de leurs facultés ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-pouvoir_achat-006",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances ouvrant les crédits d'une aide, avec des textes d'application réglementaires.",
+   "fondement": "Constitution, art. 34, 37 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 37, 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le coût du permis de conduire n'est pas harmonisé par le droit de l'Union.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; une condition d'accès liée au casier judiciaire doit respecter le principe d'égalité.",
+   "fondement": "DDHC, art. 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 DDHC lu : la loi est la même pour tous et les emplois publics sont accessibles selon la capacité ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-sante-001",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "L'affectation de personnels dans les établissements relève de l'organisation du service ; les emplois sont ouverts en loi de finances.",
+   "fondement": "Constitution, art. 37 et 47 ; code de l'éducation",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "archive_url": "http://web.archive.org/web/20230313201138/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 et 47 lus ; le code de l'éducation n'a pas été relu pour ce point.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation de la médecine scolaire relève de la compétence nationale.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-sante-002",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "La création d'un établissement hospitalier public relève d'actes administratifs, avec financement en loi de finances et loi de financement de la sécurité sociale.",
+   "fondement": "Constitution, art. 37 ; code de la santé publique",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu(s), cohérent avec le constat. partie du fondement non lue ici : code de la santé publique.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation des soins relève de la compétence nationale ; Mayotte est une région ultrapériphérique (TFUE, art. 349).",
+   "fondement": "TFUE, art. 168 et 349",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-education-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code de l'éducation, qui encadre la procédure Parcoursup (art. L612-3).",
+   "fondement": "Constitution, art. 34 ; code de l'éducation, art. L612-3",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "archive_url": "http://web.archive.org/web/20230313201138/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L612-3 lu (v. 24/12/2025) : préinscription nationale, capacités arrêtées chaque année par l'autorité académique. Constitution art. 34 lu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation de l'enseignement supérieur relève de la compétence nationale.",
+   "fondement": "TFUE, art. 165",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-education-002",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les modalités du baccalauréat sont fixées par décret et arrêté (code de l'éducation).",
+   "fondement": "Constitution, art. 37 ; code de l'éducation",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "archive_url": "http://web.archive.org/web/20230313201138/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu ; le code de l'éducation n'a pas été relu pour ce point.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les contenus et examens de l'enseignement relèvent de la compétence nationale.",
+   "fondement": "TFUE, art. 165",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-education-003",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Le calendrier des épreuves du baccalauréat est fixé par arrêté et note de service.",
+   "fondement": "Constitution, art. 37 ; code de l'éducation",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "archive_url": "http://web.archive.org/web/20230313201138/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu ; le code de l'éducation n'a pas été relu pour ce point.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le calendrier des examens relève de la compétence nationale.",
+   "fondement": "TFUE, art. 165",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 37 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-education-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "La contribution de vie étudiante et de campus est créée par la loi (code de l'éducation, art. L841-5) ; sa suppression relève de la loi, avec compensation budgétaire.",
+   "fondement": "Constitution, art. 34 et 47 ; code de l'éducation, art. L841-5",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "archive_url": "http://web.archive.org/web/20230313201138/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 et 47 lus ; l'art. L841-5 n'a pas été lu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Cette contribution est une imposition nationale non harmonisée.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-education-006",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève de crédits ouverts en loi de finances et de dotations aux collectivités gestionnaires des bâtiments.",
+   "fondement": "Constitution, art. 34, 47 et 72-2",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47, 72-2 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "L'équipement en climatisation est examiné au regard du règlement sur les gaz fluorés et de la directive sur la performance énergétique des bâtiments ; la compatibilité n'a pas été établie.",
+   "fondement": "Directive (UE) 2024/1275",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1275/oj",
+   "archive_url": "http://web.archive.org/web/20261207123018/https://eur-lex.europa.eu/eli/dir/2024/1275/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "La directive lue ne traite pas de la climatisation en soi ; le règlement sur les gaz fluorés n'a pas été lu.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; les charges nouvelles imposées aux collectivités sont encadrées par l'article 72-2.",
+   "fondement": "Constitution, art. 72-2 (compensation des charges transférées aux collectivités)",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 72-2 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-securite_justice-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code pénal et le code de procédure pénale (aménagements de peine).",
+   "fondement": "Constitution, art. 34 ; code de procédure pénale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154",
+   "archive_url": "http://web.archive.org/web/20230202113919/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu (crimes, délits, peines, procédure pénale) ; code de procédure pénale non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le régime d'exécution des peines relève de la compétence nationale.",
+   "fondement": "TFUE, art. 82",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel juge que l'individualisation des peines ne fait pas obstacle à des règles assurant une répression effective et n'impose pas une peine fixée exclusivement selon la personnalité de l'auteur (décision 2007-554 DC, cons. 13) ; une exclusion générale des aménagements, sans appréciation du juge, n'a pas été examinée.",
+   "fondement": "DDHC, art. 8 ; décision 2007-554 DC du 9 août 2007",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm",
+   "archive_url": "http://web.archive.org/web/20261023172117/https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 8 DDHC lu : peines strictement et évidemment nécessaires et légalité des délits et peines ; le caractère débattu est une appréciation que le texte lu ne contredit.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "précision : position sourcée ajoutée (2007-554 DC, cons. 13, lue) ; valeur debattu maintenue."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-securite_justice-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code pénal (définition des actes de terrorisme, art. 421-1 et suivants).",
+   "fondement": "Constitution, art. 34 ; code pénal, art. 421-1 et suivants",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719",
+   "archive_url": "http://web.archive.org/web/20230322151156/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code pénal art. 421-1 lu (en vigueur depuis le 03/07/2016) : les actes de terrorisme sont définis par la loi, dans le livre IV, titre II du code pénal ; une modification relève donc d'une loi. L'article ne contient aucune liste d'organisations désignées, ce qui est cohérent avec le constat, mais l'absence de toute liste nationale dans l'ensemble du droit ne se démontre pas par cet article seul ; les articles 421-2 et suivants n'ont pas été lus.",
+    "date": "2026-12-20"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La définition des infractions terroristes est harmonisée par la directive (UE) 2017/541 ; la compatibilité d'une qualification visant les cartels n'a pas été établie.",
+   "fondement": "Directive (UE) 2017/541, art. 3",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2017/541/oj",
+   "archive_url": "http://web.archive.org/web/20261202223421/https://eur-lex.europa.eu/eli/dir/2017/541/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 3 harmonise la liste des actes pouvant constituer des infractions terroristes lorsqu'ils sont commis dans l'un des buts de l'art. 3 §2 ; la qualification d'une criminalité de type cartel dépend de ces critères.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La qualification terroriste suppose un but d'intimidation ou de terreur ; son application à des organisations criminelles est discutée au regard de la légalité des délits (DDHC, art. 8).",
+   "fondement": "DDHC, art. 8",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 8 DDHC lu : peines strictement et évidemment nécessaires et légalité des délits et peines ; le caractère débattu est une appréciation que le texte lu ne contredit.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : l'affirmation non vérifiée sur l'absence de liste nationale d'organisations désignées est retirée du constat (des mécanismes administratifs de gel des avoirs et de dissolution existent)."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-securite_justice-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi ; la loi n° 2023-668 du 27 juillet 2023 régit déjà l'occupation illicite de logements.",
+   "fondement": "Constitution, art. 34 ; loi n° 2023-668 du 27 juillet 2023",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000047948128",
+   "archive_url": "http://web.archive.org/web/20261219113059/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000047948128",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision lue : elle porte sur la « loi visant à protéger les logements contre l'occupation illicite » et rappelle l'art. 34 (délits, peines, libertés publiques) ; le numéro de la loi (2023-668) ne figure pas dans la décision.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'expulsion des occupants sans titre relève du droit national.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La procédure administrative d'évacuation d'un domicile occupé, avec un délai d'au moins vingt-quatre heures, a été jugée conforme sous réserve de la prise en compte de la situation personnelle ou familiale de l'occupant (décision 2023-1038 QPC) ; la décision 2023-853 DC a prononcé une non-conformité partielle avec réserve sur la loi de 2023.",
+   "fondement": "DDHC, art. 2 ; décision 2023-1038 QPC du 24 mars 2023 ; décision 2023-853 DC du 26 juillet 2023",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2023/20231038QPC.htm",
+   "archive_url": "http://web.archive.org/web/20250725094259/https://www.conseil-constitutionnel.fr/decision/2023/20231038QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision lue : l'art. 7 de la loi est déclaré contraire à la Constitution et l'art. 226-4 du code pénal est conforme sous réserve (§ 49) ; droit de propriété et inviolabilité du domicile (art. 2 de la Déclaration de 1789) examinés ; le logement décent est invoqué par les requérants.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "précision : ajout de la décision 2023-1038 QPC (lue, § 12 à 15) sur la procédure administrative d'évacuation ; valeur debattu maintenue."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-securite_justice-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code pénal (qualification criminelle et peines).",
+   "fondement": "Constitution, art. 34 ; code pénal",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719",
+   "archive_url": "http://web.archive.org/web/20230322151156/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu (crimes, délits, peines) ; code pénal non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive relative à la lutte contre l'exploitation sexuelle des enfants fixe des peines minimales et n'interdit pas de les aggraver.",
+   "fondement": "Directive 2011/93/UE, art. 4",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2011/93/oj",
+   "archive_url": "http://web.archive.org/web/20261110194948/https://eur-lex.europa.eu/eli/dir/2011/93/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 4 fixe des peines maximales d'au moins un certain nombre d'années (exprimées comme minima des maxima) ; il n'interdit pas des peines plus élevées.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 8",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 8 DDHC lu : peines strictement et évidemment nécessaires et légalité des délits et peines ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-securite_justice-005",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code de procédure pénale ou le code pénal (orientation des poursuites).",
+   "fondement": "Constitution, art. 34 ; code de procédure pénale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154",
+   "archive_url": "http://web.archive.org/web/20230202113919/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu (procédure pénale) ; code non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation des poursuites pénales relève de la compétence nationale.",
+   "fondement": "TFUE, art. 82",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 64",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 64 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-immigration-001",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Inscrire un principe dans le texte constitutionnel relève d'une révision (art. 89).",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "Une préférence de nationalité à l'égard des ressortissants de l'Union se heurte à l'interdiction de discrimination fondée sur la nationalité.",
+   "fondement": "TFUE, art. 18 ; directive 2004/38/CE, art. 24 ; règlement (UE) n° 492/2011, art. 7",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E018",
+   "archive_url": "http://web.archive.org/web/20260905003737/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E018",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 18 : interdiction de toute discrimination exercée en raison de la nationalité dans le domaine d'application des traités. La directive 2004/38/CE (art. 24) et le règlement (UE) n° 492/2011 (art. 7, 9) cités en fondement n'ont pas été lus dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel s'estime sans compétence pour statuer sur une révision constitutionnelle (décision 2003-469 DC), dont les limites écrites sont celles de l'art. 89 ; la conciliation d'une priorité nationale avec l'égalité sans distinction d'origine (art. 1er) et avec les engagements internationaux de la France est débattue.",
+   "fondement": "Constitution, art. 1er et 89 ; décision 2003-469 DC du 26 mars 2003 ; décision 2023-863 DC du 25 janvier 2024",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "http://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 94-96 : l'art. 19 (conditions de résidence ou d'affiliation pour certaines prestations) est censuré comme cavalier (art. 45), sans examen des autres griefs ; dispositif lu en partie.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "précision : pour une révision constitutionnelle, la décision 2023-863 DC (contrôle d'une loi) est d'une portée limitée ; ajout de la décision 2003-469 DC (lue) sur l'incompétence du Conseil à l'égard d'une révision ; valeur debattu maintenue."
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Entretien : « La priorité nationale a vocation à être inscrite dans la Constitution, parce qu'en l'état, la Constitution l'interdit », et face au droit de l'Union ou à la CEDH : « Ce sera dans la Constitution ».",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-immigration-002",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La candidate annonce un référendum ; l'art. 11 vise les réformes de politique économique, sociale ou environnementale sans mentionner la nationalité, dont l'inclusion dans ce champ est discutée, tandis que l'art. 34 range la nationalité dans le domaine de la loi votée par le Parlement.",
+   "fondement": "Constitution, art. 11 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 11 lu : le référendum vise l'organisation des pouvoirs publics, les réformes de politique économique, sociale ou environnementale et les traités ; les mots « nationalité » et « immigration » n'y figurent pas, la valeur referendum_art11 pour cette matière est à qualifier (débattu) ou à revoir.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'acquisition de la nationalité relève de la compétence des États membres.",
+   "fondement": "TFUE, art. 20",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le champ de l'article 11 (pouvoirs publics, politique économique, sociale ou environnementale, traités) ne mentionne pas la nationalité ; le Conseil constitutionnel ne contrôle pas une loi adoptée par référendum (décision 62-20 DC).",
+   "fondement": "Constitution, art. 11 ; décision 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 62-20 DC du 6/11/1962 lue : le Conseil constitutionnel se déclare incompétent pour apprécier une loi adoptée par référendum (art. 61, art. 11) ; elle ne traite pas de la révision de la Constitution par l'art. 11.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "interprétation : l'inclusion de la nationalité dans le champ de l'art. 11 est discutée et l'art. 34 range la nationalité dans le domaine de la loi ; valeur passée de referendum_art11 à indetermine (suite à la confirmation « a_corriger »)."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-immigration-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le CESEDA et le code pénal.",
+   "fondement": "Constitution, art. 34 ; code de l'entrée et du séjour des étrangers et du droit d'asile",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158",
+   "archive_url": "http://web.archive.org/web/20230330142225/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; le CESEDA n'a pas été relu (la matière relève de la loi par la nationalité et les libertés publiques, lecture à confirmer).",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "La directive « retour » limite en principe l'interdiction d'entrée à cinq ans et suppose un examen individuel de chaque situation.",
+   "fondement": "Directive 2008/115/CE, art. 6 et 11",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2008/115/oj",
+   "archive_url": "http://web.archive.org/web/20261110180026/https://eur-lex.europa.eu/eli/dir/2008/115/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 11 §2 : durée fixée au cas par cas, sans dépasser cinq ans en principe, davantage seulement en cas de menace grave pour l'ordre public ; l'art. 6 impose une décision de retour à l'encontre de tout ressortissant en séjour irrégulier. Le réexamen individuel ressort de l'art. 11 §2.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Si la mesure est une peine, le Conseil constitutionnel a jugé contraire à l'individualisation des peines une peine appliquée de plein droit sans être prononcée par le juge (décision 2010-6/7 QPC, cons. 4 et 5) ; si elle relève de la police administrative des étrangers, que le législateur peut retenir (décision 93-325 DC, cons. 7), elle reste soumise au droit de mener une vie familiale normale.",
+   "fondement": "DDHC, art. 8 ; décision 2010-6/7 QPC du 11 juin 2010 ; décision 93-325 DC du 13 août 1993",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2010/20106_7QPC.htm",
+   "archive_url": "http://web.archive.org/web/20250316125059/https://www.conseil-constitutionnel.fr/decision/2010/20106_7QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 8 DDHC lu : peines strictement et évidemment nécessaires et légalité des délits et peines ; le caractère débattu est une appréciation que le texte lu ne contredit.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "précision : positions sourcées ajoutées (2010-6/7 QPC sur les peines automatiques ; 93-325 DC sur le choix entre police administrative et sanction pénale), textes lus ; valeur debattu maintenue."
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le discours cite « l'expulsion automatique et définitive » sans annoncer de dérogation au droit de l'Union ; la source ne relie pas la mesure à une révision.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-immigration-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code de la construction et de l'habitation et le code de la sécurité sociale.",
+   "fondement": "Constitution, art. 34 ; code de la construction et de l'habitation",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096",
+   "archive_url": "http://web.archive.org/web/20230308172219/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu (régime de la propriété, obligations civiles) ; CCH non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "Pour les ressortissants de l'Union, une condition de nationalité ou de durée de travail se heurte au principe d'égalité de traitement en matière d'avantages sociaux.",
+   "fondement": "TFUE, art. 18 ; directive 2004/38/CE, art. 24 ; règlement (UE) n° 492/2011, art. 7",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E018",
+   "archive_url": "http://web.archive.org/web/20260905003737/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E018",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 18 : interdiction de toute discrimination exercée en raison de la nationalité dans le domaine d'application des traités. La directive 2004/38/CE (art. 24) et le règlement (UE) n° 492/2011 (art. 7, 9) cités en fondement n'ont pas été lus dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a jugé que l'exclusion des étrangers résidant régulièrement en France d'une prestation non contributive méconnaît le principe d'égalité (décision 89-269 DC, cons. 33 à 35) ; la censure de 2024 d'une condition de cinq ans pour l'aide au logement a été prononcée pour un motif de procédure (décision 2023-863 DC, cons. 94 à 96).",
+   "fondement": "DDHC, art. 6 ; décision 89-269 DC du 22 janvier 1990 ; décision 2023-863 DC du 25 janvier 2024",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1990/89269DC.htm",
+   "archive_url": "http://web.archive.org/web/20250316131812/https://www.conseil-constitutionnel.fr/decision/1990/89269DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 94-96 : l'art. 19 subordonne l'APL notamment à cinq ans de résidence (ou trente mois d'affiliation) et est censuré pour procédure sans examen au fond.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "précision : ajout de la décision 89-269 DC (lue, cons. 33 à 35), seule décision de fond identifiée sur l'exclusion d'étrangers en situation régulière d'une prestation ; valeur debattu maintenue (critère de durée de travail non examiné)."
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "non",
+   "justification": "La source reprend la mesure sans mentionner de conflit avec le droit de l'Union ni de révision pour l'écarter.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-immigration-005",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "La suspension d'une aide bilatérale relève de la décision de l'exécutif dans la limite des crédits votés en loi de finances.",
+   "fondement": "Constitution, art. 20 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 20, 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'aide bilatérale au développement relève de la compétence de l'État, sous réserve de la politique de coopération de l'Union.",
+   "fondement": "TFUE, art. 208",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 20",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 20 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-immigration-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code de l'action sociale et des familles et le code civil.",
+   "fondement": "Constitution, art. 34 ; code de l'action sociale et des familles",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074069",
+   "archive_url": "http://web.archive.org/web/20261219112952/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074069",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu (droit civil, sécurité sociale) ; CASF non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Pour les mineurs non accompagnés demandeurs d'asile, la directive (UE) 2024/1346 fixe des garanties d'accueil ; la compatibilité de la mesure avec ces règles n'a pas été établie.",
+   "fondement": "Charte des droits fondamentaux, art. 24 ; directive (UE) 2024/1346, art. 27 (refonte de la directive 2013/33/UE, abrogée avec effet au 12 juin 2026)",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1346/oj",
+   "archive_url": "http://web.archive.org/web/20261207194215/https://eur-lex.europa.eu/eli/dir/2024/1346/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel déduit du Préambule de 1946 une exigence de protection de l'intérêt supérieur de l'enfant, qui impose que les mineurs présents sur le territoire bénéficient de la protection légale attachée à leur âge (décision 2018-768 QPC, cons. 6) ; son effet sur une séparation du dispositif de protection est débattu.",
+   "fondement": "Préambule de 1946, al. 10 et 11 ; décision 2018-768 QPC du 21 mars 2019",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000038472154",
+   "archive_url": "http://web.archive.org/web/20261219113044/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000038472154",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision lue (cons. 5-6) : les 10e et 11e alinéas du Préambule de 1946 imposent que les mineurs présents sur le territoire bénéficient de la protection légale attachée à leur âge ; l'effet sur une séparation des dispositifs n'est pas traité par la décision.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : la directive 2013/33/UE est abrogée avec effet au 12 juin 2026 par la directive (UE) 2024/1346 (art. 36), dont l'art. 27 reprend l'ancien art. 24 (table de correspondance lue)."
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-ecologie_energie-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi abrogeant la loi n° 2017-1839 du 30 décembre 2017 et modifiant le code minier.",
+   "fondement": "Constitution, art. 34 ; code minier",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023501962",
+   "archive_url": "http://web.archive.org/web/20220413210851/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023501962/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu (régime de la propriété, environnement) ; code minier et loi n° 2017-1839 non relus.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "L'abrogation est examinée au regard des objectifs de neutralité climatique de l'Union ; la compatibilité n'a pas été établie.",
+   "fondement": "Règlement (UE) 2021/1119",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/1119/oj",
+   "archive_url": "http://web.archive.org/web/20261205093710/https://eur-lex.europa.eu/eli/reg/2021/1119/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "L'objectif de neutralité climatique figure à l'art. 2 ; l'effet d'une abrogation nationale ne résulte pas du texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; la Charte de l'environnement encadre l'action du législateur.",
+   "fondement": "Charte de l'environnement, art. 1er à 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004",
+   "archive_url": "http://web.archive.org/web/20261022232529/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Charte de l'environnement lue (art. 1er : environnement équilibré et respectueux de la santé ; art. 2 : devoir de préservation ; art. 3-6 : prévention, réparation, précaution, développement durable) ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-ecologie_energie-002",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances (aides et prêts à taux zéro) avec des textes d'application réglementaires.",
+   "fondement": "Constitution, art. 34 et 47 ; code général des impôts",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577",
+   "archive_url": "http://web.archive.org/web/20261219112952/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 (impositions) et 47 (lois de finances) lus ; le code général des impôts n'a pas été relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Les prêts bonifiés relèvent de l'encadrement des aides d'État ; la compatibilité du dispositif n'a pas été établie.",
+   "fondement": "TFUE, art. 107",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 §1 : aides d'État incompatibles avec le marché intérieur sous conditions ; §2 et §3 : catégories compatibles ou pouvant l'être. Notification et contrôle : art. 108 (lu en complément, CELEX:12016E108) ; SIEG : art. 106 (lu en complément, CELEX:12016E106).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-ecologie_energie-003",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève d'une loi de finances modifiant les programmes budgétaires.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La gestion de crédits budgétaires nationaux relève de la compétence nationale.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-logement-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code de la construction et de l'habitation (art. L302-5 et suivants).",
+   "fondement": "Constitution, art. 34 ; code de la construction et de l'habitation, art. L302-5",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096",
+   "archive_url": "http://web.archive.org/web/20230308172219/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; CCH L302-5 non lu ; voir décision 2012-660 DC lue par ailleurs sur les seuils de l'art. L302-5.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La politique du logement relève de la compétence nationale.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; la décision 2012-660 DC a jugé conformes les dispositions renforçant le dispositif en citant l'objectif de mixité sociale.",
+   "fondement": "Constitution, art. 34 ; décision 2012-660 DC du 17 janvier 2013",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147055",
+   "archive_url": "http://web.archive.org/web/20230307140926/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147055",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision lue : conformité des art. 10, 14, 15, 16 (seuils de logements sociaux, prélèvement, rythme de rattrapage) ; l'objectif de mixité sociale est cité (cons. 17, 30, 33).",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-logement-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code de l'urbanisme et la loi n° 2021-1104 du 22 août 2021.",
+   "fondement": "Constitution, art. 34 ; code de l'urbanisme",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075",
+   "archive_url": "http://web.archive.org/web/20230131174400/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; code de l'urbanisme et loi n° 2021-1104 non relus.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le règlement sur la restauration de la nature fixe des objectifs sur les écosystèmes ; l'incidence d'une suppression de l'objectif national n'a pas été établie.",
+   "fondement": "Règlement (UE) 2024/1991",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1991/oj",
+   "archive_url": "http://web.archive.org/web/20261217095701/https://eur-lex.europa.eu/eli/reg/2024/1991/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le règlement fixe des objectifs de restauration d'écosystèmes (base : art. 192 §1 TFUE) ; aucune mention d'une trajectoire d'artificialisation nette ne figure dans le texte lu.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; la Charte de l'environnement encadre l'action du législateur.",
+   "fondement": "Charte de l'environnement, art. 1er à 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004",
+   "archive_url": "http://web.archive.org/web/20261022232529/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Charte de l'environnement lue (art. 1er : environnement équilibré et respectueux de la santé ; art. 2 : devoir de préservation ; art. 3-6 : prévention, réparation, précaution, développement durable) ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-logement-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code de la construction et de l'habitation et la loi du 6 juillet 1989.",
+   "fondement": "Constitution, art. 34 ; code de la construction et de l'habitation",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096",
+   "archive_url": "http://web.archive.org/web/20230308172219/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; CCH non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La directive sur la performance énergétique des bâtiments prévoit des trajectoires nationales ; son effet sur une interdiction de location n'a pas été établi.",
+   "fondement": "Directive (UE) 2024/1275, art. 9",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1275/oj",
+   "archive_url": "http://web.archive.org/web/20261207123018/https://eur-lex.europa.eu/eli/dir/2024/1275/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 9 §2 : trajectoire nationale de rénovation ; les normes minimales de performance font partie des mesures possibles, sans interdiction de location imposée par le texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-logement-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code général de la propriété des personnes publiques (cession de foncier avec décote).",
+   "fondement": "Constitution, art. 34 ; code général de la propriété des personnes publiques, art. L3211-7",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070299",
+   "archive_url": "http://web.archive.org/web/20230311131348/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070299",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; la décision 2012-660 DC (cons. 2-3) décrit l'art. L3211-7 du CGPPP (cession avec décote de terrains publics pour logements sociaux) ; texte en vigueur non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Une cession à prix inférieur à la valeur vénale est examinée au regard de l'encadrement des aides d'État ; la compatibilité n'a pas été établie.",
+   "fondement": "TFUE, art. 107 ; décision 2012/21/UE",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 lu ; la décision 2012/21/UE est lue dans une autre source.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; la décision 2012-660 DC a jugé conformes des cessions avec décote de terrains publics destinés au logement social.",
+   "fondement": "DDHC, art. 6 et 13 ; décision 2012-660 DC du 17 janvier 2013",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147055",
+   "archive_url": "http://web.archive.org/web/20230307140926/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147055",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision lue : conformité du III de l'art. L3211-7 du CGPPP (décote, droit de priorité, limites de loyer) au regard des art. 2, 4, 6, 13 et 17 de la Déclaration de 1789 (cons. 7).",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-logement-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève de crédits de la loi de finances et d'aides à la pierre, avec des textes d'application réglementaires.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le financement du logement social est un service d'intérêt économique général autorisé sous conditions.",
+   "fondement": "Décision 2012/21/UE",
+   "source_url": "https://eur-lex.europa.eu/eli/dec/2012/21/oj",
+   "archive_url": "http://web.archive.org/web/20230103095630/https://eur-lex.europa.eu/eli/dec/2012/21/oj/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 2 §1 : la décision s'applique aux compensations de service public de SIEG, y compris pour des services répondant à des besoins sociaux dont le logement social.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 72-2",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 72-2 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-logement-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code de la construction et de l'habitation (attribution des logements sociaux).",
+   "fondement": "Constitution, art. 34 ; code de la construction et de l'habitation",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096",
+   "archive_url": "http://web.archive.org/web/20230308172219/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu ; CCH non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "Pour les ressortissants de l'Union, une priorité fondée sur la nationalité se heurte à l'interdiction de discrimination.",
+   "fondement": "TFUE, art. 18 ; directive 2004/38/CE, art. 24 ; règlement (UE) n° 492/2011, art. 9",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E018",
+   "archive_url": "http://web.archive.org/web/20260905003737/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E018",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 18 : interdiction de toute discrimination exercée en raison de la nationalité dans le domaine d'application des traités. La directive 2004/38/CE (art. 24) et le règlement (UE) n° 492/2011 (art. 7, 9) cités en fondement n'ont pas été lus dans cette source.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel admet des dispositions spécifiques aux étrangers dans le respect des droits fondamentaux, mais a jugé contraire au principe d'égalité l'exclusion des étrangers en situation régulière d'une prestation (décision 89-269 DC, cons. 33 à 35) ; la censure de 2024 sur des conditions de résidence est procédurale (décision 2023-863 DC, cons. 94 à 96).",
+   "fondement": "DDHC, art. 6 ; décision 89-269 DC du 22 janvier 1990 ; décision 2023-863 DC du 25 janvier 2024",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1990/89269DC.htm",
+   "archive_url": "http://web.archive.org/web/20250316131812/https://www.conseil-constitutionnel.fr/decision/1990/89269DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 94-96 : l'art. 19 (conditions de résidence pour prestations dont l'APL) est censuré pour procédure uniquement, sans préjuger du fond.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "précision : ajout de la décision 89-269 DC (lue, cons. 33 à 35) ; valeur debattu maintenue."
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le discours présente la priorité nationale au logement sans la relier explicitement à une révision constitutionnelle ni à un conflit avec le droit de l'Union.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-agriculture-004",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "Les accords commerciaux sont négociés et conclus par l'Union ; une exclusion de l'agriculture suppose un mandat de négociation décidé au niveau européen.",
+   "fondement": "TFUE, art. 207 et 218",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "archive_url": "http://web.archive.org/web/20261218140002/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 207 §3 : négociation par la Commission sur recommandation et mandat du Conseil.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "La politique commerciale commune relève de la compétence exclusive de l'Union.",
+   "fondement": "TFUE, art. 3 et 207",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "archive_url": "http://web.archive.org/web/20261218140002/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 3 §1 e) et art. 207 : compétence exclusive de l'Union en politique commerciale commune.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 88-1 et 53",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 88-1, 53 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "non",
+   "justification": "La source annonce que l'exception agriculturelle « sortira l'agriculture des accords de libre-échange » sans évoquer de renégociation avec l'Union.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-agriculture-005",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le niveau de la mesure dépend du choix entre une norme de l'Union et une loi nationale.",
+   "fondement": "TFUE, art. 207",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "archive_url": "http://web.archive.org/web/20261218140002/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 207 §2 : les mesures de la politique commerciale commune sont des règlements du Parlement et du Conseil.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "La politique commerciale relève de la compétence exclusive de l'Union (art. 3 et 207 TFUE) : fermer le marché à des produits de pays tiers suppose une décision de l'Union et la renégociation des accords commerciaux en vigueur.",
+   "fondement": "TFUE, art. 3 et 207",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "archive_url": "http://web.archive.org/web/20261218140002/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 3 §1 e) et 207 : politique commerciale commune de compétence exclusive de l'Union.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "interprétation : la valeur incompatible_en_l_etat ne vaut que pour une mesure nationale ; le véhicule (Union ou national) n'étant pas précisé, valeur passée à indetermine. Harmonisation 2026-12-20 : aligné sur attal-agriculture-004 (même mesure : clauses miroirs, compétence exclusive de l'Union)."
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "non",
+   "justification": "La source annonce des « clauses miroirs » sans évoquer de renégociation avec l'Union.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-europe_international_defense-001",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "La contribution au budget de l'Union est fixée par la décision relative aux ressources propres, adoptée à l'unanimité et approuvée par les États membres.",
+   "fondement": "TFUE, art. 311 ; décision (UE, Euratom) 2020/2053",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E311",
+   "archive_url": "http://web.archive.org/web/20210702000557/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E311",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 311 : décision sur les ressources propres adoptée par le Conseil à l'unanimité après consultation du Parlement, et entrant en vigueur après approbation des États membres selon leurs règles constitutionnelles.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "Le plafonnement de la contribution suppose une modification de la décision sur les ressources propres et du cadre financier pluriannuel.",
+   "fondement": "TFUE, art. 311 et 312 ; décision (UE, Euratom) 2020/2053",
+   "source_url": "https://eur-lex.europa.eu/eli/dec/2020/2053/oj",
+   "archive_url": "http://web.archive.org/web/20261215002409/https://eur-lex.europa.eu/eli/dec/2020/2053/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 3 : plafonds de 1,40 % (paiements) et 1,46 % (engagements) du RNB ; art. 312 §2 (lu en complément) : le règlement CFP est adopté à l'unanimité après approbation du Parlement. Un plafonnement de la contribution française suppose donc de modifier ces actes.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 88-1 et 88-4",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 88-1, 88-4 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Source : la candidate « défendra un plafonnement strict à 5 milliards d'euros » et dit que « Bruxelles devra renoncer » à certains programmes : négociation avec l'Union assumée.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-europe_international_defense-002",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "L'aide bilatérale relève de l'exécutif et des crédits budgétaires ; la part passant par le budget de l'Union ne dépend pas d'une décision nationale seule.",
+   "fondement": "Constitution, art. 20 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 20, 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La part de l'aide transitant par le budget de l'Union relève du cadre européen, la part bilatérale du droit national.",
+   "fondement": "Règlement (UE) 2024/792",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/792/oj",
+   "archive_url": "http://web.archive.org/web/20261216163637/https://eur-lex.europa.eu/eli/reg/2024/792/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Le règlement institue la facilité pour l'Ukraine au sein du budget de l'Union (visas : art. 212 et 322 §1 TFUE) ; l'aide bilatérale relève du droit national, non traitée par ce texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 20 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 20, 47 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Le délai de six mois suivant l'élection laisse le temps d'agir sur les crédits de l'exercice en cours.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-europe_international_defense-005",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La modification d'un règlement de l'Union relève des procédures législatives européennes, sans catégorie nationale correspondante.",
+   "fondement": "TFUE, art. 192 ; règlement (UE) 2023/956",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2023/956/oj",
+   "archive_url": "http://web.archive.org/web/20261214143239/https://eur-lex.europa.eu/eli/reg/2023/956/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Le règlement lu a pour seule base juridique l'art. 192 §1 TFUE (visas) ; l'art. 207 n'est pas visé. Corriger le fondement en « art. 192 TFUE ; règlement (UE) 2023/956 ».",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "Le mécanisme d'ajustement carbone est fixé par un règlement de l'Union ; sa transformation suppose une modification de ce règlement.",
+   "fondement": "Règlement (UE) 2023/956 ; TFUE, art. 192",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2023/956/oj",
+   "archive_url": "http://web.archive.org/web/20261214143239/https://eur-lex.europa.eu/eli/reg/2023/956/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Idem : le règlement (UE) 2023/956 est fondé sur l'art. 192 §1 TFUE seul ; retirer la référence à l'art. 207 comme base. La nécessité de modifier le règlement par la procédure de l'Union est confirmée.",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 88-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 88-1 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "correction : le règlement (UE) 2023/956 a pour base juridique l'art. 192, § 1, TFUE et non l'art. 207 (correction de la confirmation appliquée). ; correction : base juridique art. 192 TFUE pour le droit de l'Union également."
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Source : la candidate propose que « le mécanisme actuel devienne une véritable taxe carbone aux frontières » et une contribution européenne liée à l'intensité carbone, soit une modification au niveau de l'Union.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-institutions_democratie-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève d'une loi modifiant le code électoral (régime électoral des assemblées parlementaires).",
+   "fondement": "Constitution, art. 34 ; code électoral",
+   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070239",
+   "archive_url": "http://web.archive.org/web/20230307200915/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070239",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu (régime électoral des assemblées parlementaires) ; code électoral non relu.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le mode de scrutin des élections nationales relève de la compétence nationale.",
+   "fondement": "Acte du 20 septembre 1976",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; la loi doit respecter le pluralisme des courants d'idées et d'opinions.",
+   "fondement": "Constitution, art. 3, 4 et 24",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 3, 4, 24 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-institutions_democratie-002",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Un référendum d'initiative populaire nouveau, distinct de celui de l'article 11, relève d'une révision de la Constitution.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les procédures référendaires nationales relèvent du droit constitutionnel national.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; l'article 11 prévoit déjà un référendum d'initiative partagée.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Articles cités lus : ils posent la règle de compétence ou de procédure ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "non",
+   "justification": "La candidate présente le référendum d'initiative populaire à deux millions de signatures sans dire qu'il exige une révision de la Constitution.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-institutions_democratie-003",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "La candidate annonce un référendum sur le fondement de l'article 11 pour réviser la Constitution.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 11 lu : sa liste de matières ne vise pas la révision constitutionnelle, l'art. 89 en est la voie écrite ; le constat se borne à rapporter l'annonce de la candidate.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure de révision constitutionnelle relève du droit national.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'article 89 prévoit la voie de révision ; le recours à l'article 11 est débattu, et le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum (décision 62-20 DC).",
+   "fondement": "Constitution, art. 11 et 89 ; décision 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 62-20 DC du 6/11/1962 lue : le Conseil constitutionnel se déclare incompétent pour apprécier une loi adoptée par référendum (art. 61, art. 11) ; elle ne traite pas de la révision de la Constitution par l'art. 11.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "La candidate dit vouloir « faire modifier la Constitution par la voie de l'article 11 » et juge cette voie « légitime et légale ».",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-institutions_democratie-004",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Supprimer la voie du Congrès, prévue au troisième alinéa de l'article 89, relève d'une révision de la Constitution.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : la voie du Congrès est prévue par l'article (le texte restitué ne distingue pas les alinéas, le « troisième alinéa » n'est donc pas vérifiable).",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure de révision constitutionnelle relève du droit national.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite identifiée autre que celles de l'article 89 (intégrité du territoire, forme républicaine du Gouvernement).",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "La candidate dit : « Je pense qu'il faut supprimer cette possibilité » de révision par le Congrès, la Constitution ne devant être modifiée que par l'article 11.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-institutions_democratie-005",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "La durée du mandat présidentiel est fixée par l'article 6 de la Constitution ; sa modification relève d'une révision.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 lu : président élu pour cinq ans, deux mandats consécutifs au plus ; sa modification passe par l'art. 89. Confirme.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La durée du mandat présidentiel relève du droit constitutionnel national.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite identifiée autre que celles de l'article 89 ; la révision de l'article 6 est possible par la procédure de l'article 89.",
+   "fondement": "Constitution, art. 6 et 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 et 89 lus : seules limites de l'art. 89 : intégrité du territoire et forme républicaine du Gouvernement. Confirme.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Source : le retour au septennat figure dans la « réforme constitutionnelle » que la candidate promet de rendre publique pendant la campagne.",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-institutions_democratie-006",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Inscrire un principe dans le texte constitutionnel relève d'une révision (art. 89).",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 89 lu : initiative, vote en termes identiques, référendum ou Congrès à la majorité des 3/5 ; limites : intégrité du territoire et forme républicaine du Gouvernement.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les principes constitutionnels nationaux relèvent du droit national.",
+   "fondement": "TFUE, art. 5 (principe d'attribution)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision faisant obstacle n'a été identifiée ; la portée d'une notion de « communauté nationale » dépendra de sa rédaction, non précisée dans l'annonce.",
+   "fondement": "Constitution, art. 1er et 89",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "archive_url": "http://web.archive.org/web/20250220032632/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 1er et 89 lus (l'art. 1er proclame une République indivisible, laïque, démocratique et sociale, égalité sans distinction d'origine) ; la portée de « communauté nationale » dépend d'une rédaction non fournie.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Discours d'Orléans : « Nous inscrirons ce principe fondateur [la communauté nationale] dans la Constitution ».",
+   "source_lue": true,
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "proposition": "lepen-economie_fiscalite-007",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève des lois de finances et de financement de la sécurité sociale successives jusqu'en 2032.",
+   "fondement": "Constitution, art. 34 et 47 ; lois de finances annuelles",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34, 47 lu(s), cohérent avec le constat. partie du fondement non lue ici : lois de finances annuelles.",
+    "date": "2026-12-19"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le droit de l'Union ne fixe pas de plafond de dépense publique en part de PIB ; la trajectoire nationale est encadrée par le règlement (UE) 2024/1263.",
+   "fondement": "Règlement (UE) 2024/1263",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "http://web.archive.org/web/20261218135918/https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Aucune disposition lue ne fixe de plafond de dépense publique en part de PIB ; la trajectoire est exprimée en dépenses nettes (art. 5, 14).",
+    "date": "2026-12-19"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 34 lu(s), cohérent avec le constat ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Plusieurs lois de finances annuelles peuvent être adoptées d'ici 2032.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution art. 47 lu(s), cohérent avec le constat.",
+    "date": "2026-12-19"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-19"
+ }
+]
