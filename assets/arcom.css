@@ -1,6 +1,7 @@
 /* Temps de parole : une seule teinte (la barre mesure une durée), même échelle pour tous les candidats. */
 .ar-cand { padding: .55rem 0; border-bottom: 1px solid var(--bord); }
 .ar-cand h3, .ar-groupe h4 { font-size: 1rem; margin: 0 0 .25rem; }
+.ar-cand .cumul { font-weight: 400; font-size: .85rem; color: var(--texte-2); }
 .ar-groupe h4 { font-size: .85rem; color: var(--texte-2); margin-top: .7rem; }
 .ar-l { display: grid; grid-template-columns: 9rem 1fr 6.5rem; gap: .7rem; align-items: center; font-size: .9rem; padding: .12rem 0; }
 .ar-l .v { text-align: right; font-variant-numeric: tabular-nums; }

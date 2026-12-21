@@ -25,13 +25,17 @@ var Arcom = (function () {
     $("fc-arcom-lien").href = "arcom.html#c=" + encodeURIComponent(c.id);
   }
 
+  /* Du temps de parole le plus long au plus court ; sans relevé en dernier ; à égalité, ordre alphabétique (celui des données). */
+  function trier(C, val) { return C.map(function (c, i) { return { c: c, v: val(c), i: i }; }).sort(function (a, b) { return (b.v == null ? -1 : b.v) - (a.v == null ? -1 : a.v) || a.i - b.i; }).map(function (x) { return x.c; }); }
+
   function page() {
     Promise.all([json("data/arcom.json"), json("data/programmes.json")]).then(function (l) {
       var D = l[0], P = l[1];
       if (!D || !P || !(D.mois || []).length) { $("ar-etat").textContent = "Les relevés n'ont pas pu être chargés."; return; }
       var C = P.candidats, der = D.mois[D.mois.length - 1], H = new URLSearchParams(location.hash.slice(1));
-      $("ar-resume").textContent = "Toutes chaînes et radios relevées, même échelle pour tous. Dernier relevé publié : " + nomMois(der.mois) + ".";
-      $("ar-graph").innerHTML = C.map(function (c) { return '<div class="ar-cand"><h3><a href="candidat.html?c=' + esc(c.id) + '">' + esc(c.nom) + "</a></h3>" + barres(D, c.id) + "</div>"; }).join("");
+      $("ar-resume").textContent = "Du temps de parole total le plus long au plus court, de " + nomMois(D.mois[0].mois) + " à " + nomMois(der.mois) + ". Toutes chaînes et radios relevées, même échelle pour tous. Dernier relevé publié : " + nomMois(der.mois) + ".";
+      var cumul = function (c) { return D.mois.reduce(function (a, m) { var t = total(m, c.id); return t == null ? a : (a || 0) + t; }, null); };
+      $("ar-graph").innerHTML = trier(C, cumul).map(function (c) { var t = cumul(c); return '<div class="ar-cand"><h3><a href="candidat.html?c=' + esc(c.id) + '">' + esc(c.nom) + "</a>" + (t == null ? "" : ' <span class="cumul">' + duree(t) + " au total</span>") + "</h3>" + barres(D, c.id) + "</div>"; }).join("");
       $("ar-sources").innerHTML = "Fichiers officiels : " + D.mois.map(function (m) { return '<a href="' + esc(sure(m.source_url)) + '" rel="noopener">' + nomMois(m.mois) + "</a>"; }).join(", ") + ". Durées arrondies à la minute.";
       $("ar-m").innerHTML = D.mois.slice().reverse().map(function (m) { return '<option value="' + esc(m.mois) + '">' + nomMois(m.mois) + "</option>"; }).join("");
       $("ar-c").innerHTML = C.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.nom) + "</option>"; }).join("");
@@ -42,7 +46,7 @@ var Arcom = (function () {
       choisir(H);
       function detail() {
         var m = D.mois.filter(function (x) { return x.mois === $("ar-m").value; })[0], id = $("ar-c").value, c = C.filter(function (x) { return x.id === id; })[0];
-        $("ar-types").innerHTML = '<div class="ar-table" tabindex="0" role="region" aria-label="Temps de parole par type de chaîne"><table><thead><tr><th scope="col">Candidat</th>' + TYPES.map(function (t) { return '<th scope="col">' + t[2] + "</th>"; }).join("") + '<th scope="col">Total</th></tr></thead><tbody>' + C.map(function (x) {
+        $("ar-types").innerHTML = '<div class="ar-table" tabindex="0" role="region" aria-label="Temps de parole par type de chaîne"><table><thead><tr><th scope="col">Candidat</th>' + TYPES.map(function (t) { return '<th scope="col">' + t[2] + "</th>"; }).join("") + '<th scope="col">Total</th></tr></thead><tbody>' + trier(C, function (x) { return total(m, x.id); }).map(function (x) {
           var v = m.candidats[x.id];
           return "<tr" + (x.id === id ? ' class="actuel"' : "") + '><th scope="row">' + esc(x.nom) + "</th>" + (v ? TYPES.map(function (t) { return "<td>" + duree(Object.keys(v.services).reduce(function (a, s) { return a + (m.services[s] === t[0] ? v.services[s] : 0); }, 0)) + "</td>"; }).join("") + "<td>" + duree(v.total_s) + "</td>" : '<td colspan="4">pas de ligne dans le relevé</td>') + "</tr>";
         }).join("") + "</tbody></table></div>";
