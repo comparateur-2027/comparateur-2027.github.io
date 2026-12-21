@@ -9,7 +9,7 @@
   function pluriel(n, s, p) { return n + " " + (n > 1 ? (p || s + "s") : s); }
   var TYPES = { programme_officiel: ["programme officiel", "programme officiel"], discours: ["discours", "discours"], interview: ["interview", "interviews"], presse_citation: ["citation dans la presse", "citations dans la presse"] };
 
-  var D, PH, ANA, TOT, CA = {};
+  var D, PH, ANA, TOT, AR, CA = {};
 
   function identite(c, props) {
     var ph = PH[c.id];
@@ -102,15 +102,15 @@
     document.title = c.nom + " : fiche candidat – Présidentielle 2027";
     $("fc-titre").textContent = c.nom;
     $("fc-cand").value = c.id;
-    identite(c, props); propositions(c, props, K); juridique(c, props, K); suivi(c, props);
+    identite(c, props); propositions(c, props, K); juridique(c, props, K); Arcom.fiche(AR, c); suivi(c, props);
     ["fc-identite", "fc-propositions", "fc-historique"].forEach(function (x) { $(x).hidden = false; });
     if (defiler) window.scrollTo(0, 0);
   }
 
   function json(u) { return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
-  Promise.all([json("data/programmes.json"), json("data/photos.json"), Commun.chargerAnalyses(), json("data/programmes_totaux.json")]).then(function (l) {
+  Promise.all([json("data/programmes.json"), json("data/photos.json"), Commun.chargerAnalyses(), json("data/programmes_totaux.json"), json("data/arcom.json")]).then(function (l) {
     if (!l[0]) { $("fc-etat").textContent = "Les données n'ont pas pu être chargées."; return; }
-    D = l[0]; PH = l[1] || {}; ANA = l[2] || []; TOT = l[3] || {};
+    D = l[0]; PH = l[1] || {}; ANA = l[2] || []; TOT = l[3] || {}; AR = l[4];
     D.candidats.forEach(function (c) { CA[c.id] = c; });
     $("fc-cand").innerHTML = D.candidats.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.nom) + "</option>"; }).join("");
     $("fc-cand").addEventListener("change", function () {

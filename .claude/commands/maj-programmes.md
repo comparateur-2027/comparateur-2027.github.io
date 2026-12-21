@@ -62,6 +62,14 @@ Applique `data/faisabilite_schema.md` en entier (critères, valeurs autorisées,
 - Revue contradictoire (`opus`) : relit les nouvelles entrées et les compare aux mesures comparables des autres candidats ; corrige ou justifie toute différence de traitement dans `revue_contradictoire.note`.
 - Contrôles par script : identifiants présents dans `data/programmes.json`, valeurs autorisées, mots interdits, liens et archives Wayback.
 
+## 3 ter. Temps de parole (Arcom)
+Exécute `python3 scripts/arcom.py` (toi-même, sans sous-agent). Il ajoute à `data/arcom.json` les nouveaux relevés mensuels, s'il y en a. Pour chaque ALERTE :
+- « fichier non repris » : le format a changé. Ne corrige rien à la main, garde les données existantes et signale-le dans le compte rendu ;
+- « l'Arcom a modifié son fichier » : note l'ancien et le nouveau total dans le journal ;
+- « pas de ligne dans le relevé » : vérifie que le nom du candidat n'est pas écrit autrement dans le fichier, sinon ne change rien ;
+- « relevés de la présidentielle parus » : place-le en tête du compte rendu. La partie « présidentielle » de `arcom.html` demande l'accord de l'éditeur ; n'additionne jamais ces chiffres aux relevés mensuels.
+N'ajoute aucun commentaire sur les écarts entre candidats, ni sur le site ni dans le journal.
+
 ## 4. Journal
 Si une proposition **déjà publiée** a été corrigée sur le fond (texte, chiffrage, attribution, thème) ou retirée — à la suite d'un signalement ou de la vérification —, ajoute une ligne à `data/corrections.md` (date, identifiant, correction, raison). Les simples ajouts de nouvelles propositions n'y figurent pas.
 
@@ -72,7 +80,7 @@ Si une proposition **déjà publiée** a été corrigée sur le fond (texte, chi
 - une section « Signalements » : retraits, nouveaux candidats crédibles, points du vérificateur non résolus.
 
 ## 5. Commit
-`git add data/programmes.json data/candidats data/selection data/verification.md data/changelog data/corrections.md data/faisabilite/*.json && git commit -m "MAJ AUJ"` (avec la date réelle ; n'indexe que ces chemins, pas d'autres fichiers du dossier ; les fichiers de travail `data/faisabilite/_*` et `*_sources.md` restent locaux). Ne pousse rien vers un dépôt distant sauf si l'utilisateur l'a explicitement autorisé pour cette exécution.
+`git add data/programmes.json data/arcom.json data/candidats data/selection data/verification.md data/changelog data/corrections.md data/faisabilite/*.json && git commit -m "MAJ AUJ"` (avec la date réelle ; n'indexe que ces chemins, pas d'autres fichiers du dossier ; les fichiers de travail `data/faisabilite/_*` et `*_sources.md` restent locaux). Ne pousse rien vers un dépôt distant sauf si l'utilisateur l'a explicitement autorisé pour cette exécution.
 
 ## 6. Compte rendu
 Termine par un résumé court : nombre d'ajouts et de modifications par candidat, propositions entrées et sorties de la sélection, signalements, points en attente, modèles utilisés par sous-tâche.

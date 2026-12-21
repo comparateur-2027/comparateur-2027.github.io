@@ -10,6 +10,7 @@ Comparateur neutre et sourcé des propositions des candidats à l'élection pré
 | `data/candidats/<id>.json` | Propositions d'un candidat (tableau `propositions` + bloc `candidat`) |
 | `data/candidats/<id>_sources.md` | Journal de recherche : requêtes, sites consultés, sources écartées et pourquoi |
 | `data/selection/<id>.json` | Ordre de sélection d'un candidat : priorités de la campagne, interventions, rang (section 5) |
+| `data/arcom.json` | Temps de parole mensuel de chaque candidat, en secondes, produit par `scripts/arcom.py` à partir des fichiers de l'Arcom ; jamais modifié à la main |
 | `data/verification.md` | Rapport du vérificateur indépendant |
 | `data/changelog/AAAA-MM-JJ.md` | Changements de chaque mise à jour hebdomadaire |
 

@@ -1,0 +1,380 @@
+{
+ "page_source": "https://www.arcom.fr/temps-parole/hors-elections/recherche/source/2026",
+ "page_election": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+ "mois": [
+  {
+   "mois": "2026-09",
+   "source_url": "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/Export_web_Personnalites_avec_seuil_01-09-2026_30-09-2026.csv",
+   "releve_le": "2026-12-21",
+   "empreinte": "47750a2b6376c2b77a37b6d038e133a241f80b7077cfae004b01a999d5c8dc48",
+   "services": {
+    "TF1": "generaliste",
+    "France 2": "generaliste",
+    "France 3": "generaliste",
+    "France 5": "generaliste",
+    "M6": "generaliste",
+    "TMC": "generaliste",
+    "BFMTV": "information",
+    "CNews": "information",
+    "T18": "generaliste",
+    "Novo19": "generaliste",
+    "RMC Life": "generaliste",
+    "RMC Decouverte": "generaliste",
+    "RMC Story": "generaliste",
+    "LCI": "information",
+    "franceinfo:": "information",
+    "France Info": "radio",
+    "France Culture": "radio",
+    "France Inter": "radio",
+    "Radio Classique": "radio",
+    "BFM Business": "radio",
+    "RMC": "radio",
+    "RTL": "radio",
+    "Europe 1": "radio",
+    "Sud Radio": "radio"
+   },
+   "candidats": {
+    "attal": {
+     "total_s": 71118,
+     "services": {
+      "TF1": 1269,
+      "France 2": 2564,
+      "France 5": 433,
+      "M6": 404,
+      "TMC": 1226,
+      "BFMTV": 29497,
+      "CNews": 8804,
+      "Novo19": 62,
+      "RMC Life": 97,
+      "RMC Story": 107,
+      "LCI": 1469,
+      "franceinfo:": 14583,
+      "France Info": 2875,
+      "France Culture": 988,
+      "France Inter": 1385,
+      "Radio Classique": 900,
+      "BFM Business": 97,
+      "RMC": 1559,
+      "RTL": 801,
+      "Europe 1": 1998
+     }
+    },
+    "glucksmann": {
+     "total_s": 15016,
+     "services": {
+      "France 5": 258,
+      "TMC": 296,
+      "BFMTV": 4673,
+      "CNews": 458,
+      "RMC Story": 64,
+      "LCI": 3332,
+      "franceinfo:": 854,
+      "France Info": 1342,
+      "France Inter": 106,
+      "RMC": 2720,
+      "RTL": 607,
+      "Europe 1": 306
+     }
+    },
+    "lepen": {
+     "total_s": 51677,
+     "services": {
+      "TF1": 286,
+      "France 2": 177,
+      "France 5": 590,
+      "M6": 60,
+      "TMC": 1185,
+      "BFMTV": 8391,
+      "CNews": 6541,
+      "T18": 60,
+      "RMC Life": 126,
+      "RMC Story": 143,
+      "LCI": 17080,
+      "franceinfo:": 7361,
+      "France Info": 3194,
+      "France Culture": 913,
+      "France Inter": 104,
+      "Radio Classique": 768,
+      "BFM Business": 2604,
+      "RMC": 367,
+      "RTL": 428,
+      "Europe 1": 1299
+     }
+    },
+    "lisnard": {
+     "total_s": 6208,
+     "services": {
+      "France 5": 146,
+      "BFMTV": 1996,
+      "CNews": 1350,
+      "LCI": 642,
+      "franceinfo:": 782,
+      "Europe 1": 1292
+     }
+    },
+    "melenchon": {
+     "total_s": 82713,
+     "services": {
+      "TF1": 728,
+      "France 5": 716,
+      "M6": 123,
+      "TMC": 592,
+      "BFMTV": 26903,
+      "CNews": 28553,
+      "T18": 344,
+      "RMC Story": 102,
+      "LCI": 4285,
+      "franceinfo:": 4784,
+      "France Info": 1258,
+      "France Inter": 89,
+      "Radio Classique": 488,
+      "RMC": 341,
+      "RTL": 220,
+      "Europe 1": 13187
+     }
+    },
+    "philippe": {
+     "total_s": 11346,
+     "services": {
+      "France 2": 81,
+      "France 5": 514,
+      "M6": 65,
+      "TMC": 480,
+      "BFMTV": 2009,
+      "CNews": 125,
+      "T18": 141,
+      "RMC Life": 120,
+      "RMC Story": 141,
+      "LCI": 997,
+      "franceinfo:": 2157,
+      "France Info": 1900,
+      "France Inter": 575,
+      "BFM Business": 120,
+      "RMC": 314,
+      "RTL": 813,
+      "Europe 1": 794
+     }
+    },
+    "retailleau": {
+     "total_s": 59496,
+     "services": {
+      "France 5": 140,
+      "TMC": 858,
+      "BFMTV": 17798,
+      "CNews": 8758,
+      "RMC Story": 98,
+      "LCI": 13204,
+      "franceinfo:": 10303,
+      "France Info": 1611,
+      "France Inter": 109,
+      "Radio Classique": 600,
+      "BFM Business": 444,
+      "RMC": 250,
+      "RTL": 584,
+      "Europe 1": 4739
+     }
+    },
+    "villepin": {
+     "total_s": 17730,
+     "services": {
+      "TMC": 129,
+      "BFMTV": 3197,
+      "CNews": 60,
+      "LCI": 7123,
+      "franceinfo:": 3664,
+      "France Info": 970,
+      "RTL": 2521,
+      "Europe 1": 66
+     }
+    }
+   }
+  },
+  {
+   "mois": "2026-10",
+   "source_url": "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/Export_web_Personnalites_avec_seuil_01-10-2026_31-10-2026.csv",
+   "releve_le": "2026-12-21",
+   "empreinte": "8cc58ab4d76661aec856301924c651f07fbb81cfd20982a0aef72369bc303b26",
+   "services": {
+    "TF1": "generaliste",
+    "France 2": "generaliste",
+    "France 3": "generaliste",
+    "France 5": "generaliste",
+    "M6": "generaliste",
+    "TMC": "generaliste",
+    "BFMTV": "information",
+    "CNews": "information",
+    "T18": "generaliste",
+    "Novo19": "generaliste",
+    "RMC Life": "generaliste",
+    "RMC Decouverte": "generaliste",
+    "RMC Story": "generaliste",
+    "LCI": "information",
+    "franceinfo:": "information",
+    "France Info": "radio",
+    "France Culture": "radio",
+    "France Inter": "radio",
+    "Radio Classique": "radio",
+    "BFM Business": "radio",
+    "RMC": "radio",
+    "RTL": "radio",
+    "Europe 1": "radio",
+    "Sud Radio": "radio"
+   },
+   "candidats": {
+    "attal": {
+     "total_s": 31486,
+     "services": {
+      "TF1": 623,
+      "France 2": 877,
+      "France 3": 1288,
+      "France 5": 1116,
+      "TMC": 205,
+      "BFMTV": 5614,
+      "CNews": 4074,
+      "RMC Story": 71,
+      "LCI": 4867,
+      "franceinfo:": 7370,
+      "France Info": 2011,
+      "France Culture": 71,
+      "France Inter": 71,
+      "RMC": 166,
+      "RTL": 807,
+      "Europe 1": 2255
+     }
+    },
+    "glucksmann": {
+     "total_s": 31096,
+     "services": {
+      "TF1": 670,
+      "France 2": 2708,
+      "France 5": 2905,
+      "TMC": 231,
+      "BFMTV": 6060,
+      "CNews": 530,
+      "T18": 144,
+      "RMC Story": 1850,
+      "LCI": 945,
+      "franceinfo:": 4513,
+      "France Info": 1857,
+      "France Culture": 80,
+      "France Inter": 2933,
+      "RMC": 3846,
+      "RTL": 1309,
+      "Europe 1": 515
+     }
+    },
+    "lepen": {
+     "total_s": 59395,
+     "services": {
+      "TF1": 64,
+      "France 2": 268,
+      "France 3": 171,
+      "France 5": 882,
+      "M6": 113,
+      "TMC": 338,
+      "BFMTV": 6388,
+      "CNews": 15029,
+      "T18": 599,
+      "RMC Story": 93,
+      "LCI": 9217,
+      "franceinfo:": 11517,
+      "France Info": 4721,
+      "France Inter": 278,
+      "Radio Classique": 169,
+      "BFM Business": 90,
+      "RMC": 245,
+      "RTL": 296,
+      "Europe 1": 8917
+     }
+    },
+    "lisnard": {
+     "total_s": 19085,
+     "services": {
+      "TF1": 293,
+      "France 5": 227,
+      "TMC": 63,
+      "BFMTV": 2807,
+      "CNews": 6630,
+      "RMC Story": 87,
+      "LCI": 2650,
+      "RMC": 1296,
+      "RTL": 502,
+      "Europe 1": 4530
+     }
+    },
+    "melenchon": {
+     "total_s": 45785,
+     "services": {
+      "France 2": 147,
+      "France 5": 620,
+      "M6": 67,
+      "TMC": 439,
+      "BFMTV": 8207,
+      "CNews": 9768,
+      "T18": 133,
+      "RMC Story": 280,
+      "LCI": 9817,
+      "franceinfo:": 5700,
+      "France Info": 1050,
+      "France Inter": 412,
+      "BFM Business": 86,
+      "RMC": 506,
+      "RTL": 249,
+      "Europe 1": 8304
+     }
+    },
+    "philippe": {
+     "total_s": 15874,
+     "services": {
+      "TF1": 1204,
+      "France 2": 6832,
+      "France 3": 64,
+      "France 5": 254,
+      "TMC": 148,
+      "BFMTV": 3597,
+      "CNews": 436,
+      "T18": 108,
+      "RMC Story": 65,
+      "LCI": 1176,
+      "franceinfo:": 1078,
+      "France Info": 208,
+      "France Inter": 131,
+      "RMC": 94,
+      "RTL": 223,
+      "Europe 1": 256
+     }
+    },
+    "retailleau": {
+     "total_s": 36817,
+     "services": {
+      "France 2": 1896,
+      "France 5": 3530,
+      "TMC": 415,
+      "BFMTV": 4470,
+      "CNews": 6049,
+      "RMC Life": 80,
+      "RMC Story": 1651,
+      "LCI": 7639,
+      "franceinfo:": 1535,
+      "France Info": 590,
+      "France Inter": 1244,
+      "BFM Business": 80,
+      "RMC": 3117,
+      "RTL": 597,
+      "Europe 1": 3924
+     }
+    },
+    "villepin": {
+     "total_s": 12443,
+     "services": {
+      "France 5": 1245,
+      "BFMTV": 10422,
+      "CNews": 76,
+      "RTL": 621,
+      "Europe 1": 79
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Temps de parole – Présidentielle 2027</title>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-21b">
+<link rel="stylesheet" href="assets/candidat.css?v=2026-12-21b">
+<link rel="stylesheet" href="assets/arcom.css?v=2026-12-21b">
+</head>
+<body>
+<a class="lien-evitement" href="#ar-mois">Aller aux relevés</a>
+<header class="site">
+  <nav class="menu" aria-label="Pages du site"><ul><li><a href="index.html">Comparateur</a></li><li><a href="faisabilite.html">Faisabilité juridique</a></li><li><a href="arcom.html" aria-current="page">Temps de parole</a></li><li><a href="methode.html">Méthode</a></li></ul></nav>
+  <h1>Temps de parole à la télévision et à la radio</h1>
+  <p class="accroche">Combien de temps chaque candidat a parlé à l'antenne, mois par mois, selon l'Arcom.</p>
+  <p class="avertissement" role="note">Chiffres officiels de l'Arcom, le régulateur de l'audiovisuel, repris sans modification. Candidats par ordre alphabétique : ce n'est pas un classement.</p>
+</header>
+<main>
+  <p class="etat" id="ar-etat" aria-live="polite"></p>
+
+  <section class="bloc" id="ar-mois" aria-labelledby="t-mois" tabindex="-1" hidden>
+    <h2 id="t-mois">Mois par mois</h2>
+    <p class="aide" id="ar-resume"></p>
+    <div id="ar-graph"></div>
+    <p class="aide pied" id="ar-sources"></p>
+  </section>
+
+  <section class="bloc" id="ar-chaines" aria-labelledby="t-chaines" hidden>
+    <h2 id="t-chaines">Sur quelles chaînes ?</h2>
+    <div class="ar-choix">
+      <label for="ar-m">Mois</label><select id="ar-m"></select>
+      <label for="ar-c">Candidat</label><select id="ar-c"></select>
+    </div>
+    <div id="ar-types"></div>
+    <h3 id="ar-t-detail"></h3>
+    <div id="ar-detail"></div>
+  </section>
+
+  <section class="bloc" aria-labelledby="t-pres">
+    <h2 id="t-pres">À partir du 4 janvier 2027 : la campagne présidentielle</h2>
+    <p>L'Arcom comptera alors le temps de parole de chaque candidat <strong>et de ses soutiens</strong>, avec des règles propres à l'élection :</p>
+    <ul>
+      <li><strong>Du 4 janvier au 15 mars, l'équité</strong> : un temps proportionnel à la représentativité de chaque candidat. Des écarts sont donc prévus par la règle.</li>
+      <li><strong>Du 16 mars au 4 avril, l'équité renforcée</strong> : s'y ajoutent des conditions de programmation comparables.</li>
+      <li><strong>Du 5 au 16 avril, l'égalité</strong> : le même temps pour tous les candidats.</li>
+    </ul>
+    <p>Ces relevés seront affichés ici, à part, après leur publication. Ils ne seront pas additionnés à ceux des mois précédents, qui ne mesurent pas la même chose. Voir <a href="https://www.arcom.fr/temps-parole/election/presidentielle/2027" rel="noopener">les règles fixées par l'Arcom</a>.</p>
+  </section>
+
+  <section class="bloc" aria-labelledby="t-lire">
+    <h2 id="t-lire">Comment lire ces chiffres</h2>
+    <ul>
+      <li><strong>Ce n'est pas encore un relevé de campagne.</strong> Avant le 4 janvier 2027, l'Arcom relève les prises de parole de toutes les personnalités politiques, quelle que soit leur fonction : candidat, chef de parti, élu.</li>
+      <li><strong>Seul le candidat est compté</strong>, pas son parti ni ses soutiens.</li>
+      <li><strong>Seules les chaînes et les radios relevées par l'Arcom</strong> sont comptées. Les réseaux sociaux, la presse écrite et les vidéos en ligne ne le sont pas.</li>
+      <li><strong>La durée ne dit rien du contenu</strong> : ni du sujet, ni du ton de l'émission, ni de l'audience.</li>
+      <li><strong>Les chiffres paraissent avec retard</strong> : en général environ trois mois après la diffusion, selon l'Arcom. Le site cherche un nouveau relevé chaque semaine.</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>Données : Arcom, Licence Ouverte 2.0, additionnées par candidat par ce site. Détails dans la <a href="methode.html#temps-de-parole">méthode</a>. Signaler une erreur : <a href="mailto:contact.comparateur2027@proton.me">contact.comparateur2027@proton.me</a>.</p>
+  <p class="liens-legaux"><a href="methode.html">Méthode</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="mailto:contact.comparateur2027@proton.me">Contact</a></p>
+</footer>
+<script src="assets/arcom.js?v=2026-12-21b"></script>
+</body>
+</html>
