@@ -104,7 +104,7 @@
       "theme_principal": "economie_fiscalite",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Rendre l'impôt plus progressif et plus redistributif, notamment sur l'héritage.",
+      "texte": "Rendre l'impôt plus progressif et plus redistributif.",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
       "archive_url": "https://web.archive.org/web/20261205043728/https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
@@ -114,7 +114,7 @@
       "porte_parole": null,
       "date": "2026-12-01",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-travail_retraites-001",
@@ -152,7 +152,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-travail_retraites-003",
@@ -289,7 +289,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-pouvoir_achat-004",
@@ -367,7 +367,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-sante-002",
@@ -475,7 +475,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-002",
@@ -1083,7 +1083,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-005",
@@ -1137,7 +1137,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-europe_international_defense-002",
@@ -1355,7 +1355,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-007",
@@ -1373,7 +1373,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-007",
@@ -1393,7 +1393,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     }
   ]
 }

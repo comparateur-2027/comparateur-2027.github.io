@@ -142,3 +142,66 @@ Les 8 sources retenues ont une capture Wayback, plus la source de candidature. L
 - Total : 31 requêtes WebSearch ; 19 pages ouvertes (WebFetch)
 - Types de sources consultés : 4 (site de campagne et programme, discours, interviews, presse citant directement). Assemblée nationale : rien de pertinent dans la période.
 - Entrées : 71 (53 programme officiel, 18 presse citant directement le candidat)
+
+## Mise à jour 2026-12-21
+
+Période couverte : 18 au 21 décembre 2026. Le moteur de recherche renvoie surtout des contenus antérieurs ; le plafond de requêtes de la session a été atteint après les requêtes listées ci-dessous (aucune requête supplémentaire n'a pu être faite).
+
+### Requêtes WebSearch réellement faites
+Générales (5) :
+1. Gabriel Attal annonce proposition
+2. Gabriel Attal meeting décembre 2026
+3. Gabriel Attal interview 20 décembre 2026
+4. Gabriel Attal programme présidentielle nouvelles mesures
+5. Gabriel Attal porte-parole Céline Géraud candidature retrait primaire
+
+Thématiques (24, 2 par thème) :
+- economie_fiscalite : 6. Attal impôts déficit annonce décembre 2026 ; 7. Attal budget fiscalité présidentielle propose cette semaine
+- travail_retraites : 8. Attal retraites travail annonce décembre 2026 ; 9. Attal salaires emploi chômage propose candidat
+- pouvoir_achat : 10. Attal pouvoir d'achat annonce décembre 2026 ; 11. Attal prix énergie carburant familles propose présidentielle
+- sante : 12. Attal santé annonce décembre 2026 climatisation hôpital ; 13. Attal médecins santé mentale proposition candidat
+- education : 14. Attal école éducation annonce décembre 2026 ; 15. Attal réseaux sociaux moins de 15 ans enfants école proposition
+- securite_justice : 16. Attal sécurité police justice annonce décembre 2026 ; 17. Attal narcotrafic prison délinquance mineurs propose
+- immigration : 18. Attal immigration annonce décembre 2026 OQTF ; 19. Attal immigration régularisation titre de séjour Algérie candidat propose
+- ecologie_energie : 20. Attal écologie énergie annonce décembre 2026 nucléaire éolien ; 21. Attal climat eau rénovation énergétique candidat propose
+- logement : 22. Attal logement annonce décembre 2026 HLM loyers ; 23. Attal construction logements propriétaires accession candidat propose
+- agriculture : 24. Attal agriculteurs annonce décembre 2026 Mercosur dermatose ; 25. Attal agriculture PAC revenus éleveurs candidat propose
+- europe_international_defense : 26. Attal Europe défense Ukraine annonce décembre 2026 ; 27. Attal politique étrangère Chine Etats-Unis Israël candidat propose
+- institutions_democratie : 28. Attal institutions démocratie référendum annonce décembre 2026 ; 29. Attal proportionnelle Constitution maires décentralisation candidat propose
+
+Deux requêtes supplémentaires (BFMTV/Kyiv, Financial Times) ont été refusées : budget de recherche épuisé. Elles n'ont donc pas été faites.
+
+### Sites et pages consultés (WebFetch)
+- https://attalpresident.fr/programme : « Mis à jour le 20 décembre 2026 » (la page se dit encore en construction). Pas de nouveau volet ni de date par mesure ; rubriques : 21, environ 224 mesures. Aucun changement du statut du programme.
+- https://attalpresident.fr/ et https://attalpresident.fr/actualites (page 1, jusqu'au 15/12) ; articles lus du 18 au 20/12 : projet pour l'École, Spillebout au Medef Hauts-de-France, « Pourquoi Gabriel Attal se rend en Ukraine », Kyiv (députées Holos, anciens combattants, hôpital pédiatrique, Irpin), BFMTV, Pershyi/Suspilne, drones russes au large de la Roumanie, Financial Times, intelligence artificielle, lettre de J.-F. Rousset, « Joël, l'IA de la campagne ».
+- https://lcp.fr/motcle/gabriel-attal-574 (aucun article daté du 18 au 21/12 ; à la une : article sur les repas de Noël non lu).
+- https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa (14/12/2026, hors période ; aucune mesure).
+
+### Source retenue (1)
+- attal-europe_international_defense-007 : soutien à l'adhésion progressive de l'Ukraine à l'UE. Article de campagne du site officiel sur l'entretien BFMTV donné à Kyiv, avec la citation directe « Le destin de l'Ukraine est européen ». Type `discours` (journal de campagne). Date retenue : 2026-12-18 (l'entretien est daté du 18/12 sur la page, qui l'indique mise à jour le 19/12 ; la liste des actualités la date du 19/12 : léger doute sur le jour). Absente de la page programme. Entrée en `orientation`, ajoutée malgré 6 entrées déjà présentes dans le thème car annonce mise en avant par le candidat pendant la période. `archive_url` null, `archive_note` « à archiver ».
+
+### Sources écartées
+- Lettre de Jean-François Rousset aux soignants (20/12) : auteur présenté comme « ambassadeur thématique », pas comme porte-parole de campagne officiel ; chiffres (20 000 assistants médicaux, 3 000 docteurs juniors) non repris.
+- Article IA du 19/12 (tuteur numérique, zéro papier en trois ans, 200 Md€ pour l'IA d'ici 2040, formation de 20 millions de salariés, crédit d'impôt productivité) : présenté comme rappel du livret ; plusieurs mesures figurent sur la page programme ; rédaction de la campagne, sans propos du candidat daté.
+- Article Financial Times du 19/12 (150 Md€ d'économies, « frein d'urgence dès l'été 2027 », année blanche, fin de l'âge légal, 1 000 € à la naissance) : résumé rédigé par la campagne, pas lu dans le FT lui-même ; la plupart des mesures existent déjà. Le « frein d'urgence dès l'été 2027 » n'est pas sur la page programme : non ajouté (attribution et formulation non vérifiables dans le texte du candidat) ; à confirmer à la source si possible.
+- Article « projet pour l'École » du 18/12 et Medef Hauts-de-France (Violette Spillebout, porte-parole de campagne, discours du 16/12 publié le 18/12) : rappels du livret ; thèmes à 6 entrées. Éléments possiblement nouveaux, non ajoutés faute de preuve de nouveauté : « un quart du temps scolaire en 4e et 3e en différenciation », loi de stabilité fiscale et réglementaire dès 2027, contrat avec une entreprise pour chaque lycéen professionnel, journée scolaire avec fondamentaux le matin.
+- Résultats de recherche : sites agrégateurs (ÉlyséeScope, votons-2027, info.fr, etc.), articles d'analyse, contenus de la période Premier ministre (2024) : écartés (analyses, hors période de campagne).
+
+### Réaffirmations (aucune nouvelle entrée)
+Ukraine : avoirs russes gelés, dôme de fer européen, parapluie nucléaire élargi, défense à 3 % puis 3,5 % du PIB, soutien prioritaire à l'Ukraine, « États-Unis d'Europe » (déjà europe-001 à 006) ; retraite sans âge légal et capitalisation (travail_retraites-001, 007) ; droit au brut (pouvoir_achat-001) ; assistant médical IA (sante-001) ; certificat d'études, brevet, classes à 20 élèves, salaires des professeurs (education-001 à 005) ; prix de l'électricité stable cinq ans (pouvoir_achat-006) ; aucune hausse d'impôts (economie_fiscalite-004) ; plan Messmer 2 (ecologie_energie-001). Livre blanc de la défense et revue des programmes : figurent sur la page programme (Défense), non repris en entrée distincte.
+
+### Annonces antérieures au 18/12 repérées (non ajoutées, thèmes à 6 entrées ou plus)
+- 15/12 « Fusion nucléaire : ce que propose Gabriel Attal » et 17/12 « Amende contre TikTok : ce que propose Gabriel Attal » (pages du site de campagne), non lues. À examiner à la prochaine mise à jour si les thèmes (écologie_énergie, éducation/sécurité) passent sous le plafond.
+- Interview du Figaro du 14/12 (via LCP) : aucune mesure.
+
+### Thèmes sans nouveauté
+Tous sauf europe_international_defense : economie_fiscalite, travail_retraites, pouvoir_achat, sante, education, securite_justice, immigration, ecologie_energie, logement, agriculture, institutions_democratie.
+
+### Programme
+`programme_publie` reste true ; `url_programme` inchangée ; `date_programme` 2026-12-02 conservée. La page programme a été mise à jour le 20/12 sans nouveau volet identifié.
+
+### Signalements (situation de candidature, rien modifié)
+Candidature maintenue (LCP, 14/12) : la primaire du centre et de la droite n'aura pas lieu ; l'accord avec Édouard Philippe pour se ranger derrière le mieux placé en février ne tient plus ; un meeting est annoncé en début d'année et un débat Attal-Philippe-Retailleau le 12/01 devant des parlementaires est évoqué (résultats de recherche). Aucun indice de retrait.
+
+### Difficultés
+Moteur de recherche peu efficace sur les contenus récents ; plafond de requêtes de session atteint ; les articles de campagne ne sont pas des propos directs datés ; le PDF du livret n'a pas pu être relu.

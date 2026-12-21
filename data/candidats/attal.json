@@ -99,13 +99,13 @@
       "date": "2026-12-02",
       "historique": [
         {
-          "date": "2026-07-02",
+          "date": "2026-07-03",
           "texte": "Supprimer 100 000 postes dans la fonction publique d'État (non-remplacement de départs à la retraite, plan de départs volontaires), pour 7 Md€ d'économies annoncées ; Éducation, Armées, Justice et Intérieur épargnés.",
           "source_url": "https://www.publicsenat.fr/actualites/politique/reduction-de-nombre-de-fonctionnaires-le-virage-a-180-degres-de-gabriel-attal",
           "archive_url": "http://web.archive.org/web/20261209025211/https://www.publicsenat.fr/actualites/politique/reduction-de-nombre-de-fonctionnaires-le-virage-a-180-degres-de-gabriel-attal"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-economie_fiscalite-006",
@@ -123,9 +123,9 @@
       "source_titre": "Public Sénat – Réduction du nombre de fonctionnaires (entretien de G. Attal au Parisien)",
       "type_source": "presse_citation",
       "porte_parole": null,
-      "date": "2026-07-02",
+      "date": "2026-07-03",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-travail_retraites-001",
@@ -143,7 +143,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-travail_retraites-002",
@@ -331,7 +331,7 @@
       "porte_parole": null,
       "date": "2026-08-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-pouvoir_achat-006",
@@ -497,7 +497,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-education-003",
@@ -505,7 +505,7 @@
       "theme_principal": "education",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Limiter les classes de primaire à moins de 20 élèves.",
+      "texte": "Atteindre moins de 20 élèves par classe en primaire, grâce à la baisse démographique.",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/presidentielle-retour-du-certificat-d-etudes-revalorisation-des-salaires-ce-que-propose",
       "archive_url": "http://web.archive.org/web/20261126210208/https://lcp.fr/actualites/presidentielle-retour-du-certificat-d-etudes-revalorisation-des-salaires-ce-que-propose",
@@ -515,7 +515,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-education-004",
@@ -571,7 +571,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-securite_justice-001",
@@ -699,7 +699,7 @@
       "porte_parole": null,
       "date": "2026-05-26",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-immigration-002",
@@ -717,7 +717,7 @@
       "porte_parole": null,
       "date": "2026-05-26",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-immigration-003",
@@ -847,7 +847,7 @@
       "porte_parole": null,
       "date": "2026-08-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-004",
@@ -867,7 +867,7 @@
       "porte_parole": null,
       "date": "2026-08-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-005",
@@ -885,7 +885,7 @@
       "porte_parole": null,
       "date": "2026-08-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-006",
@@ -1091,7 +1091,7 @@
       "porte_parole": null,
       "date": "2026-06-05",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-agriculture-006",
@@ -1111,7 +1111,7 @@
       "porte_parole": null,
       "date": "2026-06-05",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-europe_international_defense-001",
@@ -1185,7 +1185,7 @@
       "porte_parole": null,
       "date": "2026-09-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-europe_international_defense-005",
@@ -1351,7 +1351,25 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "attal-europe_international_defense-007",
+      "candidat": "attal",
+      "theme_principal": "europe_international_defense",
+      "themes_secondaires": [],
+      "niveau": "orientation",
+      "texte": "Soutenir l'adhésion progressive de l'Ukraine à l'Union européenne.",
+      "chiffrage": null,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+      "archive_url": "https://web.archive.org/web/20261221082805/https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+      "archive_note": null,
+      "source_titre": "« Le destin de l'Ukraine est européen » : Gabriel Attal sur BFMTV depuis Kyiv (attalpresident.fr)",
+      "type_source": "discours",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
     }
   ]
 }

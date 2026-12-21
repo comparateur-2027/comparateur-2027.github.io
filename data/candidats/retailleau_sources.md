@@ -231,3 +231,37 @@ Les mesures retenues sont celles mises en avant (premières mesures de chaque th
 - **Types de sources effectivement retenus dans le JSON :** `programme_officiel` (63), `presse_citation` (4), `interview` (1).
 - **Archives :** 68 sur 68 avec `archive_url`. Aucun échec.
 - **Porte-parole :** aucune déclaration de porte-parole de campagne n'a été retenue.
+
+## Mise à jour 2026-12-21
+
+Aucune nouvelle entrée ni modification dans `retailleau.json` : aucune annonce du 18 au 21/12/2026 n'a été trouvée.
+
+1. Requêtes générales réellement exécutées (5) : programme/annonce de décembre ; meeting du 20 décembre ; interview « propose » ; porte-parole de campagne ; retrait ou ralliement.
+2. Requêtes thématiques réellement exécutées (24, 2 par thème) :
+   - economie_fiscalite : « impôts fiscalité propose décembre 2026 » ; « dette déficit économies entreprises annonce ».
+   - travail_retraites : « retraites chômage RSA annonce » ; « salaires temps de travail fonctionnaires proposition ».
+   - pouvoir_achat : « carburants prix énergie famille » ; « salariés cotisations annonce ».
+   - sante : « santé hôpital médecins déserts médicaux » ; « AME aide à mourir santé candidat ».
+   - education : « école éducation professeurs annonce » ; « université enseignement supérieur étudiants ».
+   - securite_justice : « sécurité police justice peines annonce » ; « narcotrafic prisons magistrats proposition ».
+   - immigration : « regroupement familial nationalité annonce » ; « expulsions asile quotas candidat ».
+   - ecologie_energie : « nucléaire énergie renouvelables éoliennes écologie annonce » ; « écologie climat environnement ZFE proposition ».
+   - logement : « HLM construction loyers annonce » ; « propriétaires DPE passoires thermiques logement ».
+   - agriculture : « agriculteurs agriculture annonce » ; « PAC Mercosur pesticides eau agricole ».
+   - europe_international_defense : « Europe Ukraine défense armée budget annonce » ; « politique étrangère Algérie OTAN dissuasion Union européenne ».
+   - institutions_democratie : « référendum Constitution institutions réforme constitutionnelle » ; « proportionnelle laïcité démocratie Parlement candidat annonce ».
+   Total : 29 requêtes. (Une première série de 12 requêtes thématiques avait été refusée par l'outil pour quota épuisé ; elle a été refaite ensuite avec succès.)
+3. Sites consultés :
+   - avecretailleau.fr : page « Le projet », 14 pages de thème et 150 pages de mesure, relues. Toujours 150 mesures. Aucune page « Mise à jour » après le 15/12/2026. Justice, Sécurité, Culture, Santé, Tourisme, Écologie restent « À venir ».
+   - La Gazette de France (16/12/2026) et le360.ma (10/12/2026), lus en entier.
+4. Sources retenues : aucune.
+5. Sources écartées :
+   - le360.ma, 10/12/2026 (Maroc partenaire privilégié, fin de la « diplomatie de l'affect » avec l'Algérie) : antérieur au 18/12, article d'analyse/éditorialisé, aucune mesure précise. Le fond figure dans les propos du candidat (X du 10/12, presse diplomatique le 09/12), non retenus faute de source primaire lue.
+   - La Gazette de France, 16/12/2026 : antérieur à la période, concerne un possible ralliement (voir point 8).
+   - PAP.fr, interview du 02/11/2026 (statut du bailleur privé avec amortissement de 4 %, levée de l'interdiction de louer les passoires thermiques) : antérieure à la période, jamais lue en entier, thème logement déjà à 6 entrées ; à examiner lors d'une prochaine revue, non ajouté.
+   - Résultats ÉlyséeScope, votons-2027.fr, Journal de l'économie, Economie Matin, Pleinchamp, Terre-net, Europe 1 (pages sans date), Public Sénat/LCP d'octobre et septembre 2026 : analyses, agrégateurs, extraits seuls ou annonces déjà dans le fichier.
+   - Résultats sans lien (Sylvie Retailleau, textes parlementaires, gouvernement) : hors sujet.
+6. Réaffirmations/positions déjà présentes dans le fichier, vues dans les résultats : plan de 197 Md€, 400 000 postes, plafond des aides à 70 % du SMIC, RIA, retraite à 63/65 ans, baisse de 30 Md€ de cotisations, CEE carburants, 1 000 établissements autonomes, OFB et acétamipride, PAC 100 ha, abrogation du ZAN, encadrement des loyers, référendum élargi et RIP. Non datées du 18 au 21/12.
+7. Statut du programme : inchangé (`programme_publie = false`, six thèmes « À venir »). Thèmes sans nouveauté : les 12.
+8. Signalement (rien modifié) : La Gazette de France du 16/12 évoque un ralliement « probable » à David Lisnard, décision possible en janvier/février ; Wauquiez demande qu'il « sache se retirer ». Citation directe rapportée : « Je continue ma campagne ». Aucune annonce officielle de retrait. Équipe de porte-parole annoncée en septembre 2026 (Evren, Dumont, Niasme, Haddad, Imart, Didier, Garnier ; coordination Nasrou), non vérifiée en détail.
+9. Difficultés : le moteur ne filtre pas par date, les résultats sont majoritairement antérieurs au 18/12 ; première série thématique bloquée par le quota puis refaite.

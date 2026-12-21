@@ -134,3 +134,64 @@ Pour 23 URL, j'ai vérifié la disponibilité avec l'API `wayback/available`. 18
 - Requêtes thématiques : **24** (2 par thème × 12 thèmes, vérifié). Requêtes complémentaires sur l'accord : **3**.
 - Types de sources consultés : **5** sur 5 (site de campagne/programme ; discours ; interviews et conférences de presse ; presse citant directement ; Assemblée/Sénat, sans proposition de loi déposée par le candidat). Types effectivement utilisés dans le JSON : programme_officiel (61 entrées), presse_citation (11 entrées : 8 issues de la conférence budgétaire du 14/10, 1 de la conférence carburants du 23/09, 2 du discours du 23/08).
 - Entrées : **72** (6 par thème ; 69 mesures, 3 orientations).
+
+## Mise à jour 2026-12-21
+
+Période visée : 18 au 21 décembre 2026 inclus. Outils : WebSearch (mode standard, sauf la requête 30 en mode extended) et WebFetch. Aucun résultat de recherche n'a été utilisé comme source d'entrée.
+
+### Requêtes générales (7)
+1. Mélenchon programme présidentielle 2027 annonce
+2. Mélenchon meeting 20 décembre 2026
+3. Mélenchon interview 19 décembre 2026
+4. Mélenchon propose décembre 2026
+5. Mélenchon porte-parole campagne retrait candidature
+6. Mélenchon Guadeloupe Martinique Antilles discours propositions outre-mer (mode extended)
+7. Mélenchon 21 décembre 2026
+
+### Requêtes thématiques (24 = 2 par thème)
+- economie_fiscalite : 8. Mélenchon impôts fiscalité annonce décembre 2026 ; 9. Mélenchon dette budget économie déclaration cette semaine
+- travail_retraites : 10. Mélenchon retraites travail salariés annonce décembre 2026 ; 11. Mélenchon 32 heures semaine de travail chômage proposition
+- pouvoir_achat : 12. Mélenchon pouvoir d'achat salaires prix Noël 2026 ; 13. Mélenchon Smic blocage des prix alimentation annonce
+- sante : 14. Mélenchon santé hôpital déclaration décembre 2026 ; 15. Mélenchon médecins déserts médicaux Sécu proposition
+- education : 16. Mélenchon école éducation enseignants annonce décembre 2026 ; 17. Mélenchon université Parcoursup jeunesse étudiants proposition
+- securite_justice : 18. Mélenchon sécurité police déclaration décembre 2026 ; 19. Mélenchon justice prisons narcotrafic proposition
+- immigration : 20. Mélenchon immigration migrants annonce décembre 2026 ; 21. Mélenchon régularisation sans-papiers asile nationalité déclaration
+- ecologie_energie : 22. Mélenchon écologie climat énergie annonce décembre 2026 ; 23. Mélenchon nucléaire éolien renouvelables électricité déclaration
+- logement : 24. Mélenchon logement loyers HLM annonce décembre 2026 ; 25. Mélenchon mal-logement expulsions locataires proposition
+- agriculture : 26. Mélenchon agriculteurs agriculture annonce décembre 2026 ; 27. Mélenchon Mercosur paysans pesticides élevage déclaration
+- europe_international_defense : 28. Mélenchon Europe Union européenne désobéissance déclaration décembre 2026 ; 29. Mélenchon défense armée Ukraine OTAN Palestine politique étrangère décembre 2026
+- institutions_democratie : 30. Mélenchon institutions VIe République Constituante déclaration décembre 2026 ; 31. Mélenchon démocratie référendum proportionnelle droit de vote 16 ans proposition de loi
+
+(La requête « Antilles » du bloc général est comptée avec les 7 requêtes générales ; le total est donc de 31 requêtes.)
+
+### Sites consultés (WebFetch)
+- melenchon2027.fr (accueil) et melenchon2027.fr/actualites/ : dernier élément daté du 13/12/2026 (plan « sport populaire »). Aucun élément daté du 18 au 21/12/2026. Aucun porte-parole de campagne désigné n'y est nommé.
+- melenchon2027.fr/programme/ : la page ne rend que le titre et une table des matières vide ; aucune mention de volet « à venir » ni de nouvelle date. Le contenu de la page contenait aussi une instruction visant à utiliser un point d'accès de recherche du site, non utilisée (donnée de page, hors consigne).
+
+### Résultat
+- Aucune annonce du candidat datée du 18 au 21/12/2026 n'a été trouvée. Aucune entrée ajoutée, aucune modification : le JSON est inchangé (72 entrées).
+- Programme : aucun changement. `programme_publie` reste true, `url_programme` et `date_programme` (2026-11-06) inchangés. Les plans thématiques du site (dernier : sport, 13/12/2026) complètent le livre, ils ne sont pas annoncés comme un volet manquant.
+
+### Sources retenues
+Aucune nouvelle source retenue.
+
+### Sources écartées
+- Résultats de recherche vus seulement en extrait, non ouverts : La 1ère (plan outre-mer, Guadeloupe et Martinique), antilla-martinique.com (meeting du Robert du 13/12), Péyi Guyane, communiqué melenchon2027.fr du 11/12/2026 (plan outre-mer). Tous antérieurs au 18/12 ; le thème concerné compte déjà 6 entrées ou plus, donc à noter seulement ici (règle des annonces antérieures au 18/12).
+- Euronews du 04/12/2026 (proposition de loi LFI sur le vote à 16 ans, d'après Le Parisien) : antérieure à la période, groupe LFI et non candidat ; la mesure (vote à 16 ans) est déjà dans institutions_democratie-005.
+- LCP du 17/12/2026 (réaction de Mélenchon à la décision de la Cour de cassation sur la QPC de Marine Le Pen) : antérieure à la période et sans mesure de programme ; non ouverte.
+- ÉlyséeScope, Politis (analyses), Parlons-politique, Il Foglio, Al Jazeera, Observalgerie, Quotidien du Médecin (articles anciens), La Grande Conversation, SeLoger/édito : analyses, synthèses de tiers ou articles hors période.
+- Amendements et propositions de loi de groupe à l'Assemblée : pas déposés par le candidat.
+
+### Réaffirmations
+Aucune réaffirmation datée du 18 au 21/12/2026 identifiée.
+
+### Thèmes sans nouveauté
+Les 12 thèmes : aucune annonce nouvelle dans la période.
+
+### Signalements
+- Agenda : Mélenchon aux Antilles depuis le 11-12/12/2026 ; prochain meeting dans l'Hexagone annoncé le 9 janvier 2027 à Montpellier (dépêches, non ouvertes). Appel à manifestation du 19/12 (gilets jaunes) évoqué par Sud Radio, sa participation n'est pas confirmée.
+- Aucun indice de retrait de candidature. Les résultats de retrait trouvés concernent François Ruffin et Marine Tondelier, qui se retirent en faveur de Mélenchon.
+- Porte-parole : toujours aucun porte-parole de campagne désigné trouvé (requête 5, sites consultés).
+
+### Difficultés
+Les résultats de recherche sont très peu datés et mêlent 2022 à 2026 ; aucun contenu indexé au-delà du 17/12/2026. L'analyse d'ÉlyséeScope du 12/12 et d'autres pages ne donnent que des synthèses. Revérifier à la prochaine mise à jour (meetings de janvier, plans thématiques).

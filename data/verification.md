@@ -1,3 +1,37 @@
+# Vérification du 21 décembre 2026
+
+Relecture par trois vérificateurs indépendants (un par lot, même consigne), qui n'ont pas participé à la recherche de la semaine. Périmètre : 186 entrées, soit les 5 ajouts de la semaine et les 181 entrées encore à `verifie: false`. Toutes ont été relues contre leur source ; la présence des extraits cités dans les pages lues a été contrôlée par script pour les lots Le Pen-Philippe-Retailleau et Lisnard.
+
+| Candidat | Relues | Conformes | Écarts |
+|---|---|---|---|
+| attal | 17 | 14 | 3 |
+| glucksmann | 32 | 23 | 9 |
+| lepen | 37 | 25 | 12 |
+| lisnard | 58 | 56 | 2 |
+| melenchon | 8 | 5 | 3 |
+| philippe | 5 | 5 | 0 |
+| retailleau | 19 | 16 | 3 |
+| villepin | 10 | 9 | 1 |
+| **Total** | **186** | **153** | **33** |
+
+## Suites données
+- Corrections, découpages et retrait : détaillés dans [`corrections.md`](corrections.md) (26 entrées, dont 1 retrait). Trois entrées créées par découpage : lepen-pouvoir_achat-007, lepen-securite_justice-007, lepen-institutions_democratie-007.
+- **Citation directe (7 entrées maintenues sans changement de source)** : lepen-sante-001, lepen-sante-002, lepen-education-006, lepen-securite_justice-001, lepen-immigration-002, lepen-immigration-004, retailleau-pouvoir_achat-004. La mesure y est rapportée au style indirect, dans un article qui cite par ailleurs directement le candidat. La règle « un article de presse n'est accepté que s'il cite directement le candidat » est appréciée à l'échelle de l'article, pour tous les candidats, comme lors de la vérification du 18 décembre (melenchon-pouvoir_achat-003). Beaucoup d'entrées de Lisnard tirées du compte rendu de son meeting de Lyon sont dans le même cas.
+- **Niveau** : il dépend de la précision de la proposition, pas de sa fermeté. « Envisager… » reste une mesure quand le dispositif est précis (lepen-institutions_democratie-005, lisnard-travail_retraites-006).
+
+## Points non résolus
+- glucksmann-europe_international_defense-006 et retailleau-europe_international_defense-002 : mesure rapportée par le journaliste, sans citation du candidat sur ce point ni date exacte de la déclaration. Entrées conservées, `verifie: false`, dans l'attente d'une source directe.
+- glucksmann-pouvoir_achat-001 : deux fourchettes selon les sources (85 à 150 euros, Public Sénat ; 80 à 150 euros, AFP).
+- lisnard-education-006 : la date de l'entretien à Valeurs actuelles n'est pas donnée ; la date retenue est celle de la publication sur le site du parti (18 décembre).
+- lepen-immigration-002 : le site de la candidate annonce l'abrogation du droit du sol sans mentionner le référendum, que la presse rapporte.
+
+## Contrôles automatiques
+- 555 entrées, aucune alerte de `scripts/fusion.py` (identifiants, thèmes, dates, mots interdits).
+- Liens et archives des entrées ajoutées ou modifiées : tous accessibles, sauf Euronews (HTTP 406) et Times of Israël (HTTP 403), qui refusent les robots ; leurs archives répondent. Toutes les entrées ont désormais une archive.
+- **Effort de recherche de la semaine** : 24 requêtes thématiques (2 par thème) pour chaque candidat ; requêtes générales : 5 (Attal, Glucksmann, Lisnard, Philippe, Retailleau, Villepin), 6 (Le Pen), 7 (Mélenchon). Le plafond d'outils a interrompu les recherches sur Glucksmann, Lisnard et Retailleau ; elles ont été reprises et terminées le même jour. Pas de déséquilibre constaté.
+
+---
+
 # Rapport du vérificateur indépendant
 
 Date : 18 décembre 2026. Fichier contrôlé : `data/programmes.json` (maj 2026-12-18, 535 propositions, 8 candidats). Résultats détaillés par entrée : `data/verification_resultats.json`.

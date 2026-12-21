@@ -562,8 +562,9 @@
    "archive_url": "http://web.archive.org/web/20261108085717/https://www.conseil-constitutionnel.fr/decision/2019/2019795DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "confirme",
+    "note": "Cons. 57 à 68 lus : la revalorisation de 0,3 % des pensions d'au moins 2 000 euros (art. 81 LFSS 2020) est jugée conforme à l'égalité devant les charges publiques et à l'al. 11 du Préambule de 1946, compte tenu de son caractère exceptionnel (une année, non destinée à être réitérée) et limité (écart maximal de 14 euros par mois), après avoir relevé l'atteinte au caractère contributif des régimes (cons. 62-63). Le texte lu ne dit pas ce qu'il en serait d'un dispositif dont la durée n'est pas fixée : d'où « debattu ». Lecture du 2026-12-21 via le site du Conseil constitutionnel ; l'art. 13 DDHC n'est pas cité dans ces considérants.",
+    "date": "2026-12-21"
    }
   },
   "delai_annonce_compatible": {
@@ -579,10 +580,10 @@
    }
   },
   "revue_contradictoire": {
-   "accord": false,
-   "note": "correction : décision pertinente identifiée et lue, n° 2019-795 DC (cons. 57 à 67), qui a jugé conforme une revalorisation inférieure à l'inflation des pensions supérieures à 2 000 euros compte tenu de son caractère exceptionnel (une année) et limité. Valeur « debattu » maintenue, la durée du dispositif « provisoire » n'étant pas précisée."
+   "accord": true,
+   "note": "différence justifiée avec attal-economie_fiscalite-006 (« aucun_identifie ») : le gel y est limité au premier budget, alors que la durée du dispositif « provisoire » n'est pas précisée ici ; le caractère exceptionnel est un motif de la décision 2019-795 DC"
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-21"
  },
  {
   "proposition": "lisnard-pouvoir_achat-001",
@@ -1107,6 +1108,65 @@
    "note": null
   },
   "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lisnard-education-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Subordonner le passage au collège à un examen modifie les règles de poursuite de la scolarité, fixées par la partie législative du code de l'éducation (décision du conseil des maîtres, redoublement exceptionnel) ; les principes fondamentaux de l'enseignement relèvent de la loi.",
+   "fondement": "Constitution, art. 34 ; code de l'éducation, art. L. 311-7",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027682785",
+   "archive_url": "http://web.archive.org/web/20250118215545/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027682785",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L. 311-7 lu le 2026-12-21 : au terme de chaque année, le conseil des maîtres (ou de classe) se prononce sur les conditions de poursuite de la scolarité, le redoublement ne pouvant être qu'exceptionnel ; art. 34 lu (principes fondamentaux de l'enseignement). Format de l'examen non précisé par le candidat : le caractère contraignant ou consultatif de l'examen n'est pas établi.",
+    "date": "2026-12-21"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'Union respecte la responsabilité des États membres pour le contenu de l'enseignement et l'organisation du système éducatif ; aucune règle de l'Union applicable n'a été identifiée.",
+   "fondement": "TFUE, art. 165, § 1",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E/TXT",
+   "archive_url": "http://web.archive.org/web/20261110125959/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E%2FTXT",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 165 § 1 lu le 2026-12-21 (publications.europa.eu, texte consolidé identique à EUR-Lex) : l'Union appuie et complète l'action des États « en respectant pleinement la responsabilité des États membres pour le contenu de l'enseignement et l'organisation du système éducatif ».",
+    "date": "2026-12-21"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Un examen conditionnant le passage au collège met en jeu l'égal accès à l'instruction (alinéa 13 du Préambule de 1946) ; aucune décision portant sur un tel examen n'a été identifiée. Même qualification que pour un examen d'entrée en sixième proposé par un autre candidat.",
+   "fondement": "Préambule de 1946, alinéa 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946",
+   "archive_url": "http://web.archive.org/web/20261006141708/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Alinéa 13 lu le 2026-12-19 (entrée retailleau-education-004) et réutilisé : même article, même constat ; aucune décision sur un examen d'entrée ou de passage n'a été lue, d'où le caractère débattu.",
+    "date": "2026-12-19"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même qualification que retailleau-education-004 ; attal-education-002 est aligné sur ces deux mesures (art. L. 311-7 du code de l'éducation)"
+  },
+  "date_analyse": "2026-12-21"
  },
  {
   "proposition": "lisnard-securite_justice-001",

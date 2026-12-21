@@ -776,41 +776,41 @@
   "proposition": "lepen-pouvoir_achat-002",
   "vehicule": {
    "valeur": "loi_ordinaire",
-   "constat": "Relève d'une loi modifiant le code monétaire et financier (tarification et sanctions).",
-   "fondement": "Constitution, art. 34 ; code monétaire et financier",
-   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026",
-   "archive_url": "http://web.archive.org/web/20230128093018/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026",
+   "constat": "Rendre des services bancaires gratuits pour l'ensemble des clients impose aux banques une obligation nouvelle, qui relève de la loi (art. 34, obligations civiles et commerciales) ; l'art. L. 312-1 du code monétaire et financier ne renvoie au décret les conditions tarifaires que pour les comptes ouverts sur désignation de la Banque de France (droit au compte).",
+   "fondement": "Constitution, art. 34 ; code monétaire et financier, art. L. 312-1",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044605348",
+   "archive_url": "http://web.archive.org/web/20241125050317/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044605348",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Constitution art. 34 lu ; le reste du code monétaire et financier n'a pas été relu.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Art. L. 312-1 et L. 312-1-3, D. 312-5-1 relus par la revue le 2026-12-21 : au II, le décret définit le contenu des prestations de base, non leur prix ; au III, il fixe les conditions tarifaires pour les seuls établissements désignés par la Banque de France ; l'art. L. 312-1-3 plafonne par la loi les frais d'incident. Art. D. 312-6 non trouvé dans la base consultée.",
+    "date": "2026-12-21"
    }
   },
   "droit_ue": {
    "valeur": "indetermine",
-   "constat": "La directive sur les comptes de paiement encadre les frais du compte de base ; la compatibilité d'une gratuité étendue n'a pas été établie.",
+   "constat": "Les États membres veillent à ce que les services du compte de paiement assorti de prestations de base soient proposés à titre gratuit ou moyennant des frais raisonnables ; la compatibilité d'une gratuité étendue à des services « essentiels » non définis n'a pas été établie.",
    "fondement": "Directive 2014/92/UE, art. 17 et 18",
    "source_url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
    "archive_url": "http://web.archive.org/web/20261106002010/https://eur-lex.europa.eu/eli/dir/2014/92/oj",
    "source_consultee": true,
    "confirmation": {
     "verdict": "confirme",
-    "note": "Art. 17 : services du compte de paiement assorti de prestations de base ; art. 18 : fournis à titre gratuit ou moyennant des frais raisonnables ; la rémunération des comptes à vue n'est pas traitée par la directive.",
-    "date": "2026-12-19"
+    "note": "Art. 17 (services du compte assorti de prestations de base) et art. 18 § 1 (« à titre gratuit ou moyennant des frais raisonnables ») relus le 2026-12-21 ; la directive n'interdit pas la gratuité pour ces services, mais ne dit rien de services « essentiels » non définis.",
+    "date": "2026-12-21"
    }
   },
   "obstacle_constitutionnel": {
    "valeur": "aucun_identifie",
-   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; le principe de proportionnalité des sanctions s'applique aux amendes de 100 % à 200 %.",
-   "fondement": "DDHC, art. 8 (proportionnalité des sanctions)",
-   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
-   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; code monétaire et financier, art. L. 312-1",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044605348",
+   "archive_url": "http://web.archive.org/web/20241125050317/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044605348",
    "source_consultee": true,
    "confirmation": {
     "verdict": "confirme",
-    "note": "Art. 8 DDHC lu : peines strictement et évidemment nécessaires et légalité des délits et peines ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
-    "date": "2026-12-19"
+    "note": "Art. 34 et L. 312-1 lus le 2026-12-21 ; l'absence de décision contraire ne se démontre pas par ces seuls textes. L'allusion à la proportionnalité des sanctions (DDHC, art. 8) est retirée : elle concerne désormais lepen-pouvoir_achat-007.",
+    "date": "2026-12-21"
    }
   },
   "delai_annonce_compatible": {
@@ -826,10 +826,10 @@
    }
   },
   "revue_contradictoire": {
-   "accord": true,
-   "note": null
+   "accord": false,
+   "note": "véhicule ramené de « indetermine » à « loi_ordinaire » : le renvoi au décret pour les tarifs ne vaut que pour le droit au compte (art. L. 312-1, III) ; même qualification que lepen-pouvoir_achat-004 (obligation imposée aux banques) ; droit de l'Union maintenu à « indetermine »"
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-21"
  },
  {
   "proposition": "lepen-pouvoir_achat-003",
@@ -1065,6 +1065,65 @@
   "date_analyse": "2026-12-19"
  },
  {
+  "proposition": "lepen-pouvoir_achat-007",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi détermine les crimes et délits ainsi que les peines qui leur sont applicables ; des amendes de 100 % à 200 % des frais indûment facturés supposent une loi (code monétaire et financier).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 relu le 2026-12-21 (« la détermination des crimes et délits ainsi que les peines qui leur sont applicables ») ; le régime de sanctions du code monétaire et financier n'a pas été relu. L'autorité qui prononcerait l'amende n'est pas précisée.",
+    "date": "2026-12-21"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Les directives sur les comptes de paiement et sur les services de paiement laissent aux États membres le régime des sanctions des manquements aux règles qui les transposent, à condition qu'elles soient effectives, proportionnées et dissuasives.",
+   "fondement": "Directive 2014/92/UE, art. 26 § 1 ; directive (UE) 2015/2366, art. 103 § 1",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+   "archive_url": "http://web.archive.org/web/20261106002010/https://eur-lex.europa.eu/eli/dir/2014/92/oj",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 26 § 1 de la directive 2014/92/UE lu par le premier agent et art. 103 § 1 de la directive (UE) 2015/2366 lu par la revue le 2026-12-21 (publications.europa.eu) : même formule. Les frais étrangers à ces deux directives relèvent du droit national.",
+    "date": "2026-12-21"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; la proportionnalité des peines s'applique : le Conseil a censuré une amende proportionnelle non plafonnée jugée manifestement disproportionnée (décision n° 2016-744 DC, cons. 91-93), alors qu'ici le montant est borné à une à deux fois les frais indûment facturés.",
+   "fondement": "DDHC, art. 8 ; décision n° 2016-744 DC du 29 décembre 2016, cons. 91-93",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2016/2016744DC.htm",
+   "archive_url": "http://web.archive.org/web/20261110030156/https://www.conseil-constitutionnel.fr/decision/2016/2016744DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 85-93 lus le 2026-12-21 via le site du Conseil constitutionnel (page de 124 000 caractères : lecture des 100 000 premiers) : contrôle de « l'absence de disproportion manifeste entre l'infraction et la peine encourue » ; art. 1729 C bis CGI censuré. Cette décision porte sur un autre objet (défaut de signalement en matière de TVA) : elle éclaire le contrôle sans trancher le cas ; art. 8 DDHC lu le 2026-12-19 (entrée lepen-pouvoir_achat-002). Même qualification que attal-ecologie_energie-005 et retailleau-securite_justice-006 (« aucun_identifie »), alors que philippe-education-005 (sanction prononcée par le maire) est « debattu ».",
+    "date": "2026-12-21"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate n'annonce pas de délai pour cette mesure.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "fondement complété par la directive sur les services de paiement, qui couvre les frais laissés de côté par l'analyse ; valeur « compatible » maintenue ; différence justifiée avec retailleau-securite_justice-006, où un règlement de l'Union organise lui-même les sanctions"
+  },
+  "date_analyse": "2026-12-21"
+ },
+ {
   "proposition": "lepen-sante-001",
   "vehicule": {
    "valeur": "reglementaire",
@@ -1141,12 +1200,13 @@
    "valeur": "sans_objet",
    "constat": "L'organisation des soins relève de la compétence nationale ; Mayotte est une région ultrapériphérique (TFUE, art. 349).",
    "fondement": "TFUE, art. 168 et 349",
-   "source_url": null,
-   "archive_url": null,
-   "source_consultee": null,
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E/TXT",
+   "archive_url": "http://web.archive.org/web/20261110125959/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E%2FTXT",
+   "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "confirme",
+    "note": "Art. 168 (l'action de l'Union « complète les politiques nationales » en santé publique) et art. 349 (mesures spécifiques pour les régions ultrapériphériques, dont Mayotte) lus le 2026-12-21 (publications.europa.eu, texte consolidé identique à EUR-Lex).",
+    "date": "2026-12-21"
    }
   },
   "obstacle_constitutionnel": {
@@ -1178,7 +1238,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-21"
  },
  {
   "proposition": "lepen-education-001",
@@ -1764,6 +1824,124 @@
   "date_analyse": "2026-12-19"
  },
  {
+  "proposition": "lepen-securite_justice-006",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La candidate annonce un référendum puis un décret. L'art. 11 vise l'organisation des pouvoirs publics, les réformes de politique économique, sociale ou environnementale et les traités, sans mentionner les libertés publiques ni les signes religieux, et l'art. 34 réserve à la loi les garanties fondamentales des libertés publiques. La loi en vigueur n'interdit les signes religieux ostensibles qu'aux élèves des écoles, collèges et lycées publics (code de l'éducation, art. L. 141-5-1) et reconnaît aux étudiants la liberté d'expression (art. L. 811-1) : un décret supposerait donc une base législative, que le référendum annoncé ne précise pas.",
+   "fondement": "Constitution, art. 11 et 34 ; code de l'éducation, art. L. 141-5-1 et L. 811-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "archive_url": "http://web.archive.org/web/20250219213834/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. L. 811-1 du code de l'éducation lu par la revue le 2026-12-21 (Légifrance) ; art. 11, 34 et L. 141-5-1 lus par le premier agent. Source relue (La Gazette France) : l'interdiction serait étendue « par décret, tout de suite, juste après le vote de ce référendum ». Jurisprudence du Conseil d'État sur les étudiants, les sorties scolaires et les fédérations sportives non lue.",
+    "date": "2026-12-21"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La Charte des droits fondamentaux ne s'applique aux États que lorsqu'ils mettent en œuvre le droit de l'Union ; l'interdiction de signes religieux dans des lieux publics relève du droit national (la liberté de religion est aussi protégée par la Convention européenne des droits de l'homme, hors droit de l'Union).",
+   "fondement": "Charte des droits fondamentaux de l'UE, art. 51",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012P/TXT",
+   "archive_url": "http://web.archive.org/web/20261214151242/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012P%2FTXT",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 51 § 1 lu le 2026-12-21 (publications.europa.eu) : la Charte s'adresse aux États membres « uniquement lorsqu'ils mettent en œuvre le droit de l'Union ». Même qualification que retailleau-institutions_democratie-005.",
+    "date": "2026-12-21"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel n'a pas statué sur une interdiction du voile hors des écoles publiques ; à propos de la dissimulation du visage dans l'espace public, il a jugé la conciliation avec la liberté de manifester ses opinions religieuses (art. 10 DDHC) non manifestement disproportionnée, sous réserve des lieux de culte (décision n° 2010-613 DC, cons. 5) ; l'extension à des étudiants, des sorties scolaires, des fédérations sportives et des bâtiments publics, et sa fixation par décret, sont débattues ; l'inclusion de cet objet dans le champ de l'art. 11 l'est aussi.",
+   "fondement": "DDHC, art. 10 ; Constitution, art. 1er, 11 et 34 ; décision n° 2010-613 DC du 7 octobre 2010, cons. 3-5",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2010/2010613DC.htm",
+   "archive_url": "http://web.archive.org/web/20261023003117/https://www.conseil-constitutionnel.fr/decision/2010/2010613DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 3-5 lus le 2026-12-21 via Légifrance (CONSTEXT000022961776) : art. 4, 5 et 10 DDHC cités ; la décision porte sur la dissimulation du visage, non sur le voile, et ne traite pas des universités ni des fédérations sportives. Même qualification que retailleau-institutions_democratie-005 (neutralité étendue aux usagers : « debattu »).",
+    "date": "2026-12-21"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate annonce une séquence (référendum, puis décret « tout de suite ») sans date.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat corrigé : la candidate indique bien une voie (décret après référendum), c'est la base légale du décret qui n'est pas précisée ; valeurs « indetermine » et « debattu » maintenues, comme lepen-immigration-002 (objet absent de l'art. 11) et retailleau-institutions_democratie-005 (neutralité des usagers)"
+  },
+  "date_analyse": "2026-12-21"
+ },
+ {
+  "proposition": "lepen-securite_justice-007",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La candidate annonce un référendum ; l'art. 11 ne mentionne ni les libertés publiques ni l'interdiction d'organisations ; la dissolution d'associations ou de groupements de fait existe déjà par décret en conseil des ministres pour les motifs de l'art. L. 212-1 du code de la sécurité intérieure (dont la haine ou la violence envers un groupe à raison de sa religion). La voie (référendum, loi, décret) n'est pas déterminée.",
+   "fondement": "Constitution, art. 11 ; code de la sécurité intérieure, art. L. 212-1",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043982161",
+   "archive_url": "http://web.archive.org/web/20250310112338/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043982161/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L. 212-1 lu le 2026-12-21 (dissolution par décret en conseil des ministres, 1° à 7°) ; art. 11 relu. Même qualification que lepen-immigration-002 et lepen-securite_justice-006.",
+    "date": "2026-12-21"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La Charte des droits fondamentaux ne s'applique aux États que lorsqu'ils mettent en œuvre le droit de l'Union ; l'interdiction d'une organisation relève du droit national (la liberté d'association est aussi protégée par la Convention européenne des droits de l'homme, hors droit de l'Union).",
+   "fondement": "Charte des droits fondamentaux de l'UE, art. 51",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012P/TXT",
+   "archive_url": "http://web.archive.org/web/20261214151242/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012P%2FTXT",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 51 § 1 lu le 2026-12-21 (publications.europa.eu).",
+    "date": "2026-12-21"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La liberté d'association est un principe fondamental reconnu par les lois de la République : une association ne peut être soumise à un contrôle préalable, « à l'exception des mesures susceptibles d'être prises à l'égard de catégories particulières d'associations » (décision n° 71-44 DC, cons. 2) ; l'inclusion de cet objet dans le champ de l'art. 11 et la portée de l'interdiction par référendum d'une organisation nommée sont débattues, le Conseil constitutionnel s'étant déclaré incompétent pour contrôler une loi adoptée par référendum (décision n° 62-20 DC).",
+   "fondement": "Constitution, art. 11 ; décision n° 71-44 DC du 16 juillet 1971, cons. 2 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1971/7144DC.htm",
+   "archive_url": "http://web.archive.org/web/20260902011511/https://www.conseil-constitutionnel.fr/decision/1971/7144DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 71-44 DC, cons. 2 à 6, lue le 2026-12-21 via Légifrance (CONSTEXT000017665605) ; décision 62-20 DC lue le 2026-12-19 (entrée lepen-immigration-002) et réutilisée : même décision, même constat. Aucune décision sur l'interdiction d'une organisation par la loi référendaire n'a été lue.",
+    "date": "2026-12-21"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La candidate annonce un référendum sans date.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat complété : la question du champ de l'art. 11 est ajoutée à l'obstacle, comme pour lepen-immigration-002 ; valeurs maintenues"
+  },
+  "date_analyse": "2026-12-21"
+ },
+ {
   "proposition": "lepen-immigration-001",
   "vehicule": {
    "valeur": "revision_constitutionnelle",
@@ -2136,15 +2314,15 @@
   "proposition": "lepen-ecologie_energie-001",
   "vehicule": {
    "valeur": "loi_ordinaire",
-   "constat": "Relève d'une loi abrogeant la loi n° 2017-1839 du 30 décembre 2017 et modifiant le code minier.",
-   "fondement": "Constitution, art. 34 ; code minier",
-   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023501962",
-   "archive_url": "http://web.archive.org/web/20220413210851/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023501962/",
+   "constat": "Relève d'une loi : l'arrêt progressif de la recherche et de l'exploitation des hydrocarbures résulte de la loi n° 2017-1839 du 30 décembre 2017, codifiée à l'art. L. 111-6 du code minier ; la mesure annoncée vise l'abrogation de cette loi, dont l'interdiction de la recherche d'hydrocarbures.",
+   "fondement": "Constitution, art. 34 ; code minier, art. L. 111-6 ; loi n° 2017-1839",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036397272",
+   "archive_url": null,
    "source_consultee": true,
    "confirmation": {
     "verdict": "confirme",
-    "note": "Constitution art. 34 lu (régime de la propriété, environnement) ; code minier et loi n° 2017-1839 non relus.",
-    "date": "2026-12-19"
+    "note": "Art. L. 111-6 du code minier lu le 2026-12-21 (« Il est mis fin progressivement à la recherche et à l'exploitation du charbon et de tous les hydrocarbures liquides ou gazeux ») ; art. 2, 9 et 10 de la loi n° 2017-1839 lus par extraits ; art. 34 lu (principes fondamentaux de la préservation de l'environnement). Les art. L. 111-7 et suivants (échéance de 2040) n'ont pas été lus. Pas de capture Wayback.",
+    "date": "2026-12-21"
    }
   },
   "droit_ue": {
@@ -2189,7 +2367,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-21"
  },
  {
   "proposition": "lepen-ecologie_energie-002",
@@ -3291,14 +3469,14 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": null
+   "note": "annonce « oui » maintenue : la source place le septennat dans la réforme constitutionnelle promise ; « envisager » porte sur le degré d'engagement, non sur la nature du texte. La voie de l'art. 11 est qualifiée dans lepen-institutions_democratie-003"
   },
-  "date_analyse": "2026-12-19",
+  "date_analyse": "2026-12-21",
   "annonce": {
    "valeur": "oui",
-   "justification": "Source : le retour au septennat figure dans la « réforme constitutionnelle » que la candidate promet de rendre publique pendant la campagne.",
+   "justification": "Source relue (La Gazette France) : la candidate prévoit un retour au septennat, qui fait partie de la réforme constitutionnelle qu'elle promet de rendre publique pendant la campagne ; le texte de la mesure dit désormais « envisager », le caractère unique ou renouvelable du mandat restant en débat au RN.",
    "source_lue": true,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   }
  },
  {
@@ -3357,12 +3535,12 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19",
+  "date_analyse": "2026-12-21",
   "annonce": {
    "valeur": "oui",
-   "justification": "Discours d'Orléans : « Nous inscrirons ce principe fondateur [la communauté nationale] dans la Constitution ».",
+   "justification": "Discours d'Orléans relu : « Nous inscrirons ce principe fondateur, inclusif et fraternel dans la Constitution » ; l'interdiction du communautarisme n'est plus rattachée à cette mesure.",
    "source_lue": true,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   }
  },
  {

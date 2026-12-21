@@ -114,3 +114,59 @@ Les sources contiennent davantage de mesures que les entrées retenues :
 - Total WebSearch : 31 (24 en première passe, 7 en passe complémentaire)
 - Types de sources consultés : 6 (site de campagne/programme, site du parti, discours, interviews, presse citant directement, Assemblée via presse)
 - Entrées : 48 (27 mesures, 21 orientations)
+
+## Mise à jour 2026-12-21
+Période couverte : 18 au 21 décembre 2026. Protocole complété en deux temps : première passe (22 requêtes), puis, le quota WebSearch étant revenu, 7 requêtes complémentaires. Aucune mention d'incomplétude ne subsiste.
+
+**Requêtes générales effectuées (5, WebSearch)**
+1. Glucksmann programme présidentielle annonce 19 décembre 2026
+2. Glucksmann meeting 20 décembre 2026
+3. Glucksmann interview 21 décembre 2026
+4. Glucksmann propose décembre 2026 candidat Place publique
+5. Glucksmann porte-parole campagne retrait candidature
+
+**Requêtes thématiques effectuées (24, WebSearch)**
+- economie_fiscalite (2) : 6. Glucksmann économie fiscalité impôts annonce décembre 2026 ; 7. Glucksmann budget dette entreprises industrie proposition candidat
+- travail_retraites (2) : 8. Glucksmann retraites travail salaires chômage assurance chômage proposition décembre ; 9. Glucksmann temps de travail SMIC syndicats candidat annonce
+- pouvoir_achat (2) : 10. Glucksmann pouvoir d'achat prix alimentation énergie carburants annonce ; 11. Glucksmann vie chère salaire net CSG pouvoir d'achat annonce 18 au 21 décembre 2026
+- sante (2) : 12. Glucksmann santé hôpital médecins déserts médicaux candidat décembre 2026 ; 13. Glucksmann santé mentale dépendance grand âge sécu proposition
+- education (2) : 14. Glucksmann école éducation enseignants annonce décembre 2026 ; 15. Glucksmann université jeunesse harcèlement scolaire laïcité proposition candidat
+- securite_justice (2) : 16. Glucksmann sécurité police justice prison proposition candidat décembre 2026 ; 17. Glucksmann narcotrafic délinquance magistrats moyens justice annonce
+- immigration (2) : 18. Glucksmann immigration asile OQTF titre de séjour annonce décembre 2026 ; 19. Glucksmann immigration Pacte asile migration intégration français langue candidat
+- ecologie_energie (2) : 20. Glucksmann écologie climat transition annonce décembre 2026 ; 21. Glucksmann énergie nucléaire éolien biodiversité eau plan écologique deuxième volet
+- logement (2) : 22. Glucksmann logement loyers HLM construction annonce décembre 2026 ; 23. Glucksmann logement étudiants passoires thermiques encadrement des loyers candidat
+- agriculture (2) : 24. Glucksmann agriculteurs agriculture Mercosur PAC annonce décembre 2026 ; 25. Glucksmann pesticides revenu agriculteurs plan écologique volet agriculture
+- europe_international_defense (2) : 26. Glucksmann Europe défense Ukraine armée européenne annonce décembre 2026 ; 27. Glucksmann Grand Continent entretien veto Conseil européen dissuasion nucléaire
+- institutions_democratie (2) : 28. Glucksmann institutions Conseil constitutionnel proportionnelle référendum décembre 2026 ; 29. Glucksmann démocratie constituante décentralisation réforme annonce décembre 2026
+
+Total : 29 requêtes WebSearch (5 générales, 24 thématiques, 2 par thème). Au cours de la première passe, 7 requêtes avaient été refusées pour quota épuisé ; elles ont été relancées après rétablissement du quota (reformulations mineures pour les n° 11, 25, 27, 29).
+
+**Sites consultés (WebFetch / curl)** : https://glucks2027.fr/ (accueil) ; https://glucks2027.fr/revolution-ecologique/ ; Le Grand Continent, entretien du 18/12 : lu en entier (page téléchargée avec curl dans un dossier neuf du répertoire temporaire, texte extrait avec python3 -I et lu par morceaux jusqu'à la fin) ; Paris Match Belgique/AFP 18/12 ; La Gazette France/AFP 15/09 (vérification de date) ; Public Sénat (article de 2018, vérification de date).
+
+**Source retenue**
+- Le Grand Continent, 18/12/2026, « Comment Raphaël Glucksmann veut présider la France. Entretien exclusif » (Benjamin Morel) : https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/ . Type `interview`. Entrées ajoutées : europe_international_defense-007 (fin du droit de veto au Conseil européen), europe_international_defense-008 (dimension européenne de la dissuasion, sans mutualisation), institutions_democratie-007 (président du Conseil constitutionnel élu par ses pairs). Les trois ont été revérifiées sur le texte intégral. Archive : à faire (`archive_note = "à archiver"`).
+
+**Réaffirmations (aucune nouvelle entrée)**
+- Avoirs russes gelés d'environ 210 Md€ pour l'Ukraine (europe-005), avec mécanisme de garantie partagée demandé par la Belgique.
+- Proportionnelle dès l'élection et avant toute dissolution (institutions-001), vote de confiance obligatoire (002), censure constructive (003), suppression du 49.3 (004). Précisions de modalités dans l'entretien : scrutin régional avec circonscriptions infrarégionales, loi ordinaire, référendum (article 11) si les parlementaires ne s'accordent pas, réglé « à la fin de l'été ». Précisions, pas changement de position : l'historique n'est pas modifié.
+- Décentralisation, déconcentration, défense des services publics (institutions-006).
+
+**Mentions de l'entretien non ajoutées (plafond d'environ 6 atteint ou dépassé, ou pas de mesure précise)**
+- Application ferme du Digital Services Act à X et TikTok ; mode de désignation des membres du Conseil constitutionnel (approbation à la majorité simple ou aux trois cinquièmes, juristes) formulé au conditionnel ; instance politique de décision fédérale et mandat politique renforcé de la Commission ; réforme du Conseil de sécurité de l'ONU (pas de remplacement du siège français) ; révision des politiques commerciales européennes face à la Chine ; déclin des colonies de vacances (constat, sans mesure). Aucune de ces mentions n'est une mesure précise mise en avant dans la période.
+
+**Sources écartées**
+- Paris Match Belgique/AFP 18/12 (soutien de Bernard Cazeneuve) : aucune mesure du candidat citée.
+- Public Sénat « Place publique appelle la gauche à se réunir le 20 décembre » : article du 09/12/2018, hors période.
+- La Gazette France/AFP 15/09/2026 (pouvoir d'achat) : hors période et sans citation directe ; la baisse de CSG financée par les méga-héritages est déjà couverte (pouvoir_achat-001).
+- Toute l'Europe (mention du vote à la majorité qualifiée dans l'entretien) : analyse, non utilisée ; le propos est confirmé à la source primaire.
+- ÉlyséeScope, votons-2027.fr, Economie Matin : agrégateurs ou billets critiques, sans source primaire.
+- Résultats antérieurs au 18/12 (LCP 07/12 et 11/12, Libération 05/12, Public Sénat sur Bouamrane 03/12, Euronews 06/12, Sud Radio, Le Temps, Acteurs publics, Latin Times, Reporterre, Terre-net, Réussir, Pleinchamp) : déjà connus, hors thème ou sans mesure nouvelle ; aucune annonce antérieure au 18/12 supplémentaire retenue.
+- Résumés de résultats de recherche seuls (SMIC à 1 700 € net attribué à un autre candidat, conférences salariales, taxe Amazon, emprunt de 500 Md€ pour la défense de 2025, etc.) : jamais lus à la source ou hors période, non retenus.
+
+**Programme** : aucun nouveau volet publié depuis le 18/12. La page glucks2027.fr/revolution-ecologique/ présente toujours le livret comme « première partie » ; l'accueil annonce un meeting à Toulouse le dimanche 31/01/2027 (Zénith) ; présentation du programme attendue en janvier 2027 (source antérieure déjà citée plus haut). `programme_publie` reste false, `url_programme` et `date_programme` inchangés.
+
+**Thèmes sans nouveauté (18-21/12)** : economie_fiscalite, travail_retraites, pouvoir_achat, sante, education, securite_justice, immigration, ecologie_energie, logement, agriculture (toujours aucune proposition identifiée ; volet agriculture du plan écologique non paru).
+
+**Situation de la candidature** : aucun indice de retrait de Glucksmann. Contexte : soutien de Bernard Cazeneuve annoncé le 18/12 (conférence de presse à Paris, « non-ralliement » selon lui) ; le candidat dit vouloir rassembler jusqu'aux centristes ; l'éventuelle candidature de François Hollande (non déclaré) est évoquée ; Karim Bouamrane s'est retiré le 03/12 et l'a rallié (hors période). Rien de tout cela n'a été reporté dans les fichiers de données.
+
+**Difficultés** : résultats de recherche pauvres en contenu daté de la période (peu d'articles du 18 au 21/12) ; archives non demandées (consigne).

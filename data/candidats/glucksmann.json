@@ -26,7 +26,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-002",
@@ -36,17 +36,17 @@
         "pouvoir_achat"
       ],
       "niveau": "orientation",
-      "texte": "Instaurer une contribution supplémentaire sur les très gros héritages (« méga-héritages ») pour financer la baisse de la CSG sur les salaires.",
+      "texte": "Financer la baisse de la CSG sur les salaires par une contribution sur les très gros héritages (« méga-héritages »).",
       "chiffrage": null,
-      "source_url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
-      "archive_url": "https://web.archive.org/web/20261214001011/https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+      "source_url": "https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/",
+      "archive_url": "https://web.archive.org/web/20261214001156/https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/",
       "archive_note": null,
-      "source_titre": "Public Sénat - « Jupiter c'est fini, place au collectif » : premier grand meeting de campagne de Raphaël Glucksmann",
+      "source_titre": "Times of Israël (AFP) - Glucksmann promet un chemin pour éviter un second tour suicidaire entre RN et LFI",
       "type_source": "presse_citation",
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-003",
@@ -115,7 +115,7 @@
         "europe_international_defense"
       ],
       "niveau": "orientation",
-      "texte": "Décréter un « état d'urgence industriel » pour relocaliser des usines et répondre à la concurrence chinoise.",
+      "texte": "Mettre en œuvre un « état d'urgence industriel ».",
       "chiffrage": null,
       "source_url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
       "archive_url": "https://web.archive.org/web/20261214001011/https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
@@ -125,7 +125,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-001",
@@ -143,7 +143,7 @@
       "porte_parole": null,
       "date": "2026-08-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-002",
@@ -202,27 +202,6 @@
       "verifie": true
     },
     {
-      "id": "glucksmann-travail_retraites-005",
-      "candidat": "glucksmann",
-      "theme_principal": "travail_retraites",
-      "themes_secondaires": [
-        "institutions_democratie",
-        "pouvoir_achat"
-      ],
-      "niveau": "mesure",
-      "texte": "Indexer le point d'indice de la fonction publique sur l'inflation.",
-      "chiffrage": null,
-      "source_url": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/",
-      "archive_url": null,
-      "archive_note": "Capture Wayback inexistante ; demande /save/ refusée (HTTP 520) le 2026-12-18",
-      "source_titre": "Acteurs publics - Raphaël Glucksmann veut que le maire ne soit plus l'obligé du préfet",
-      "type_source": "presse_citation",
-      "porte_parole": null,
-      "date": "2026-12-06",
-      "historique": [],
-      "verifie": false
-    },
-    {
       "id": "glucksmann-pouvoir_achat-001",
       "candidat": "glucksmann",
       "theme_principal": "pouvoir_achat",
@@ -231,7 +210,7 @@
         "travail_retraites"
       ],
       "niveau": "mesure",
-      "texte": "Augmenter de 85 à 150 euros par mois le salaire net des salariés gagnant moins de 4 000 euros nets, à partir du 1er septembre 2027, par une baisse de la CSG.",
+      "texte": "Augmenter de 85 à 150 euros le salaire net des salariés gagnant moins de 4 000 euros nets par mois.",
       "chiffrage": null,
       "source_url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
       "archive_url": "https://web.archive.org/web/20261214001011/https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
@@ -248,7 +227,7 @@
           "archive_url": "https://web.archive.org/web/20261213235738/https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-002",
@@ -295,7 +274,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-004",
@@ -355,7 +334,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-sante-001",
@@ -391,7 +370,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-sante-003",
@@ -409,7 +388,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-001",
@@ -429,7 +408,7 @@
       "porte_parole": null,
       "date": "2026-08-31",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-002",
@@ -447,7 +426,7 @@
       "porte_parole": null,
       "date": "2026-08-23",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-003",
@@ -467,7 +446,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-004",
@@ -485,7 +464,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-005",
@@ -503,7 +482,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-securite_justice-001",
@@ -553,7 +532,7 @@
         "travail_retraites"
       ],
       "niveau": "mesure",
-      "texte": "Régulariser de plein droit, avec une carte de séjour « salarié », les travailleurs sans papiers justifiant de six mois d'activité sur les 24 derniers mois (environ 300 000 personnes).",
+      "texte": "Régulariser les travailleurs sans papiers justifiant de six mois d'activité sur les 24 derniers mois, avec une carte de séjour « salarié ».",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000",
       "archive_url": "https://web.archive.org/web/20261214000725/https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000",
@@ -563,7 +542,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-logement-001",
@@ -584,7 +563,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-logement-002",
@@ -632,7 +611,7 @@
         "institutions_democratie"
       ],
       "niveau": "mesure",
-      "texte": "Inscrire la « République écologique » et un état d'urgence écologique à l'article 1er de la Constitution dans les 100 premiers jours.",
+      "texte": "Inscrire la « République écologique » à l'article 1er de la Constitution dans les 100 premiers jours.",
       "chiffrage": null,
       "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
       "archive_url": "https://web.archive.org/web/20261214000815/https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
@@ -642,7 +621,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-003",
@@ -680,7 +659,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-005",
@@ -705,7 +684,7 @@
           "archive_url": "https://web.archive.org/web/20261213235822/https://lcp.fr/actualites/presidentielle-2027-s-il-gagne-raphael-glucksmann-engagera-les-100-jours-de-la"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-006",
@@ -766,7 +745,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-004",
@@ -776,17 +755,17 @@
         "securite_justice"
       ],
       "niveau": "orientation",
-      "texte": "Renforcer nettement le soutien militaire et financier de la France et de l'Europe à l'Ukraine.",
+      "texte": "Accroître l'aide à l'Ukraine.",
       "chiffrage": null,
-      "source_url": "https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
-      "archive_url": "https://web.archive.org/web/20261211025055/https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
       "archive_note": null,
-      "source_titre": "Euronews - Presidential candidate Raphaël Glucksmann: France's vote will shape Europe's destiny",
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
       "type_source": "interview",
       "porte_parole": null,
-      "date": "2026-11-26",
+      "date": "2026-12-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-005",
@@ -794,17 +773,17 @@
       "theme_principal": "europe_international_defense",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Saisir environ 210 milliards d'euros d'avoirs publics russes gelés pour financer l'aide à l'Ukraine.",
-      "chiffrage": "Environ 210 milliards d'euros (avoirs mobilisés)",
-      "source_url": "https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
-      "archive_url": "https://web.archive.org/web/20261211025055/https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
+      "texte": "Saisir les 210 milliards d'euros d'avoirs publics russes gelés et les affecter à l'aide à l'Ukraine.",
+      "chiffrage": "210 milliards d'euros d'avoirs gelés",
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
       "archive_note": null,
-      "source_titre": "Euronews - Presidential candidate Raphaël Glucksmann: France's vote will shape Europe's destiny",
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
       "type_source": "interview",
       "porte_parole": null,
-      "date": "2026-11-26",
+      "date": "2026-12-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-006",
@@ -812,13 +791,13 @@
       "theme_principal": "europe_international_defense",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Protéger une partie de l'espace aérien ukrainien contre les missiles et drones russes, dans le cadre d'une coopération militaire européenne élargie.",
+      "texte": "Protéger une partie de l'espace aérien de Kiev contre les missiles et drones russes, dans le cadre d'une coopération militaire européenne élargie.",
       "chiffrage": null,
       "source_url": "https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
       "archive_url": "https://web.archive.org/web/20261211025055/https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
       "archive_note": null,
       "source_titre": "Euronews - Presidential candidate Raphaël Glucksmann: France's vote will shape Europe's destiny",
-      "type_source": "interview",
+      "type_source": "presse_citation",
       "porte_parole": null,
       "date": "2026-11-26",
       "historique": [],
@@ -840,7 +819,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-002",
@@ -876,7 +855,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-004",
@@ -894,7 +873,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-005",
@@ -912,7 +891,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-006",
@@ -932,7 +911,63 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "glucksmann-europe_international_defense-007",
+      "candidat": "glucksmann",
+      "theme_principal": "europe_international_defense",
+      "themes_secondaires": [
+        "institutions_democratie"
+      ],
+      "niveau": "mesure",
+      "texte": "Supprimer le droit de veto au Conseil européen, afin qu'un seul pays ne puisse plus bloquer une décision européenne.",
+      "chiffrage": null,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_note": null,
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "glucksmann-europe_international_defense-008",
+      "candidat": "glucksmann",
+      "theme_principal": "europe_international_defense",
+      "themes_secondaires": [],
+      "niveau": "orientation",
+      "texte": "Affirmer la dimension européenne de la dissuasion nucléaire française, sans la mutualiser entre les Vingt-Sept.",
+      "chiffrage": null,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_note": null,
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "glucksmann-institutions_democratie-007",
+      "candidat": "glucksmann",
+      "theme_principal": "institutions_democratie",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Faire élire le président du Conseil constitutionnel par ses pairs, au lieu de le faire nommer par le président de la République.",
+      "chiffrage": null,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_note": null,
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
     }
   ]
 }

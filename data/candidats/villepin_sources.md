@@ -104,3 +104,72 @@ Une capture Wayback Machine existait déjà pour chaque `source_url` utilisée :
 - Requêtes thématiques : 24, soit 2 pour chacun des 12 thèmes.
 - Types de sources consultés : 5 (site de campagne et programme ; discours de déclaration de candidature, via les comptes rendus LCP et Public Sénat ; interviews radio/TV/presse, LCP et AP ; presse citant directement le candidat ; Assemblée et Sénat pour les propositions de loi, sans résultat).
 - Entrées : 72, soit 6 par thème. Il y a 69 mesures et 3 orientations (economie_fiscalite 1, sante 1, europe_international_defense 1).
+
+## Mise à jour 2026-12-21
+
+Période couverte : 18 au 21 décembre 2026. Aucune entrée ajoutée ni modifiée dans `villepin.json`.
+
+### Requêtes réellement faites
+Requêtes générales (5 recherches web + 2 consultations de sites) :
+1. « Dominique de Villepin programme annonce décembre 2026 »
+2. « Villepin meeting campagne présidentielle 2027 décembre »
+3. « Villepin interview "je propose" présidentielle »
+4. « Villepin porte-parole campagne La France humaniste »
+5. « Villepin retrait candidature OR renonce OR ralliement présidentielle 2027 »
+6. Site de campagne https://villepin.fr/ (accueil et actualités) : consulté.
+7. Site du parti https://lafrancehumaniste.fr/ : consulté.
+
+Requêtes thématiques (24, 2 par thème, mode standard) :
+- economie_fiscalite : 8. « Villepin fiscalité impôts annonce candidat 19 décembre 2026 » ; 9. « Villepin budget dette déficit déclaration candidat décembre »
+- travail_retraites : 10. « Villepin retraites candidat déclaration décembre 2026 » ; 11. « Villepin salaires emploi chômage travail candidat 2027 propose »
+- pouvoir_achat : 12. « Villepin pouvoir d'achat prix énergie propose décembre 2026 » ; 13. « Villepin carburants inflation courses ménages candidat »
+- sante : 14. « Villepin santé hôpital médecins déserts médicaux candidat décembre 2026 » ; 15. « Villepin sécurité sociale Ehpad dépendance santé mentale candidat »
+- education : 16. « Villepin école éducation enseignants candidat décembre 2026 » ; 17. « Villepin université jeunesse étudiants proposition candidat »
+- securite_justice : 18. « Villepin sécurité police délinquance candidat décembre 2026 » ; 19. « Villepin justice prisons magistrats proposition candidat »
+- immigration : 20. « Villepin immigration OQTF régularisation candidat décembre 2026 » ; 21. « Villepin immigration asile étrangers propose présidentielle »
+- ecologie_energie : 22. « Villepin écologie climat transition candidat décembre 2026 » ; 23. « Villepin énergie nucléaire éolien électricité candidat 2026 »
+- logement : 24. « Villepin logement loyers HLM candidat décembre 2026 » ; 25. « Villepin logement propriétaires locataires construction propose »
+- agriculture : 26. « Villepin agriculteurs agriculture candidat décembre 2026 » ; 27. « Villepin Mercosur PAC paysans dermatose propose »
+- europe_international_defense : 28. « Villepin Ukraine Russie Gaza politique étrangère candidat décembre 2026 » ; 29. « Villepin Europe défense armée OTAN Trump candidat propose »
+- institutions_democratie : 30. « Villepin institutions Constitution référendum dissolution candidat décembre 2026 » ; 31. « Villepin démocratie vote 16 ans parrainages proportionnelle propose »
+
+Trois requêtes de contrôle (« Dominique de Villepin 20 décembre 2026 » en mode extended, « Villepin parrainages 500 élus décembre 2026 annonce », « Villepin fonds de souveraineté et de solidarité avance 400 euros jeunes ») n'ont PAS été exécutées : le plafond de requêtes web de la session était atteint. Elles ne sont pas comptées.
+
+### Sites et pages lus
+- villepin.fr (accueil) : seule actualité datée = lettre de candidature du 20/11/2026 ; rien entre le 18 et le 21/12.
+- lafrancehumaniste.fr (accueil) : dernières chroniques datées du 18/10, 21/10 et 12/11/2026 ; rien entre le 18 et le 21/12 ; aucun nouveau volet du programme ; aucune désignation de porte-parole.
+- LCP, 17/12/2026, « J'ai fait une grosse bêtise… propositions pour les jeunes » (émission « Brevet présidentiel »).
+- La Gazette de France / AFP, 07/06/2026 (parquet spécialisé violences faites aux femmes et aux enfants).
+- La Gazette de France / AFP, 27/09/2026 (négociation sociale dans la Constitution, retraites).
+- Les autres résultats n'ont été lus que sous forme d'extraits de recherche ; ils n'ont servi à aucune entrée.
+
+### Sources retenues
+Aucune : aucune annonce nouvelle du candidat n'a été trouvée entre le 18 et le 21/12/2026.
+
+### Sources écartées et raison
+- LCP 17/12/2026 (Brevet présidentiel) : **antérieure au 18/12**. Contient, outre le vote à 16 ans (déjà au programme, institutions_democratie-002), une « avance » de 400 € par mois pour les 18-25 ans (1 à 2 ans, remboursable selon les moyens) et un « fonds de souveraineté et de solidarité » doté de quelques dizaines de milliers d'euros par enfant. Ces deux mesures ne figurent pas dans le fichier ; elles relèvent des thèmes éducation, pouvoir d'achat ou économie. Chacun de ces thèmes compte déjà 6 entrées ou plus, donc **non ajoutées** (règle des annonces antérieures au 18/12) ; à signaler au coordinateur. Je n'ai pas pu vérifier si elles sont dans le programme de 258 propositions.
+- Franceinfo 13/12/2026 (abattement fiscal des retraités, relayé par un résumé de recherche et economiematin.fr) : antérieur au 18/12, page non lue ; thème economie_fiscalite à 6 entrées. Non ajoutée.
+- Public Sénat / AFP 27/09/2026 et AFP 07/06/2026 (parquet spécialisé) : **avant la candidature du 20/11** (hors période). Le parquet figure déjà (securite_justice-004).
+- BFMTV 05/04/2026 (carburants) : hors période.
+- Euronews 04/12/2026 (vote à 16 ans) : mentionne le soutien de Villepin, simple répétition de institutions_democratie-002.
+- Agrégateurs et fiches : votons-2027.fr, elyseescope.com, parlons-politique.fr, mediaterranee, unidivers, seloger, ifrap, economiematin, capretraite (programme 2017, sans rapport) : seconde main, non utilisés.
+- Articles de presse sur la candidature du 20/11 (LCP, Public Sénat, Le Temps, ITV/AP, Euronews, AFP) : antérieurs au 18/12, déjà traités dans la collecte du 18/12.
+- Résultats Assemblée nationale, Sénat, info.gouv.fr, vie-publique : textes sans rapport avec le candidat.
+
+### Réaffirmations (aucune nouvelle entrée)
+- Vote à 16 ans (LCP 17/12, Euronews 04/12), antérieure au 18/12 et déjà au programme.
+- Retraites : concertation puis référendum en avril 2028, répété dans plusieurs résumés, déjà couvert (travail_retraites-001).
+
+### Thèmes sans nouveauté dans la période
+Les 12 thèmes : aucune déclaration datée du 18 au 21/12/2026 trouvée.
+
+### Programme
+Aucun nouveau volet. « Réussir à nouveau » (4 parties, 25 chapitres, 258 propositions) reste en ligne, sans volet annoncé « à venir ». `programme_publie` reste true.
+
+### Retrait ou changement de situation
+Aucun indice de retrait, de ralliement ou d'abandon. Les sources rappellent seulement que les 500 parrainages ne sont pas réunis (environ 300 promesses revendiquées en novembre) et des sondages à 1,5-3 %. Aucun porte-parole désigné trouvé.
+
+### Difficultés
+- Les résultats de recherche sont dominés par la couverture du 20/11 ; aucun contenu daté du 18 au 21/12 n'est ressorti.
+- Plafond de requêtes web atteint avant les trois requêtes de contrôle (voir ci-dessus).
+- Le site villepin.fr n'a pas de section actualités détaillée.

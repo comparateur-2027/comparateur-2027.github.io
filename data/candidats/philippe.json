@@ -330,7 +330,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-006",
@@ -442,7 +442,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-006",
@@ -554,7 +554,7 @@
       "porte_parole": null,
       "date": "2026-08-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-006",
@@ -1255,7 +1255,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-institutions_democratie-001",
@@ -1311,7 +1311,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     }
   ]
 }

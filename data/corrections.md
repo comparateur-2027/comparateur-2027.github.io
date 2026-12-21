@@ -8,4 +8,29 @@ Pour signaler une erreur : contact.comparateur2027@proton.me ou un ticket sur le
 
 | Date | Proposition | Correction | Raison |
 |---|---|---|---|
-| — | — | Aucune correction après publication à ce jour. | — |
+| 2026-12-21 | attal-economie_fiscalite-005 | Date de la position antérieure : 3 juillet 2026 au lieu du 2 juillet. | L'article cité situe l'entretien au 3 juillet. |
+| 2026-12-21 | attal-economie_fiscalite-006 | Date : 3 juillet 2026 au lieu du 2 juillet. | Même raison. |
+| 2026-12-21 | attal-education-003 | « Atteindre moins de 20 élèves par classe en primaire, grâce à la baisse démographique » au lieu de « Limiter les classes de primaire à moins de 20 élèves ». | Le candidat décrit un objectif lié à la démographie, pas un plafond. |
+| 2026-12-21 | glucksmann-economie_fiscalite-002 | Texte reformulé (« supplémentaire » supprimé) et source remplacée par la dépêche AFP publiée par Times of Israël. | La source citée ne mentionnait ni les « méga-héritages » ni la CSG. |
+| 2026-12-21 | glucksmann-economie_fiscalite-006 | Finalité (« relocaliser des usines et répondre à la concurrence chinoise ») supprimée. | Absente de la source. |
+| 2026-12-21 | glucksmann-travail_retraites-005 | Proposition retirée (indexation du point d'indice sur l'inflation). | L'article l'attribue au projet du parti Place publique, pas au candidat. |
+| 2026-12-21 | glucksmann-pouvoir_achat-001 | Date d'effet (1er septembre 2027) et moyen (baisse de la CSG) supprimés du texte. | Absents de la source citée. Une dépêche AFP les mentionne, avec une fourchette différente (80 à 150 euros). |
+| 2026-12-21 | glucksmann-immigration-001 | « De plein droit » et « environ 300 000 personnes » supprimés. | Le premier terme est absent de la source ; le chiffre est une estimation du groupe PS, pas du candidat. |
+| 2026-12-21 | glucksmann-ecologie_energie-002 | « État d'urgence écologique » supprimé. | Absent de la source citée ; une entrée = une mesure. |
+| 2026-12-21 | glucksmann-europe_international_defense-004 | « Accroître l'aide à l'Ukraine » ; source remplacée par l'entretien du candidat au Grand Continent (18 décembre 2026). | La source précédente était une paraphrase de journaliste. |
+| 2026-12-21 | glucksmann-europe_international_defense-005 | Texte précisé (210 milliards d'euros d'avoirs publics russes) ; même changement de source. | Même raison. |
+| 2026-12-21 | glucksmann-europe_international_defense-006 | « Espace aérien de Kiev » au lieu de « espace aérien ukrainien » ; type de source : presse. | Conformité à la source, qui rapporte la mesure sans citer le candidat sur ce point. Entrée laissée non vérifiée. |
+| 2026-12-21 | lepen-pouvoir_achat-002 | Découpée : la gratuité des services bancaires essentiels reste ici, les amendes passent dans lepen-pouvoir_achat-007. | Une entrée = une mesure. |
+| 2026-12-21 | lepen-sante-002 | « Hôpital pédiatrique doté d'un service d'urgence » (formulation de la source). | Conformité à la source. |
+| 2026-12-21 | lepen-securite_justice-006 | Décret et lieux visés ajoutés ; classée « mesure » ; l'interdiction des Frères musulmans passe dans lepen-securite_justice-007. | Texte incomplet et deux mesures regroupées. |
+| 2026-12-21 | lepen-ecologie_energie-001 | « Et l'exploitation » supprimé. | La source ne vise que la recherche d'hydrocarbures. |
+| 2026-12-21 | lepen-europe_international_defense-006 | Reformulée : président « garant du patrimoine national », avec les deux interdictions qui en découlent. | « Tout partage de la dissuasion » allait au-delà de la source, qui vise un transfert de propriété. |
+| 2026-12-21 | lepen-institutions_democratie-005 | « Envisager un retour au septennat » au lieu de « Rétablir le septennat ». | La candidate parle de réflexions en cours. |
+| 2026-12-21 | lepen-institutions_democratie-006 | Découpée : l'interdiction du communautarisme passe dans lepen-institutions_democratie-007. | Deux mesures ; la source ne dit pas que cette interdiction serait inscrite dans la Constitution. |
+| 2026-12-21 | lisnard-travail_retraites-004 | Source remplacée (compte rendu de l'émission BFMTV-Le Figaro du 22 novembre 2026) ; chiffrage de 30 milliards supprimé. | L'article précédent ne citait pas directement le candidat ; le chiffrage n'est pas dans la nouvelle source. |
+| 2026-12-21 | lisnard-travail_retraites-006 | « Envisager de revaloriser… » au lieu de « Revaloriser… ». | La source dit « évoqué ». |
+| 2026-12-21 | melenchon-economie_fiscalite-001 | Chiffrage : « annuelles » supprimé. | Absent de la source, qui porte sur le budget rectificatif 2027. |
+| 2026-12-21 | melenchon-pouvoir_achat-006 | Chiffrage : « sur l'année » au lieu de « par an ». | Même raison. |
+| 2026-12-21 | melenchon-sante-004 | « Avec la création de 10 000 postes » au lieu de « en incluant ». | La source ne dit pas que les postes sont compris dans les 3 milliards. |
+| 2026-12-21 | retailleau-immigration-008 | « Dans le cadre de l'immigration familiale » au lieu de « rejoignant un étranger ». | La source vise aussi les conjoints de Français. |
+| 2026-12-21 | villepin-economie_fiscalite-006 | « Notamment sur l'héritage » supprimé. | L'expression vient de l'intervieweur. |

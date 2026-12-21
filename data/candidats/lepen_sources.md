@@ -305,3 +305,68 @@ Aucun : les 12 thèmes ont au moins une entrée. Le thème **santé** reste peu 
   - interviews ;
   - presse citant directement la candidate ;
   - Assemblée nationale (recherche faite, aucune PPL dans la période).
+
+## Mise à jour 2026-12-21
+
+Période recherchée : du 18 au 21 décembre 2026 inclus. Résultat : aucune entrée ajoutée ni modifiée dans `lepen.json`.
+
+### Requêtes exécutées (WebSearch, mode standard)
+
+Requêtes générales (6) :
+1. Marine Le Pen annonce programme présidentielle 2027
+2. Marine Le Pen meeting discours 19 décembre 2026
+3. Marine Le Pen interview 20 décembre 2026
+4. Marine Le Pen propose décembre 2026
+5. Marine Le Pen porte-parole campagne nommé retrait candidature
+6. Marine Le Pen Europe 1 CNews 18 décembre Mercosur Ukraine Bardella
+
+Requêtes thématiques (24, 2 par thème) :
+- Économie et fiscalité : 7. Marine Le Pen économie impôts proposition annonce ; 8. Marine Le Pen fiscalité entreprises baisse impôts décembre
+- Travail et retraites : 9. Marine Le Pen retraites travail salaires annonce décembre ; 10. Marine Le Pen chômage assurance chômage emploi proposition
+- Pouvoir d'achat : 11. Marine Le Pen pouvoir d'achat annonce ; 12. Marine Le Pen prix carburants énergie factures Noël
+- Santé : 13. Marine Le Pen santé hôpital médecins proposition ; 14. Marine Le Pen déserts médicaux urgences soignants candidate 2027
+- Éducation : 15. Marine Le Pen école éducation enseignants annonce candidate ; 16. Marine Le Pen universités baccalauréat jeunes lycée décembre 2026
+- Sécurité et justice : 17. Marine Le Pen sécurité police justice prisons annonce décembre 2026 ; 18. Marine Le Pen narcotrafic délinquance mineurs peines proposition candidate
+- Immigration : 19. Marine Le Pen immigration annonce décembre 2026 ; 20. Marine Le Pen étrangers regroupement familial naturalisation titre de séjour proposition
+- Écologie et énergie : 21. Marine Le Pen écologie énergie nucléaire éolien annonce décembre 2026 ; 22. Marine Le Pen climat transition écologique électricité prix candidate interview
+- Logement : 23. Marine Le Pen logement HLM loyers construction annonce ; 24. Marine Le Pen propriétaires location immobilier fiscalité décembre 2026
+- Agriculture : 25. Marine Le Pen agriculteurs Mercosur annonce décembre 2026 ; 26. Marine Le Pen agriculture éleveurs dermatose PAC FNSEA proposition candidate
+- Europe, international et défense : 27. Marine Le Pen défense armée Ukraine OTAN annonce décembre 2026 ; 28. Marine Le Pen Union européenne budget Mercosur Macron légitimité propose
+- Institutions et démocratie : 29. Marine Le Pen institutions Constitution référendum proportionnelle décembre 2026 ; 30. Marine Le Pen démocratie Parlement réforme présidentielle septennat 49.3 proposition
+
+Une 31e requête (dates « 19, 20, 21 décembre » + RN) n'a pas été exécutée : le quota de recherches de la session était épuisé. Elle n'a pas été remplacée par une autre méthode de recherche.
+
+### Sites consultés (WebFetch)
+- marinelepen.com : accueil, /actualites (première page seulement), /deplacements, /medias.
+- Discours de Colmar (18/12/2026) : https://marinelepen.com/actualites/discours-de-colmar-banquet-de-noel
+- dhnet.be (dernières dépêches, pages 1 et 2) et lagazettefrance.fr (accueil) : pages d'index consultées pour repérer des dépêches du 18 au 21 décembre. Aucune ne concerne la candidate.
+
+### Sources retenues
+Aucune nouvelle. Le seul document du site daté de la période est le discours de Colmar (18/12/2026, banquet de Noël). Il est festif : défense des fêtes populaires, des affiches « Joyeux Noël » et du sapin, banquets militants, refus d'une vie sociale « uniquement numérique ». Il contient une phrase sur l'Alsace qui devrait « exister institutionnellement », sans mesure précise ni modalité. Le thème institutions compte déjà 6 entrées et cette phrase n'est pas mise en avant comme proposition. Je ne l'ai donc pas ajoutée.
+
+### Sources écartées
+- Résultats de recherche datés du 12 au 13 décembre (Mayotte, budget de l'UE, légitimité de Macron) et du 9 décembre (Grand Continent, RIP) : antérieurs au 18/12. Les thèmes concernés ont déjà au moins 6 entrées. Les mesures de Mayotte sont déjà dans le fichier (santé 002/003, immigration 002).
+- Passage à Mayotte (« expulsion définitive de tout étranger condamné ») : déjà couvert par immigration-003 (25/10) ; simple répétition.
+- Émissions listées sur /medias : 15/12 (Réunion la 1ère, « suppression de l'octroi de mer »), 16/12 (BFMTV), 17/12 (vidéo de bilan de Mayotte). Antérieures au 18/12 et vidéos non visionnées. Elles sont à examiner à la prochaine mise à jour si un thème descend sous 6 entrées. Les thèmes de l'octroi de mer (Outre-mer) et de la BFMTV sont signalés ici sans entrée.
+- Déplacement du 18/12 à Schwabwiller (visite d'un site géothermique) : seule la ligne du calendrier de /deplacements l'indique. Je n'ai trouvé aucun compte rendu ni propos de la candidate. Aucune entrée.
+- ÉlyséeScope, votons-2027.fr, SeLoger, Moneyvox, Sud Radio, Reporterre, franceinfo, Le Quotidien du Médecin, Public Sénat (analyses), pages 2017/2022 de l'Institut Montaigne : agrégateurs, analyses ou contenus hors période, comme dans le passage précédent. Aucun article lu en entier.
+- Europe 1 / CNews « La France en Face » du 18/12 (résultat de recherche : interview Mercosur, Ukraine, Europe) : le résultat est daté d'un jeudi 18 décembre et son année est incertaine (le 18/12/2025 était un jeudi, le 18/12/2026 est un vendredi). Il s'agit très probablement de 2025, donc antérieur à la candidature. Écarté.
+
+### Réaffirmations
+Aucune réaffirmation identifiée dans la période (aucun contenu daté du 18 au 21/12 contenant une mesure).
+
+### Thèmes sans nouveauté
+Les 12 thèmes : aucune annonce nouvelle trouvée du 18 au 21 décembre.
+
+### Programme
+Aucun programme ni nouveau volet publié depuis le 18/12. Le site n'a pas de rubrique « programme ». `programme_publie` reste `false`. Une page d'accueil annonce un meeting à Vannes le 16 janvier 2027.
+
+### Situation et retrait
+- Aucun indice de retrait de candidature ou de changement de situation.
+- Le résultat de recherche du 18/12 mentionnait que la Cour de cassation examinait les QPC le 16/12/2026 : non vérifié, aucune page ouverte (point déjà noté en section 1).
+- Les communiqués de nominations du 5 novembre et du 27 novembre 2026 sont listés sur /actualites mais n'ont pas été ouverts. Ils sont antérieurs à la période. Le tableau des porte-parole (section 2) n'est donc pas mis à jour pour ces deux dates.
+
+### Difficultés
+- Les résultats de recherche sont maigres pour le 18-21 décembre : aucune dépêche de la période ne mentionne la candidate. Le mode « extended » n'a pas été utilisé, car le quota de recherches s'est épuisé.
+- La liste /actualites est tronquée (« Voir plus ») ; seule la première page a été lue.
+- Les vidéos du site n'ont pas été visionnées.

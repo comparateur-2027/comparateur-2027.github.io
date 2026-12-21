@@ -96,3 +96,69 @@ Aucun thème n'est vide. `institutions_democratie` ne compte que 2 entrées : le
 - Requêtes thématiques : 24, soit 2 par thème pour les 12 thèmes
 - Types de sources consultés : 5 (site de campagne/programme ; site du parti ; interviews radio/TV/presse rapportées avec citation directe ; presse citant directement ; recherche Assemblée/Sénat pour d'éventuelles propositions de loi, sans résultat pour la période). Aucun discours intégral n'a été trouvé en ligne (meetings de Paris le 5 juillet 2026, Marseille, Reims, Lille) : seuls des comptes rendus de presse sans texte complet, non retenus.
 - Entrées : 68 (62 mesures, 6 orientations)
+
+## Mise à jour 2026-12-21
+Période couverte : 18 au 21 décembre 2026. Aucune entrée ajoutée ni modifiée dans `philippe.json`.
+
+### Requêtes réellement faites (WebSearch, mode standard)
+Générales (5) :
+1. Édouard Philippe programme présidentielle annonce décembre 2026
+2. Édouard Philippe meeting 20 décembre 2026
+3. Édouard Philippe interview 19 décembre 2026
+4. Édouard Philippe propose nouvelle mesure candidat Horizons
+5. Édouard Philippe porte-parole campagne retrait candidature
+
+Thématiques (24, 2 par thème) :
+6. impôts fiscalité annonce décembre 2026 ; 7. dette déficit dépenses publiques « Le Pari de la vérité » (economie_fiscalite)
+8. retraites travail 180 jours livre proposition ; 9. chômage salaires emploi annonce décembre (travail_retraites)
+10. pouvoir d'achat familles annonce décembre 2026 ; 11. salaires prix énergie carburants candidat (pouvoir_achat)
+12. santé hôpital médecins annonce décembre 2026 ; 13. Ehpad dépendance fin de vie proposition (sante)
+14. école enseignants annonce décembre 2026 ; 15. université lycée apprentissage proposition candidat (education)
+16. sécurité police justice annonce décembre 2026 ; 17. prison narcotrafic magistrats candidat proposition (securite_justice)
+18. immigration annonce décembre 2026 ; 19. asile nationalité droit du sol proposition candidat (immigration)
+20. nucléaire énergie écologie annonce décembre 2026 ; 21. climat éoliennes transports transition proposition candidat (ecologie_energie)
+22. logement HLM construction annonce décembre 2026 ; 23. locataires propriétaires loyers proposition candidat (logement)
+24. agriculteurs agriculture annonce décembre 2026 ; 25. Mercosur FNSEA eau pesticides proposition (agriculture)
+26. défense Europe Ukraine annonce décembre 2026 ; 27. OTAN Russie Trump armée budget défense candidat (europe_international_defense)
+28. institutions référendum Constitution proportionnelle annonce décembre 2026 ; 29. dissolution Parlement Premier ministre 49.3 mandat proposition candidat (institutions_democratie)
+
+Deux requêtes supplémentaires tentées (« Édouard Philippe Colmar réunion publique » et une requête en mode extended sur les dernières déclarations) n'ont pas pu être exécutées : le plafond de recherches web de la session était atteint.
+
+### Sites consultés (WebFetch)
+- edouardphilippe.fr/programme : 18 pages thématiques, aucun « à venir » ni volume 2 mentionné sur la page, dernière mise à jour affichée le 30 novembre 2026, rien après le 17 décembre.
+- edouardphilippe.fr (accueil) : aucune actualité datée du 18 au 21 décembre. Réunion publique à Colmar annoncée le lundi 21 décembre, puis Haguenau le 22 décembre. Pas de compte rendu disponible.
+- lcp.fr, page du mot-clé Édouard Philippe : aucun article daté du 18 au 21 décembre sur une mesure.
+- LCP, 18 déc. 2026 (« comment ils veulent faire parler d'eux aux repas de Noël ») : lancement d'une application mobile le 17 décembre, jeu « À table », boutique en ligne. Aucune mesure précise. Écarté.
+
+### Sources retenues
+Aucune. Aucune annonce programmatique nouvelle du candidat ou d'un porte-parole désigné n'a été trouvée entre le 18 et le 21 décembre.
+
+### Sources écartées
+- Résultats de recherche (extraits seulement, pages non ouvertes) sur le discours du 2 décembre devant France Industrie (economiematin.fr) : propos antérieurs au 18/12 et qui reprennent la mesure déjà présente (philippe-economie_fiscalite-001). Rien à ajouter.
+- Résultats du 3 décembre sur un rendez-vous avec les Jeunes agriculteurs (Réussir) : extrait ambigu (Premier ministre en exercice ou candidat), antérieur au 18/12, page non lue. Non retenu.
+- Annonce d'Emmanuel Macron du 8 décembre (huit EPR2 supplémentaires) : propos d'un autre responsable, pas du candidat.
+- Déplacement en Allemagne les 10 et 11 décembre (rencontre avec le chancelier Merz) : antérieur à la période, page non lue, aucune mesure précise.
+- Pages ÉlyséeScope, votons-2027.fr, parlons-politique.fr, moneyvox, batiweb, econostrum, journaldunet, algerie360 : agrégateurs ou synthèses de tiers, comme déjà écartés lors de la collecte du 18/12.
+- Résultats datant de sa période de Premier ministre (2017-2020) : hors période.
+
+### Réaffirmations (non ajoutées)
+- Le livre « Le Pari de la vérité » (publié le 9 décembre) et l'entretien du 9 décembre : article 11 bis (institutions-001, déjà présent). Antérieurs à la période.
+- Aucune réaffirmation datée du 18 au 21 décembre n'a été trouvée.
+
+### Annonces antérieures au 18/12 absentes du fichier
+Aucune identifiée avec une source lue. Pour mémoire, institutions_democratie (2 entrées) et pouvoir_achat (5 entrées) sont les seuls thèmes sous le seuil de 6 : aucune annonce antérieure ou nouvelle exploitable n'a été trouvée pour eux.
+
+### Thèmes sans nouveauté sur la période
+Les 12 thèmes : economie_fiscalite, travail_retraites, pouvoir_achat, sante, education, securite_justice, immigration, ecologie_energie, logement, agriculture, europe_international_defense, institutions_democratie.
+
+### Statut du programme
+Inchangé : `programme_publie = false` (volume 1 du 18 novembre 2026 ; le site indique que le programme s'enrichira pendant la campagne, sans volume 2 nommé sur la page). Aucun nouveau volet paru depuis le 18/12.
+
+### Signalements
+- Retrait de candidature : aucun indice. Les résultats parlent d'une primaire de la droite et du centre que Philippe refuse, et de 187 parlementaires souhaitant un débat en janvier 2027 entre Lisnard, Retailleau, Attal et Philippe.
+- Changement de situation : LCP (30 oct. 2026, titre vu dans la liste) indique qu'il a été placé sous le statut de témoin assisté dans une enquête pour soupçons de détournement de fonds publics. Antérieur à la période, article non ouvert, à vérifier. Rien n'a été modifié.
+
+### Difficultés
+- Plafond de recherches web atteint avant la fin ; le compte rendu de la réunion de Colmar du 21 décembre n'a donc pas pu être cherché.
+- La plupart des pages d'articles n'ont pas été ouvertes (les résultats ne contenaient pas d'annonce datée de la période), d'où l'absence d'entrée.
+- Le résumé de recherche d'un résultat désigne à tort Philippe comme « maire de Cannes » (erreur du moteur, il s'agit de David Lisnard).

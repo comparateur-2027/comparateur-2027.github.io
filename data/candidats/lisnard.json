@@ -24,7 +24,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-002",
@@ -42,7 +42,7 @@
       "porte_parole": null,
       "date": "2026-12-01",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-003",
@@ -60,7 +60,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-004",
@@ -78,7 +78,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-005",
@@ -98,7 +98,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-006",
@@ -116,7 +116,7 @@
       "porte_parole": null,
       "date": "2026-12-01",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-001",
@@ -134,7 +134,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-002",
@@ -152,7 +152,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-003",
@@ -170,7 +170,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-004",
@@ -179,16 +179,16 @@
       "themes_secondaires": [],
       "niveau": "mesure",
       "texte": "Affecter 3 points de cotisation retraite à la capitalisation et 24 points à la répartition.",
-      "chiffrage": "Besoin de financement de la transition évoqué : 30 milliards d'euros (annoncé par le candidat)",
-      "source_url": "https://www.economiematin.fr/david-lisnard-retraites-capitalisation-65-ans-bfmtv",
-      "archive_url": "https://web.archive.org/web/20261218082036/https://www.economiematin.fr/david-lisnard-retraites-capitalisation-65-ans-bfmtv",
+      "chiffrage": null,
+      "source_url": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+      "archive_url": "https://web.archive.org/web/20261221083350/https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
       "archive_note": null,
-      "source_titre": "Économie Matin – « Retraites : David Lisnard veut consacrer trois points de cotisation à la capitalisation » (Grand Oral 2027, BFMTV, 22/11/2026)",
-      "type_source": "presse_citation",
+      "source_titre": "« David Lisnard sur BFMTV-Le Figaro : « Je veux faire le ménage au sommet de l'État » » (Grand Oral, 22/11/2026) – compte rendu publié par Nouvelle Énergie le 23/11/2026",
+      "type_source": "interview",
       "porte_parole": null,
       "date": "2026-11-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-005",
@@ -206,7 +206,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-006",
@@ -216,7 +216,7 @@
         "pouvoir_achat"
       ],
       "niveau": "mesure",
-      "texte": "Revaloriser moins que l'inflation, de façon partielle et provisoire, les pensions supérieures à 2 200 euros par mois.",
+      "texte": "Envisager de revaloriser moins que l'inflation, de façon partielle et provisoire, les pensions supérieures à 2 200 euros par mois.",
       "chiffrage": null,
       "source_url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
       "archive_url": "http://web.archive.org/web/20261214010211/https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
@@ -226,7 +226,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-pouvoir_achat-001",
@@ -253,7 +253,7 @@
           "archive_url": "http://web.archive.org/web/20261214010015/https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-pouvoir_achat-002",
@@ -273,7 +273,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-pouvoir_achat-003",
@@ -311,7 +311,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-001",
@@ -331,7 +331,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-002",
@@ -367,7 +367,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-004",
@@ -425,7 +425,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-001",
@@ -443,7 +443,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-002",
@@ -461,7 +461,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-003",
@@ -479,7 +479,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-004",
@@ -497,7 +497,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-005",
@@ -515,7 +515,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-001",
@@ -533,7 +533,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-002",
@@ -551,7 +551,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-003",
@@ -569,7 +569,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-004",
@@ -587,7 +587,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-005",
@@ -605,7 +605,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-006",
@@ -623,7 +623,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-001",
@@ -641,7 +641,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-002",
@@ -659,7 +659,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-003",
@@ -677,7 +677,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-004",
@@ -697,7 +697,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-005",
@@ -717,7 +717,7 @@
       "porte_parole": null,
       "date": "2026-06-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-006",
@@ -737,7 +737,7 @@
       "porte_parole": null,
       "date": "2026-06-29",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-001",
@@ -773,7 +773,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-003",
@@ -791,7 +791,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-004",
@@ -811,7 +811,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-005",
@@ -831,7 +831,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-006",
@@ -851,7 +851,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-logement-001",
@@ -869,7 +869,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-logement-002",
@@ -887,7 +887,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-001",
@@ -905,7 +905,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-002",
@@ -943,7 +943,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-004",
@@ -963,7 +963,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-005",
@@ -983,7 +983,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-001",
@@ -1001,7 +1001,7 @@
       "porte_parole": null,
       "date": "2026-06-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-002",
@@ -1041,7 +1041,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-004",
@@ -1059,7 +1059,7 @@
       "porte_parole": null,
       "date": "2026-06-29",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-005",
@@ -1077,7 +1077,7 @@
       "porte_parole": null,
       "date": "2026-06-29",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-006",
@@ -1095,7 +1095,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-001",
@@ -1113,7 +1113,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-002",
@@ -1131,7 +1131,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-003",
@@ -1149,7 +1149,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-004",
@@ -1169,7 +1169,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-005",
@@ -1187,7 +1187,7 @@
       "porte_parole": null,
       "date": "2026-11-03",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-006",
@@ -1207,7 +1207,25 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "lisnard-education-006",
+      "candidat": "lisnard",
+      "theme_principal": "education",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Instaurer un examen de passage en sixième.",
+      "chiffrage": null,
+      "source_url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+      "archive_url": "https://web.archive.org/web/20261221082911/https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+      "archive_note": null,
+      "source_titre": "« Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative » – entretien republié par Nouvelle Énergie (date de l'entretien non précisée ; date retenue = publication sur le site, 18/12/2026)",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18",
+  "maj": "2026-12-21",
   "candidats": [
     {
       "id": "attal",
@@ -240,13 +240,13 @@
       "date": "2026-12-02",
       "historique": [
         {
-          "date": "2026-07-02",
+          "date": "2026-07-03",
           "texte": "Supprimer 100 000 postes dans la fonction publique d'État (non-remplacement de départs à la retraite, plan de départs volontaires), pour 7 Md€ d'économies annoncées ; Éducation, Armées, Justice et Intérieur épargnés.",
           "source_url": "https://www.publicsenat.fr/actualites/politique/reduction-de-nombre-de-fonctionnaires-le-virage-a-180-degres-de-gabriel-attal",
           "archive_url": "http://web.archive.org/web/20261209025211/https://www.publicsenat.fr/actualites/politique/reduction-de-nombre-de-fonctionnaires-le-virage-a-180-degres-de-gabriel-attal"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-economie_fiscalite-006",
@@ -264,9 +264,9 @@
       "source_titre": "Public Sénat – Réduction du nombre de fonctionnaires (entretien de G. Attal au Parisien)",
       "type_source": "presse_citation",
       "porte_parole": null,
-      "date": "2026-07-02",
+      "date": "2026-07-03",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-travail_retraites-001",
@@ -284,7 +284,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-travail_retraites-002",
@@ -472,7 +472,7 @@
       "porte_parole": null,
       "date": "2026-08-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-pouvoir_achat-006",
@@ -638,7 +638,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-education-003",
@@ -646,7 +646,7 @@
       "theme_principal": "education",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Limiter les classes de primaire à moins de 20 élèves.",
+      "texte": "Atteindre moins de 20 élèves par classe en primaire, grâce à la baisse démographique.",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/presidentielle-retour-du-certificat-d-etudes-revalorisation-des-salaires-ce-que-propose",
       "archive_url": "http://web.archive.org/web/20261126210208/https://lcp.fr/actualites/presidentielle-retour-du-certificat-d-etudes-revalorisation-des-salaires-ce-que-propose",
@@ -656,7 +656,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-education-004",
@@ -712,7 +712,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-securite_justice-001",
@@ -840,7 +840,7 @@
       "porte_parole": null,
       "date": "2026-05-26",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-immigration-002",
@@ -858,7 +858,7 @@
       "porte_parole": null,
       "date": "2026-05-26",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-immigration-003",
@@ -988,7 +988,7 @@
       "porte_parole": null,
       "date": "2026-08-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-004",
@@ -1008,7 +1008,7 @@
       "porte_parole": null,
       "date": "2026-08-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-005",
@@ -1026,7 +1026,7 @@
       "porte_parole": null,
       "date": "2026-08-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-ecologie_energie-006",
@@ -1232,7 +1232,7 @@
       "porte_parole": null,
       "date": "2026-06-05",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-agriculture-006",
@@ -1252,7 +1252,7 @@
       "porte_parole": null,
       "date": "2026-06-05",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-europe_international_defense-001",
@@ -1326,7 +1326,7 @@
       "porte_parole": null,
       "date": "2026-09-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "attal-europe_international_defense-005",
@@ -1492,7 +1492,25 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "attal-europe_international_defense-007",
+      "candidat": "attal",
+      "theme_principal": "europe_international_defense",
+      "themes_secondaires": [],
+      "niveau": "orientation",
+      "texte": "Soutenir l'adhésion progressive de l'Ukraine à l'Union européenne.",
+      "chiffrage": null,
+      "source_url": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+      "archive_url": "https://web.archive.org/web/20261221082805/https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+      "archive_note": null,
+      "source_titre": "« Le destin de l'Ukraine est européen » : Gabriel Attal sur BFMTV depuis Kyiv (attalpresident.fr)",
+      "type_source": "discours",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-001",
@@ -1512,7 +1530,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-002",
@@ -1522,17 +1540,17 @@
         "pouvoir_achat"
       ],
       "niveau": "orientation",
-      "texte": "Instaurer une contribution supplémentaire sur les très gros héritages (« méga-héritages ») pour financer la baisse de la CSG sur les salaires.",
+      "texte": "Financer la baisse de la CSG sur les salaires par une contribution sur les très gros héritages (« méga-héritages »).",
       "chiffrage": null,
-      "source_url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
-      "archive_url": "https://web.archive.org/web/20261214001011/https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+      "source_url": "https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/",
+      "archive_url": "https://web.archive.org/web/20261214001156/https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/",
       "archive_note": null,
-      "source_titre": "Public Sénat - « Jupiter c'est fini, place au collectif » : premier grand meeting de campagne de Raphaël Glucksmann",
+      "source_titre": "Times of Israël (AFP) - Glucksmann promet un chemin pour éviter un second tour suicidaire entre RN et LFI",
       "type_source": "presse_citation",
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-economie_fiscalite-003",
@@ -1601,7 +1619,7 @@
         "europe_international_defense"
       ],
       "niveau": "orientation",
-      "texte": "Décréter un « état d'urgence industriel » pour relocaliser des usines et répondre à la concurrence chinoise.",
+      "texte": "Mettre en œuvre un « état d'urgence industriel ».",
       "chiffrage": null,
       "source_url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
       "archive_url": "https://web.archive.org/web/20261214001011/https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
@@ -1611,7 +1629,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-001",
@@ -1629,7 +1647,7 @@
       "porte_parole": null,
       "date": "2026-08-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-travail_retraites-002",
@@ -1688,27 +1706,6 @@
       "verifie": true
     },
     {
-      "id": "glucksmann-travail_retraites-005",
-      "candidat": "glucksmann",
-      "theme_principal": "travail_retraites",
-      "themes_secondaires": [
-        "institutions_democratie",
-        "pouvoir_achat"
-      ],
-      "niveau": "mesure",
-      "texte": "Indexer le point d'indice de la fonction publique sur l'inflation.",
-      "chiffrage": null,
-      "source_url": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/",
-      "archive_url": null,
-      "archive_note": "Capture Wayback inexistante ; demande /save/ refusée (HTTP 520) le 2026-12-18",
-      "source_titre": "Acteurs publics - Raphaël Glucksmann veut que le maire ne soit plus l'obligé du préfet",
-      "type_source": "presse_citation",
-      "porte_parole": null,
-      "date": "2026-12-06",
-      "historique": [],
-      "verifie": false
-    },
-    {
       "id": "glucksmann-pouvoir_achat-001",
       "candidat": "glucksmann",
       "theme_principal": "pouvoir_achat",
@@ -1717,7 +1714,7 @@
         "travail_retraites"
       ],
       "niveau": "mesure",
-      "texte": "Augmenter de 85 à 150 euros par mois le salaire net des salariés gagnant moins de 4 000 euros nets, à partir du 1er septembre 2027, par une baisse de la CSG.",
+      "texte": "Augmenter de 85 à 150 euros le salaire net des salariés gagnant moins de 4 000 euros nets par mois.",
       "chiffrage": null,
       "source_url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
       "archive_url": "https://web.archive.org/web/20261214001011/https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
@@ -1734,7 +1731,7 @@
           "archive_url": "https://web.archive.org/web/20261213235738/https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-002",
@@ -1781,7 +1778,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-pouvoir_achat-004",
@@ -1841,7 +1838,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-sante-001",
@@ -1877,7 +1874,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-sante-003",
@@ -1895,7 +1892,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-001",
@@ -1915,7 +1912,7 @@
       "porte_parole": null,
       "date": "2026-08-31",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-002",
@@ -1933,7 +1930,7 @@
       "porte_parole": null,
       "date": "2026-08-23",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-003",
@@ -1953,7 +1950,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-004",
@@ -1971,7 +1968,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-education-005",
@@ -1989,7 +1986,7 @@
       "porte_parole": null,
       "date": "2026-08-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-securite_justice-001",
@@ -2039,7 +2036,7 @@
         "travail_retraites"
       ],
       "niveau": "mesure",
-      "texte": "Régulariser de plein droit, avec une carte de séjour « salarié », les travailleurs sans papiers justifiant de six mois d'activité sur les 24 derniers mois (environ 300 000 personnes).",
+      "texte": "Régulariser les travailleurs sans papiers justifiant de six mois d'activité sur les 24 derniers mois, avec une carte de séjour « salarié ».",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000",
       "archive_url": "https://web.archive.org/web/20261214000725/https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000",
@@ -2049,7 +2046,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-logement-001",
@@ -2070,7 +2067,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-logement-002",
@@ -2118,7 +2115,7 @@
         "institutions_democratie"
       ],
       "niveau": "mesure",
-      "texte": "Inscrire la « République écologique » et un état d'urgence écologique à l'article 1er de la Constitution dans les 100 premiers jours.",
+      "texte": "Inscrire la « République écologique » à l'article 1er de la Constitution dans les 100 premiers jours.",
       "chiffrage": null,
       "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
       "archive_url": "https://web.archive.org/web/20261214000815/https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
@@ -2128,7 +2125,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-003",
@@ -2166,7 +2163,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-005",
@@ -2191,7 +2188,7 @@
           "archive_url": "https://web.archive.org/web/20261213235822/https://lcp.fr/actualites/presidentielle-2027-s-il-gagne-raphael-glucksmann-engagera-les-100-jours-de-la"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-ecologie_energie-006",
@@ -2252,7 +2249,7 @@
       "porte_parole": null,
       "date": "2026-11-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-004",
@@ -2262,17 +2259,17 @@
         "securite_justice"
       ],
       "niveau": "orientation",
-      "texte": "Renforcer nettement le soutien militaire et financier de la France et de l'Europe à l'Ukraine.",
+      "texte": "Accroître l'aide à l'Ukraine.",
       "chiffrage": null,
-      "source_url": "https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
-      "archive_url": "https://web.archive.org/web/20261211025055/https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
       "archive_note": null,
-      "source_titre": "Euronews - Presidential candidate Raphaël Glucksmann: France's vote will shape Europe's destiny",
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
       "type_source": "interview",
       "porte_parole": null,
-      "date": "2026-11-26",
+      "date": "2026-12-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-005",
@@ -2280,17 +2277,17 @@
       "theme_principal": "europe_international_defense",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Saisir environ 210 milliards d'euros d'avoirs publics russes gelés pour financer l'aide à l'Ukraine.",
-      "chiffrage": "Environ 210 milliards d'euros (avoirs mobilisés)",
-      "source_url": "https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
-      "archive_url": "https://web.archive.org/web/20261211025055/https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
+      "texte": "Saisir les 210 milliards d'euros d'avoirs publics russes gelés et les affecter à l'aide à l'Ukraine.",
+      "chiffrage": "210 milliards d'euros d'avoirs gelés",
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
       "archive_note": null,
-      "source_titre": "Euronews - Presidential candidate Raphaël Glucksmann: France's vote will shape Europe's destiny",
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
       "type_source": "interview",
       "porte_parole": null,
-      "date": "2026-11-26",
+      "date": "2026-12-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-europe_international_defense-006",
@@ -2298,13 +2295,13 @@
       "theme_principal": "europe_international_defense",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Protéger une partie de l'espace aérien ukrainien contre les missiles et drones russes, dans le cadre d'une coopération militaire européenne élargie.",
+      "texte": "Protéger une partie de l'espace aérien de Kiev contre les missiles et drones russes, dans le cadre d'une coopération militaire européenne élargie.",
       "chiffrage": null,
       "source_url": "https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
       "archive_url": "https://web.archive.org/web/20261211025055/https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny",
       "archive_note": null,
       "source_titre": "Euronews - Presidential candidate Raphaël Glucksmann: France's vote will shape Europe's destiny",
-      "type_source": "interview",
+      "type_source": "presse_citation",
       "porte_parole": null,
       "date": "2026-11-26",
       "historique": [],
@@ -2326,7 +2323,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-002",
@@ -2362,7 +2359,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-004",
@@ -2380,7 +2377,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-005",
@@ -2398,7 +2395,7 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "glucksmann-institutions_democratie-006",
@@ -2418,7 +2415,63 @@
       "porte_parole": null,
       "date": "2026-12-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "glucksmann-europe_international_defense-007",
+      "candidat": "glucksmann",
+      "theme_principal": "europe_international_defense",
+      "themes_secondaires": [
+        "institutions_democratie"
+      ],
+      "niveau": "mesure",
+      "texte": "Supprimer le droit de veto au Conseil européen, afin qu'un seul pays ne puisse plus bloquer une décision européenne.",
+      "chiffrage": null,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_note": null,
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "glucksmann-europe_international_defense-008",
+      "candidat": "glucksmann",
+      "theme_principal": "europe_international_defense",
+      "themes_secondaires": [],
+      "niveau": "orientation",
+      "texte": "Affirmer la dimension européenne de la dissuasion nucléaire française, sans la mutualiser entre les Vingt-Sept.",
+      "chiffrage": null,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_note": null,
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
+    },
+    {
+      "id": "glucksmann-institutions_democratie-007",
+      "candidat": "glucksmann",
+      "theme_principal": "institutions_democratie",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Faire élire le président du Conseil constitutionnel par ses pairs, au lieu de le faire nommer par le président de la République.",
+      "chiffrage": null,
+      "source_url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_url": "https://web.archive.org/web/20261221082836/https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "archive_note": null,
+      "source_titre": "Le Grand Continent - Comment Raphaël Glucksmann veut présider la France (entretien avec Benjamin Morel)",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-001",
@@ -2436,7 +2489,7 @@
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-002",
@@ -2656,7 +2709,7 @@
       "porte_parole": null,
       "date": "2026-09-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-002",
@@ -2664,7 +2717,7 @@
       "theme_principal": "pouvoir_achat",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Rendre gratuits les services bancaires essentiels et sanctionner les frais indûment facturés par des amendes de 100 % à 200 % de leur montant.",
+      "texte": "Rendre gratuits les services bancaires essentiels.",
       "chiffrage": null,
       "source_url": "https://fr.euronews.com/2026/12/08/cette-derive-doit-cesser-marine-le-pen-sattaque-aux-frais-abusifs-des-banques",
       "archive_url": "https://web.archive.org/web/20261208215245/https://fr.euronews.com/2026/12/08/cette-derive-doit-cesser-marine-le-pen-sattaque-aux-frais-abusifs-des-banques",
@@ -2674,7 +2727,7 @@
       "porte_parole": null,
       "date": "2026-12-08",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-003",
@@ -2712,7 +2765,7 @@
       "porte_parole": null,
       "date": "2026-12-08",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-pouvoir_achat-005",
@@ -2750,7 +2803,25 @@
       "porte_parole": null,
       "date": "2026-11-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "lepen-pouvoir_achat-007",
+      "candidat": "lepen",
+      "theme_principal": "pouvoir_achat",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Sanctionner les frais bancaires indûment facturés par des amendes de 100 % à 200 % de leur montant.",
+      "chiffrage": null,
+      "source_url": "https://fr.euronews.com/2026/12/08/cette-derive-doit-cesser-marine-le-pen-sattaque-aux-frais-abusifs-des-banques",
+      "archive_url": "https://web.archive.org/web/20261208215245/https://fr.euronews.com/2026/12/08/cette-derive-doit-cesser-marine-le-pen-sattaque-aux-frais-abusifs-des-banques",
+      "archive_note": null,
+      "source_titre": "Euronews – « Cette dérive doit cesser » : Marine Le Pen s'attaque aux frais abusifs des banques (vidéo de la candidate)",
+      "type_source": "presse_citation",
+      "porte_parole": null,
+      "date": "2026-12-08",
+      "historique": [],
+      "verifie": true
     },
     {
       "id": "lepen-sante-001",
@@ -2770,7 +2841,7 @@
       "porte_parole": null,
       "date": "2026-11-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-sante-002",
@@ -2778,7 +2849,7 @@
       "theme_principal": "sante",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Créer à Mamoudzou (Mayotte) un hôpital pour enfants doté d'un service d'urgences.",
+      "texte": "Construire à Mamoudzou (Mayotte) un hôpital pédiatrique doté d'un service d'urgence.",
       "chiffrage": null,
       "source_url": "https://www.dhnet.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/",
       "archive_url": "https://web.archive.org/web/20261214091648/https://www.dhnet.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/",
@@ -2788,7 +2859,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-sante-003",
@@ -2806,7 +2877,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-sante-004",
@@ -2824,7 +2895,7 @@
       "porte_parole": null,
       "date": "2026-11-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-sante-005",
@@ -2885,7 +2956,7 @@
           "archive_url": "https://web.archive.org/web/20261119172731/https://lcp.fr/actualites/parcoursup-suppression-remplacement-reforme-ce-que-proposent-les-candidats-a-la"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-education-002",
@@ -2903,7 +2974,7 @@
       "porte_parole": null,
       "date": "2026-11-16",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-education-003",
@@ -2921,7 +2992,7 @@
       "porte_parole": null,
       "date": "2026-11-16",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-education-004",
@@ -2939,7 +3010,7 @@
       "porte_parole": null,
       "date": "2026-11-16",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-education-005",
@@ -2979,7 +3050,7 @@
       "porte_parole": null,
       "date": "2026-11-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-securite_justice-001",
@@ -2997,7 +3068,7 @@
       "porte_parole": null,
       "date": "2026-11-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-securite_justice-002",
@@ -3015,7 +3086,7 @@
       "porte_parole": null,
       "date": "2026-10-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-securite_justice-003",
@@ -3035,7 +3106,7 @@
       "porte_parole": null,
       "date": "2026-09-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-securite_justice-004",
@@ -3080,8 +3151,8 @@
       "themes_secondaires": [
         "institutions_democratie"
       ],
-      "niveau": "orientation",
-      "texte": "Interdire progressivement le voile islamique, via un référendum sur les « idéologies islamistes » incluant l'interdiction des Frères musulmans.",
+      "niveau": "mesure",
+      "texte": "Interdire progressivement le voile islamique, d'abord par décret dans les universités, les sorties scolaires, les fédérations sportives et les bâtiments publics, après un référendum sur les « idéologies islamistes ».",
       "chiffrage": null,
       "source_url": "https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive",
       "archive_url": "https://web.archive.org/web/20261218082149/https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive",
@@ -3091,7 +3162,27 @@
       "porte_parole": null,
       "date": "2026-09-16",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "lepen-securite_justice-007",
+      "candidat": "lepen",
+      "theme_principal": "securite_justice",
+      "themes_secondaires": [
+        "institutions_democratie"
+      ],
+      "niveau": "mesure",
+      "texte": "Inclure l'interdiction des Frères musulmans dans un référendum sur les « idéologies islamistes ».",
+      "chiffrage": null,
+      "source_url": "https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive",
+      "archive_url": "https://web.archive.org/web/20261218082149/https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive",
+      "archive_note": null,
+      "source_titre": "La Gazette France (AFP) – Interdiction du voile : Le Pen veut le faire « de manière progressive » (LCI)",
+      "type_source": "presse_citation",
+      "porte_parole": null,
+      "date": "2026-09-16",
+      "historique": [],
+      "verifie": true
     },
     {
       "id": "lepen-immigration-001",
@@ -3111,7 +3202,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-immigration-002",
@@ -3131,7 +3222,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-immigration-003",
@@ -3151,7 +3242,7 @@
       "porte_parole": null,
       "date": "2026-10-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-immigration-004",
@@ -3178,7 +3269,7 @@
           "archive_url": "https://web.archive.org/web/20261214001935/https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-immigration-005",
@@ -3224,7 +3315,7 @@
       "theme_principal": "ecologie_energie",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Abroger la loi Hulot interdisant la recherche et l'exploitation d'hydrocarbures.",
+      "texte": "Abroger la loi Hulot interdisant la recherche d'hydrocarbures sur le sol français.",
       "chiffrage": null,
       "source_url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
       "archive_url": "https://web.archive.org/web/20261211153219/https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
@@ -3234,7 +3325,7 @@
       "porte_parole": null,
       "date": "2026-10-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-002",
@@ -3254,7 +3345,7 @@
       "porte_parole": null,
       "date": "2026-09-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-003",
@@ -3290,7 +3381,7 @@
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-ecologie_energie-005",
@@ -3443,7 +3534,7 @@
       "porte_parole": null,
       "date": "2026-09-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-001",
@@ -3461,7 +3552,7 @@
       "porte_parole": null,
       "date": "2026-10-07",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-agriculture-002",
@@ -3577,7 +3668,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-002",
@@ -3595,7 +3686,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-003",
@@ -3653,7 +3744,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-europe_international_defense-006",
@@ -3661,7 +3752,7 @@
       "theme_principal": "europe_international_defense",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Refuser la création d'une armée européenne et tout partage de la dissuasion nucléaire avec l'Allemagne ou l'UE.",
+      "texte": "Faire du président de la République le garant du patrimoine national, ce qui lui interdirait de transférer la propriété de la dissuasion nucléaire ou de créer une armée européenne.",
       "chiffrage": null,
       "source_url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
       "archive_url": "https://web.archive.org/web/20261214003428/https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
@@ -3671,7 +3762,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-institutions_democratie-001",
@@ -3714,7 +3805,7 @@
           "archive_url": "https://web.archive.org/web/20261207211601/https://www.publicsenat.fr/actualites/politique/marine-le-pen-detaille-sa-revolution-referendaire-202358"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-institutions_democratie-003",
@@ -3732,7 +3823,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-institutions_democratie-004",
@@ -3750,7 +3841,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-institutions_democratie-005",
@@ -3758,7 +3849,7 @@
       "theme_principal": "institutions_democratie",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Rétablir le septennat présidentiel, son caractère unique ou renouvelable restant à trancher.",
+      "texte": "Envisager un retour au septennat présidentiel, son caractère unique ou renouvelable restant en débat.",
       "chiffrage": null,
       "source_url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
       "archive_url": "https://web.archive.org/web/20261214003506/https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
@@ -3768,7 +3859,7 @@
       "porte_parole": null,
       "date": "2026-12-09",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lepen-institutions_democratie-006",
@@ -3776,7 +3867,7 @@
       "theme_principal": "institutions_democratie",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Inscrire le principe de « communauté nationale » dans la Constitution et y interdire le communautarisme.",
+      "texte": "Inscrire le principe de « communauté nationale » dans la Constitution.",
       "chiffrage": null,
       "source_url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
       "archive_url": "https://web.archive.org/web/20261211153219/https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
@@ -3786,7 +3877,25 @@
       "porte_parole": null,
       "date": "2026-10-25",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "lepen-institutions_democratie-007",
+      "candidat": "lepen",
+      "theme_principal": "institutions_democratie",
+      "themes_secondaires": [],
+      "niveau": "orientation",
+      "texte": "Interdire le communautarisme, y compris pour les collectivités locales et les pouvoirs publics.",
+      "chiffrage": null,
+      "source_url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+      "archive_url": "https://web.archive.org/web/20261211153219/https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+      "archive_note": null,
+      "source_titre": "Discours de Marine Le Pen à Orléans (site de campagne)",
+      "type_source": "discours",
+      "porte_parole": null,
+      "date": "2026-10-25",
+      "historique": [],
+      "verifie": true
     },
     {
       "id": "lepen-economie_fiscalite-007",
@@ -3804,7 +3913,7 @@
       "porte_parole": null,
       "date": "2026-10-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-001",
@@ -3822,7 +3931,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-002",
@@ -3840,7 +3949,7 @@
       "porte_parole": null,
       "date": "2026-12-01",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-003",
@@ -3858,7 +3967,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-004",
@@ -3876,7 +3985,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-005",
@@ -3896,7 +4005,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-economie_fiscalite-006",
@@ -3914,7 +4023,7 @@
       "porte_parole": null,
       "date": "2026-12-01",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-001",
@@ -3932,7 +4041,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-002",
@@ -3950,7 +4059,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-003",
@@ -3968,7 +4077,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-004",
@@ -3977,16 +4086,16 @@
       "themes_secondaires": [],
       "niveau": "mesure",
       "texte": "Affecter 3 points de cotisation retraite à la capitalisation et 24 points à la répartition.",
-      "chiffrage": "Besoin de financement de la transition évoqué : 30 milliards d'euros (annoncé par le candidat)",
-      "source_url": "https://www.economiematin.fr/david-lisnard-retraites-capitalisation-65-ans-bfmtv",
-      "archive_url": "https://web.archive.org/web/20261218082036/https://www.economiematin.fr/david-lisnard-retraites-capitalisation-65-ans-bfmtv",
+      "chiffrage": null,
+      "source_url": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+      "archive_url": "https://web.archive.org/web/20261221083350/https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
       "archive_note": null,
-      "source_titre": "Économie Matin – « Retraites : David Lisnard veut consacrer trois points de cotisation à la capitalisation » (Grand Oral 2027, BFMTV, 22/11/2026)",
-      "type_source": "presse_citation",
+      "source_titre": "« David Lisnard sur BFMTV-Le Figaro : « Je veux faire le ménage au sommet de l'État » » (Grand Oral, 22/11/2026) – compte rendu publié par Nouvelle Énergie le 23/11/2026",
+      "type_source": "interview",
       "porte_parole": null,
       "date": "2026-11-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-005",
@@ -4004,7 +4113,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-travail_retraites-006",
@@ -4014,7 +4123,7 @@
         "pouvoir_achat"
       ],
       "niveau": "mesure",
-      "texte": "Revaloriser moins que l'inflation, de façon partielle et provisoire, les pensions supérieures à 2 200 euros par mois.",
+      "texte": "Envisager de revaloriser moins que l'inflation, de façon partielle et provisoire, les pensions supérieures à 2 200 euros par mois.",
       "chiffrage": null,
       "source_url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
       "archive_url": "http://web.archive.org/web/20261214010211/https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
@@ -4024,7 +4133,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-pouvoir_achat-001",
@@ -4051,7 +4160,7 @@
           "archive_url": "http://web.archive.org/web/20261214010015/https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
         }
       ],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-pouvoir_achat-002",
@@ -4071,7 +4180,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-pouvoir_achat-003",
@@ -4109,7 +4218,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-001",
@@ -4129,7 +4238,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-002",
@@ -4165,7 +4274,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-sante-004",
@@ -4223,7 +4332,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-001",
@@ -4241,7 +4350,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-002",
@@ -4259,7 +4368,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-003",
@@ -4277,7 +4386,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-004",
@@ -4295,7 +4404,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-education-005",
@@ -4313,7 +4422,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-001",
@@ -4331,7 +4440,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-002",
@@ -4349,7 +4458,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-003",
@@ -4367,7 +4476,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-004",
@@ -4385,7 +4494,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-005",
@@ -4403,7 +4512,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-securite_justice-006",
@@ -4421,7 +4530,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-001",
@@ -4439,7 +4548,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-002",
@@ -4457,7 +4566,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-003",
@@ -4475,7 +4584,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-004",
@@ -4495,7 +4604,7 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-005",
@@ -4515,7 +4624,7 @@
       "porte_parole": null,
       "date": "2026-06-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-immigration-006",
@@ -4535,7 +4644,7 @@
       "porte_parole": null,
       "date": "2026-06-29",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-001",
@@ -4571,7 +4680,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-003",
@@ -4589,7 +4698,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-004",
@@ -4609,7 +4718,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-005",
@@ -4629,7 +4738,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-ecologie_energie-006",
@@ -4649,7 +4758,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-logement-001",
@@ -4667,7 +4776,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-logement-002",
@@ -4685,7 +4794,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-001",
@@ -4703,7 +4812,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-002",
@@ -4741,7 +4850,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-004",
@@ -4761,7 +4870,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-agriculture-005",
@@ -4781,7 +4890,7 @@
       "porte_parole": null,
       "date": "2026-10-27",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-001",
@@ -4799,7 +4908,7 @@
       "porte_parole": null,
       "date": "2026-06-17",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-002",
@@ -4839,7 +4948,7 @@
       "porte_parole": null,
       "date": "2026-12-02",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-004",
@@ -4857,7 +4966,7 @@
       "porte_parole": null,
       "date": "2026-06-29",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-005",
@@ -4875,7 +4984,7 @@
       "porte_parole": null,
       "date": "2026-06-29",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-europe_international_defense-006",
@@ -4893,7 +5002,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-001",
@@ -4911,7 +5020,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-002",
@@ -4929,7 +5038,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-003",
@@ -4947,7 +5056,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-004",
@@ -4967,7 +5076,7 @@
       "porte_parole": null,
       "date": "2026-12-13",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-005",
@@ -4985,7 +5094,7 @@
       "porte_parole": null,
       "date": "2026-11-03",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "lisnard-institutions_democratie-006",
@@ -5005,7 +5114,25 @@
       "porte_parole": null,
       "date": "2026-12-10",
       "historique": [],
-      "verifie": false
+      "verifie": true
+    },
+    {
+      "id": "lisnard-education-006",
+      "candidat": "lisnard",
+      "theme_principal": "education",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Instaurer un examen de passage en sixième.",
+      "chiffrage": null,
+      "source_url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+      "archive_url": "https://web.archive.org/web/20261221082911/https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+      "archive_note": null,
+      "source_titre": "« Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative » – entretien republié par Nouvelle Énergie (date de l'entretien non précisée ; date retenue = publication sur le site, 18/12/2026)",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-12-18",
+      "historique": [],
+      "verifie": true
     },
     {
       "id": "melenchon-economie_fiscalite-001",
@@ -5014,7 +5141,7 @@
       "themes_secondaires": [],
       "niveau": "mesure",
       "texte": "Rétablir l'impôt de solidarité sur la fortune sous la forme d'un « ISF climatique ».",
-      "chiffrage": "10 milliards d'euros de recettes annuelles annoncés dans le budget rectificatif 2027",
+      "chiffrage": "10 milliards d'euros de recettes annoncés dans le budget rectificatif 2027",
       "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
       "archive_url": "https://web.archive.org/web/20261208080918/https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
       "archive_note": null,
@@ -5023,7 +5150,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-economie_fiscalite-002",
@@ -5041,7 +5168,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-economie_fiscalite-003",
@@ -5059,7 +5186,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-economie_fiscalite-004",
@@ -5113,7 +5240,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-travail_retraites-001",
@@ -5149,7 +5276,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-travail_retraites-003",
@@ -5330,7 +5457,7 @@
       ],
       "niveau": "mesure",
       "texte": "Créer une garantie d'autonomie de 1 337 euros par mois pour les jeunes.",
-      "chiffrage": "9,5 milliards d'euros par an annoncés dans le budget rectificatif 2027",
+      "chiffrage": "9,5 milliards d'euros sur l'année, dans le budget rectificatif 2027",
       "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
       "archive_url": "https://web.archive.org/web/20261208080918/https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
       "archive_note": null,
@@ -5339,7 +5466,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-sante-001",
@@ -5405,7 +5532,7 @@
       "theme_principal": "sante",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Augmenter de 3 milliards d'euros le budget de l'hôpital, en incluant la création de 10 000 postes de soignants.",
+      "texte": "Augmenter de 3 milliards d'euros le budget des hôpitaux, avec la création de 10 000 postes de personnels soignants.",
       "chiffrage": "3 milliards d'euros",
       "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
       "archive_url": "https://web.archive.org/web/20261208080918/https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
@@ -5415,7 +5542,7 @@
       "porte_parole": null,
       "date": "2026-10-14",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-sante-005",
@@ -5563,7 +5690,7 @@
       "porte_parole": null,
       "date": "2026-11-06",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "melenchon-securite_justice-001",
@@ -6671,7 +6798,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-pouvoir_achat-006",
@@ -6783,7 +6910,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-sante-006",
@@ -6895,7 +7022,7 @@
       "porte_parole": null,
       "date": "2026-08-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-education-006",
@@ -7596,7 +7723,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "philippe-institutions_democratie-001",
@@ -7652,7 +7779,7 @@
       "porte_parole": null,
       "date": "2026-11-18",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-economie_fiscalite-001",
@@ -7954,7 +8081,7 @@
       "porte_parole": null,
       "date": "2026-09-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-pouvoir_achat-005",
@@ -8138,7 +8265,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-education-006",
@@ -8268,7 +8395,7 @@
       "porte_parole": null,
       "date": "2026-12-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-001",
@@ -8288,7 +8415,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-002",
@@ -8346,7 +8473,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-005",
@@ -8366,7 +8493,7 @@
       "porte_parole": null,
       "date": "2026-11-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-006",
@@ -8384,7 +8511,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-001",
@@ -8440,7 +8567,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-004",
@@ -8479,7 +8606,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-006",
@@ -8728,7 +8855,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-europe_international_defense-001",
@@ -8955,7 +9082,7 @@
       "porte_parole": null,
       "date": "2026-09-24",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-securite_justice-007",
@@ -8973,7 +9100,7 @@
       "porte_parole": null,
       "date": "2026-12-15",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-007",
@@ -8993,7 +9120,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-008",
@@ -9001,7 +9128,7 @@
       "theme_principal": "immigration",
       "themes_secondaires": [],
       "niveau": "mesure",
-      "texte": "Exiger un « passeport républicain » pour tout membre de famille rejoignant un étranger.",
+      "texte": "Exiger un « passeport républicain » pour tout membre de famille dans le cadre de l'immigration familiale.",
       "chiffrage": null,
       "source_url": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
       "archive_url": "https://web.archive.org/web/20261217044744/https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
@@ -9011,7 +9138,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-immigration-009",
@@ -9029,7 +9156,7 @@
       "porte_parole": null,
       "date": "2026-11-30",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-007",
@@ -9049,7 +9176,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-ecologie_energie-008",
@@ -9070,7 +9197,7 @@
       "porte_parole": null,
       "date": "2026-09-22",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "retailleau-agriculture-007",
@@ -9090,7 +9217,7 @@
       "porte_parole": null,
       "date": "2026-09-12",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-economie_fiscalite-001",
@@ -9188,7 +9315,7 @@
       "theme_principal": "economie_fiscalite",
       "themes_secondaires": [],
       "niveau": "orientation",
-      "texte": "Rendre l'impôt plus progressif et plus redistributif, notamment sur l'héritage.",
+      "texte": "Rendre l'impôt plus progressif et plus redistributif.",
       "chiffrage": null,
       "source_url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
       "archive_url": "https://web.archive.org/web/20261205043728/https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
@@ -9198,7 +9325,7 @@
       "porte_parole": null,
       "date": "2026-12-01",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-travail_retraites-001",
@@ -9236,7 +9363,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-travail_retraites-003",
@@ -9373,7 +9500,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-pouvoir_achat-004",
@@ -9451,7 +9578,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-sante-002",
@@ -9559,7 +9686,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-002",
@@ -10167,7 +10294,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-005",
@@ -10221,7 +10348,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-europe_international_defense-002",
@@ -10439,7 +10566,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-education-007",
@@ -10457,7 +10584,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     },
     {
       "id": "villepin-agriculture-007",
@@ -10477,7 +10604,7 @@
       "porte_parole": null,
       "date": "2026-11-20",
       "historique": [],
-      "verifie": false
+      "verifie": true
     }
   ]
 }

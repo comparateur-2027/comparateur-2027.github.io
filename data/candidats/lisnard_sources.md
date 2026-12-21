@@ -257,3 +257,69 @@ Le logement ne compte que 2 orientations : les 2 requêtes de la passe compléme
   - presse citant directement le candidat ;
   - Assemblée et Sénat (aucune proposition de loi du candidat).
 - **Entrées retenues** : 66.
+
+## Mise à jour 2026-12-21
+
+**Requêtes réellement exécutées (WebSearch, mode standard)**
+
+Générales (5) :
+1. « David Lisnard programme présidentielle décembre 2026 »
+2. « David Lisnard meeting discours candidat 2027 »
+3. « David Lisnard interview 19 décembre 2026 »
+4. « Lisnard propose annonce mesure présidentielle »
+5. « Lisnard porte-parole campagne OR retrait candidature OR Nouvelle Énergie »
+
+Thématiques exécutées (6) :
+6. [economie_fiscalite] « Lisnard fiscalité impôts annonce »
+7. [economie_fiscalite] « Lisnard dépenses publiques économies milliards décembre »
+8. [travail_retraites] « Lisnard retraites capitalisation âge de départ »
+9. [travail_retraites] « Lisnard code du travail chômage 35 heures salariés » (aucun résultat sur Lisnard)
+10. [pouvoir_achat] « Lisnard pouvoir d'achat salaire net CSG »
+
+Thématiques complétées après rétablissement du quota (19 requêtes, WebSearch standard) :
+11. [pouvoir_achat] « Lisnard prix énergie carburants ménages allocation 18 décembre 2026 » : aucun résultat sur Lisnard (communiqués gouvernementaux).
+12. [sante] « Lisnard santé hôpital médecins Sécurité sociale annonce » : Le Quotidien du Pharmacien (17/12/2026, avant la période, thème déjà à 6 entrées), Sud Radio, ÉlyséeScope, votons-2027 ; rien de nouveau.
+13. [sante] « Lisnard fin de vie dépendance soins annonce » : aucun résultat sur Lisnard.
+14. [education] « Lisnard école enseignants éducation annonce décembre 2026 » : lexpress-education, votons-2027 (secondaires) ; rien de nouveau.
+15. [education] « Lisnard université apprentissage lycée réforme » : aucun résultat sur Lisnard.
+16. [securite_justice] « Lisnard sécurité police justice prison annonce décembre 2026 » : ÉlyséeScope, votons-2027 ; rien de daté dans la période.
+17. [securite_justice] « Lisnard narcotrafic mineurs délinquance peines » : aucun résultat sur Lisnard.
+18. [immigration] « Lisnard immigration titres de séjour annonce décembre 2026 » : Courrier de l'Atlas, Observalgerie, Algerie360 (déjà écartés ou antérieurs, réaffirmation de la division par 8 du 10/12) ; rien de nouveau.
+19. [immigration] « Lisnard asile droit du sol nationalité regroupement familial » : aucun résultat sur Lisnard.
+20. [ecologie_energie] « Lisnard nucléaire énergie renouvelables annonce décembre 2026 » : ÉlyséeScope, votons-2027 ; annonce de Macron du 8/12 sans lien ; rien de nouveau.
+21. [ecologie_energie] « Lisnard écologie climat ZAN normes environnement annonce » : aucun résultat sur Lisnard.
+22. [logement] « Lisnard logement propriétaires HLM construction annonce décembre 2026 » : ÉlyséeScope, dépêche DH sur la SRU (sans propos de Lisnard) ; rien de nouveau.
+23. [logement] « Lisnard loyers DPE locataires logement social priorité nationale » : SeLoger (synthèse, déjà écartée) ; propositions DPE/SRU/HLM mentionnées sans source primaire lue, non retenues.
+24. [agriculture] « Lisnard agriculteurs agriculture annonce décembre 2026 » : aucun résultat sur Lisnard.
+25. [agriculture] « Lisnard PAC Mercosur pesticides FNSEA éleveurs » : aucun résultat sur Lisnard.
+26. [europe_international_defense] « Lisnard Europe Union européenne défense annonce décembre 2026 » : Parlons-politique (analyse, non datée) ; rien de nouveau.
+27. [europe_international_defense] « Lisnard Ukraine Russie OTAN armée budget défense » : aucun résultat sur Lisnard.
+28. [institutions_democratie] « Lisnard institutions référendum Constitution réforme de l'État annonce décembre 2026 » : Parlons-politique (analyse, non datée) ; rien de nouveau.
+29. [institutions_democratie] « Lisnard décentralisation collectivités fonction publique Parlement proportionnelle » : Acteurs publics (29/10/2026, déjà connu), ÉlyséeScope ; rien de nouveau.
+
+Bilan du protocole : 5 requêtes générales et 24 requêtes thématiques exécutées (2 par thème pour les 12 thèmes). Aucune de ces requêtes n'a fait apparaître de déclaration datée du 18 au 21/12/2026 ; aucune source des résultats n'a été ajoutée sans lecture, et aucune entrée supplémentaire n'a résulté de cette seconde série.
+
+**Pages ouvertes (WebFetch)**
+- lisnard2027.fr : toujours la page d'attente (« ouvre prochainement »), pas de programme ni de porte-parole.
+- unenouvelleenergie.fr/actualites/ : 4 nouveaux articles datés du 18/12/2026 (aucun daté des 19, 20, 21/12).
+- Articles lus : RTL (entretien du 15/12/2026, publié le 18/12), Valeurs actuelles (republié le 18/12, date d'entretien non précisée, pas de lien vers l'original), L'Express (entretien du 7/12/2026, publié le 18/12), compte rendu du meeting de Lyon (13/12, publié le 18/12).
+
+**Source retenue**
+- Nouvelle Énergie, republication de l'entretien Valeurs actuelles (18/12/2026) : lisnard-education-006 (examen de passage en sixième). Le thème éducation avait 5 entrées. Doute sur la date réelle de l'entretien (non indiquée) : date retenue = date de publication sur le site, à vérifier. Archive : à faire par le coordinateur.
+
+**Sources écartées / non retenues**
+- Aucune annonce nouvelle datée du 18 au 21/12 n'a été trouvée : les 4 articles du 18/12 rapportent des propos antérieurs (13/12, 15/12, 7/12, date inconnue).
+- RTL (15/12) : pouvoir_achat (cotisations pour le salaire net) = réaffirmation de pouvoir_achat-001 ; sécurité sociale à guichet unique = réaffirmation de sante-003 ; déchéance de nationalité = réaffirmation d'immigration-004 ; nucléaire/hydroélectricité = réaffirmation d'écologie 001/002 ; autres thèmes déjà à 6 entrées ou pas des mesures du thème : non ajoutés (principe de précaution, géothermie/thalassothermie, réciprocité environnementale, calendrier électoral, soutien à Étienne Blanc).
+- L'Express (7/12) : thèmes europe et immigration à 6 entrées, antérieur au 18/12, non ajouté. Mercosur/élevage = réaffirmation d'agriculture-005 ; abrogation de l'accord de 1968 = réaffirmation d'immigration-006 ; dispense asile Danemark = réaffirmation d'immigration-005 ; subsidiarité = réaffirmation d'institutions-001.
+- Valeurs actuelles, autres mesures non ajoutées (plafond de 6 atteint pour éducation) : internats disciplinaires, 20 000 places IME, filières en quatrième, suppression de la sectorisation (= réaffirmation d'education-001), financement par élève (= education-002), recrutement sous contrat (= education-004).
+- Compte rendu de Lyon publié le 18/12 : CSG 9,2 % à 6,2 % (nouvelle valeur par rapport au « 3 points » ; même mesure que pouvoir_achat-001, simple précision), 450 000 postes, 20 000 à 30 000 places de prison, 80 Md€ : réaffirmations. Non ajoutés, thèmes à 6 : âge de la responsabilité pénale à 16 ans, peines planchers, doublement des effectifs des tribunaux, dépenses de défense à 3 % du PIB, titres de séjour divisés par huit, 10 ans de résidence pour les prestations non contributives, hausse de 20 % des salaires des enseignants (précision d'education-005).
+- Résultats de recherche (LCP, Toute l'Europe, ÉlyséeScope, votons-2027, Cryptoast, Econostrum, Économie Matin, Euronews, La Gazette France, Acteurs publics, Parlons-politique, Kohen Avocats, Le Club des juristes, stephanelarue.com, etc.) : analyses, agrégateurs ou pages non ouvertes, non utilisés comme sources.
+- Dans les résultats : « excuse de minorité supprimée dès 13 ans » (Saint-Raphaël, 29/11) et « suppression du principe de précaution » (La Gazette France) : non lus, non retenus, noms de thèmes à 6 entrées.
+
+**Porte-parole / signalements**
+- Un résultat de recherche mentionne Xavier Melki comme « porte-parole » (BFMTV, 03/12/2026) et la page RTL du 18/12 qualifie Étienne Blanc de « son porte-parole » ; Lyon Mag (ancien) cite Béatrice de Montille et Étienne Blanc comme « porte-voix » de Nouvelle Énergie. Désignation officielle comme porte-parole de campagne non vérifiée sur une page primaire : rien ajouté à ce titre.
+- Aucun indice de retrait de candidature. La page RTL mentionne le souhait de gouverner avec Bruno Retailleau autour d'un projet commun (sans ralliement).
+
+**Programme** : pas de programme publié (site de campagne en attente) ; le candidat avait annoncé le détail « à partir de janvier ». `programme_publie` reste false, rien modifié.
+
+**Thèmes sans nouveauté** : tous sauf éducation. Difficultés : le quota de recherche web a été épuisé après 10 requêtes puis rétabli ; protocole terminé ensuite. Aucune capture Wayback demandée (consigne).
