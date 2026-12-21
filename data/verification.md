@@ -1,3 +1,12 @@
+# Vérification de la nouvelle sélection (21 décembre 2026)
+
+- **167 propositions ajoutées** (Attal 44, Mélenchon 47, Philippe 39, Villepin 37), toutes relues contre leur source par un vérificateur distinct du rédacteur.
+- **100 analyses juridiques nouvelles**, toutes soumises à une revue contradictoire : 78 confirmées, 22 corrigées ou précisées.
+- **Sélection** : calculée par `scripts/selection.py` ; au plus 6 retenues par thème et par candidat, aucune alerte.
+- **Limites** : le classement provisoire des candidats sans programme repose sur peu d'interventions, et beaucoup d'égalités sont départagées par l'ordre de la source. Les pages d'Europe 1 n'ont pas pu être lues (accès refusé).
+
+---
+
 # Vérification du 21 décembre 2026
 
 Relecture par trois vérificateurs indépendants (un par lot, même consigne), qui n'ont pas participé à la recherche de la semaine. Périmètre : 186 entrées, soit les 5 ajouts de la semaine et les 181 entrées encore à `verifie: false`. Toutes ont été relues contre leur source ; la présence des extraits cités dans les pages lues a été contrôlée par script pour les lots Le Pen-Philippe-Retailleau et Lisnard.

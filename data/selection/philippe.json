@@ -1,0 +1,1239 @@
+{
+ "candidat": "philippe",
+ "mode": "programme",
+ "programme_partiel": true,
+ "interventions": {
+  "D00": {
+   "date": "2026-11-18",
+   "intervention": "programme officiel et sa présentation",
+   "url": "https://www.edouardphilippe.fr/programme"
+  },
+  "D02": {
+   "date": "2026-10-09",
+   "intervention": "interview France 2 « L'Heure de vérité » du 08/10/2026",
+   "url": "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ"
+  },
+  "D06": {
+   "date": "2026-09-29",
+   "intervention": "vidéo YouTube sur les retraites du 29/09/2026",
+   "url": "https://www.timeslive.co.za/news/world/2026-09-29-french-presidential-candidate-edouard-philippe-pitches-later-retirement-mandatory-savings/"
+  },
+  "D08": {
+   "date": "2026-07-05",
+   "intervention": "meeting de l'Adidas Arena (Paris) du 05/07/2026",
+   "url": "https://lcp.fr/actualites/presidentielle-le-pari-d-edouard-philippe-pour-seduire-les-jeunes-face-a-jean-luc"
+  },
+  "D10": {
+   "date": "2025-11-06",
+   "intervention": "publication LinkedIn et vidéo du 06/11/2025 (pacte fiscal avec les entreprises)",
+   "url": "https://www.publicsenat.fr/actualites/economie/entreprises-un-deal-a-250-milliards-deuros-sur-un-quinquennat-que-represente-la-proposition-dedouard-philippe"
+  },
+  "D15": {
+   "date": "2026-12-07",
+   "intervention": "visite à l'Institut Curie (Paris) du 26/11/2026, présentation des orientations santé",
+   "url": "https://www.caducee.net/actualite-medicale/17020/presidentielle-2027-edouard-philippe-envisage-de-reguler-l-installation-des-medecins.html"
+  },
+  "D16": {
+   "date": "2026-08-24",
+   "intervention": "entretien au Figaro du 24/08/2026",
+   "url": "https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose"
+  },
+  "D18": {
+   "date": "2026-08-20",
+   "intervention": "entretien à France Mayotte Matin du 20/08/2026",
+   "url": "https://lcp.fr/actualites/mayotte-pour-edouard-philippe-l-urgence-est-de-fermer-les-vannes-de-l-immigration-440519"
+  },
+  "D19": {
+   "date": "2026-11-19",
+   "intervention": "discours au Sommet de la construction de la FFB du 19/11/2026",
+   "url": "https://www.moneyvox.fr/immobilier/actualites/111323/logement-edouard-philippe-veut-stopper-interdiction-de-location-des-passoires-thermiques"
+  },
+  "D20": {
+   "date": "2026-11-16",
+   "intervention": "entretien au Parisien du 15/11/2026",
+   "url": "https://www.batiweb.com/actualites/construction/edouard-philippe-construction-4-millions-logements-49623"
+  },
+  "D21": {
+   "date": "2025-12-10",
+   "intervention": "discours au congrès de la FNAIM (semaine du 08/12/2025)",
+   "url": "https://www.empruntis.com/financement/actualites/2025/logement-pistes-edouard-philippe-sortir-crise-20373/"
+  },
+  "D22": {
+   "date": "2026-06-04",
+   "intervention": "déplacement dans l'Ain du 03/06/2026",
+   "url": "https://www.terre-net.fr/election-presidentielle/article/899407/edouard-philippe-propose-de-modifier-la-charte-de-l-environnement"
+  },
+  "D23": {
+   "date": "2026-05-26",
+   "intervention": "visite à Kyiv et propos à BFMTV du 26/05/2026",
+   "url": "https://fr.euronews.com/2026/05/26/edouard-philippe-a-rencontre-volodymyr-zelensky-a-kyiv"
+  },
+  "D26": {
+   "date": "2026-12-11",
+   "intervention": "interview BFMTV du 09/12/2026 (date déduite de « mercredi matin »)",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
+  },
+  "src-philippe-education-005": {
+   "date": "2026-08-24",
+   "intervention": "LCP, 24 août 2026 : « Présidentielle : salaires des enseignants, sanctions pour les parents… Ce que propose Édouard Philippe pour l'école » (entretien au Figaro du 24 août 2026)",
+   "url": "https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "philippe-economie_fiscalite-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D10"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-economie_fiscalite-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D10"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-economie_fiscalite-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D10"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-economie_fiscalite-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-economie_fiscalite-005",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-economie_fiscalite-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-economie_fiscalite-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "philippe-economie_fiscalite-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "philippe-economie_fiscalite-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Lancer le plan Horizon 2050 pour succéder à France 2030 : un euro public pour un euro privé.",
+    "source_url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle"
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "philippe-travail_retraites-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02",
+     "D06",
+     "D26"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-travail_retraites-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02",
+     "D06"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-travail_retraites-006",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D26"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-travail_retraites-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-travail_retraites-009",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-travail_retraites-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-travail_retraites-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 8,
+    "texte": "Confier la gestion du système de retraites aux partenaires sociaux une fois les retraites revenues à l'équilibre.",
+    "source_url": "https://www.edouardphilippe.fr/programme/retraites"
+   },
+   {
+    "id": "philippe-travail_retraites-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Développer l'apprentissage.",
+    "source_url": "https://www.edouardphilippe.fr/programme/travail"
+   },
+   {
+    "id": "philippe-travail_retraites-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "philippe-pouvoir_achat-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02",
+     "D20"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-pouvoir_achat-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02",
+     "D20"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-pouvoir_achat-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-pouvoir_achat-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-pouvoir_achat-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-pouvoir_achat-001",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-pouvoir_achat-004",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Supprimer les cotisations patronales au-delà de la 37e heure hebdomadaire.",
+    "source_url": "https://www.edouardphilippe.fr/programme/travail"
+   }
+  ],
+  "sante": [
+   {
+    "id": "philippe-sante-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D15"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-sante-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D15"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-sante-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D15"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-sante-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D15"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-sante-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D15"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-sante-009",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D15"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Investir plus pour la santé et remettre à l'équilibre l'Assurance maladie sans nouvel impôt.",
+    "source_url": "https://www.edouardphilippe.fr/programme/sante"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Créer une équipe de soins primaires pluriprofessionnelle pour chaque Français.",
+    "source_url": "https://www.edouardphilippe.fr/programme/sante"
+   },
+   {
+    "id": "philippe-sante-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "philippe-sante-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "philippe-sante-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "education": [
+   {
+    "id": "philippe-education-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D08",
+     "D16"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-education-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D08",
+     "D16"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-education-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D16"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-education-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-education-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-education-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Concentrer l'école primaire sur lire, écrire et compter.",
+    "source_url": "https://www.edouardphilippe.fr/programme/ecole"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Recréer des écoles normales pour former les professeurs.",
+    "source_url": "https://www.edouardphilippe.fr/programme/ecole"
+   },
+   {
+    "id": null,
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D08",
+     "D16"
+    ],
+    "position": 10,
+    "texte": "Donner aux chefs d'établissement un pouvoir de décision local (règles, horaires, participation au recrutement et à l'évaluation des enseignants).",
+    "source_url": "https://www.edouardphilippe.fr/programme/ecole"
+   },
+   {
+    "id": "philippe-education-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 50
+   },
+   {
+    "id": "philippe-education-005",
+    "base": "annonce",
+    "interventions": [
+     "src-philippe-education-005"
+    ],
+    "position": 110
+   },
+   {
+    "id": "philippe-education-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "philippe-securite_justice-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-securite_justice-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-securite_justice-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-securite_justice-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-securite_justice-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-securite_justice-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-securite_justice-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Appliquer aux casseurs les mêmes mesures de prévention que contre le terrorisme.",
+    "source_url": "https://www.edouardphilippe.fr/programme/securite"
+   },
+   {
+    "id": "philippe-securite_justice-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Instaurer des peines de prison courtes dès la première infraction.",
+    "source_url": "https://www.edouardphilippe.fr/programme/justice"
+   },
+   {
+    "id": "philippe-securite_justice-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "philippe-securite_justice-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "philippe-securite_justice-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   }
+  ],
+  "immigration": [
+   {
+    "id": "philippe-immigration-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-immigration-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-immigration-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D18"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-immigration-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D18"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-immigration-009",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D18"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-immigration-010",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D18"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-immigration-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "philippe-immigration-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "philippe-immigration-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "philippe-immigration-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "philippe-ecologie_energie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D08"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-ecologie_energie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-ecologie_energie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-ecologie_energie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-ecologie_energie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-ecologie_energie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Renforcer le prix du carbone aux frontières européennes et protéger les industries qui décarbonent.",
+    "source_url": "https://www.edouardphilippe.fr/programme/energie"
+   },
+   {
+    "id": "philippe-ecologie_energie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "philippe-ecologie_energie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "philippe-ecologie_energie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "philippe-ecologie_energie-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "logement": [
+   {
+    "id": "philippe-logement-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02",
+     "D20",
+     "D21"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-logement-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D20"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-logement-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D19"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-logement-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D19"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-logement-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-logement-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-logement-001",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D20"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D19"
+    ],
+    "position": 8,
+    "texte": "Supprimer l'impôt sur la fortune immobilière (IFI) sur les logements en location longue durée.",
+    "source_url": "https://www.edouardphilippe.fr/programme/logement"
+   },
+   {
+    "id": null,
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D21"
+    ],
+    "position": 9,
+    "texte": "Raccourcir les procédures pour impayés de loyer et sanctionner davantage les locataires de mauvaise foi.",
+    "source_url": "https://www.edouardphilippe.fr/programme/logement"
+   },
+   {
+    "id": "philippe-logement-005",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D19"
+    ],
+    "position": 10
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "philippe-agriculture-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-agriculture-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-agriculture-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-agriculture-001",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D22"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-agriculture-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-agriculture-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Aider l'agriculture d'outre-mer à s'adapter au changement climatique (stockage de l'eau, nouvelles technologies).",
+    "source_url": "https://www.edouardphilippe.fr/programme/outre-mer"
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "philippe-europe_international_defense-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-europe_international_defense-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D23"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-europe_international_defense-005",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D23"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-europe_international_defense-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-europe_international_defense-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-europe_international_defense-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-europe_international_defense-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "philippe-europe_international_defense-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Moderniser la dissuasion nucléaire.",
+    "source_url": "https://www.edouardphilippe.fr/programme/defense"
+   },
+   {
+    "id": "philippe-europe_international_defense-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "philippe-europe_international_defense-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "philippe-institutions_democratie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "philippe-institutions_democratie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-institutions_democratie-002",
+    "base": "annonce",
+    "interventions": [
+     "D02"
+    ],
+    "position": 3
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4,
+    "texte": "Réserver le statut de fonctionnaire aux missions régaliennes et à l'enseignement, et recruter les autres agents sous contrat de droit privé.",
+    "source_url": "https://www.edouardphilippe.fr/programme"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5,
+    "texte": "Recréer un corps préfectoral doté d'un statut particulier.",
+    "source_url": "https://www.edouardphilippe.fr/programme"
+   },
+   {
+    "id": "philippe-institutions_democratie-001",
+    "base": "annonce",
+    "interventions": [
+     "D26"
+    ],
+    "position": 6
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "philippe-autres_sujets-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "philippe-autres_sujets-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "philippe-autres_sujets-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "philippe-autres_sujets-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "philippe-autres_sujets-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "philippe-autres_sujets-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Faire une loi sur l'école inclusive pour en finir avec les listes d'attente en IME.",
+    "source_url": "https://www.edouardphilippe.fr/programme/handicap"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Créer une garantie nationale pour les aidants : 15 jours de répit par an pour les proches aidants les plus mobilisés.",
+    "source_url": "https://www.edouardphilippe.fr/programme/handicap"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Permettre le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi.",
+    "source_url": "https://www.edouardphilippe.fr/programme/handicap"
+   }
+  ]
+ }
+}

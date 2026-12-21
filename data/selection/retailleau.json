@@ -1,0 +1,875 @@
+{
+ "candidat": "retailleau",
+ "mode": "provisoire",
+ "programme_partiel": false,
+ "interventions": {
+  "R-PROG": {
+   "date": "2026-12-15",
+   "intervention": "Programme officiel (site avecretailleau.fr, pages « mesure » et FAQ) ; date propre à chaque page",
+   "url": "https://www.avecretailleau.fr/projet"
+  },
+  "R-BFM": {
+   "date": "2026-11-03",
+   "intervention": "Interview BFMTV du 03/11/2026",
+   "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-veut-un-examen-pour-entrer-en-sixieme-et-des-groupes-de"
+  },
+  "R-MEETING": {
+   "date": "2026-06-20",
+   "intervention": "Premier meeting de campagne, Parc floral (Paris), 20/06/2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-jirai-jusquau-bout-de-lelection-pour-remettre-la-france-a-lendroit-clame-bruno-retailleau-a-son-premier-grand-meeting"
+  },
+  "R-NANTERRE": {
+   "date": "2026-04-23",
+   "intervention": "Déplacement à Nanterre : plan « état d'urgence anti-trafics », 23/04/2026",
+   "url": "https://www.lagazettefrance.fr/article/presidentielle-retailleau-lr-veut-boucler-les-quartiers-du-narcotrafic"
+  },
+  "R-PLAN": {
+   "date": "2026-10-12",
+   "intervention": "Présentation du plan de redressement des finances publiques, 12/10/2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu"
+  },
+  "R-FIGARO": {
+   "date": "2026-09-03",
+   "intervention": "Entretien au Figaro rapporté le 03/09/2026 (réforme constitutionnelle)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle"
+  },
+  "R-SALON": {
+   "date": "2026-02-24",
+   "intervention": "Conférence de presse au Salon de l'agriculture, 24/02/2026",
+   "url": "https://www.terre-net.fr/salon-de-lagriculture/article/895258/retailleau-entre-en-guerre-contre-la-culture-du-blocage"
+  },
+  "R-JA": {
+   "date": "2026-06-04",
+   "intervention": "Congrès des Jeunes agriculteurs (grand oral), Bourg-en-Bresse, 04/06/2026",
+   "url": "https://www.reussir.fr/fruits-legumes/retailleau-tondelier-et-attal-passent-leur-premier-oral-face-aux-jeunes-agriculteurs"
+  },
+  "R-SPACE": {
+   "date": "2026-09-17",
+   "intervention": "Visite du SPACE (Rennes), 17/09/2026",
+   "url": "https://www.terre-net.fr/election-presidentielle/article/903597/retailleau-denonce-l-ecologie-dogmatique"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/la-trajectoire-financiere-du-projet-197-md-dont-146-md-pour": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « La trajectoire financière du projet : 197 Md€, dont 146 Md€ pour réduire le déficit »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/la-trajectoire-financiere-du-projet-197-md-dont-146-md-pour"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « La règle d'or »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011"
+  },
+  "2026-11-12 https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences": {
+   "date": "2026-11-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Faire mieux : le fonctionnement de l'État revu, ses agences supprimées – 56 Md€ »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Réduire de 60 % le handicap fiscal de nos entreprises »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/supprimer-100-regles-qui-penalisent-le-plus-les-entreprises": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Supprimer 100 règles qui pénalisent le plus les entreprises »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-100-regles-qui-penalisent-le-plus-les-entreprises"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/d": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Pouvoir partir dès 63 ans, à 65 ans pour un taux plein garanti »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/d"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Donner à chaque salarié un capital pour sa retraite »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/plafonner-les-aides-sociales-a-70-du-smic": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Plafonner les aides sociales à 70 % du SMIC »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/plafonner-les-aides-sociales-a-70-du-smic"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Permettre à ceux qui reprennent un emploi de gagner plus »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/reduire-les-durees-et-plafonner-les-allocations-chomage": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Réduire les durées et plafonner les allocations chômage »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-durees-et-plafonner-les-allocations-chomage"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Exonérer totalement les heures supplémentaires de cotisations sociales »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Rendre 500 euros par an à tous les salariés »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Verser 240 euros par mois par enfant mineur »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/doubler-le-revenu-familial-pour-le-troisieme-enfant": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Doubler le Revenu familial pour le troisième enfant »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/doubler-le-revenu-familial-pour-le-troisieme-enfant"
+  },
+  "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants": {
+   "date": "2026-09-15",
+   "intervention": "Public Sénat - Logement : Bruno Retailleau propose de déduire de l'impôt, les intérêts d'emprunt pour un prêt immobilier, en fonction du nombre d'enfants",
+   "url": "https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Prolonger le congé jusqu'aux six mois de l'enfant »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant"
+  },
+  "2026-10-17 https://www.avecretailleau.fr/projet/faq": {
+   "date": "2026-10-17",
+   "intervention": "Site de campagne avecretailleau.fr – FAQ, question « Et la santé, les déserts médicaux ? » (page non datée ; date = première capture Wayback)",
+   "url": "https://www.avecretailleau.fr/projet/faq"
+  },
+  "2026-05-12 https://www.lagazettefrance.fr/article/aide-a-mourir-le-senat-s-oppose-a-nouveau-retailleau-veut-un-referendum": {
+   "date": "2026-05-12",
+   "intervention": "La Gazette France (dépêche AFP) – « Aide à mourir : le Sénat s'oppose à nouveau, Retailleau veut un référendum »",
+   "url": "https://www.lagazettefrance.fr/article/aide-a-mourir-le-senat-s-oppose-a-nouveau-retailleau-veut-un-referendum"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/verser-9-000-euros-aux-communes-par-logement-neuf-construit": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Inciter financièrement les communes »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/verser-9-000-euros-aux-communes-par-logement-neuf-construit"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/geler-les-normes-de-construction-pendant-dix-ans": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Geler les normes de construction pendant dix ans »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/geler-les-normes-de-construction-pendant-dix-ans"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/vendre-leur-logement-aux-locataires-hlm-qui-le-souhaitent": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Vendre leur logement aux locataires HLM qui le souhaitent »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/vendre-leur-logement-aux-locataires-hlm-qui-le-souhaitent"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/supprimer-l-encadrement-des-loyers": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Supprimer l'encadrement des loyers »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-l-encadrement-des-loyers"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/abroger-le-zan": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Abroger le ZAN »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/abroger-le-zan"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/reduire-le-cout-du-credit-des-familles": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Rendre les intérêts d'emprunt déductibles pour les familles »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-le-cout-du-credit-des-familles"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Écarter le droit européen lorsqu'il excède ses compétences »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du"
+  },
+  "2026-11-16 https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle": {
+   "date": "2026-11-16",
+   "intervention": "Public Sénat – « Aide à l'Ukraine : que proposent les candidats à la présidentielle ? » (propos tenus sur BFMTV)",
+   "url": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/multiplier-par-cinq-les-moyens-de-l-ia-de-defense": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Multiplier par cinq les moyens de l'IA de défense »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/multiplier-par-cinq-les-moyens-de-l-ia-de-defense"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/acheter-europeen-pour-les-besoins-numeriques-essentiels-de": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Acheter européen pour les besoins numériques essentiels de l'État »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/acheter-europeen-pour-les-besoins-numeriques-essentiels-de"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Contrôler davantage les importations et exiger la réciprocité »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Ouvrir le référendum à toute la matière législative »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Donner le dernier mot au peuple quand une loi est censurée »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/abaisser-le-seuil-du-referendum-d-initiative-partagee": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Abaisser le seuil du référendum d'initiative partagée »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/abaisser-le-seuil-du-referendum-d-initiative-partagee"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/introduire-dans-la-constitution-une-clause-de-sauvegarde": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Protéger nos lois des interprétations que la France n'a jamais acceptées »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/introduire-dans-la-constitution-une-clause-de-sauvegarde"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Inscrire la laïcité et nos racines judéo-chrétiennes dans la Constitution »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution"
+  },
+  "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/": {
+   "date": "2026-12-14",
+   "intervention": "Le Grand Continent – entretien avec Bruno Retailleau (série « Doctrines françaises »)",
+   "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "retailleau-economie_fiscalite-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/la-trajectoire-financiere-du-projet-197-md-dont-146-md-pour"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-economie_fiscalite-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-economie_fiscalite-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-12 https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-economie_fiscalite-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-economie_fiscalite-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-economie_fiscalite-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/supprimer-100-regles-qui-penalisent-le-plus-les-entreprises"
+    ],
+    "position": 6
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "retailleau-travail_retraites-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/d"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-travail_retraites-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-travail_retraites-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/plafonner-les-aides-sociales-a-70-du-smic"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-travail_retraites-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-travail_retraites-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/reduire-les-durees-et-plafonner-les-allocations-chomage"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-travail_retraites-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation"
+    ],
+    "position": 6
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "retailleau-pouvoir_achat-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-pouvoir_achat-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-pouvoir_achat-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/doubler-le-revenu-familial-pour-le-troisieme-enfant"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-pouvoir_achat-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-pouvoir_achat-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant"
+    ],
+    "position": 5
+   }
+  ],
+  "sante": [
+   {
+    "id": "retailleau-sante-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-17 https://www.avecretailleau.fr/projet/faq"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-sante-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-17 https://www.avecretailleau.fr/projet/faq"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-sante-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-17 https://www.avecretailleau.fr/projet/faq"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-sante-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-05-12 https://www.lagazettefrance.fr/article/aide-a-mourir-le-senat-s-oppose-a-nouveau-retailleau-veut-un-referendum"
+    ],
+    "position": 4
+   }
+  ],
+  "education": [
+   {
+    "id": "retailleau-education-004",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG",
+     "R-BFM"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-education-005",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG",
+     "R-BFM"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-education-007",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG",
+     "R-BFM"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-education-001",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-education-002",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-education-003",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 6
+   },
+   {
+    "id": "retailleau-education-006",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 7
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "retailleau-securite_justice-005",
+    "base": "annonce",
+    "interventions": [
+     "R-MEETING",
+     "R-PROG"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-securite_justice-004",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-securite_justice-006",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-securite_justice-007",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-securite_justice-002",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-securite_justice-001",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 6
+   },
+   {
+    "id": "retailleau-securite_justice-003",
+    "base": "annonce",
+    "interventions": [
+     "R-NANTERRE"
+    ],
+    "position": 7
+   }
+  ],
+  "immigration": [
+   {
+    "id": "retailleau-immigration-003",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG",
+     "R-PLAN"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-immigration-002",
+    "base": "annonce",
+    "interventions": [
+     "R-FIGARO",
+     "R-PROG"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-immigration-001",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-immigration-007",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-immigration-006",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-immigration-009",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 6
+   },
+   {
+    "id": "retailleau-immigration-004",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 7
+   },
+   {
+    "id": "retailleau-immigration-008",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 8
+   },
+   {
+    "id": "retailleau-immigration-005",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 9
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "retailleau-ecologie_energie-001",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-ecologie_energie-002",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-ecologie_energie-006",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-ecologie_energie-003",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-ecologie_energie-007",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-ecologie_energie-005",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 6
+   },
+   {
+    "id": "retailleau-ecologie_energie-008",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 7
+   },
+   {
+    "id": "retailleau-ecologie_energie-004",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 8
+   }
+  ],
+  "logement": [
+   {
+    "id": "retailleau-logement-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/verser-9-000-euros-aux-communes-par-logement-neuf-construit"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-logement-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/geler-les-normes-de-construction-pendant-dix-ans"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-logement-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/vendre-leur-logement-aux-locataires-hlm-qui-le-souhaitent"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-logement-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/supprimer-l-encadrement-des-loyers"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-logement-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/abroger-le-zan"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-logement-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/reduire-le-cout-du-credit-des-familles"
+    ],
+    "position": 6
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "retailleau-agriculture-003",
+    "base": "annonce",
+    "interventions": [
+     "R-SALON",
+     "R-JA",
+     "R-PROG"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-agriculture-002",
+    "base": "annonce",
+    "interventions": [
+     "R-JA",
+     "R-PROG",
+     "R-SPACE"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-agriculture-001",
+    "base": "annonce",
+    "interventions": [
+     "R-JA",
+     "R-PROG"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-agriculture-004",
+    "base": "annonce",
+    "interventions": [
+     "R-JA",
+     "R-PROG"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-agriculture-007",
+    "base": "annonce",
+    "interventions": [
+     "R-JA",
+     "R-PROG"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-agriculture-006",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 6
+   },
+   {
+    "id": "retailleau-agriculture-005",
+    "base": "annonce",
+    "interventions": [
+     "R-PROG"
+    ],
+    "position": 7
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "retailleau-europe_international_defense-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-europe_international_defense-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-16 https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-europe_international_defense-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/multiplier-par-cinq-les-moyens-de-l-ia-de-defense"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-europe_international_defense-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/acheter-europeen-pour-les-besoins-numeriques-essentiels-de"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-europe_international_defense-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la"
+    ],
+    "position": 5
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "retailleau-institutions_democratie-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-institutions_democratie-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-institutions_democratie-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/abaisser-le-seuil-du-referendum-d-initiative-partagee"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-institutions_democratie-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/introduire-dans-la-constitution-une-clause-de-sauvegarde"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-institutions_democratie-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution"
+    ],
+    "position": 5
+   },
+   {
+    "id": "retailleau-institutions_democratie-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 6
+   }
+  ],
+  "autres_sujets": []
+ }
+}

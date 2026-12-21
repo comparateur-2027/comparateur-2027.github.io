@@ -74,3 +74,7 @@
 .k-simple { background: #f7f9fb; box-shadow: inset 0 0 0 1px #7d8a96; }
 .k-imprecis { background: #d9d6cd repeating-linear-gradient(-45deg, transparent 0 5px, rgba(0,0,0,.09) 5px 7px); }
 .f-annonce { margin-top: .3rem; font-size: .82rem; }
+.champ-case { display: flex; align-items: flex-end; }
+.champ-case label { display: flex; gap: .4rem; align-items: center; font-weight: 400; font-size: .9rem; cursor: pointer; }
+.f-carte-reserve { border-style: dashed; border-top-style: solid; opacity: .8; }
+.f-hors-sel { color: var(--texte-2); }

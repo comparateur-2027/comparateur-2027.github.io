@@ -1,0 +1,779 @@
+{
+ "candidat": "lepen",
+ "mode": "provisoire",
+ "programme_partiel": false,
+ "interventions": {
+  "L-I3": {
+   "date": "2026-10-01",
+   "intervention": "Tribune de Marine Le Pen dans L'Opinion, 01/10/2026",
+   "url": "https://lcp.fr/actualites/budget-comment-fonctionnerait-la-regle-d-or-que-marine-le-pen-veut-faire-adopter-par"
+  },
+  "L-I4": {
+   "date": "2026-10-06",
+   "intervention": "Conférence de presse sur le plan de redressement budgétaire (siège du RN), 06/10/2026",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+  },
+  "L-I6": {
+   "date": "2026-10-25",
+   "intervention": "Discours d'Orléans (premier grand meeting), 25/10/2026",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  },
+  "L-I10": {
+   "date": "2026-12-09",
+   "intervention": "Entretien Le Grand Continent du 09/12/2026 (et podcast J.-J. Bourdin, propos rapportés le même jour)",
+   "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+  },
+  "L-I8": {
+   "date": "2026-11-15",
+   "intervention": "Émission LCP « Brevet présidentiel », 15/11/2026",
+   "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+  },
+  "L-I1": {
+   "date": "2026-09-13",
+   "intervention": "Discours de rentrée à Hénin-Beaumont, 13/09/2026",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont"
+  },
+  "L-I9": {
+   "date": "2026-12-08",
+   "intervention": "Vidéo publiée sur X sur les frais bancaires, 08/12/2026",
+   "url": "https://fr.euronews.com/2026/12/08/cette-derive-doit-cesser-marine-le-pen-sattaque-aux-frais-abusifs-des-banques"
+  },
+  "L-I2": {
+   "date": "2026-09-16",
+   "intervention": "Interview LCI du 16/09/2026",
+   "url": "https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive"
+  },
+  "L-I5": {
+   "date": "2026-10-12",
+   "intervention": "Déplacement à Moissac (protection de l'enfance), 12/10/2026",
+   "url": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale"
+  },
+  "2026-11-17 https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites": {
+   "date": "2026-11-17",
+   "intervention": "Marine Le Pen présente sa réforme pour réparer le système de retraites (site de campagne)",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+  },
+  "2026-11-17 https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite": {
+   "date": "2026-11-17",
+   "intervention": "Euronews – Dose de capitalisation, départ de 60 à 62 ans : Marine Le Pen dévoile sa réforme des retraites",
+   "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
+  },
+  "2026-11-15 https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel": {
+   "date": "2026-11-15",
+   "intervention": "LCP – Permis gratuit, APL, climatisation des écoles: Marine Le Pen passe son « Brevet présidentiel »",
+   "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+  },
+  "2026-12-13 https://www.dhnet.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/": {
+   "date": "2026-12-13",
+   "intervention": "DH (AFP) – A Mayotte, Le Pen multiplie les promesses et met un coup de pression à Macron",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/"
+  },
+  "2026-11-27 https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer": {
+   "date": "2026-11-27",
+   "intervention": "La France au grand large : Une vision pour l'Outre-mer (site de campagne)",
+   "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+  },
+  "2026-10-06 https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france": {
+   "date": "2026-10-06",
+   "intervention": "Marine Le Pen présente un plan de redressement budgétaire pour la France (site de campagne)",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+  },
+  "2026-11-16 https://www.lagazettefrance.fr/article/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai": {
+   "date": "2026-11-16",
+   "intervention": "La Gazette France (AFP) – Lycée : Le Pen veut supprimer Parcoursup, le contrôle continu et avancer le bac en mai",
+   "url": "https://www.lagazettefrance.fr/article/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai"
+  },
+  "2026-12-09 https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/": {
+   "date": "2026-12-09",
+   "intervention": "Le Grand Continent – Comment Marine Le Pen veut présider la France, entretien exclusif",
+   "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+  },
+  "2026-10-25 https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans": {
+   "date": "2026-10-25",
+   "intervention": "Discours de Marine Le Pen à Orléans (site de campagne)",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  },
+  "2026-10-12 https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale": {
+   "date": "2026-10-12",
+   "intervention": "Protection de l'enfance : à Moissac, Marine Le Pen annonce une grande cause nationale (site de campagne)",
+   "url": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale"
+  },
+  "2026-09-13 https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont": {
+   "date": "2026-09-13",
+   "intervention": "Discours de Marine Le Pen à Hénin-Beaumont (site de campagne)",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont"
+  },
+  "2026-10-06 https://lepetitjournal.com/fil-afp/140-milliards-deconomies-ce-quil-faut-retenir-de-lintervention-de-marine-le-pen-455533": {
+   "date": "2026-10-06",
+   "intervention": "Le Petit Journal (AFP) – 140 milliards d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen",
+   "url": "https://lepetitjournal.com/fil-afp/140-milliards-deconomies-ce-quil-faut-retenir-de-lintervention-de-marine-le-pen-455533"
+  },
+  "2026-10-14 https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne": {
+   "date": "2026-10-14",
+   "intervention": "Déplacement à Bruxelles – Pour une Renaissance européenne (site de campagne)",
+   "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+  },
+  "2026-11-19 https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement": {
+   "date": "2026-11-19",
+   "intervention": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement (site de campagne)",
+   "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement"
+  },
+  "2026-10-07 https://www.lagazettefrance.fr/article/en-terrain-conquis-chez-les-eleveurs-marine-le-pen-revient-a-sa-campagne": {
+   "date": "2026-10-07",
+   "intervention": "La Gazette France (AFP) – En terrain conquis chez les éleveurs, Marine Le Pen revient à sa campagne",
+   "url": "https://www.lagazettefrance.fr/article/en-terrain-conquis-chez-les-eleveurs-marine-le-pen-revient-a-sa-campagne"
+  },
+  "2026-10-14 https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/": {
+   "date": "2026-10-14",
+   "intervention": "Paris Match Belgique (Belga) – Marine Le Pen promet de couper l'aide à l'Ukraine (entretien VRT)",
+   "url": "https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "lepen-economie_fiscalite-002",
+    "base": "annonce",
+    "interventions": [
+     "L-I3",
+     "L-I4",
+     "L-I6",
+     "L-I10"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-economie_fiscalite-003",
+    "base": "annonce",
+    "interventions": [
+     "L-I4",
+     "L-I6"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-economie_fiscalite-001",
+    "base": "annonce",
+    "interventions": [
+     "L-I4"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-economie_fiscalite-007",
+    "base": "annonce",
+    "interventions": [
+     "L-I4"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-economie_fiscalite-005",
+    "base": "annonce",
+    "interventions": [
+     "L-I4"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-economie_fiscalite-004",
+    "base": "annonce",
+    "interventions": [
+     "L-I4"
+    ],
+    "position": 6
+   },
+   {
+    "id": "lepen-economie_fiscalite-006",
+    "base": "annonce",
+    "interventions": [
+     "L-I4"
+    ],
+    "position": 7
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "lepen-travail_retraites-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-17 https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-travail_retraites-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-17 https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-travail_retraites-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-17 https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-travail_retraites-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-17 https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-travail_retraites-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-17 https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-travail_retraites-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-17 https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+    ],
+    "position": 6
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "lepen-pouvoir_achat-006",
+    "base": "annonce",
+    "interventions": [
+     "L-I4",
+     "L-I8"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-pouvoir_achat-003",
+    "base": "annonce",
+    "interventions": [
+     "L-I4",
+     "L-I6"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-pouvoir_achat-005",
+    "base": "annonce",
+    "interventions": [
+     "L-I4",
+     "L-I6"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-pouvoir_achat-001",
+    "base": "annonce",
+    "interventions": [
+     "L-I1",
+     "L-I4"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-pouvoir_achat-002",
+    "base": "annonce",
+    "interventions": [
+     "L-I9"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-pouvoir_achat-004",
+    "base": "annonce",
+    "interventions": [
+     "L-I9"
+    ],
+    "position": 6
+   },
+   {
+    "id": "lepen-pouvoir_achat-007",
+    "base": "annonce",
+    "interventions": [
+     "L-I9"
+    ],
+    "position": 7
+   }
+  ],
+  "sante": [
+   {
+    "id": "lepen-sante-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-15 https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-sante-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-13 https://www.dhnet.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-sante-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-13 https://www.dhnet.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-sante-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-27 https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-sante-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-27 https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-sante-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-06 https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+    ],
+    "position": 6
+   }
+  ],
+  "education": [
+   {
+    "id": "lepen-education-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-16 https://www.lagazettefrance.fr/article/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-education-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-16 https://www.lagazettefrance.fr/article/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-education-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-16 https://www.lagazettefrance.fr/article/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-education-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-16 https://www.lagazettefrance.fr/article/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-education-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-06 https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-education-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-15 https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+    ],
+    "position": 6
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "lepen-securite_justice-006",
+    "base": "annonce",
+    "interventions": [
+     "L-I1",
+     "L-I2"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-securite_justice-001",
+    "base": "annonce",
+    "interventions": [
+     "L-I8"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-securite_justice-002",
+    "base": "annonce",
+    "interventions": [
+     "L-I6"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-securite_justice-004",
+    "base": "annonce",
+    "interventions": [
+     "L-I5"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-securite_justice-005",
+    "base": "annonce",
+    "interventions": [
+     "L-I5"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-securite_justice-007",
+    "base": "annonce",
+    "interventions": [
+     "L-I2"
+    ],
+    "position": 6
+   },
+   {
+    "id": "lepen-securite_justice-003",
+    "base": "annonce",
+    "interventions": [
+     "L-I1"
+    ],
+    "position": 7
+   }
+  ],
+  "immigration": [
+   {
+    "id": "lepen-immigration-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-09 https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-immigration-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-13 https://www.dhnet.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-immigration-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-25 https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-immigration-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-15 https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-immigration-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-27 https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-immigration-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-12 https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale"
+    ],
+    "position": 6
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "lepen-ecologie_energie-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-25 https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-ecologie_energie-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-13 https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-ecologie_energie-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-06 https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-ecologie_energie-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-06 https://lepetitjournal.com/fil-afp/140-milliards-deconomies-ce-quil-faut-retenir-de-lintervention-de-marine-le-pen-455533"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-ecologie_energie-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-14 https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-ecologie_energie-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-14 https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+    ],
+    "position": 6
+   }
+  ],
+  "logement": [
+   {
+    "id": "lepen-logement-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-19 https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-logement-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-19 https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-logement-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-19 https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-logement-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-19 https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-logement-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-19 https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-logement-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-13 https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont"
+    ],
+    "position": 6
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "lepen-agriculture-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-07 https://www.lagazettefrance.fr/article/en-terrain-conquis-chez-les-eleveurs-marine-le-pen-revient-a-sa-campagne"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-agriculture-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-07 https://www.lagazettefrance.fr/article/en-terrain-conquis-chez-les-eleveurs-marine-le-pen-revient-a-sa-campagne"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-agriculture-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-07 https://www.lagazettefrance.fr/article/en-terrain-conquis-chez-les-eleveurs-marine-le-pen-revient-a-sa-campagne"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-agriculture-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-27 https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-agriculture-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-27 https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-agriculture-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-14 https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+    ],
+    "position": 6
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "lepen-europe_international_defense-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-14 https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-europe_international_defense-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-14 https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-europe_international_defense-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-14 https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-europe_international_defense-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-14 https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-europe_international_defense-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-14 https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-europe_international_defense-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-09 https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 6
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "lepen-institutions_democratie-003",
+    "base": "annonce",
+    "interventions": [
+     "L-I2",
+     "L-I10"
+    ],
+    "position": 1
+   },
+   {
+    "id": "lepen-institutions_democratie-001",
+    "base": "annonce",
+    "interventions": [
+     "L-I6",
+     "L-I10"
+    ],
+    "position": 2
+   },
+   {
+    "id": "lepen-institutions_democratie-007",
+    "base": "annonce",
+    "interventions": [
+     "L-I6",
+     "L-I10"
+    ],
+    "position": 3
+   },
+   {
+    "id": "lepen-institutions_democratie-002",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 4
+   },
+   {
+    "id": "lepen-institutions_democratie-005",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 5
+   },
+   {
+    "id": "lepen-institutions_democratie-004",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 6
+   },
+   {
+    "id": "lepen-institutions_democratie-006",
+    "base": "annonce",
+    "interventions": [
+     "L-I6"
+    ],
+    "position": 7
+   }
+  ],
+  "autres_sujets": []
+ }
+}

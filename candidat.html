@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fiche candidat – Présidentielle 2027</title>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-21a">
+<link rel="stylesheet" href="assets/candidat.css?v=2026-12-21a">
+</head>
+<body>
+<a class="lien-evitement" href="#fc-propositions">Aller aux propositions</a>
+<header class="site">
+  <nav class="menu" aria-label="Pages du site"><ul><li><a href="index.html">Comparateur</a></li><li><a href="faisabilite.html">Faisabilité juridique</a></li><li><a href="methode.html">Méthode</a></li></ul></nav>
+  <h1 id="fc-titre">Fiche candidat</h1>
+  <p class="accroche">Tout ce que le site recense sur ce candidat, sur une seule page.</p>
+  <div class="fc-choix"><label for="fc-cand">Voir un autre candidat</label><select id="fc-cand"></select></div>
+  <p class="avertissement" role="note">Les candidats sont présentés avec la même fiche, dans le même ordre, sans texte de présentation rédigé par le site : chiffres et propositions viennent directement des données du comparateur.</p>
+</header>
+<main>
+  <p class="etat" id="fc-etat" aria-live="polite"></p>
+
+  <section class="bloc fc-identite" aria-labelledby="t-id" id="fc-identite" hidden>
+    <div class="fc-photo" id="fc-photo"></div>
+    <div>
+      <h2 id="t-id" class="sr-only">Identité</h2>
+      <p class="fc-parti" id="fc-parti"></p>
+      <dl class="fc-faits" id="fc-faits"></dl>
+      <p class="fc-credit" id="fc-credit"></p>
+    </div>
+  </section>
+
+  <section class="bloc" aria-labelledby="t-prop" id="fc-propositions" tabindex="-1" hidden>
+    <h2 id="t-prop">Ses propositions</h2>
+    <p class="aide" id="fc-prop-resume"></p>
+    <p class="aide" id="fc-sources"></p>
+    <div id="fc-themes"></div>
+    <p class="aide pied"><a id="fc-lien-comparateur" href="index.html">Comparer ces propositions avec celles des autres candidats</a></p>
+  </section>
+
+  <section class="bloc" aria-labelledby="t-jur" id="fc-juridique" hidden>
+    <h2 id="t-jur">Faisabilité juridique de ses mesures</h2>
+    <p class="aide" id="fc-jur-resume"></p>
+    <div class="barre fc-barre" id="fc-barre" aria-hidden="true"></div>
+    <ul class="fc-legende" id="fc-jur-detail"></ul>
+    <p class="aide pied">Une réforme de la Constitution annoncée n'est pas un défaut en soi ; les pourcentages ne sont pas une note. <a id="fc-lien-jur" href="faisabilite.html">Voir chaque mesure et ses textes</a></p>
+  </section>
+
+  <section class="bloc" aria-labelledby="t-hist" id="fc-historique" hidden>
+    <h2 id="t-hist">Suivi</h2>
+    <ul id="fc-hist"></ul>
+  </section>
+</main>
+<footer>
+  <p>Fiche produite automatiquement à partir des données du comparateur, mises à jour chaque semaine ; détails dans la <a href="methode.html">méthode</a>. Signaler une erreur : <a href="mailto:contact.comparateur2027@proton.me">contact.comparateur2027@proton.me</a>.</p>
+  <p class="liens-legaux"><a href="methode.html">Méthode</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="mailto:contact.comparateur2027@proton.me">Contact</a></p>
+</footer>
+<script src="assets/commun.js?v=2026-12-21a"></script>
+<script src="assets/candidat.js?v=2026-12-21a"></script>
+</body>
+</html>

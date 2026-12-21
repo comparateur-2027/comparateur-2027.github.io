@@ -10,6 +10,8 @@
   };
   var VIDE = "Pas de proposition identifiée à ce jour";
   var FILTRE_VIDE = "Aucune proposition ne correspond aux filtres";
+  var MOTIF = { priorite_campagne: "Mise en avant par la campagne", annonce_campagne: "Annoncée par le candidat pendant la campagne", hors_selection: "Hors sélection" };
+  var CIBLE = null;
 
   var donnees = null;
   var etat = { c: [], t: [], n: "tous", s: "", q: "" };
@@ -139,6 +141,7 @@
       : '<span class="non-verifie" title="La correspondance avec la source n\'a pas encore été relue par le vérificateur indépendant">Pas encore relue</span>';
     h += "</div>";
     h += "<p>" + esc(p.texte) + "</p>";
+    if (MOTIF[p.motif_selection]) h += '<p class="motif-sel">' + MOTIF[p.motif_selection] + "</p>";
     if (p.chiffrage) h += '<p class="chiffrage"><strong>Chiffrage annoncé :</strong> ' + esc(p.chiffrage) + "</p>";
     h += '<div class="details">';
     h += "<span>" + dateFr(p.date) + "</span>";
@@ -170,14 +173,23 @@
 
   function cellule(c, t) {
     var toutes = donnees.propositions.filter(function (p) { return p.candidat === c.id && p.theme_principal === t.id; });
-    var visibles = toutes.filter(correspond);
+    var retenues = toutes.filter(function (p) { return p.selection !== "reserve"; });
+    var reserve = toutes.filter(function (p) { return p.selection === "reserve"; });
+    var visibles = retenues.filter(correspond), resVis = reserve.filter(correspond);
     // Règle d'affichage : les propositions vérifiées d'abord ; l'ordre d'origine est conservé à l'intérieur de chaque groupe (tri stable).
     visibles.sort(function (a, b) { return (b.verifie ? 1 : 0) - (a.verifie ? 1 : 0); });
     var h = '<div class="cellule" role="group" aria-label="' + esc(c.nom + " – " + t.libelle) + '">';
     h += '<div class="nom-cellule" style="--c:' + esc(c.couleur) + '">' + esc(c.nom) + "</div>";
     if (!toutes.length) h += '<p class="vide">' + VIDE + "</p>";
-    else if (!visibles.length) h += '<p class="vide">' + FILTRE_VIDE + "</p>";
-    else h += visibles.map(function (p) { return carte(p, c); }).join("");
+    else if (!visibles.length && !resVis.length) h += '<p class="vide">' + FILTRE_VIDE + "</p>";
+    else if (!visibles.length) h += '<p class="vide">' + (retenues.length ? FILTRE_VIDE : "Aucune priorité affichée par la campagne sur ce thème") + "</p>";
+    h += visibles.map(function (p) { return carte(p, c); }).join("");
+    if (resVis.length) {
+      var ouvrir = !retenues.length || !!etat.q || resVis.some(function (p) { return CIBLE === p.id; });
+      h += '<details class="reserve"' + (ouvrir ? " open" : "") + '><summary>+ ' + resVis.length + " autre" + (resVis.length > 1 ? "s propositions recensées" : " proposition recensée") + "</summary>" +
+        '<p class="reserve-note">Hors sélection : ' + (resVis.length > 1 ? "ces propositions ne figurent" : "cette proposition ne figure") + ' pas parmi les priorités affichées par la campagne. <a href="methode.html#selection">Pourquoi ?</a></p>' +
+        resVis.map(function (p) { return carte(p, c).replace('class="prop"', 'class="prop prop-reserve"'); }).join("") + "</details>";
+    }
     return { html: h + "</div>", n: visibles.length };
   }
 
@@ -231,12 +243,12 @@
       var photo = ph ? '<img src="' + esc(ph.fichier) + '" alt="Portrait de ' + esc(c.nom) + '" width="72" height="72" loading="lazy">' :
         '<span class="initiales" aria-hidden="true">' + esc(c.nom.split(" ").map(function (m) { return m[0]; }).join("").slice(0, 2)) + "</span>";
       return '<article class="cartouche" data-cand="' + esc(c.id) + '" style="--c:' + esc(c.couleur) + '">' +
-        '<div class="photo">' + photo + "</div><div class=\"infos\"><h3>" + esc(c.nom) + "</h3>" +
+        '<div class="photo">' + photo + "</div><div class=\"infos\"><h3><a href=\"candidat.html?c=" + esc(c.id) + "\">" + esc(c.nom) + "</a></h3>" +
         '<div class="parti">' + esc(c.parti) + "</div>" +
         '<div class="statut">' + (c.programme_publie ? "Programme complet publié le " + dateFr(c.date_programme) : "Programme complet pas encore publié") + "</div>" +
         '<div class="compte">' + (nb[c.id] || 0) + " propositions recensées</div>" +
         '<div class="actions"><button type="button" class="voir-cand" data-cand="' + esc(c.id) + '">Ses propositions</button>' +
-        '<a href="faisabilite.html#c=' + esc(c.id) + '">Faisabilité juridique</a></div>' +
+        '<a href="candidat.html?c=' + esc(c.id) + '">Sa fiche</a><a href="faisabilite.html#c=' + esc(c.id) + '">Faisabilité juridique</a></div>' +
         (ph ? '<div class="credit"><a href="' + esc(ph.page) + '" rel="noopener">Photo</a> ' + esc(ph.annee) + " : " + esc(ph.auteur) + ", " + esc(ph.licence) + "</div>" : "") +
         "</div></article>";
     }).join("");
@@ -272,7 +284,7 @@
     var m = location.hash.match(/^#p=(.+)$/); if (!m) return;
     var id = decodeURIComponent(m[1]), p = donnees.propositions.filter(function (x) { return x.id === id; })[0];
     if (!p) return;
-    ouverts[p.theme_principal] = true; rendre();
+    ouverts[p.theme_principal] = true; CIBLE = id; rendre(); CIBLE = null;
     var el = document.getElementById("p-" + id); if (el) { el.scrollIntoView(); el.focus({ preventScroll: true }); }
   }
 

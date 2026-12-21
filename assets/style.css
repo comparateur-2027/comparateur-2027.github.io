@@ -427,3 +427,14 @@ footer p + .liens-legaux { margin-top: .8rem; }
   .cartouches { grid-template-columns: 1fr; }
   .cartouche .photo img, .cartouche .initiales { width: 60px; height: 60px; }
 }
+/* Sélection et réserve (règle du 21/12/2026) */
+.prop p.motif-sel { font-family: system-ui, sans-serif; font-size: .74rem; color: var(--texte-2); margin: -.1rem 0 .35rem; letter-spacing: .01em; }
+.prop p.motif-sel::before { content: "● "; color: #3f8580; }
+.reserve { margin-top: .4rem; }
+.reserve > summary { cursor: pointer; font-size: .85rem; color: var(--texte-2); padding: .3rem 0; list-style: none; }
+.reserve > summary::-webkit-details-marker { display: none; }
+.reserve > summary:hover, .reserve > summary:focus-visible { color: var(--texte); text-decoration: underline; }
+.reserve-note { font-size: .8rem; color: var(--texte-2); margin: .1rem 0 .5rem; font-style: italic; }
+.prop-reserve { opacity: .72; border-style: dashed; }
+.prop-reserve:hover, .prop-reserve:focus-within { opacity: 1; }
+.prop-reserve p.motif-sel::before { color: #9a958a; }

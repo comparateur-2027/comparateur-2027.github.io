@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Fusionne data/candidats/<id>.json dans data/programmes.json et contrôle le format.
+"""Fusionne data/candidats/<id>.json dans data/programmes.json et contrôle le format,
+puis applique la règle de sélection (scripts/selection.py).
 
 Usage : python3 scripts/fusion.py [--maj AAAA-MM-JJ]
 """
 import json, re, sys, pathlib
+
+import selection
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 DATA = RACINE / "data"
@@ -66,6 +69,7 @@ def main():
     print(f"{len(props)} propositions fusionnées")
     for a in alertes:
         print("ALERTE", a)
+    selection.appliquer(DATA)
 
 
 if __name__ == "__main__":

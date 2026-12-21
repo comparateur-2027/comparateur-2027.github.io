@@ -1,0 +1,49 @@
+/* Fiche candidat : synthèse des données du comparateur, de la faisabilité juridique et des accords. */
+.fc-choix { margin: .6rem 0 0; font-size: .9rem; display: flex; gap: .5rem; justify-content: center; align-items: center; flex-wrap: wrap; }
+.fc-choix label { display: inline; font-weight: 400; }
+.fc-choix select { font: inherit; padding: .3rem .4rem; width: auto; display: inline-block; }
+.bloc { background: var(--carte); border: 1px solid var(--bord); padding: 1rem 1.1rem; margin: 0 0 1.2rem; }
+.bloc h2 { font-family: var(--serif); font-size: 1.35rem; margin: 0 0 .4rem; }
+.bloc .aide { font-size: .88rem; color: var(--texte-2); margin: 0 0 .7rem; }
+.bloc .pied { margin: .8rem 0 0; }
+.fc-identite { display: flex; gap: 1.2rem; align-items: flex-start; border-top: 4px solid var(--c, var(--bord)); }
+.fc-photo img, .fc-photo .initiales { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; object-position: center 20%; display: flex; align-items: center; justify-content: center; background: #e7e1d4; font-family: var(--serif); font-size: 2.2rem; color: var(--texte-2); }
+.fc-parti { font-family: var(--serif); font-style: italic; font-size: 1.15rem; margin: 0 0 .5rem; }
+.fc-faits { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1rem; margin: 0; font-size: .92rem; }
+.fc-faits dt { color: var(--texte-2); }
+.fc-faits dd { margin: 0; }
+.fc-credit { font-size: .75rem; color: var(--texte-2); margin: .7rem 0 0; }
+.fc-tableau { width: 100%; border-collapse: collapse; font-size: .9rem; margin-bottom: .6rem; }
+.fc-tableau th, .fc-tableau td { border-bottom: 1px solid var(--bord); padding: .35rem .4rem; text-align: left; }
+.fc-tableau thead th { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--texte-2); }
+.fc-tableau td.n { text-align: right; font-variant-numeric: tabular-nums; width: 6rem; }
+.fc-tableau .vide { color: var(--texte-2); font-style: italic; }
+.fc-theme { border-top: 1px solid var(--bord); }
+.fc-theme summary { cursor: pointer; padding: .55rem 0; font-family: var(--serif); font-size: 1.05rem; }
+.fc-theme summary small { font-family: system-ui, sans-serif; font-size: .8rem; color: var(--texte-2); margin-left: .4rem; }
+.fc-theme ol { margin: 0 0 .8rem; padding-left: 1.2rem; }
+.fc-theme li { margin: 0 0 .5rem; font-size: .92rem; }
+.fc-theme .meta-p { display: block; font-size: .78rem; color: var(--texte-2); }
+.fc-theme .niv { font-size: .7rem; text-transform: uppercase; letter-spacing: .04em; padding: 0 .35rem; border: 1px solid currentColor; margin-right: .3rem; }
+.fc-theme .niv.mesure { color: var(--mesure); } .fc-theme .niv.orientation { color: var(--orientation); }
+.fc-barre { display: flex; height: 1.9rem; border: 1px solid #8d8a82; margin: .3rem 0 .6rem; }
+.fc-barre span { display: flex; align-items: center; justify-content: center; font-size: .78rem; font-weight: 600; overflow: hidden; }
+.fc-barre .k-obstacle, .fc-barre .k-annonce { color: #fff; }
+.fc-legende { list-style: none; padding: 0; margin: 0; display: grid; gap: .25rem; font-size: .88rem; }
+.fc-legende li { display: flex; align-items: center; gap: .5rem; }
+.fc-legende .pastille-jur { flex: none; }
+#fc-hist { margin: 0; padding-left: 1.2rem; font-size: .92rem; }
+#fc-hist li { margin-bottom: .35rem; }
+@media (max-width: 700px) {
+  .fc-identite { flex-direction: column; align-items: center; text-align: left; }
+  .fc-faits { grid-template-columns: 1fr; gap: 0 0; }
+  .fc-faits dd { margin-bottom: .45rem; }
+  .fc-tableau td.n { width: 4.5rem; }
+}
+.fc-theme-vide { margin: 0; padding: .55rem 0; font-family: var(--serif); font-size: 1.05rem; color: var(--texte-2); }
+.fc-theme-vide small { font-family: system-ui, sans-serif; font-size: .8rem; font-style: italic; margin-left: .4rem; }
+#fc-hist ul { margin: .3rem 0 0; padding-left: 1.1rem; }
+.fc-theme .motif-fc { display: inline-block; margin-left: .4rem; font-size: .72rem; color: #16514d; border: 1px solid #7fb1ad; padding: 0 .35rem; }
+.fc-hors { font-size: .82rem; color: var(--texte-2); margin: .2rem 0 .3rem; font-weight: 600; border-top: 1px dashed var(--bord); padding-top: .5rem; }
+.fc-hors small { font-weight: 400; font-style: italic; }
+.fc-theme ol.fc-reserve li { color: var(--texte-2); }

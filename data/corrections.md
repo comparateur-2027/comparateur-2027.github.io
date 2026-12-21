@@ -34,3 +34,11 @@ Pour signaler une erreur : contact.comparateur2027@proton.me ou un ticket sur le
 | 2026-12-21 | melenchon-sante-004 | « Avec la création de 10 000 postes » au lieu de « en incluant ». | La source ne dit pas que les postes sont compris dans les 3 milliards. |
 | 2026-12-21 | retailleau-immigration-008 | « Dans le cadre de l'immigration familiale » au lieu de « rejoignant un étranger ». | La source vise aussi les conjoints de Français. |
 | 2026-12-21 | villepin-economie_fiscalite-006 | « Notamment sur l'héritage » supprimé. | L'expression vient de l'intervieweur. |
+| 2026-12-21 | retailleau-immigration-005 | Analyse juridique : droit de l'Union « compatible » au lieu d'« indéterminé ». | Règlement (UE) 2026/2280 pris en compte. Catégorie inchangée. |
+| 2026-12-21 | philippe-immigration-005 | Analyse juridique : droit de l'Union « compatible » au lieu d'« indéterminé » ; obstacle constitutionnel « aucun identifié » au lieu de « débattu ». Catégorie : « Modalités non précisées ». | Même règlement, et même traitement que retailleau-immigration-005. |
+| 2026-12-21 | retailleau-immigration-009 | Analyse juridique : droit de l'Union « compatible » au lieu d'« incompatible en l'état ». | Le règlement (UE) 2026/2280 permet une rétention de 24 mois à partir du 17 octobre 2027. Catégorie inchangée. |
+| 2026-12-21 | retailleau-immigration-001 | Analyse juridique : constat constitutionnel complété. | Décision n° 2025-881 DC ajoutée. Catégorie inchangée. |
+| 2026-12-21 | lepen-immigration-003 | Analyse juridique : constat sur le droit de l'Union complété. | Durées prévues par le règlement (UE) 2026/2280. Catégorie inchangée. |
+| 2026-12-21 | melenchon-agriculture-001 | Analyse juridique : obstacle constitutionnel « débattu » au lieu d'« aucun identifié ». Catégorie : « Conformité débattue ou à confirmer ». | Même traitement qu'attal-agriculture-003. |
+| 2026-12-21 | attal-agriculture-003 | Analyse juridique : constat aligné sur celui de melenchon-agriculture-001. | Même mesure, même constat. Catégorie inchangée. |
+| 2026-12-21 | attal-immigration-005, glucksmann-immigration-001, melenchon-immigration-001, villepin-immigration-002 | Analyse juridique : remplacement à venir de la directive 2008/115/CE signalé. | Règlement (UE) 2026/2280. Catégories inchangées. |

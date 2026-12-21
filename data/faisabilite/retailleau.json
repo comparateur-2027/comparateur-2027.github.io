@@ -1758,15 +1758,15 @@
   },
   "obstacle_constitutionnel": {
    "valeur": "debattu",
-   "constat": "La décision n° 93-321 DC a admis que l'acquisition de la nationalité par la naissance en France soit subordonnée à une manifestation de volonté ; une partie de la doctrine soutient que le droit du sol relève d'un principe fondamental reconnu par les lois de la République, ce que le Conseil n'a pas tranché.",
-   "fondement": "Décision n° 93-321 DC du 20 juillet 1993 (cons. 8)",
-   "source_url": "https://www.conseil-constitutionnel.fr/decision/1993/93321DC.htm",
-   "archive_url": "http://web.archive.org/web/20250318035203/https://www.conseil-constitutionnel.fr/decision/1993/93321DC.htm",
+   "constat": "Le Conseil constitutionnel a admis en 1993 que l'acquisition de la nationalité par la naissance en France soit subordonnée à une manifestation de volonté, et a écarté en 2025 l'existence d'un principe fondamental garantissant cet accès « sans restriction ». Il ne s'est pas prononcé sur une suppression totale, dont la conformité reste discutée.",
+   "fondement": "Décision n° 2025-881 DC du 7 mai 2025 (cons. 9 et 10) ; décision n° 93-321 DC du 20 juillet 1993 (cons. 8)",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
+   "archive_url": "http://web.archive.org/web/20261106085012/https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
    "source_consultee": true,
    "confirmation": {
     "verdict": "confirme",
-    "note": "Cons. 8 : le législateur pouvait subordonner l'acquisition de la nationalité par la naissance en France à une manifestation de volonté ; aucune décision contre une suppression n'est lue.",
-    "date": "2026-12-19"
+    "note": "2025-881 DC, cons. 9 et 10, lue le 21/12 : les lois de 1889 et 1927 n'ont pas donné naissance à un principe fondamental garantissant l'accès à la nationalité sans restriction. 93-321 DC, cons. 8, lue le 19/12.",
+    "date": "2026-12-21"
    }
   },
   "delai_annonce_compatible": {
@@ -1783,9 +1783,9 @@
   },
   "revue_contradictoire": {
    "accord": false,
-   "note": "Harmonisation 2026-12-20 : aligné sur lepen-immigration-002 : le débat doctrinal sur un principe fondamental reconnu par les lois de la République vaut pour toute suppression du droit du sol."
+   "note": "Harmonisation 2026-12-20 : aligné sur lepen-immigration-002 : le débat doctrinal sur un principe fondamental reconnu par les lois de la République vaut pour toute suppression du droit du sol. Revue du 21/12 : décision 2025-881 DC ajoutée ; valeur « debattu » maintenue, « aucun_identifie » étant aussi défendable."
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-21"
  },
  {
   "proposition": "retailleau-immigration-002",
@@ -1986,16 +1986,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "indetermine",
-   "constat": "La directive Retour encadre le renvoi vers un pays tiers ; la conformité de centres situés dans des États sans lien avec la personne éloignée dépend du cadre de l'Union en évolution.",
-   "fondement": "Directive 2008/115/CE, art. 3",
-   "source_url": "https://eur-lex.europa.eu/eli/dir/2008/115/oj",
-   "archive_url": "http://web.archive.org/web/20261110180026/https://eur-lex.europa.eu/eli/dir/2008/115/oj",
+   "valeur": "compatible",
+   "constat": "Le règlement de 2026 sur le retour permet d'éloigner une personne vers un pays tiers avec lequel existe un accord ou un arrangement, à condition que ce pays respecte les droits de l'homme et le principe de non-refoulement, et à l'exclusion des mineurs non accompagnés.",
+   "fondement": "Règlement (UE) 2026/2280, art. 3, point 3), g), art. 14 et 50",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/2280/oj",
+   "archive_url": "https://web.archive.org/web/20261030064415/https://eur-lex.europa.eu/eli/reg/2026/2280/oj",
    "source_consultee": true,
    "confirmation": {
     "verdict": "confirme",
-    "note": "Art. 3 lu : le retour vers un pays tiers est encadré ; la conformité d'un pays sans lien avec la personne dépend de la lecture de cette définition.",
-    "date": "2026-12-19"
+    "note": "Revue du 21/12 : règlement (UE) 2026/2280 du 7 octobre 2026 lu (publications.europa.eu, JO L du 15 octobre 2026 ; rectificatif du 14 décembre 2026 sans effet ici) : art. 3, point 3), g), art. 14 (accord ou arrangement, non-refoulement, exclusion des mineurs non accompagnés), art. 50 (ces articles s'appliquent depuis le 16 octobre 2026). La conformité d'un accord précis dépendra de son contenu.",
+    "date": "2026-12-21"
    }
   },
   "obstacle_constitutionnel": {
@@ -2026,9 +2026,9 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": null
+   "note": "Revue du 21/12 : règlement (UE) 2026/2280 pris en compte, droit de l'Union passé de « indetermine » à « compatible », comme philippe-immigration-010."
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-21"
  },
  {
   "proposition": "retailleau-immigration-006",
@@ -4005,16 +4005,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "incompatible_en_l_etat",
-   "constat": "La directive Retour fixe une durée maximale de rétention de six mois, prolongeable de douze mois, soit dix-huit mois.",
-   "fondement": "Directive 2008/115/CE, art. 15, § 5 et 6",
-   "source_url": "https://eur-lex.europa.eu/eli/dir/2008/115/oj",
-   "archive_url": "http://web.archive.org/web/20261110180026/https://eur-lex.europa.eu/eli/dir/2008/115/oj",
+   "valeur": "compatible",
+   "constat": "Le règlement de 2026 sur le retour, applicable le 17 octobre 2027, permet une rétention de 24 mois au plus, et davantage sur décision d'un juge pour les personnes présentant un risque pour la sécurité. Jusque-là, la directive Retour limite la durée à dix-huit mois.",
+   "fondement": "Règlement (UE) 2026/2280, art. 13 § 5, d) et art. 30 § 3 ; directive 2008/115/CE, art. 15, § 5 et 6",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/2280/oj",
+   "archive_url": "https://web.archive.org/web/20261030064415/https://eur-lex.europa.eu/eli/reg/2026/2280/oj",
    "source_consultee": true,
    "confirmation": {
     "verdict": "confirme",
-    "note": "Art. 15 §5 et §6 : six mois, prolongeables de douze mois au plus, soit dix-huit mois.",
-    "date": "2026-12-19"
+    "note": "Revue du 21/12 : règlement (UE) 2026/2280 lu (publications.europa.eu, JO L du 15 octobre 2026) : art. 30 §3 (24 mois au plus), art. 13 §5 d) (durées supplémentaires fixées par un juge), art. 49 et 50 (application au 17 octobre 2027). Directive, art. 15 §5 et §6, lue le 19/12 : dix-huit mois au plus.",
+    "date": "2026-12-21"
    }
   },
   "obstacle_constitutionnel": {
@@ -4044,14 +4044,14 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": null
+   "note": "Revue du 21/12 : règlement (UE) 2026/2280 pris en compte, droit de l'Union passé de « incompatible_en_l_etat » à « compatible » ; la catégorie reste fondée sur la décision du Conseil constitutionnel."
   },
-  "date_analyse": "2026-12-19",
+  "date_analyse": "2026-12-21",
   "annonce": {
    "valeur": "non",
-   "justification": "La source présente la rétention jusqu'à 24 mois et l'application du règlement européen retour sans mentionner de conflit avec le droit de l'Union ni de décision du Conseil constitutionnel à surmonter.",
+   "justification": "La source présente la rétention jusqu'à 24 mois et l'application du règlement européen retour, sans mentionner de décision du Conseil constitutionnel à surmonter.",
    "source_lue": true,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   }
  },
  {

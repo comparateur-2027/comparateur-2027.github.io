@@ -1,0 +1,1358 @@
+{
+ "candidat": "attal",
+ "mode": "programme",
+ "programme_partiel": false,
+ "interventions": {
+  "D00": {
+   "date": "2026-12-02",
+   "intervention": "programme officiel et sa présentation",
+   "url": "https://attalpresident.fr/programme"
+  },
+  "D01": {
+   "date": "2026-05-30",
+   "intervention": "Meeting de la Porte de Versailles (Paris) du 30/05/2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/un-an-pour-convaincre-pour-son-premier-grand-meeting-gabriel-attal-mise-sur-lespoir-et-joue-sa-difference-avec-edouard-philippe"
+  },
+  "D03": {
+   "date": "2026-12-02",
+   "intervention": "HEC Débats (HEC Paris) du 02/12/2026",
+   "url": "https://www.publicsenat.fr/actualites/education/la-republique-a-un-moteur-cest-lecole-gabriel-attal-place-leducation-au-coeur-de-ses-propositions"
+  },
+  "D04": {
+   "date": "2026-08-25",
+   "intervention": "Entretien au Monde publié le 25/08/2026",
+   "url": "https://www.lagazettefrance.fr/article/education-attal-veut-un-ministre-pour-5-ans-et-retablir-le-certificat-d-etudes"
+  },
+  "D06": {
+   "date": "2026-09-17",
+   "intervention": "Discours de Reims (États-Unis d'Europe) du 17/09/2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-veut-construire-les-etats-unis-deurope-proposition-choc-pour-relancer-lideal-europeen"
+  },
+  "D09": {
+   "date": "2026-08-15",
+   "intervention": "Tribune dans La Tribune Dimanche du 16/08/2026 (référendum sur l'interdiction des réseaux sociaux avant 15 ans)",
+   "url": "https://www.linfodurable.fr/attal-appelle-un-referendum-sur-linterdiction-des-reseaux-aux-moins-de-15-ans-58605"
+  },
+  "src-attal-ecologie_energie-004": {
+   "date": "2026-08-09",
+   "intervention": "AFP via Connaissance des énergies – Chasse au gaspillage, bouclier tarifaire: Attal promet un plan massif sur l'eau s'il est élu",
+   "url": "https://www.connaissancedesenergies.org/afp/chasse-au-gaspillage-bouclier-tarifaire-attal-promet-un-plan-massif-sur-leau-sil-est-elu-260809"
+  },
+  "src-attal-ecologie_energie-005": {
+   "date": "2026-08-09",
+   "intervention": "AFP via Connaissance des énergies – Chasse au gaspillage, bouclier tarifaire: Attal promet un plan massif sur l'eau s'il est élu",
+   "url": "https://www.connaissancedesenergies.org/afp/chasse-au-gaspillage-bouclier-tarifaire-attal-promet-un-plan-massif-sur-leau-sil-est-elu-260809"
+  },
+  "src-attal-europe_international_defense-004": {
+   "date": "2026-09-17",
+   "intervention": "Public Sénat – Gabriel Attal veut construire « les Etats-Unis d'Europe » (discours de Reims)",
+   "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-veut-construire-les-etats-unis-deurope-proposition-choc-pour-relancer-lideal-europeen"
+  },
+  "src-attal-europe_international_defense-007": {
+   "date": "2026-12-18",
+   "intervention": "« Le destin de l'Ukraine est européen » : Gabriel Attal sur BFMTV depuis Kyiv (attalpresident.fr)",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "attal-economie_fiscalite-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-economie_fiscalite-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-economie_fiscalite-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-economie_fiscalite-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-economie_fiscalite-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "attal-economie_fiscalite-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Réviser l'AI Act européen pour libérer les innovateurs.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Adopter une loi de paix fiscale et normative sur cinq ans.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Créer un droit au répit fiscal pour les dirigeants de TPE et PME (pas de contrôle en août, droit à l'erreur, « dites-le nous une fois »).",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-economie_fiscalite-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
+   },
+   {
+    "id": "attal-economie_fiscalite-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "attal-economie_fiscalite-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "attal-travail_retraites-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-travail_retraites-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-travail_retraites-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-travail_retraites-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-travail_retraites-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-travail_retraites-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Autoriser le travail le 1er mai et le dimanche, avec rémunération majorée et sur la base du volontariat.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Permettre la semaine de quatre jours si on le souhaite.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Donner plus de liberté pour organiser l'équilibre vie professionnelle et personnelle, avec un « contrat rythme de vie ».",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-travail_retraites-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
+   },
+   {
+    "id": "attal-travail_retraites-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "attal-travail_retraites-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "attal-pouvoir_achat-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-pouvoir_achat-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-pouvoir_achat-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-pouvoir_achat-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-pouvoir_achat-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-pouvoir_achat-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 105
+   }
+  ],
+  "sante": [
+   {
+    "id": "attal-sante-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-sante-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-sante-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-sante-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-sante-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-sante-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Sortir l'hôpital de la tarification à l'activité.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Revaloriser les métiers de l'hôpital.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Désengorger les urgences par des maisons médicales adossées aux hôpitaux.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Garantir un bilan de santé mentale auprès d'un professionnel au moins deux fois avant 18 ans.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-sante-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "attal-sante-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "attal-sante-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   },
+   {
+    "id": "attal-sante-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   },
+   {
+    "id": "attal-sante-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 114
+   }
+  ],
+  "education": [
+   {
+    "id": "attal-education-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 50
+   },
+   {
+    "id": "attal-education-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D03",
+     "D04"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-education-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D04"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-education-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D03",
+     "D04"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-education-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D04"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-education-005",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D04"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-education-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 6
+   },
+   {
+    "id": "attal-education-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D04"
+    ],
+    "position": 7
+   },
+   {
+    "id": "attal-education-006",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D04"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Apprendre à lire dès la maternelle.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Garantir un enseignement des mathématiques jusqu'en terminale.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "attal-securite_justice-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-securite_justice-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-securite_justice-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-securite_justice-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-securite_justice-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-securite_justice-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Instaurer une procédure accélérée pour expulser les trafiquants des logements sociaux.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Créer un délit d'entrisme islamiste.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Contrôler les financements étrangers des lieux de culte dès 1 000 €.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Accélérer la dissolution des associations qui refusent les lois de la République.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-securite_justice-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "attal-securite_justice-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "attal-securite_justice-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   },
+   {
+    "id": "attal-securite_justice-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   }
+  ],
+  "immigration": [
+   {
+    "id": "attal-immigration-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-immigration-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-immigration-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-immigration-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-immigration-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-immigration-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "attal-immigration-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "attal-immigration-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "attal-immigration-001",
+    "base": "annonce",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "attal-ecologie_energie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-ecologie_energie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-ecologie_energie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-ecologie_energie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-ecologie_energie-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "attal-ecologie_energie-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Créer un droit à la climatisation et à la rénovation.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Préparer la France au recul du trait de côte et à la déprise de certains territoires.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-ecologie_energie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "attal-ecologie_energie-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
+   },
+   {
+    "id": "attal-ecologie_energie-004",
+    "base": "annonce",
+    "interventions": [
+     "src-attal-ecologie_energie-004"
+    ],
+    "position": 110
+   },
+   {
+    "id": "attal-ecologie_energie-005",
+    "base": "annonce",
+    "interventions": [
+     "src-attal-ecologie_energie-005"
+    ],
+    "position": 111
+   },
+   {
+    "id": "attal-ecologie_energie-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   }
+  ],
+  "logement": [
+   {
+    "id": "attal-logement-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-logement-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-logement-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-logement-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-logement-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-logement-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "attal-agriculture-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-agriculture-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-agriculture-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-agriculture-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-agriculture-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-agriculture-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "attal-agriculture-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "attal-agriculture-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Mettre fin à la surtransposition et aux normes détaillées (« pas d'interdiction sans solution »).",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Instaurer un droit à l'erreur pour les agriculteurs qui innovent.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-agriculture-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "attal-europe_international_defense-005",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-europe_international_defense-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-europe_international_defense-009",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-europe_international_defense-010",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-europe_international_defense-011",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-europe_international_defense-012",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 7,
+    "texte": "Unifier les normes agricoles et économiques en Europe.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D06"
+    ],
+    "position": 8,
+    "texte": "Créer un budget commun européen, avec un Trésor européen capable d'emprunter.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-europe_international_defense-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Produire en France et en Europe les armes de demain.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-europe_international_defense-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "attal-europe_international_defense-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "attal-europe_international_defense-004",
+    "base": "annonce",
+    "interventions": [
+     "src-attal-europe_international_defense-004"
+    ],
+    "position": 112
+   },
+   {
+    "id": "attal-europe_international_defense-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   },
+   {
+    "id": "attal-europe_international_defense-007",
+    "base": "annonce",
+    "interventions": [
+     "src-attal-europe_international_defense-007"
+    ],
+    "position": 114
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "attal-institutions_democratie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1.5
+   },
+   {
+    "id": "attal-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D09"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-institutions_democratie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-institutions_democratie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-institutions_democratie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-institutions_democratie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-institutions_democratie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Donner au maire un droit de veto sur la fermeture d'un service public dans sa commune.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Donner au maire la maîtrise de l'urbanisme et des logements sociaux.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Renforcer les pouvoirs de police du maire.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Former une coalition des démocrates, de la gauche sociale-démocrate à la droite républicaine, sur la base d'un contrat de gouvernement.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-institutions_democratie-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "attal-institutions_democratie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   },
+   {
+    "id": "attal-institutions_democratie-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "attal-autres_sujets-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D09"
+    ],
+    "position": 1
+   },
+   {
+    "id": "attal-autres_sujets-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "attal-autres_sujets-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "attal-autres_sujets-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "attal-autres_sujets-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "attal-autres_sujets-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Créer un National trust à la française, adossé à des fondations, pour protéger le patrimoine historique privé.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Exiger une attestation d'honorabilité pour tous ceux qui travaillent au contact d'enfants.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Former 200 000 professionnels de la petite enfance d'ici 2030.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Ouvrir 90 000 places en crèche en cinq ans.",
+    "source_url": "https://doc.attal.app/programme.pdf"
+   }
+  ]
+ }
+}

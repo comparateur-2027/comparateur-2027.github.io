@@ -1,0 +1,6 @@
+{
+ "melenchon": { "total": 1069, "unite": "mesures", "environ": false, "origine": "annoncé par le candidat", "source_url": "https://melenchon2027.fr/programme/livre/", "source_titre": "L'Avenir en commun, le programme de la Nouvelle France (6 novembre 2026)" },
+ "villepin": { "total": 258, "unite": "propositions", "environ": false, "origine": "propositions numérotées du programme", "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/", "source_titre": "Réussir à nouveau (20 novembre 2026)" },
+ "attal": { "total": 224, "unite": "mesures", "environ": true, "origine": "décompte du comparateur sur la page programme, indiquée « en construction »", "source_url": "https://attalpresident.fr/programme", "source_titre": "Page programme du site de campagne (mise à jour du 18 décembre 2026)" },
+ "philippe": { "total": 142, "unite": "propositions", "environ": false, "origine": "annoncé par le candidat pour le volume 1 ; un volume 2 est annoncé", "source_url": "https://www.edouardphilippe.fr/programme", "source_titre": "Croire en nous, volume 1 (18 novembre 2026)" }
+}

@@ -1,0 +1,1278 @@
+{
+ "candidat": "villepin",
+ "mode": "programme",
+ "programme_partiel": false,
+ "interventions": {
+  "D00": {
+   "date": "2026-11-20",
+   "intervention": "programme officiel et sa présentation",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+  },
+  "D03": {
+   "date": "2026-11-27",
+   "intervention": "interview accordée à l'AP le 25/11/2026 à Paris",
+   "url": "https://www.ajc.com/news/2026/11/french-politician-who-stood-up-to-bush-over-the-invasion-of-iraq-is-back-to-stop-le-pen/"
+  },
+  "D08": {
+   "date": "2026-12-17",
+   "intervention": "émission « Brevet présidentiel » de LCP, diffusée le 17/12/2026",
+   "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses"
+  },
+  "src-villepin-economie_fiscalite-006": {
+   "date": "2026-12-01",
+   "intervention": "LCP, « Présidentielle 2027 : pour Dominique de Villepin, David Lisnard n'a \"aucune chance d'arriver au pouvoir\" » (propos tenus dans l'émission « Conversation française »)",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "villepin-economie_fiscalite-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D08"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-economie_fiscalite-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D08"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-economie_fiscalite-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-economie_fiscalite-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-economie_fiscalite-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-economie_fiscalite-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Réunir une conférence permanente des finances publiques, ouverte aux parties prenantes et à des citoyens tirés au sort, pour mettre en œuvre graduellement le big bang fiscal.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html"
+   },
+   {
+    "id": "villepin-economie_fiscalite-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Porter la dépense de recherche et développement à 3 % du PIB.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Réserver le crédit d'impôt recherche à la recherche menée en France.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html"
+   },
+   {
+    "id": "villepin-economie_fiscalite-006",
+    "base": "annonce",
+    "interventions": [
+     "src-villepin-economie_fiscalite-006"
+    ],
+    "position": 110
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "villepin-travail_retraites-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D08"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-travail_retraites-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-travail_retraites-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-travail_retraites-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-travail_retraites-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-travail_retraites-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "villepin-travail_retraites-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Instaurer une sécurité sociale professionnelle : revenu de transition jusqu'à deux ans et droit à la requalification adossé au CPF.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Assujettir les consommations de tokens d'IA des entreprises à la CSG.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Organiser un rendez-vous périodique sur la technologie dans les comités sociaux des entreprises de plus de 50 salariés exposées à l'IA.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+   },
+   {
+    "id": "villepin-travail_retraites-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "villepin-travail_retraites-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "villepin-pouvoir_achat-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-pouvoir_achat-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-pouvoir_achat-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-pouvoir_achat-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-pouvoir_achat-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-pouvoir_achat-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Lancer des appels à projets de « voitures communales » : acquisition aidée de véhicules électriques par les communes.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+   },
+   {
+    "id": "villepin-pouvoir_achat-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   }
+  ],
+  "sante": [
+   {
+    "id": "villepin-sante-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-sante-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-sante-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-sante-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-sante-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "villepin-sante-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "villepin-sante-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "villepin-sante-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Adopter un plan santé mentale pour la jeunesse : rendez-vous annuel avec un psychologue, pair-aidance, repérage.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html"
+   },
+   {
+    "id": "villepin-sante-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
+   },
+   {
+    "id": "villepin-sante-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "education": [
+   {
+    "id": "villepin-education-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-education-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-education-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-education-011",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D08"
+    ],
+    "position": 5
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6,
+    "texte": "Viser 50 % de filles dans les nouvelles formations d'ingénieurs et du numérique d'ici 2035.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Sanctuariser le budget de l'éducation en termes réels malgré la baisse de la démographie scolaire.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
+   },
+   {
+    "id": "villepin-education-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "villepin-education-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Diversifier les situations d'apprentissage, notamment par deux enseignants face à une même classe.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
+   },
+   {
+    "id": "villepin-education-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
+   },
+   {
+    "id": "villepin-education-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "villepin-education-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "villepin-education-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "villepin-securite_justice-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-securite_justice-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-securite_justice-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-securite_justice-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-securite_justice-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-securite_justice-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Mettre en place un parcours de prévention et de détection des violences (évaluation du danger, repérage en suivi gynécologique).",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html"
+   },
+   {
+    "id": "villepin-securite_justice-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Rendre obligatoire le rattachement à un contrat local de sécurité, sous la responsabilité conjointe du maire et du préfet.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Augmenter de 5 000 le nombre de places en EPIDE.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html"
+   },
+   {
+    "id": "villepin-securite_justice-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "villepin-securite_justice-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "villepin-securite_justice-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   }
+  ],
+  "immigration": [
+   {
+    "id": "villepin-immigration-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-immigration-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-immigration-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-immigration-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-immigration-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-immigration-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "villepin-immigration-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "villepin-immigration-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "villepin-immigration-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "villepin-ecologie_energie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-ecologie_energie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-ecologie_energie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-ecologie_energie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-ecologie_energie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-ecologie_energie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "villepin-ecologie_energie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "villepin-ecologie_energie-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Adosser à la loi de finances pluriannuelle une loi de programmation de l'énergie et une trajectoire carbone mesurée par le Haut Conseil des finances publiques.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+   },
+   {
+    "id": "villepin-ecologie_energie-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   }
+  ],
+  "logement": [
+   {
+    "id": "villepin-logement-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-logement-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-logement-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-logement-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-logement-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-logement-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "villepin-logement-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "villepin-logement-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Créer 30 000 places d'hébergement dans une stratégie « logement d'abord ».",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Imposer des espaces communs ouverts, accessibles et gratuits dans les opérations de renouvellement urbain et de logement aidé.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html"
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "villepin-agriculture-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2,
+    "texte": "Réunir pour chaque grande filière producteurs, industriels et distributeurs autour de contrats de long terme fixant volumes et prix.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3,
+    "texte": "Financer par le fonds souverain la modernisation de l'outil industriel agroalimentaire pour la sécurité alimentaire en cas de crise.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4,
+    "texte": "Rémunérer les agriculteurs pour les services hydrologiques rendus (eau qui entre dans la terre).",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html"
+   },
+   {
+    "id": "villepin-agriculture-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-agriculture-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "villepin-agriculture-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "villepin-agriculture-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Créer un statut d'exploitation commerciale à vocation exportatrice, permettant des exploitations de plus grande taille.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html"
+   },
+   {
+    "id": "villepin-agriculture-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "villepin-agriculture-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "villepin-europe_international_defense-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D03"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-europe_international_defense-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-europe_international_defense-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-europe_international_defense-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-europe_international_defense-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-europe_international_defense-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "villepin-europe_international_defense-005",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D03"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Consolider les filières de défense françaises en visant la maîtrise des chaînes de valeur.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Réformer l'OTAN pour y inscrire un pilier de défense européen, avec un état-major européen.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Déployer une DARPA européenne à pilotage pluriannuel autonome.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html"
+   },
+   {
+    "id": "villepin-europe_international_defense-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "villepin-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D03"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-institutions_democratie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-institutions_democratie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-institutions_democratie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-institutions_democratie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-institutions_democratie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Dissoudre l'Assemblée et organiser des élections en octobre 2027 si aucun gouvernement majoritaire n'est investi au bout de cent jours.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Organiser des référendums réguliers, une journée annuelle le premier dimanche d'octobre, précédés d'un débat d'un an.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Convoquer une commission des sages sur le modèle de la commission Stasi contre l'antisémitisme, le racisme et l'islamophobie.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Réécrire les codes du quotidien (environnement, urbanisme, travail) en les divisant par quatre, par une commission juridique de simplification (méthode « Code Napoléon »).",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html"
+   },
+   {
+    "id": "villepin-institutions_democratie-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "villepin-institutions_democratie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "villepin-institutions_democratie-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   },
+   {
+    "id": "villepin-institutions_democratie-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "villepin-autres_sujets-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5.5
+   },
+   {
+    "id": "villepin-autres_sujets-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "villepin-autres_sujets-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "villepin-autres_sujets-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "villepin-autres_sujets-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "villepin-autres_sujets-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "villepin-autres_sujets-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Combattre la solitude par l'entraide de quartier.",
+    "source_url": "https://lafrancehumaniste.fr/programme/justice-sociale.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Préacheter des capacités de calcul de modèles frontières labellisés.",
+    "source_url": "https://lafrancehumaniste.fr/programme/institutions.html"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Développer une stratégie sur toute la chaîne de valeur technologique pour maximiser le levier de souveraineté.",
+    "source_url": "https://lafrancehumaniste.fr/programme/institutions.html"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Étendre les compétences de l'ARCOM jusqu'à la suspension de diffusion des contenus de plateformes.",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html"
+   }
+  ]
+ }
+}

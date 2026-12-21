@@ -9,6 +9,7 @@ Comparateur neutre et sourcé des propositions des candidats à l'élection pré
 | `data/programmes.json` | Fichier fusionné, lu par `index.html` |
 | `data/candidats/<id>.json` | Propositions d'un candidat (tableau `propositions` + bloc `candidat`) |
 | `data/candidats/<id>_sources.md` | Journal de recherche : requêtes, sites consultés, sources écartées et pourquoi |
+| `data/selection/<id>.json` | Ordre de sélection d'un candidat : priorités de la campagne, interventions, rang (section 5) |
 | `data/verification.md` | Rapport du vérificateur indépendant |
 | `data/changelog/AAAA-MM-JJ.md` | Changements de chaque mise à jour hebdomadaire |
 
@@ -46,7 +47,9 @@ Comparateur neutre et sourcé des propositions des candidats à l'élection pré
     "porte_parole": null,
     "date": "AAAA-MM-JJ",
     "historique": [],
-    "verifie": false
+    "verifie": false,
+    "selection": "retenue | reserve",
+    "motif_selection": "priorite_campagne | annonce_campagne | selection_provisoire | hors_selection"
   }]
 }
 ```
@@ -70,6 +73,7 @@ Document programmatique publié par la campagne : programme, livret thématique,
 - `date` : date de la déclaration (pas la date de consultation).
 - `historique` : tableau d'objets `{ "date", "texte", "source_url", "archive_url" }` décrivant les positions antérieures, du plus ancien au plus récent, quand le candidat a changé de position. L'entrée elle-même porte la position la plus récente.
 - `verifie` : `true` seulement après relecture par le vérificateur.
+- `selection`, `motif_selection` : posés dans `programmes.json` par `scripts/selection.py`, jamais à la main ni dans `data/candidats/`. `retenue` : affichée d'emblée ; `reserve` : consultable sous la case, sur la fiche et dans la page Faisabilité (case à cocher).
 
 ### Thèmes (identifiants fixes)
 | id | libellé |
@@ -86,6 +90,7 @@ Document programmatique publié par la campagne : programme, livret thématique,
 | agriculture | Agriculture |
 | europe_international_defense | Europe, international et défense |
 | institutions_democratie | Institutions et démocratie |
+| autres_sujets | Autres sujets |
 
 ## 3. Règles de collecte (non négociables)
 
@@ -101,7 +106,8 @@ Une mesure d'un allié ou d'un accord entre partis (par exemple l'accord LFI-Éc
 ### Sources
 - Acceptées : programme officiel, site de campagne, discours, interviews du candidat ou de ses porte-parole, propositions de loi déposées par lui.
 - Un article de presse n'est accepté que s'il cite directement le candidat : `type_source = "presse_citation"`.
-- Jamais acceptés : éditoriaux, tribunes, chroniques et analyses, quel que soit le média.
+- Une tribune **signée par le candidat** est acceptée : c'est sa parole directe (`type_source = "discours"`, « tribune » indiqué dans `source_titre`).
+- Jamais acceptés : éditoriaux, tribunes de tiers, chroniques et analyses, quel que soit le média.
 - Pour chaque source : URL d'origine + URL d'archive Wayback Machine (capture existante, ou capture demandée via `https://web.archive.org/save/<url>`). Si l'archivage échoue : `archive_url = null` et explication dans `archive_note`.
 
 ### Mesure ou orientation
@@ -111,6 +117,7 @@ Une mesure d'un allié ou d'un accord entre partis (par exemple l'accord LFI-Éc
 
 ### Thèmes
 Un seul `theme_principal`, plus des `themes_secondaires` facultatifs. Le thème principal est celui du public ou du secteur visé en premier. En cas de doute, le thème le plus spécifique (ex. `pouvoir_achat` plutôt que `economie_fiscalite` pour une baisse de TVA sur un produit de consommation).
+`autres_sujets` ne sert que si aucun des douze autres thèmes ne convient (culture, numérique, protection de l'enfance, handicap…) ; jamais par défaut, et la raison est notée dans le fichier sources. Une mesure sur l'outre-mer va dans le thème de son objet. Même mesure, même thème pour tous les candidats : comparer avec les entrées existantes avant de classer.
 
 ### Formulation
 - Reformulation factuelle en 1 à 2 phrases, même gabarit pour tous : « [Verbe à l'infinitif] [objet] [modalité chiffrée éventuelle] ». Ex. : « Abaisser la TVA sur l'énergie à 5,5 %. »
@@ -122,7 +129,37 @@ Un seul `theme_principal`, plus des `themes_secondaires` facultatifs. Le thème 
 
 ### Équité
 Même effort de recherche pour chaque candidat : mêmes types de sources consultés, même nombre minimal de requêtes par thème (au moins 2 requêtes par thème, soit au moins 24 requêtes thématiques, plus les requêtes générales sur le programme et la candidature). Chaque fichier `<id>_sources.md` le documente.
-Plafond commun : environ 6 entrées par thème et par candidat, en priorité les mesures mises en avant pendant la campagne ; le fichier sources signale quand la source en contient davantage.
+Plafond commun : au plus 6 propositions **retenues** par thème et par candidat, choisies par la règle de la section 5. Les autres propositions recensées restent en réserve, consultables.
 
 ## 4. Couleurs des candidats
 Couleurs neutres, distinctes entre elles, qui ne reprennent pas les couleurs des partis, et assez foncées pour un texte blanc lisible (contraste ≥ 4,5:1).
+
+## 5. Règle de sélection (validée le 21 décembre 2026)
+
+Principe : **c'est le candidat qui choisit, on ne complète pas.** Même règle pour tous, appliquée par `scripts/selection.py`.
+
+1. Au plus 6 propositions retenues par thème et par candidat, sur 13 thèmes.
+2. D'abord les mesures que la campagne désigne elle-même comme prioritaires dans un document officiel (« mesures clés », « propositions phares », « engagements », synthèses). Ne comptent pas : l'ordre de présentation, le gras, la longueur, le choix d'un média. S'il y en a plus de 6 : le plus grand nombre d'interventions, puis l'ordre du programme.
+3. S'il en reste moins de 6 : celles que le candidat a annoncées lui-même (discours, interview, citation directe, tribune signée), par nombre d'interventions puis première date.
+4. On ne complète jamais avec l'ordre des pages : un thème peut compter moins de 6 propositions.
+5. Les propositions non retenues sont gardées en réserve et restent consultables.
+6. Programme pas encore publié : « sélection provisoire », même plafond. Au-delà de 6 : nombre d'interventions, puis formulation la plus récente, puis ordre de la source. Un programme publié en partie, avec des priorités désignées, suit la règle des programmes (`programme_partiel: true`).
+
+**Compter une intervention.** Une prise de parole compte une fois, quel que soit le nombre d'articles qui la rapportent. Le programme et sa présentation comptent ensemble pour une. Une mention compte si elle formule la même mesure, pas seulement le même sujet.
+
+**Doublons.** Deux propositions de même fond n'occupent qu'une place : on garde celle qui est déjà publiée.
+
+**Entrée d'un candidat.** Il entre dès qu'il a déclaré sa candidature et publié un programme, sur décision de l'éditeur. À la publication de la liste officielle par le Conseil constitutionnel, seuls les candidats officiels restent ; les autres sont archivés avec une mention.
+
+### Format de `data/selection/<id>.json`
+```json
+{ "candidat": "attal", "mode": "programme | provisoire", "programme_partiel": false,
+  "interventions": { "D01": {"date": "AAAA-MM-JJ", "intervention": "Interview…", "url": "…"} },
+  "themes": { "sante": [
+    { "id": "attal-sante-007", "base": "priorite | annonce | aucune", "interventions": ["D00", "D01"], "position": 3 },
+    { "id": null, "texte": "Priorité repérée, pas encore rédigée", "source_url": "…", "base": "priorite", "interventions": ["D00"], "position": 8 } ] } }
+```
+- `base` : `priorite` (désignée par la campagne), `annonce` (annoncée par le candidat), `aucune` (ni l'une ni l'autre : toujours en réserve).
+- `position` : ordre du programme ou de la source.
+- `id: null` : proposition repérée mais non rédigée. Si elle atteint le rang 6, le script affiche « à rédiger ».
+- Le rang n'est jamais écrit : il est recalculé à chaque passage.

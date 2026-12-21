@@ -19,17 +19,18 @@
   var verifie = Commun.verifie;
   function classer(a) { return Commun.classer(a, P[a.proposition].texte); }
 
-  var D, ANA = [], P = {}, K = {}, CA = {}, etat = { c: "", t: "", cat: "", q: "" };
+  var D, ANA = [], P = {}, K = {}, CA = {}, etat = { c: "", t: "", cat: "", q: "", h: false };
 
   function lireHash() {
     var h = new URLSearchParams(location.hash.replace(/^#/, ""));
     etat.c = CANDS.indexOf(h.get("c")) >= 0 ? h.get("c") : "";
-    etat.t = h.get("t") || ""; etat.cat = ORD.hasOwnProperty(h.get("cat")) ? h.get("cat") : ""; etat.q = h.get("q") || "";
-    return h.get("m");
+    etat.t = h.get("t") || ""; etat.cat = ORD.hasOwnProperty(h.get("cat")) ? h.get("cat") : ""; etat.q = h.get("q") || ""; etat.h = h.get("h") === "1";
+    var m = h.get("m"); if (m && P[m] && P[m].selection === "reserve") etat.h = true;
+    return m;
   }
   function ecrireHash() {
     var h = new URLSearchParams();
-    if (etat.c) h.set("c", etat.c); if (etat.t) h.set("t", etat.t); if (etat.cat) h.set("cat", etat.cat); if (etat.q) h.set("q", etat.q);
+    if (etat.c) h.set("c", etat.c); if (etat.t) h.set("t", etat.t); if (etat.cat) h.set("cat", etat.cat); if (etat.q) h.set("q", etat.q); if (etat.h) h.set("h", "1");
     var s = h.toString(); if (!s && /(^#|&)m=/.test(location.hash)) return; history.replaceState(null, "", s ? "#" + s : location.pathname + location.search);
   }
 
@@ -51,6 +52,7 @@
     if (window.innerWidth <= 700) document.querySelector(".legende-bloc").open = false;
     $("f-cand").addEventListener("change", function () { etat.c = this.value; etat.cat = ""; rendre(); });
     $("f-theme").addEventListener("change", function () { etat.t = this.value; rendre(); });
+    $("f-hors").addEventListener("change", function () { etat.h = this.checked; rendre(); });
     var tm; $("f-q").addEventListener("input", function () { var v = this.value; clearTimeout(tm); tm = setTimeout(function () { etat.q = v.trim(); rendre(); }, 200); });
     $("f-puces").addEventListener("click", function (e) {
       var b = e.target.closest("button[data-cat]"); if (!b) return;
@@ -72,17 +74,17 @@
     var d = el.closest("details.f-theme"); if (d) d.open = true;
     el.scrollIntoView(); el.focus({ preventScroll: true });
   }
-  function appliquerEtat() { $("f-cand").value = etat.c; $("f-theme").value = etat.t; $("f-q").value = etat.q; }
+  function appliquerEtat() { $("f-cand").value = etat.c; $("f-theme").value = etat.t; $("f-q").value = etat.q; $("f-hors").checked = etat.h; }
 
   function synthese() {
     var h = "";
     D.candidats.forEach(function (c) {
-      var l = ANA.filter(function (a) { return P[a.proposition].candidat === c.id; });
+      var l = ANA.filter(function (a) { return P[a.proposition].candidat === c.id && P[a.proposition].selection !== "reserve"; });
       if (!l.length) return;
       var n = {}; CATS.forEach(function (x) { n[x[0]] = 0; }); l.forEach(function (a) { n[K[a.proposition].cat]++; });
       var pc = function (x) { return Math.round(100 * n[x] / l.length); };
       h += '<div class="ligne-cand" role="button" tabindex="0" data-cand="' + esc(c.id) + '" aria-pressed="false" aria-label="' + esc(c.nom + ", " + l.length + " mesures : " + CATS.map(function (x) { return n[x[0]] + " " + x[1]; }).join(", ")) + '">' +
-        '<span class="nom">' + esc(c.nom) + "<small>" + l.length + " mesures analysées sur " + D.propositions.filter(function (p) { return p.candidat === c.id; }).length + " propositions</small>" + (c.programme_publie ? "" : '<span class="partiel">Programme partiel : chiffres provisoires</span>') + "</span>" +
+        '<span class="nom">' + esc(c.nom) + "<small>" + l.length + " mesures analysées sur " + D.propositions.filter(function (p) { return p.candidat === c.id && p.selection !== "reserve"; }).length + " propositions retenues</small>" + (c.programme_publie ? "" : '<span class="partiel">Programme partiel : chiffres provisoires</span>') + "</span>" +
         '<span class="barre" aria-hidden="true">' + CATS.map(function (x) {
           var k = x[0]; return n[k] ? '<span class="seg k-' + k + '" data-cat="' + k + '" style="flex:' + n[k] + '" title="' + esc(x[1]) + " : " + n[k] + " mesure(s)" + '">' + (pc(k) >= 9 ? pc(k) + " %" : "") + "</span>" : "";
         }).join("") + "</span>" +
@@ -112,8 +114,8 @@
     var p = P[a.proposition], c = CA[p.candidat], k = K[a.proposition];
     var avecSource = CRIT.slice(0, 3).filter(function (x) { return sure((a[x[0]] || {}).source_url); });
     var lus = avecSource.filter(function (x) { return verifie(a[x[0]]); }).length;
-    var h = '<article class="f-carte" id="m-' + esc(a.proposition) + '" tabindex="-1" style="--c:' + esc(c.couleur) + '" aria-labelledby="t-' + esc(a.proposition) + '">';
-    h += '<div class="f-cand">' + esc(c.nom) + (c.programme_publie ? "" : '<span class="f-prog">programme partiel</span>') + "</div>";
+    var h = '<article class="f-carte' + (p.selection === "reserve" ? " f-carte-reserve" : "") + '" id="m-' + esc(a.proposition) + '" tabindex="-1" style="--c:' + esc(c.couleur) + '" aria-labelledby="t-' + esc(a.proposition) + '">';
+    h += '<div class="f-cand">' + esc(c.nom) + (c.programme_publie ? "" : '<span class="f-prog">programme partiel</span>') + (p.selection === "reserve" ? '<span class="f-prog f-hors-sel">hors sélection</span>' : "") + "</div>";
     h += '<h3 id="t-' + esc(a.proposition) + '">' + esc(p.texte) + "</h3>";
     h += '<div class="f-verdict k-' + k.cat + '"><strong>' + esc(NOM[k.cat]) + "</strong><ul>" + k.raisons.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul>" +
       (k.note ? '<div class="f-annonce"><em>' + (k.cat === "annonce" ? "Annoncé par le candidat : " : "Ce que dit le candidat : ") + esc(k.note) + "</em></div>" : "") + "</div>";
@@ -131,6 +133,7 @@
     if (etat.c && p.candidat !== etat.c) return false;
     if (etat.t && p.theme_principal !== etat.t) return false;
     if (etat.q && !Commun.trouve(p.texte, etat.q)) return false;
+    if (!etat.h && p.selection === "reserve") return false;
     return true;
   }
 
@@ -141,7 +144,7 @@
     var liste = etat.cat ? base.filter(function (a) { return K[a.proposition].cat === etat.cat; }) : base;
     var cc = etat.c ? CA[etat.c] : null;
     $("f-entete").innerHTML = cc ? '<div class="entete-sel" style="--c:' + esc(cc.couleur) + '"><h2>' + esc(cc.nom) + "</h2><p>" + esc(cc.parti || "") +
-      (cc.programme_publie ? "" : " · programme complet pas encore publié : chiffres provisoires") +  ' · <button type="button" class="lien-retour" id="f-tous">voir tous les candidats</button> · <a href="index.html?c=' + esc(etat.c) + (etat.t ? "&t=" + esc(etat.t) : "") + '">toutes ses propositions dans le comparateur</a></p></div>' : "";
+      (cc.programme_publie ? "" : " · programme complet pas encore publié : chiffres provisoires") +  ' · <button type="button" class="lien-retour" id="f-tous">voir tous les candidats</button> · <a href="index.html?c=' + esc(etat.c) + (etat.t ? "&t=" + esc(etat.t) : "") + '">toutes ses propositions dans le comparateur</a> · <a href="candidat.html?c=' + esc(etat.c) + '">sa fiche</a></p></div>' : "";
     $("f-puces").innerHTML = '<span class="puces-titre">' + (cc ? "Filtrer ses mesures :" : "Filtrer :") + "</span>" +
       [["", "Toutes"]].concat(CATS.map(function (x) { return [x[0], x[1]]; })).map(function (x) {
         return '<button type="button" class="puce" data-cat="' + x[0] + '" aria-pressed="' + (etat.cat === x[0]) + '"' + (nb[x[0]] ? "" : " disabled") + ">" +

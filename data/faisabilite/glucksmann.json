@@ -839,14 +839,14 @@
   },
   "droit_ue": {
    "valeur": "compatible",
-   "constat": "La directive 2008/115/CE laisse aux États membres la faculté d'accorder à tout moment un titre de séjour autonome à un ressortissant en séjour irrégulier.",
+   "constat": "La directive 2008/115/CE laisse aux États membres la faculté d'accorder à tout moment un titre de séjour autonome à un ressortissant en séjour irrégulier. Cette directive sera remplacée le 17 octobre 2027 par le règlement (UE) 2026/2280.",
    "fondement": "Directive 2008/115/CE, art. 6 § 4",
    "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008L0115",
    "archive_url": "http://web.archive.org/web/20261205150615/https://eur-lex.europa.eu/legal-content/fr/TXT/?uri=CELEX%3A32008L0115",
    "source_consultee": true,
    "confirmation": {
     "verdict": "confirme",
-    "note": "Art. 6 §4 : les États membres peuvent à tout moment accorder un titre de séjour autonome ou une autre autorisation de séjour, auquel cas aucune décision de retour n'est prise.",
+    "note": "Art. 6 §4 : les États membres peuvent à tout moment accorder un titre de séjour autonome ou une autre autorisation de séjour, auquel cas aucune décision de retour n'est prise. Revue du 21/12 : l'abrogation au 17 octobre 2027 est lue (règlement 2026/2280, art. 49 et 50) ; les articles correspondants du nouveau règlement n'ont pas été comparés pour cette mesure.",
     "date": "2026-12-19"
    }
   },

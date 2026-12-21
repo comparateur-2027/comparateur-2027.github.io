@@ -1,0 +1,521 @@
+{
+ "candidat": "glucksmann",
+ "mode": "provisoire",
+ "programme_partiel": false,
+ "interventions": {
+  "G-EURONEWS": {
+   "date": "2026-11-26",
+   "intervention": "Entretien Euronews du 26/11/2026",
+   "url": "https://www.euronews.com/2026/11/26/presidential-candidate-raphael-glucksmann-frances-vote-will-shape-europes-destiny"
+  },
+  "G-LGC": {
+   "date": "2026-12-18",
+   "intervention": "Entretien Le Grand Continent du 18/12/2026",
+   "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/"
+  },
+  "G-PROG": {
+   "date": "2026-11-09",
+   "intervention": "Site de campagne : plan « 100 premiers jours de la révolution écologique » (présenté le 09/11/2026)",
+   "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/"
+  },
+  "G-MEETING": {
+   "date": "2026-12-06",
+   "intervention": "Meeting de Paris (La Villette) du 06/12/2026",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l"
+  },
+  "2026-11-09 https://glucks2027.fr/revolution-ecologique/200-milliards/": {
+   "date": "2026-11-09",
+   "intervention": "Glucks2027 - Révolution écologique, les 100 premiers jours : 200 milliards d'euros sur cinq ans",
+   "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/"
+  },
+  "2026-12-06 https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/": {
+   "date": "2026-12-06",
+   "intervention": "Times of Israel (AFP) - Glucksmann promet un chemin pour éviter un second tour RN-LFI",
+   "url": "https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/"
+  },
+  "2026-12-06 https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne": {
+   "date": "2026-12-06",
+   "intervention": "Public Sénat - « Jupiter c'est fini, place au collectif » : premier grand meeting de campagne de Raphaël Glucksmann",
+   "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+  },
+  "2026-08-27 https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751": {
+   "date": "2026-08-27",
+   "intervention": "LCP - Présidentielle : que proposent les candidats à l'Élysée sur les retraites ?",
+   "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751"
+  },
+  "2026-08-27 https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites": {
+   "date": "2026-08-27",
+   "intervention": "Public Sénat - Reculer ou avancer l'âge légal : ce que proposent les principaux candidats sur les retraites",
+   "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites"
+  },
+  "2026-11-09 https://glucks2027.fr/revolution-ecologique/adaptation/": {
+   "date": "2026-11-09",
+   "intervention": "Glucks2027 - Révolution écologique, les 100 premiers jours : adapter la France",
+   "url": "https://glucks2027.fr/revolution-ecologique/adaptation/"
+  },
+  "2026-11-09 https://glucks2027.fr/revolution-ecologique/revolution-equitable/": {
+   "date": "2026-11-09",
+   "intervention": "Glucks2027 - Révolution écologique, les 100 premiers jours : une révolution équitable",
+   "url": "https://glucks2027.fr/revolution-ecologique/revolution-equitable/"
+  },
+  "2026-11-09 https://glucks2027.fr/revolution-ecologique/vie-chere/": {
+   "date": "2026-11-09",
+   "intervention": "Glucks2027 - Révolution écologique, les 100 premiers jours : lutter contre la vie chère",
+   "url": "https://glucks2027.fr/revolution-ecologique/vie-chere/"
+  },
+  "2026-11-09 https://glucks2027.fr/revolution-ecologique/souverainete/": {
+   "date": "2026-11-09",
+   "intervention": "Glucks2027 - Révolution écologique, les 100 premiers jours : souveraineté énergétique",
+   "url": "https://glucks2027.fr/revolution-ecologique/souverainete/"
+  },
+  "2026-08-25 https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais": {
+   "date": "2026-08-25",
+   "intervention": "Place publique - Raphaël Glucksmann : sa lettre aux Français",
+   "url": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais"
+  },
+  "2026-08-31 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole": {
+   "date": "2026-08-31",
+   "intervention": "Public Sénat - Présidentielle 2027 : que proposent les candidats pour l'école ?",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole"
+  },
+  "2026-08-23 https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann": {
+   "date": "2026-08-23",
+   "intervention": "Public Sénat - Fiscalité, école, immigration : ce que propose Raphaël Glucksmann",
+   "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+  },
+  "2026-11-09 https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000": {
+   "date": "2026-11-09",
+   "intervention": "LCP - « Il faut sortir de l'hypocrisie » : les députés PS défendent un texte pour régulariser 300 000 travailleurs sans-papiers",
+   "url": "https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000"
+  },
+  "2026-11-09 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique": {
+   "date": "2026-11-09",
+   "intervention": "Public Sénat - Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table et invite le Sénat à voter une future République écologique",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "glucksmann-economie_fiscalite-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/200-milliards/"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-economie_fiscalite-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-06 https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/"
+    ],
+    "position": 2
+   },
+   {
+    "id": "glucksmann-economie_fiscalite-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/200-milliards/"
+    ],
+    "position": 3
+   },
+   {
+    "id": "glucksmann-economie_fiscalite-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/200-milliards/"
+    ],
+    "position": 4
+   },
+   {
+    "id": "glucksmann-economie_fiscalite-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/200-milliards/"
+    ],
+    "position": 5
+   },
+   {
+    "id": "glucksmann-economie_fiscalite-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-06 https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+    ],
+    "position": 6
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "glucksmann-travail_retraites-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-08-27 https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-travail_retraites-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-08-27 https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites"
+    ],
+    "position": 2
+   },
+   {
+    "id": "glucksmann-travail_retraites-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/adaptation/"
+    ],
+    "position": 3
+   },
+   {
+    "id": "glucksmann-travail_retraites-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/revolution-equitable/"
+    ],
+    "position": 4
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "glucksmann-pouvoir_achat-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-06 https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-pouvoir_achat-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/vie-chere/"
+    ],
+    "position": 2
+   },
+   {
+    "id": "glucksmann-pouvoir_achat-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/vie-chere/"
+    ],
+    "position": 3
+   },
+   {
+    "id": "glucksmann-pouvoir_achat-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/vie-chere/"
+    ],
+    "position": 4
+   },
+   {
+    "id": "glucksmann-pouvoir_achat-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/souverainete/"
+    ],
+    "position": 5
+   },
+   {
+    "id": "glucksmann-pouvoir_achat-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/souverainete/"
+    ],
+    "position": 6
+   }
+  ],
+  "sante": [
+   {
+    "id": "glucksmann-sante-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-06 https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-sante-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-08-25 https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais"
+    ],
+    "position": 2
+   },
+   {
+    "id": "glucksmann-sante-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-06 https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/"
+    ],
+    "position": 3
+   }
+  ],
+  "education": [
+   {
+    "id": "glucksmann-education-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-08-31 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-education-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-08-23 https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+    ],
+    "position": 2
+   },
+   {
+    "id": "glucksmann-education-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/adaptation/"
+    ],
+    "position": 3
+   },
+   {
+    "id": "glucksmann-education-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-06 https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/"
+    ],
+    "position": 4
+   },
+   {
+    "id": "glucksmann-education-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-08-25 https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais"
+    ],
+    "position": 5
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "glucksmann-securite_justice-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/adaptation/"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-securite_justice-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/adaptation/"
+    ],
+    "position": 2
+   }
+  ],
+  "immigration": [
+   {
+    "id": "glucksmann-immigration-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000"
+    ],
+    "position": 1
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "glucksmann-ecologie_energie-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/200-milliards/"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-ecologie_energie-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique"
+    ],
+    "position": 2
+   },
+   {
+    "id": "glucksmann-ecologie_energie-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/adaptation/"
+    ],
+    "position": 3
+   },
+   {
+    "id": "glucksmann-ecologie_energie-004",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/souverainete/"
+    ],
+    "position": 4
+   },
+   {
+    "id": "glucksmann-ecologie_energie-005",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/souverainete/"
+    ],
+    "position": 5
+   },
+   {
+    "id": "glucksmann-ecologie_energie-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/vie-chere/"
+    ],
+    "position": 6
+   }
+  ],
+  "logement": [
+   {
+    "id": "glucksmann-logement-001",
+    "base": "annonce",
+    "interventions": [
+     "2026-11-09 https://glucks2027.fr/revolution-ecologique/vie-chere/"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-logement-002",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-06 https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/"
+    ],
+    "position": 2
+   }
+  ],
+  "agriculture": [],
+  "europe_international_defense": [
+   {
+    "id": "glucksmann-europe_international_defense-004",
+    "base": "annonce",
+    "interventions": [
+     "G-EURONEWS",
+     "G-LGC"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-europe_international_defense-005",
+    "base": "annonce",
+    "interventions": [
+     "G-EURONEWS",
+     "G-LGC"
+    ],
+    "position": 2
+   },
+   {
+    "id": "glucksmann-europe_international_defense-007",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 3
+   },
+   {
+    "id": "glucksmann-europe_international_defense-008",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 4
+   },
+   {
+    "id": "glucksmann-europe_international_defense-006",
+    "base": "annonce",
+    "interventions": [
+     "G-EURONEWS"
+    ],
+    "position": 5
+   },
+   {
+    "id": "glucksmann-europe_international_defense-001",
+    "base": "annonce",
+    "interventions": [
+     "G-PROG"
+    ],
+    "position": 6
+   },
+   {
+    "id": "glucksmann-europe_international_defense-002",
+    "base": "annonce",
+    "interventions": [
+     "G-PROG"
+    ],
+    "position": 7
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "glucksmann-institutions_democratie-001",
+    "base": "annonce",
+    "interventions": [
+     "G-MEETING",
+     "G-LGC"
+    ],
+    "position": 1
+   },
+   {
+    "id": "glucksmann-institutions_democratie-002",
+    "base": "annonce",
+    "interventions": [
+     "G-MEETING",
+     "G-LGC"
+    ],
+    "position": 2
+   },
+   {
+    "id": "glucksmann-institutions_democratie-003",
+    "base": "annonce",
+    "interventions": [
+     "G-MEETING",
+     "G-LGC"
+    ],
+    "position": 3
+   },
+   {
+    "id": "glucksmann-institutions_democratie-004",
+    "base": "annonce",
+    "interventions": [
+     "G-MEETING",
+     "G-LGC"
+    ],
+    "position": 4
+   },
+   {
+    "id": "glucksmann-institutions_democratie-007",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 5
+   },
+   {
+    "id": "glucksmann-institutions_democratie-005",
+    "base": "annonce",
+    "interventions": [
+     "G-MEETING"
+    ],
+    "position": 6
+   },
+   {
+    "id": "glucksmann-institutions_democratie-006",
+    "base": "annonce",
+    "interventions": [
+     "G-MEETING"
+    ],
+    "position": 7
+   }
+  ],
+  "autres_sujets": []
+ }
+}

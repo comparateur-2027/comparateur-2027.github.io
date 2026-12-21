@@ -1,0 +1,1513 @@
+{
+ "candidat": "melenchon",
+ "mode": "programme",
+ "programme_partiel": false,
+ "interventions": {
+  "D00": {
+   "date": "2026-11-06",
+   "intervention": "programme officiel et sa présentation",
+   "url": "https://melenchon2027.fr/programme/livre/"
+  },
+  "D01": {
+   "date": "2026-11-06",
+   "intervention": "publication du livre « L'Avenir en commun » (programme), 06/11/2026",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+  },
+  "D03": {
+   "date": "2026-05-04",
+   "intervention": "annonce de candidature au journal de 20 h de TF1, 03/05/2026",
+   "url": "https://brusselssignal.eu/2026/05/lfi-party-chief-melenchon-to-run-for-french-presidency-again/"
+  },
+  "D05": {
+   "date": "2026-05-04",
+   "intervention": "annonce de candidature au journal de 20 h de TF1, 03/05/2026",
+   "url": "https://lcp.fr/actualites/presidentielle-melenchon-de-nouveau-candidat-qu-est-ce-qui-a-change-depuis-2022-435895"
+  },
+  "D06": {
+   "date": "2026-05-03",
+   "intervention": "annonce de candidature au journal de 20 h de TF1, 03/05/2026",
+   "url": "https://senego.com/france-jean-luc-melenchon-candidat-en-2027-et-lecart-qui-lavait-stoppe-en-2022_1956584.html"
+  },
+  "D07": {
+   "date": "2026-10-14",
+   "intervention": "conférence de presse sur le contre-budget 2027, 14/10/2026",
+   "url": "https://lcp.fr/actualites/contre-budget-lfi-propose-1064-milliards-d-euros-de-recettes-supplementaires-et-817"
+  },
+  "D08": {
+   "date": "2026-10-14",
+   "intervention": "conférence de presse sur le contre-budget 2027, 14/10/2026",
+   "url": "https://www.dgabc.com.br/Noticia/4352716/melenchon-propoe-aumento-de-impostos-na-franca-para-reduzir-deficit-e-recuperar-economia"
+  },
+  "D11": {
+   "date": "2026-06-25",
+   "intervention": "conférence de presse en ligne pour les médias non traditionnels, vers le 25/06/2026",
+   "url": "https://brusselssignal.eu/2026/06/melenchon-backs-regularisation-migrant-scheme-and-criticises-eu-return-policy/"
+  },
+  "D12": {
+   "date": "2026-08-23",
+   "intervention": "clôture des universités d'été de la FI à Châteauneuf-sur-Isère, 23/08/2026",
+   "url": "https://www.linfodurable.fr/presidentielle-melenchon-colore-sa-rentree-en-vert-en-proposant-la-conscription-ecologique-58678"
+  },
+  "src-melenchon-economie_fiscalite-001": {
+   "date": "2026-10-14",
+   "intervention": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027 » (conférence de presse du 14/10/2026)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  },
+  "src-melenchon-economie_fiscalite-002": {
+   "date": "2026-10-14",
+   "intervention": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027 » (conférence de presse du 14/10/2026)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  },
+  "src-melenchon-economie_fiscalite-003": {
+   "date": "2026-10-14",
+   "intervention": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027 » (conférence de presse du 14/10/2026)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  },
+  "src-melenchon-economie_fiscalite-006": {
+   "date": "2026-10-14",
+   "intervention": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027 » (conférence de presse du 14/10/2026)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  },
+  "src-melenchon-pouvoir_achat-003": {
+   "date": "2026-09-23",
+   "intervention": "Public Sénat, « Jean-Luc Mélenchon dénonce un gouvernement \"dépassé\" face à la flambée des prix des carburants » (conférence de presse du 23/09/2026)",
+   "url": "https://www.publicsenat.fr/actualites/politique/jean-luc-melenchon-denonce-un-gouvernement-depasse-face-a-la-flambee-des-prix-des-carburants"
+  },
+  "src-melenchon-sante-004": {
+   "date": "2026-10-14",
+   "intervention": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027 » (conférence de presse du 14/10/2026)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  },
+  "src-melenchon-education-002": {
+   "date": "2026-10-14",
+   "intervention": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027 » (conférence de presse du 14/10/2026)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "melenchon-economie_fiscalite-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D07"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-economie_fiscalite-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-economie_fiscalite-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-economie_fiscalite-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-economie_fiscalite-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-economie_fiscalite-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Généraliser l’économie sociale et solidaire (ESS) et protéger le secteur associatif",
+    "source_url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1#faire-la-societe-de-l-entraide-batir-une-economie-de-cooperation"
+   },
+   {
+    "id": "melenchon-economie_fiscalite-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Créer un pôle public bancaire et de l’assurance et transformer la Banque publique d’investissement (BPI) en véritable banque publique des besoins productifs",
+    "source_url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3#pour-des-banques-au-service-de-l-interet-general"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Établir de nouveaux indicateurs statistiques de progrès humain pour mettre l’économie au service du bien-vivre (santé, éducation, etc.)",
+    "source_url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3#definanciariser-l-economie-reelle"
+   },
+   {
+    "id": "melenchon-economie_fiscalite-001",
+    "base": "annonce",
+    "interventions": [
+     "src-melenchon-economie_fiscalite-001"
+    ],
+    "position": 110
+   },
+   {
+    "id": "melenchon-economie_fiscalite-002",
+    "base": "annonce",
+    "interventions": [
+     "src-melenchon-economie_fiscalite-002"
+    ],
+    "position": 111
+   },
+   {
+    "id": "melenchon-economie_fiscalite-003",
+    "base": "annonce",
+    "interventions": [
+     "src-melenchon-economie_fiscalite-003"
+    ],
+    "position": 112
+   },
+   {
+    "id": "melenchon-economie_fiscalite-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   },
+   {
+    "id": "melenchon-economie_fiscalite-006",
+    "base": "annonce",
+    "interventions": [
+     "src-melenchon-economie_fiscalite-006"
+    ],
+    "position": 114
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "melenchon-travail_retraites-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D05",
+     "D07"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-travail_retraites-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D07"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-travail_retraites-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D03"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-travail_retraites-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-travail_retraites-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-travail_retraites-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "melenchon-travail_retraites-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Fixer un objectif de zéro mort au travail",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1#en-finir-avec-la-souffrance-et-la-mort-au-travail"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Assurer la continuité des droits personnels (à la formation, aux congés, à l’ancienneté) hors du contrat de travail, et les transférer d’un contrat à l’autre",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1#une-securite-sociale-professionnelle"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Lutter contre le temps partiel contraint qui touche à 80 % des femmes",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3#atteindre-l-egalite-salariale"
+   },
+   {
+    "id": "melenchon-travail_retraites-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "melenchon-pouvoir_achat-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D03"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-pouvoir_achat-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D07",
+     "D08"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-pouvoir_achat-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-pouvoir_achat-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-pouvoir_achat-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-pouvoir_achat-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Déconjugaliser et revaloriser l'allocation de soutien familial (ASF)",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2#reconnaitre-toutes-les-familles"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Défiscaliser les pensions alimentaires",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2#reconnaitre-toutes-les-familles"
+   },
+   {
+    "id": "melenchon-pouvoir_achat-005",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D07",
+     "D08"
+    ],
+    "position": 9
+   },
+   {
+    "id": "melenchon-pouvoir_achat-006",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D07",
+     "D08"
+    ],
+    "position": 10
+   },
+   {
+    "id": "melenchon-pouvoir_achat-003",
+    "base": "annonce",
+    "interventions": [
+     "src-melenchon-pouvoir_achat-003"
+    ],
+    "position": 110
+   }
+  ],
+  "sante": [
+   {
+    "id": "melenchon-sante-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-sante-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-sante-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-sante-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-sante-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-sante-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Reconnaître les épidémies et pandémies au titre des catastrophes naturelles",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#se-preparer-a-l-ere-des-pandemies"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Reconstruire le service public hospitalier",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#faire-passer-la-sante-d-abord-et-reconstruire-les-etablissements-de-sante-publics-notamment-les-hopitaux"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Actionner tous les leviers contre les déserts médicaux",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#faire-passer-la-sante-d-abord-et-reconstruire-les-etablissements-de-sante-publics-notamment-les-hopitaux"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Renforcer le maillage territorial et les moyens des centres médico-­psychologiques et des centres médico-psycho-pédagogiques",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#sante-mentale-rompre-avec-la-logique-neoliberale"
+   },
+   {
+    "id": "melenchon-sante-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "melenchon-sante-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "melenchon-sante-004",
+    "base": "annonce",
+    "interventions": [
+     "src-melenchon-sante-004"
+    ],
+    "position": 112
+   },
+   {
+    "id": "melenchon-sante-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   },
+   {
+    "id": "melenchon-sante-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 114
+   }
+  ],
+  "education": [
+   {
+    "id": "melenchon-education-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D05"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-education-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-education-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-education-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-education-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-education-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Rehausser le niveau d’investissement public dans la recherche",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#etre-une-grande-nation-scientifique"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Restaurer le droit à la poursuite d'études en master",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#refonder-et-ouvrir-l-enseignement-superieur"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Créer une association sportive et culturelle dans tous les établissements scolaires du premier degré pour rendre gratuite et accessible la pratique de ces activités encadrées par des professionnels",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3#eduquer-par-le-sport-et-la-culture"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Créer en France un institut Océan de l’université des Nations unies et le doter d’un navire-université pour l’enseignement et la recherche",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5#forger-une-culture-maritime-humaniste"
+   },
+   {
+    "id": "melenchon-education-002",
+    "base": "annonce",
+    "interventions": [
+     "src-melenchon-education-002"
+    ],
+    "position": 110
+   },
+   {
+    "id": "melenchon-education-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "melenchon-securite_justice-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D07"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-securite_justice-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D07"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-securite_justice-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D03"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-securite_justice-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-securite_justice-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-securite_justice-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "melenchon-securite_justice-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Élaborer une nouvelle stratégie antiterroriste",
+    "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2#sortir-de-l-etat-d-urgence-permanent"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Refonder le service public de la police pour garantir le droit à la sûreté",
+    "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2#refonder-une-police-republicaine"
+   },
+   {
+    "id": "melenchon-securite_justice-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "melenchon-securite_justice-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "melenchon-securite_justice-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "melenchon-securite_justice-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   }
+  ],
+  "immigration": [
+   {
+    "id": "melenchon-immigration-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D11"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-immigration-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-immigration-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-immigration-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-immigration-001",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D11"
+    ],
+    "position": 5
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6,
+    "texte": "Mettre fin aux violations des droits des enfants étrangers : interdire l'expulsion des enfants et l'enfermement des mineurs",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2#proteger-les-enfants"
+   },
+   {
+    "id": "melenchon-immigration-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "melenchon-immigration-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Garantir sans concession le droit d'asile",
+    "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3#pour-une-politique-migratoire-humaniste-et-realiste"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Créer des structures d'accueil et d'hébergement des personnes migrantes en nombre suffisant et un guichet unique d'accueil",
+    "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3#pour-une-politique-migratoire-humaniste-et-realiste"
+   },
+   {
+    "id": "melenchon-immigration-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "melenchon-ecologie_energie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D12"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-ecologie_energie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-ecologie_energie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-ecologie_energie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-ecologie_energie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-ecologie_energie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "melenchon-ecologie_energie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Structurer un service public du réemploi, avec la mise en place de formations pour certains métiers (électricité, électronique, bâtiment, textile)",
+    "source_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3#consommer-autrement-organiser-une-france-zero-dechet"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Empêcher le droit de propriété privée de prévaloir sur la protection de l’eau, de l’air, de l’alimentation, du vivant, de la forêt, de la santé et de l’énergie",
+    "source_url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1#collectiviser-les-biens-communs-fondamentaux"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Aider les victimes des pollutions et les lanceurs d’alerte grâce à un fonds abondé par les consommations polluantes",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1#pollutions-desempoisonner-le-monde"
+   },
+   {
+    "id": "melenchon-ecologie_energie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "melenchon-ecologie_energie-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "melenchon-ecologie_energie-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   }
+  ],
+  "logement": [
+   {
+    "id": "melenchon-logement-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D07"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-logement-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-logement-008",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D07",
+     "D01"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-logement-009",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 4
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5,
+    "texte": "Créer des logements publics intergénérationnels à loyer réduit",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2#faire-face-collectivement-a-la-perte-d-autonomie-individuelle"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6,
+    "texte": "Imposer 100 % de logements accessibles dans les constructions neuves (révision de la loi ELAN)",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2#lever-les-obstacles-a-l-autonomie-des-personnes-en-situation-de-handicap"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Rétablir l'égalité d'accès aux aides au logement pour tous les étudiants, y compris étrangers",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#refonder-et-ouvrir-l-enseignement-superieur"
+   },
+   {
+    "id": "melenchon-logement-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "melenchon-logement-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "melenchon-logement-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "melenchon-logement-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "melenchon-logement-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "melenchon-agriculture-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-agriculture-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-agriculture-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4,
+    "texte": "Proposer aux agriculteurs des contrats de transition agroécologique pluriannuels avec accompagnement public",
+    "source_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2#investir-pour-lancer-la-bifurcation-de-notre-economie"
+   },
+   {
+    "id": "melenchon-agriculture-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-agriculture-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Engager une réforme du système de protection sociale agricole pour garantir une retraite digne aux agriculteurs",
+    "source_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3#souverainete-alimentaire-et-revolution-agricole-pour-une-agriculture-ecologique-et-paysanne"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Refondre la politique agricole commune (PAC) pour orienter les aides vers la production écologiquement soutenable",
+    "source_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3#souverainete-alimentaire-et-revolution-agricole-pour-une-agriculture-ecologique-et-paysanne"
+   },
+   {
+    "id": "melenchon-agriculture-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Mettre en place un plan de protection généralisée du foncier agricole, forestier et naturel (zéro artificialisation nette)",
+    "source_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3#souverainete-alimentaire-et-revolution-agricole-pour-une-agriculture-ecologique-et-paysanne"
+   },
+   {
+    "id": "melenchon-agriculture-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "melenchon-europe_international_defense-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D03",
+     "D06"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-europe_international_defense-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-europe_international_defense-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-europe_international_defense-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-europe_international_defense-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-europe_international_defense-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Réaffirmer que l’ONU est le seul organe légitime pour la sécurité collective",
+    "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2#renforcer-l-onu-pour-faire-vivre-un-monde-ordonne"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Appuyer le droit international et la justice internationale pour que les mandats d’arrêt émis par la Cour pénale internationale (CPI) ainsi que les mesures conservatoires décrétées par la Cour internationale de justice (CIJ) soient appliqués, et que tous les criminels de guerre soient jugés",
+    "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2#agir-pour-le-respect-du-droit-international-contre-les-guerres"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Porter au sein du Fonds monétaire international (FMI), de la Banque mondiale et de l’Organisation mondiale du commerce (OMC) des propositions de rupture avec le néolibéralisme international, et réinvestir la Conférence des Nations unies sur le commerce et le développement (CNUCED)",
+    "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3#refuser-le-libre-echange-instaurer-un-protectionnisme-ecologique-et-la-cooperation-economique-entre-les-etats"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Construire des politiques internationales à partir des Outre-mer : préservation de l’Amazonie, aide aux peuples autochtones menacés par la montée des eaux et la sécheresse",
+    "source_url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3#les-outre-mer-fer-de-lance-d-une-diplomatie-ecologique-altermondialiste"
+   },
+   {
+    "id": "melenchon-europe_international_defense-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "melenchon-europe_international_defense-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "melenchon-europe_international_defense-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   },
+   {
+    "id": "melenchon-europe_international_defense-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   },
+   {
+    "id": "melenchon-europe_international_defense-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 114
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "melenchon-institutions_democratie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D12"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-institutions_democratie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-institutions_democratie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-institutions_democratie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "melenchon-institutions_democratie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Redonner aux communes le rôle de cellule de base de la démocratie locale, permettre leur libre association",
+    "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3#une-republique-affirmant-le-role-central-des-communes"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Défendre et reconstruire un maillage dense et accessible de transports en commun et de services publics, notamment dans les départements ruraux, les quartiers populaires et les Outre-mer, afin de garantir une distance maximale (de 15 à 30 minutes en voiture ou en transport collectif) entre tout lieu d’habitation et les services publics essentiels (école, gare, hôpital, bureau de poste)",
+    "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3#l-egalite-des-populations-par-la-democratie-et-les-services-publics"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Instituer le droit de vote des étrangers aux élections locales",
+    "source_url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4#faire-france-de-tout-bois"
+   },
+   {
+    "id": "melenchon-institutions_democratie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
+   },
+   {
+    "id": "melenchon-institutions_democratie-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "melenchon-institutions_democratie-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "melenchon-autres_sujets-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "melenchon-autres_sujets-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "melenchon-autres_sujets-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "melenchon-autres_sujets-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "melenchon-autres_sujets-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "melenchon-autres_sujets-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7,
+    "texte": "Garantir la neutralité du Net, c’est-à-dire le droit d’accéder aux contenus et de les diffuser sans discrimination",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7#garantir-la-souverainete-numerique-de-la-france"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8,
+    "texte": "Créer la mission nationale de maîtrise de l’intelligence artificielle composée de chercheurs de disciplines scientifiques diverses, d’ingénieurs et de parlementaires ayant pour tâche d’impulser le développement des applications de l’IA utiles aux besoins sociaux et écologiques",
+    "source_url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7#mettre-l-intelligence-artificielle-au-service-de-l-emancipation-collective"
+   },
+   {
+    "id": null,
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9,
+    "texte": "Engager un plan pluriannuel d’investissement et de développement des services publics (transports, éducation, santé, logement, culture) en partant des propositions formulées par les mouvements sociaux ultramarins eux-mêmes, notamment en Guyane et à Mayotte",
+    "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3#en-finir-avec-l-abandon-des-outre-mer"
+   },
+   {
+    "id": null,
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10,
+    "texte": "Adopter un plan de sortie des dépendances numériques pour les administrations, collectivités et entreprises publiques",
+    "source_url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2#investir-pour-lancer-la-bifurcation-de-notre-economie"
+   }
+  ]
+ }
+}
