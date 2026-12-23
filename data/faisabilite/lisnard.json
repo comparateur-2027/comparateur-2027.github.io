@@ -1475,14 +1475,15 @@
   },
   "droit_ue": {
    "valeur": "indetermine",
-   "constat": "La compatibilité avec le marché intérieur de l'électricité dépend du dispositif retenu.",
-   "fondement": "Directive (UE) 2019/944 (non relue)",
-   "source_url": null,
-   "archive_url": null,
-   "source_consultee": null,
+   "constat": "La directive (UE) 2019/944, modifiée en 2024, demande aux États de permettre les contrats d'électricité à prix fixe et à durée déterminée, et ouvre à tout client final le droit d'en demander un d'au moins un an ; son article 11 ne fixe pas de durée maximale. La compatibilité d'un dispositif de trois à cinq ans dépend de ses modalités.",
+   "fondement": "Directive (UE) 2019/944, art. 11, § 1, dans sa rédaction issue de la directive (UE) 2024/1711",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+   "archive_url": "https://web.archive.org/web/20261111205345/https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+   "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "corrige_revue",
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : directive (UE) 2024/1711, art. 2, points 1 c) et 4 (art. 2, point 15 bis, et art. 11 de la directive 2019/944), art. 3 (transposition au 17 janvier 2025). Le droit de demander ce contrat s'exerce auprès d'au moins un fournisseur et de chaque fournisseur de plus de 200 000 clients, sauf exemption. Le gaz n'est pas couvert par ce texte. La source du candidat lie la mesure à une sortie du nucléaire des règles européennes de tarification, sans détailler le dispositif.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -1514,7 +1515,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "lisnard-ecologie_energie-006",

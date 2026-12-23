@@ -1258,15 +1258,15 @@
   },
   "droit_ue": {
    "valeur": "indetermine",
-   "constat": "Le règlement (UE) 2025/2600 interdit tout transfert direct ou indirect des avoirs et réserves de la Banque centrale de Russie (art. 2) et précise que leur propriété n'est pas affectée (considérant 26). Lu à la lettre, ce texte couvrirait une saisie suivie d'une affectation à l'Ukraine et devrait être modifié par le Conseil (art. 6 § 2) ; au regard de son but, qui est d'empêcher un transfert à la Russie (considérants 12 et 13), sa portée est discutée. L'immunité des États relève du droit international, non examiné ici.",
-   "fondement": "Règlement (UE) 2025/2600, art. 2 et 6, considérants 12, 13 et 26",
+   "constat": "Le règlement (UE) 2025/2600 interdit tout transfert direct ou indirect des avoirs et réserves de la Banque centrale de Russie (art. 2) et précise que leur propriété n'est pas affectée (considérant 26). Lu à la lettre, ce texte couvrirait une saisie suivie d'une affectation à l'Ukraine et devrait être modifié par le Conseil (art. 6 § 2) ; au regard de son but, qui est d'empêcher un transfert à la Russie (considérants 12 et 13), sa portée est discutée. L'immunité des États relève du droit international, non examiné ici. Une contribution prélevée depuis 2024 sur les bénéfices tirés de ces avoirs est déjà affectée au soutien à l'Ukraine.",
+   "fondement": "Règlement (UE) 2025/2600, art. 2 et 6, considérants 12, 13 et 26 ; règlement (UE) n° 833/2014 modifié, art. 5 bis, § 9 et 14 (règlement (UE) 2024/1469)",
    "source_url": "https://eur-lex.europa.eu/eli/reg/2025/2600/oj",
    "archive_url": "http://web.archive.org/web/20261207230440/https://eur-lex.europa.eu/eli/reg/2025/2600/oj",
    "source_consultee": true,
    "confirmation": {
     "verdict": "corrige_revue",
-    "note": "Art. 1 à 6 et considérants 12, 13, 24, 26 et 28 relus par la revue le 2026-12-21 (publications.europa.eu). L'art. 2 § 1 ne prévoit pas d'exception ; le considérant 26 indique que la propriété des avoirs n'est pas affectée. Le candidat affirme dans l'entretien que des juristes du Parlement européen et de la Commission jugent la saisie conforme au droit : avis non lus.",
-    "date": "2026-12-21"
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) 2024/1469, art. 1er (art. 5 bis, § 8 à 14, du règlement 833/2014). Reste du constat inchangé depuis la revue du 21/12.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -1298,7 +1298,7 @@
    "accord": false,
    "note": "correction du constat : l'art. 2 interdit « tout transfert » sans exception et le considérant 26 réserve la propriété des avoirs, ce que l'analyse ne disait pas ; valeur « indetermine » maintenue, comme attal-europe_international_defense-005 (« utiliser »), les deux mesures supposant un acte de l'Union"
   },
-  "date_analyse": "2026-12-21"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "glucksmann-europe_international_defense-007",

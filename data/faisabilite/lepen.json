@@ -3057,15 +3057,15 @@
   },
   "droit_ue": {
    "valeur": "indetermine",
-   "constat": "La part de l'aide transitant par le budget de l'Union relève du cadre européen, la part bilatérale du droit national.",
-   "fondement": "Règlement (UE) 2024/792",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/792/oj",
-   "archive_url": "http://web.archive.org/web/20261216163637/https://eur-lex.europa.eu/eli/reg/2024/792/oj",
+   "constat": "La part de l'aide passant par le budget ou les emprunts de l'Union, dont le prêt de 90 milliards d'euros au plus pour 2026 et 2027 auquel la France participe, relève du cadre européen ; la part bilatérale relève du droit national.",
+   "fondement": "Règlement (UE) 2024/792, modifié par le règlement (UE) 2026/468 ; règlement (UE) 2026/467, art. 4, § 1",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/467/oj",
+   "archive_url": "https://web.archive.org/web/20261201171004/https://eur-lex.europa.eu/eli/reg/2026/467/oj",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Le règlement institue la facilité pour l'Ukraine au sein du budget de l'Union (visas : art. 212 et 322 §1 TFUE) ; l'aide bilatérale relève du droit national, non traitée par ce texte.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) 2026/467, considérant 14 (décision (UE) 2026/258 : coopération renforcée de 24 États, dont la France), art. 1er et 4 (prêt disponible jusqu'au 31 décembre 2027, versements jusqu'au 31 décembre 2028) ; règlement (UE) 2026/468, art. 1er. Modification par le règlement (UE) 2026/2387 (art. 13, § 4, f) et rectificatif du 17 juillet 2026 lus : sans effet ici.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -3098,7 +3098,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "lepen-europe_international_defense-005",

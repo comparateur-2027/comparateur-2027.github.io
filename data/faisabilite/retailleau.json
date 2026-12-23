@@ -3128,16 +3128,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "renegociation_necessaire",
-   "constat": "Un montant de 3 000 euros excède le plafond de 1 250 euros fixé par le règlement ; une révision de ce plafond par l'Union est mentionnée en 2025 et n'a pas été vérifiée.",
-   "fondement": "Règlement (UE) 2021/2115, art. 28",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/2115/oj",
-   "archive_url": "http://web.archive.org/web/20261217021626/https://eur-lex.europa.eu/eli/reg/2021/2115/oj",
+   "valeur": "compatible",
+   "constat": "Le règlement de l'Union plafonne ce paiement à 3 000 euros par an et par agriculteur depuis sa modification de décembre 2025 ; le montant proposé respecte ce plafond.",
+   "fondement": "Règlement (UE) 2021/2115, art. 28, § 3, modifié par le règlement (UE) 2025/2649, art. 1er, point 7",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2025/2649/oj",
+   "archive_url": "https://web.archive.org/web/20251231030401/https://eur-lex.europa.eu/eli/reg/2025/2649/oj",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 28 : plafond de 1 250 EUR par agriculteur, inférieur à 3 000 euros. Une révision éventuelle postérieure à 2021 n'est pas dans le texte de base lu.",
-    "date": "2026-12-19"
+    "verdict": "corrige_confirmation",
+    "note": "Règlement (UE) 2025/2649 du 19 décembre 2025 lu (JO du 31/12/2025, en vigueur le lendemain) : l'art. 28 est remplacé, § 3 : « Le paiement annuel pour chaque agriculteur au titre du paragraphe 1 ne dépasse pas 3 000 EUR ». Avant : renegociation_necessaire, sur le plafond de 1 250 euros du texte d'origine. Montant du forfait appliqué en France en 2026 non vérifié.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -3169,13 +3169,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19",
-  "annonce": {
-   "valeur": "non",
-   "justification": "La source garde une PAC « pleinement européenne » et ne mentionne pas de renégociation de ce forfait.",
-   "source_lue": true,
-   "date": "2026-12-20"
-  }
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "retailleau-europe_international_defense-001",

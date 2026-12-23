@@ -3248,15 +3248,15 @@
   },
   "droit_ue": {
    "valeur": "compatible",
-   "constat": "L'organisation commune des marchés permet aux États membres de rendre obligatoires les contrats écrits.",
-   "fondement": "Règlement (UE) 1308/2013, art. 148 et 168",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2013/1308/oj",
-   "archive_url": "http://web.archive.org/web/20261215045550/https://eur-lex.europa.eu/eli/reg/2013/1308/oj",
+   "constat": "L'organisation commune des marchés permet aux États membres de rendre obligatoires les contrats écrits. À compter du 19 août 2028, le contrat écrit devient obligatoire dans l'Union, y compris pour les céréales et les fruits et légumes, sauf exceptions, dont certaines au choix des États (produits saisonniers ou périssables par exemple).",
+   "fondement": "Règlement (UE) n° 1308/2013, art. 148 et 168, remplacés à compter du 19 août 2028 par le règlement (UE) 2026/1739, art. 1er, points 4 et 9",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1739/oj",
+   "archive_url": "https://web.archive.org/web/20261115174744/https://eur-lex.europa.eu/eli/reg/2026/1739/oj/eng",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 148 et 168 : faculté pour les États de rendre les contrats écrits obligatoires.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) 2026/1739, art. 1er, point 9 (nouvel art. 168, § 1, 5 et 6), et art. 5 ; règlement (UE) n° 1308/2013, art. 1er, § 2, a) et i) (céréales, fruits et légumes).",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -3288,7 +3288,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "villepin-agriculture-006",

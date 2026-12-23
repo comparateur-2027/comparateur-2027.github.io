@@ -1024,15 +1024,15 @@
   },
   "droit_ue": {
    "valeur": "compatible",
-   "constat": "Un outil d'IA médicale entre dans la catégorie à haut risque, admise sous conditions de conformité.",
-   "fondement": "Règlement (UE) 2024/1689, art. 6 et annexe I ; règlement (UE) 2017/745",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
-   "archive_url": "http://web.archive.org/web/20261218173531/https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "constat": "Un assistant fondé sur l'IA est classé à haut risque s'il constitue un dispositif médical soumis à l'évaluation d'un tiers, ou un composant de sécurité d'un tel dispositif ; il est alors admis sous conditions de conformité. Ces exigences du règlement sur l'IA s'appliquent à partir du 2 août 2028.",
+   "fondement": "Règlement (UE) 2024/1689, art. 6, § 1, art. 113 et annexe I, modifié par le règlement (UE) 2026/1744 ; règlement (UE) 2017/745",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+   "archive_url": "https://web.archive.org/web/20261222010348/https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 6 : classification à haut risque (composant de sécurité d'un produit couvert par la législation de l'annexe I soumis à évaluation par un tiers) ; l'annexe I vise le règlement (UE) 2017/745 sur les dispositifs médicaux. Dates d'application échelonnées non vérifiées ici.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) 2024/1689, art. 6, § 1, 113 et annexe I, section A, point 11 ; règlement (UE) 2026/1744, art. 1er, points 8, 40 et 41 (chapitre III, sections 1 à 3, applicable au 2 août 2028 pour l'annexe I, au lieu du 2 août 2027). Le règlement 2017/745 reste en vigueur : la directive (UE) 2026/2649 abroge les directives 2001/83/CE et 2009/35/CE, pas ce règlement. L'annexe III (autres cas de haut risque, applicable au 2 décembre 2027) n'a pas été examinée pour cette mesure. Le classement de l'outil envisagé n'est pas précisé par la source.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -1064,7 +1064,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "attal-sante-002",
@@ -2555,15 +2555,15 @@
   },
   "droit_ue": {
    "valeur": "compatible",
-   "constat": "L'objectif s'inscrit dans la trajectoire de la loi européenne sur le climat (- 55 % en 2030 par rapport à 1990).",
-   "fondement": "Règlement (UE) 2021/1119, art. 4",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/1119/oj",
-   "archive_url": "http://web.archive.org/web/20261205093710/https://eur-lex.europa.eu/eli/reg/2021/1119/oj",
+   "constat": "La loi européenne sur le climat fixe à l'Union dans son ensemble une baisse des émissions nettes d'au moins 55 % en 2030 et de 90 % en 2040, par rapport à 1990 ; elle n'interdit pas aux États de se fixer leur propre objectif.",
+   "fondement": "Règlement (UE) 2021/1119, art. 4, § 1 et 3, modifié par le règlement (UE) 2026/667",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/667/oj",
+   "archive_url": "https://web.archive.org/web/20260804230017/https://eur-lex.europa.eu/eli/reg/2026/667/oj",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 2 : neutralité climatique de l'Union en 2050 ; art. 4 §1 : réduction nette d'au moins 55 % en 2030 par rapport à 1990. Texte de base de 2021 lu (modifications ultérieures, dont l'objectif 2040, non lues).",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) 2021/1119, art. 4, § 1 ; règlement (UE) 2026/667, art. 1er, point 2 (art. 4, § 3 : objectif contraignant de l'Union pour 2040). À partir de 2036, des crédits internationaux peuvent contribuer à cet objectif dans la limite de 5 % des émissions nettes de 1990 (§ 5, a). L'année de référence de la baisse de moitié en dix ans n'est pas indiquée dans le texte de la mesure : la comparaison chiffrée avec la trajectoire de l'Union n'est donc pas faite.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -2595,7 +2595,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "attal-logement-001",
@@ -2849,15 +2849,15 @@
   },
   "droit_ue": {
    "valeur": "compatible",
-   "constat": "Le règlement OCM autorise les États membres à rendre obligatoires les contrats écrits, d'une durée minimale.",
-   "fondement": "Règlement (UE) n° 1308/2013, art. 148 et 168",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2013/1308/oj",
-   "archive_url": "http://web.archive.org/web/20261215045550/https://eur-lex.europa.eu/eli/reg/2013/1308/oj",
+   "constat": "Le règlement OCM autorise les États membres à rendre obligatoires les contrats écrits et à leur fixer une durée minimale, que l'agriculteur peut refuser par écrit. À compter du 19 août 2028, le contrat écrit devient obligatoire dans l'Union, sauf exceptions ; fixer une durée minimale reste une faculté des États.",
+   "fondement": "Règlement (UE) n° 1308/2013, art. 148 et 168, remplacés à compter du 19 août 2028 par le règlement (UE) 2026/1739, art. 1er, points 4 et 9",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1739/oj",
+   "archive_url": "https://web.archive.org/web/20261115174744/https://eur-lex.europa.eu/eli/reg/2026/1739/oj/eng",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 148 (lait) et 168 (autres produits) : contrats écrits obligatoires au choix de l'État ; durée minimale d'au moins six mois (art. 168).",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) n° 1308/2013, art. 168, § 6 ; règlement (UE) 2026/1739, art. 1er, points 4 et 9, et art. 5 (application au 19 août 2028) : nouvel art. 168, § 1, 5, 6 et 8. Durée minimale d'au moins six mois, sans entraver le marché intérieur ; clause de révision au-delà de douze mois (§ 4, c), iii). Secteur du sucre exclu.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -2889,7 +2889,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "attal-agriculture-003",
@@ -3156,15 +3156,15 @@
   },
   "droit_ue": {
    "valeur": "indetermine",
-   "constat": "Les avoirs de la Banque centrale de Russie sont immobilisés en vertu du règlement (UE) n° 833/2014 modifié et ceux des personnes désignées sont gelés en vertu du règlement (UE) n° 269/2014 ; l'utilisation du principal soulève des questions d'immunité des États et de droit international en discussion.",
-   "fondement": "Règlement (UE) n° 833/2014 modifié, art. 5 bis, § 4 (inséré par le règlement (UE) 2022/334) ; règlement (UE) n° 269/2014",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2014/833/oj",
-   "archive_url": "http://web.archive.org/web/20261204083340/https://eur-lex.europa.eu/eli/reg/2014/833/oj",
-   "source_consultee": null,
+   "constat": "Le règlement (UE) 2025/2600 interdit temporairement tout transfert des avoirs de la Banque centrale de Russie ; la portée de cette interdiction pour un usage au profit de l'Ukraine est discutée, et l'utilisation du principal soulève des questions d'immunité des États. Une contribution prélevée depuis 2024 sur les bénéfices tirés de ces avoirs est déjà affectée au soutien à l'Ukraine.",
+   "fondement": "Règlement (UE) 2025/2600, art. 2 et 6 ; règlement (UE) n° 833/2014 modifié, art. 5 bis, § 4, 9 et 14 (règlements (UE) 2022/334 et 2024/1469)",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2025/2600/oj",
+   "archive_url": "https://web.archive.org/web/20261207230440/https://eur-lex.europa.eu/eli/reg/2025/2600/oj",
+   "source_consultee": true,
    "confirmation": {
     "verdict": "corrige_revue",
-    "note": "Le texte de base 2014 lu ne contient pas de gel d'actifs ; le gel de fonds est donné à un autre acte, le règlement (UE) n° 269/2014 (cité dans le considérant 17 de ce texte). Fondement à compléter par le règlement 269/2014 et par les articles du règlement 833/2014 modifié non obtenus en version consolidée.",
-    "date": "2026-12-19"
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) 2025/2600, art. 1 à 7 ; art. 5 bis, § 4 (règlement 2022/334) et § 8 à 14 (règlement 2024/1469 : 99,7 % des bénéfices nets des dépositaires centraux de titres, affectés au soutien à l'Ukraine). Le règlement (UE) 2026/467, art. 20, § 2, n), réserve en outre à l'Union le droit d'utiliser les avoirs immobilisés pour rembourser le prêt de 90 milliards d'euros, dans le respect du droit de l'Union et du droit international. Le programme (doc.attal.app) vise « les plus de 200 Mds€ d'avoirs russes gelés en Europe », donc les avoirs de la Banque centrale. Le gel des avoirs de personnes privées (règlement 269/2014, art. 2) n'est plus mentionné dans le constat.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -3194,9 +3194,9 @@
   },
   "revue_contradictoire": {
    "accord": false,
-   "note": "correction : l'immobilisation des avoirs de la Banque centrale de Russie résulte de l'art. 5 bis, § 4, du règlement (UE) n° 833/2014, inséré par le règlement (UE) 2022/334 (d'où son absence du texte de base de 2014) ; le gel des avoirs des personnes désignées relève du règlement (UE) n° 269/2014. Fondement complété, non relu sur EUR-Lex."
+   "note": "correction : l'immobilisation des avoirs de la Banque centrale de Russie résulte de l'art. 5 bis, § 4, du règlement (UE) n° 833/2014, inséré par le règlement (UE) 2022/334 (d'où son absence du texte de base de 2014) ; le gel des avoirs des personnes désignées relève du règlement (UE) n° 269/2014. Textes sur les avoirs de la Banque centrale relus le 23 décembre 2026 et constat complété."
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "attal-institutions_democratie-001",
@@ -4043,15 +4043,15 @@
   },
   "droit_ue": {
    "valeur": "indetermine",
-   "constat": "Les contrôles de police dans les zones frontalières intérieures ne doivent pas avoir un effet équivalent aux vérifications aux frontières ; la compatibilité dépend de la manière dont les opérations seraient conduites (lieux, systématisme).",
-   "fondement": "Règlement (UE) 2016/399, art. 23",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2016/399/oj",
-   "archive_url": "http://web.archive.org/web/20261208081617/https://eur-lex.europa.eu/eli/reg/2016/399/oj",
+   "constat": "Les contrôles de police dans les zones frontalières intérieures ne doivent pas avoir un effet équivalent aux vérifications aux frontières. Cette condition est remplie s'ils n'ont pas pour objectif le contrôle aux frontières, se fondent sur des informations policières et se distinguent nettement de vérifications systématiques ; la compatibilité dépend donc de la manière dont les opérations seraient conduites.",
+   "fondement": "Règlement (UE) 2016/399, art. 23, dans sa rédaction issue du règlement (UE) 2024/1717",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1717/oj",
+   "archive_url": "https://web.archive.org/web/20260721000611/https://eur-lex.europa.eu/eli/reg/2024/1717/oj",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 23 lu le 21/12 (publications.europa.eu) : l'absence de contrôle aux frontières intérieures ne porte pas atteinte aux compétences de police, sauf effet équivalent à des vérifications aux frontières ; contrôles de sûreté dans les ports et aéroports admis. Les modalités des opérations ne sont pas précisées.",
-    "date": "2026-12-21"
+    "verdict": "corrige_revue",
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) 2024/1717, art. 1er, point 7 (art. 23 remplacé). Le principe demeure ; la condition de contrôles « à l'improviste » de 2016 a disparu et la lutte contre la criminalité transfrontalière reste citée. Contrôles de sûreté sur les plateformes de transit admis (point b). Modalités des opérations non précisées par la source.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -4083,7 +4083,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-21"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "attal-immigration-007",

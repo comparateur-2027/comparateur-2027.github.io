@@ -2572,15 +2572,15 @@
   },
   "droit_ue": {
    "valeur": "compatible",
-   "constat": "La loi européenne sur le climat fixe un objectif de -55 % en 2030 pour l'Union, sans interdire un objectif national plus élevé.",
-   "fondement": "Règlement (UE) 2021/1119",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/1119/oj",
-   "archive_url": "https://web.archive.org/web/20261205093710/https://eur-lex.europa.eu/eli/reg/2021/1119/oj",
+   "constat": "La loi européenne sur le climat fixe à l'Union dans son ensemble une baisse des émissions nettes d'au moins 55 % en 2030 et de 90 % en 2040, par rapport à 1990 ; elle n'interdit pas aux États de se fixer leur propre objectif.",
+   "fondement": "Règlement (UE) 2021/1119, art. 4, § 1 et 3, modifié par le règlement (UE) 2026/667",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/667/oj",
+   "archive_url": "https://web.archive.org/web/20260804230017/https://eur-lex.europa.eu/eli/reg/2026/667/oj",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "L'objectif de -55 % est un objectif minimal de l'Union (art. 4 §1, « au moins ») ; le règlement ne contient pas de disposition interdisant un objectif national plus élevé.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Lu le 2026-12-23 (publications.europa.eu) : règlement (UE) 2021/1119, art. 4, § 1 ; règlement (UE) 2026/667, art. 1er, point 2 (art. 4, § 3 : objectif contraignant de l'Union pour 2040). À partir de 2036, des crédits internationaux peuvent contribuer à cet objectif dans la limite de 5 % des émissions nettes de 1990 (§ 5, a). L'année de référence de la baisse de 65 % n'est pas indiquée dans le texte de la mesure.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -2611,7 +2611,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "melenchon-ecologie_energie-004",
