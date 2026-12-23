@@ -70,6 +70,13 @@ Exécute `python3 scripts/arcom.py` (toi-même, sans sous-agent). Il ajoute à `
 - « relevés de la présidentielle parus » : place-le en tête du compte rendu. La partie « présidentielle » de `arcom.html` demande l'accord de l'éditeur ; n'additionne jamais ces chiffres aux relevés mensuels.
 N'ajoute aucun commentaire sur les écarts entre candidats, ni sur le site ni dans le journal.
 
+## 3 quater. Contrôle du contenu des archives
+Exécute `python3 scripts/archives.py` (toi-même, sans sous-agent), après les étapes 3 et 3 bis et avant le commit. Il ouvre chaque archive ajoutée cette semaine, car une capture peut exister et être vide ou bloquée. Il ne modifie rien.
+- « ALERTE » : cherche une autre capture lisible du même texte (pour EUR-Lex, l'adresse se terminant par `/oj/fra` ; pour un code, `codes/texte_lc/…`), puis relance le script. Sans capture lisible, mets `archive_url: null` (et `archive_note` pour une proposition). Ne garde jamais un lien en ALERTE.
+- « À VÉRIFIER » : ouvre la capture. Garde-la si le texte est complet ; préfère une version française quand elle existe.
+- « NON TESTÉ » : archive.org ne répond pas. Relance une fois plus tard, sinon garde le lien et signale-le dans le compte rendu.
+Ne change jamais un constat ni une catégorie à cette étape. Indique le bilan du script dans le compte rendu.
+
 ## 4. Journal
 Si une proposition **déjà publiée** a été corrigée sur le fond (texte, chiffrage, attribution, thème) ou retirée — à la suite d'un signalement ou de la vérification —, ajoute une ligne à `data/corrections.md` (date, identifiant, correction, raison). Les simples ajouts de nouvelles propositions n'y figurent pas.
 
