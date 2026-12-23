@@ -1242,15 +1242,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "sans_objet",
-   "constat": "Aucun texte de l'Union européenne encadrant directement cette mesure n'a été identifié.",
-   "fondement": "Aucun texte de l'Union identifié",
-   "source_url": null,
-   "archive_url": null,
-   "source_consultee": null,
+   "valeur": "compatible",
+   "constat": "La directive sur la violence à l'égard des femmes et la violence domestique demande que des refuges et hébergements provisoires adaptés aux besoins des victimes soient disponibles en nombre suffisant ; un dispositif national d'accueil entre dans ce cadre. Son article sur l'hébergement ne fixe pas de délai d'accueil.",
+   "fondement": "Directive (UE) 2024/1385, art. 30",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1385/oj",
+   "archive_url": "http://web.archive.org/web/20261106034934/https://eur-lex.europa.eu/eli/dir/2024/1385/oj",
+   "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : La même directive porte sur l'hébergement des victimes.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -1282,21 +1283,21 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "lisnard-immigration-001",
   "vehicule": {
    "valeur": "indetermine",
-   "constat": "Le véhicule d'un plafond contraignant n'est pas précisé ; la décision n° 2023-863 DC a censuré des dispositions de la loi fixant des objectifs chiffrés d'immigration.",
-   "fondement": "Décision n° 2023-863 DC du 25 janvier 2024, cons. 7 à 9",
+   "constat": "Le candidat dit privilégier, pour sa politique migratoire, une révision constitutionnelle suivie d'un référendum (art. 89). La décision n° 2023-863 DC juge que la loi ne peut pas imposer au Parlement de fixer des objectifs chiffrés d'immigration, sans se prononcer sur un plafond ; le niveau de texte requis pour un plafond n'est donc pas établi.",
+   "fondement": "Constitution, art. 89 ; décision n° 2023-863 DC du 25 janvier 2024, cons. 7 à 9",
    "source_url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "archive_url": "http://web.archive.org/web/20261130220745/https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Cons. 7-9 : les objectifs chiffrés fixés par la loi sont censurés au regard de l'art. 48 ; aucun plafond contraignant n'est examiné.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Même inexactitude ; et la source dit que le candidat privilégie une révision constitutionnelle (art. 89), ce que la fiche ne mentionnait pas.",
+    "date": "2026-12-23"
    }
   },
   "droit_ue": {
@@ -1341,7 +1342,7 @@
    "accord": false,
    "note": "correction : ajout de la décision n° 93-325 DC du 13 août 1993 (cons. 70, lu), qui reconnaît aux étrangers en résidence stable et régulière le droit de faire venir conjoint et enfants mineurs ; elle encadre l'inclusion du regroupement familial dans un plafond. Valeur « debattu » maintenue."
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "lisnard-immigration-006",

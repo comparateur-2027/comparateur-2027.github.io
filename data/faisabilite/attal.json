@@ -2150,15 +2150,15 @@
   },
   "obstacle_constitutionnel": {
    "valeur": "debattu",
-   "constat": "La décision n° 2023-863 DC (cons. 7-8) a censuré, pour un motif de procédure parlementaire, l'obligation faite au Parlement de débattre d'objectifs chiffrés d'immigration ; sa portée pour des quotas fixés par le Parlement reste discutée, comme pour les autres propositions de quotas.",
+   "constat": "La décision n° 2023-863 DC (cons. 7 et 8) a censuré, pour un motif de procédure parlementaire, l'obligation faite au Parlement de débattre chaque année de la politique d'immigration et de fixer des objectifs chiffrés ; sa portée pour des quotas fixés par le Parlement reste discutée, comme pour les autres propositions de quotas.",
    "fondement": "Décision n° 2023-863 DC du 25 janvier 2024, cons. 7 et 8",
    "source_url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "archive_url": "http://web.archive.org/web/20261130220745/https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Cons. 7-8 : le 2e al. du 1° et le 2° de l'art. 1er (débat annuel et objectifs chiffrés) sont censurés, le reste de l'art. 1er (rapport) est conforme (cons. 9) ; la décision ne précise pas le niveau de norme employé.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Même inexactitude.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -2178,7 +2178,7 @@
    "accord": false,
    "note": "correction : la décision n° 2023-863 DC (cons. 7) ne mentionne pas de base en loi organique ; elle juge que ni l'art. 48 ni aucune autre exigence constitutionnelle ne permet au législateur d'imposer au Parlement un débat ou des objectifs chiffrés. Constat du véhicule reformulé. Délai : la périodicité biennale dépend du véhicule retenu, valeur passée de « oui » à « indetermine ». Harmonisation 2026-12-20 : « décision contraire » remplacé par « débattu », comme pour retailleau-immigration-002 et philippe-immigration-004 : la censure de 2023 porte sur la procédure, non sur le principe des quotas."
   },
-  "date_analyse": "2026-12-18",
+  "date_analyse": "2026-12-23",
   "annonce": {
    "valeur": "non",
    "justification": "Le programme prévoit des quotas votés par le Parlement sans mentionner de révision constitutionnelle ni de décision du Conseil constitutionnel à surmonter.",

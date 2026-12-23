@@ -674,29 +674,29 @@
    }
   },
   "droit_ue": {
-   "valeur": "indetermine",
-   "constat": "Une exonération générale de cotisations relève du droit national ; son articulation avec les règles de l'Union sur les aides d'État et la coordination de sécurité sociale n'a pas été établie.",
-   "fondement": "TFUE, art. 107 ; règlement (CE) n° 883/2004",
+   "valeur": "compatible",
+   "constat": "Les règles sur les aides d'État visent les avantages favorisant certaines entreprises ou certaines productions ; une mesure qui profite indistinctement à toutes les entreprises du territoire n'en relève pas. Le programme ne prévoit pas de distinction entre entreprises ou secteurs.",
+   "fondement": "TFUE, art. 107, § 1 ; CJUE, 8 novembre 2001, Adria-Wien Pipeline, C-143/99, points 34 à 36",
    "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
    "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 107 lu ; le règlement (CE) n° 883/2004 est lu dans une autre source.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : La mesure ne distingue pas entre entreprises ; les règles sur les aides d'État visent les avantages sélectifs.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
-   "valeur": "debattu",
-   "constat": "En 2014, le Conseil constitutionnel a censuré une réduction de cotisations salariales qui maintenait les mêmes prestations pour tous les assurés d'un même régime (2014-698 DC, cons. 12-13) ; la conformité d'une exonération totale au-delà d'un seuil d'heures dépend de son articulation avec les droits ouverts.",
-   "fondement": "Décision n° 2014-698 DC du 6 août 2014 (cons. 12-13) ; DDHC, art. 6 et 13",
-   "source_url": "https://www.conseil-constitutionnel.fr/decision/2014/2014698DC.htm",
-   "archive_url": "http://web.archive.org/web/20261110030138/https://www.conseil-constitutionnel.fr/decision/2014/2014698DC.htm",
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; il a jugé conformes une réduction des cotisations salariales et une déduction forfaitaire des cotisations patronales sur les heures supplémentaires (2007), puis une réduction des cotisations salariales sur ces heures (2018). La censure de 2014 portait sur une réduction réservée aux salaires proches du SMIC. Une exonération totale, salariale et patronale, n'a pas fait l'objet d'une décision identifiée.",
+   "fondement": "Décisions n° 2007-555 DC du 16 août 2007, cons. 4 à 17, et n° 2018-776 DC du 21 décembre 2018, cons. 10 à 19 ; décision n° 2014-698 DC du 6 août 2014, cons. 7 à 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2007/2007555DC.htm",
+   "archive_url": "http://web.archive.org/web/20241108204302/https://www.conseil-constitutionnel.fr/decision/2007/2007555DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 6 DDHC lu : la loi est la même pour tous et les emplois publics sont accessibles selon la capacité; art. 13 DDHC lu : contribution commune également répartie entre les citoyens en raison de leurs facultés ; le caractère débattu est une appréciation que le texte lu ne contredit.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Le Conseil constitutionnel a jugé conformes, en 2007 puis en 2018 (donc après 2014), des allègements portant sur les heures supplémentaires ; les fiches Philippe et Dupont-Aignan s'appuient sur ces décisions.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -713,9 +713,9 @@
   },
   "revue_contradictoire": {
    "accord": false,
-   "note": "Précision : la décision 2014-698 DC (cons. 12-13, lue) a censuré une réduction de cotisations salariales maintenant les mêmes prestations, pour rupture d'égalité entre assurés d'un même régime ; « debattu » maintenu, décision ajoutée."
+   "note": "Alignement entre candidats du 23/12/2026 : « debattu » remplacé par « aucun_identifie ». La décision 2014-698 DC portait sur une réduction réservée aux salaires proches du SMIC ; les décisions 2007-555 DC et 2018-776 DC (lues) ont jugé conformes des allègements portant sur les heures supplémentaires. Même traitement que philippe-pouvoir_achat-001."
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "retailleau-pouvoir_achat-001",
@@ -746,16 +746,16 @@
    }
   },
   "obstacle_constitutionnel": {
-   "valeur": "debattu",
-   "constat": "Si la baisse porte sur les cotisations salariales tout en maintenant les mêmes prestations, elle rencontre la décision 2014-698 DC (cons. 12-13), qui a censuré un tel dispositif pour rupture d'égalité ; une baisse des cotisations patronales ou une compensation par d'autres prélèvements ne relève pas de cette décision.",
-   "fondement": "Décision n° 2014-698 DC du 6 août 2014 (cons. 12-13) ; DDHC, art. 6 et 13",
-   "source_url": "https://www.conseil-constitutionnel.fr/decision/2014/2014698DC.htm",
-   "archive_url": "http://web.archive.org/web/20261110030138/https://www.conseil-constitutionnel.fr/decision/2014/2014698DC.htm",
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; le programme annonce une baisse pour tous les salariés, sans préciser les cotisations concernées. La censure de 2014 portait sur une réduction réservée aux salaires proches du SMIC. En 2017, le Conseil a jugé conforme la suppression de la cotisation d'assurance maladie des salariés agricoles et non agricoles du secteur privé, accompagnée d'une hausse de la CSG, que le programme ne prévoit pas.",
+   "fondement": "Décision n° 2017-756 DC du 21 décembre 2017, cons. 10 à 19 ; décision n° 2014-698 DC du 6 août 2014, cons. 7 à 13 ; DDHC, art. 6 et 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2017/2017756DC.htm",
+   "archive_url": "http://web.archive.org/web/20261107102711/https://www.conseil-constitutionnel.fr/decision/2017/2017756DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Articles cités lus : ils posent la règle de compétence ou de procédure ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : La décision de 2014 visait une baisse réservée aux salaires proches du SMIC ; le programme annonce une baisse « pour tous les salariés ».",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -772,9 +772,9 @@
   },
   "revue_contradictoire": {
    "accord": false,
-   "note": "correction : la part de la baisse « revenant aux salariés » peut passer par les cotisations salariales ; la décision 2014-698 DC (cons. 12-13, lue) a censuré une réduction de cotisations salariales maintenant les mêmes prestations. « aucun_identifie » remplacé par « debattu »."
+   "note": "Alignement entre candidats du 23/12/2026 : « debattu » remplacé par « aucun_identifie ». La décision 2014-698 DC portait sur une réduction réservée aux salaires proches du SMIC, alors que le programme annonce une baisse pour tous les salariés ; la décision 2017-756 DC (lue) a jugé conforme la suppression de la cotisation salariale d'assurance maladie, accompagnée d'une hausse de la CSG."
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "retailleau-pouvoir_achat-002",
@@ -1338,15 +1338,15 @@
   },
   "obstacle_constitutionnel": {
    "valeur": "debattu",
-   "constat": "Une affectation en internat décidée sans accord des familles met en jeu la liberté individuelle (DDHC, art. 2 et 4) ; aucune décision portant sur un tel dispositif n'a été identifiée.",
+   "constat": "Le programme prévoit une affectation en internat « sans que le refus des parents puisse y faire obstacle », ce qui met en jeu la liberté personnelle (DDHC, art. 2 et 4) ; aucune décision portant sur un tel dispositif n'a été identifiée.",
    "fondement": "DDHC, art. 2 et 4",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
    "archive_url": "https://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 2 DDHC lu : liberté, propriété, sûreté et résistance à l'oppression; art. 4 DDHC lu : la liberté s'exerce dans les limites fixées par la loi (la liberté d'entreprendre et contractuelle découle de la jurisprudence, cf. 2001-455 DC cons. 45) ; le caractère débattu est une appréciation que le texte lu ne contredit.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Valeur gardée ; le constat cite ce qui distingue la mesure de celle de Dupont-Aignan (refus des parents écarté). Les articles 2 et 4 protègent la « liberté personnelle ».",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -1365,7 +1365,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "retailleau-securite_justice-001",
@@ -1568,15 +1568,15 @@
   },
   "droit_ue": {
    "valeur": "indetermine",
-   "constat": "Un traitement de données de grande ampleur, dont des données relatives aux condamnations, est encadré par le règlement général sur la protection des données (art. 10).",
-   "fondement": "Règlement (UE) 2016/679, art. 10",
+   "constat": "La directive sur la lutte contre les abus sexuels d'enfants impose de permettre aux employeurs de demander, lors du recrutement, des informations sur les condamnations pour infractions sexuelles sur mineurs. Un fichier national unique et un contrôle annuel vont au-delà ; le règlement sur la protection des données réserve à l'autorité publique le contrôle de tout registre complet des condamnations. La conformité dépend des données enregistrées et des garanties, non précisées.",
+   "fondement": "Directive 2011/93/UE, art. 10 ; règlement (UE) 2016/679, art. 10",
    "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
-   "archive_url": "http://web.archive.org/web/20261218111537/https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+   "archive_url": "http://web.archive.org/web/20261219183643/https://eur-lex.europa.eu/eli/reg/2016/679/oj",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 9 : traitement de catégories particulières de données (dont données biométriques) interdit sauf exceptions ; art. 10 : données relatives aux condamnations sous le contrôle de l'autorité publique ou autorisé par le droit.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Valeur gardée : un fichier national et un contrôle annuel de tous vont plus loin qu'une vérification au recrutement.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -1608,7 +1608,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "retailleau-securite_justice-005",

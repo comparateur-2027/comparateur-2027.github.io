@@ -1681,15 +1681,15 @@
   },
   "obstacle_constitutionnel": {
    "valeur": "debattu",
-   "constat": "La décision n° 2007-554 DC a jugé conformes des peines minimales dès lors que la juridiction peut y déroger par décision spécialement motivée ; un dispositif sans faculté de dérogation n'a pas été examiné.",
-   "fondement": "Décision n° 2007-554 DC du 9 août 2007, cons. 9 à 19",
+   "constat": "Le Conseil constitutionnel a jugé conformes des peines minimales en cas de récidive (2007) puis, pour les majeurs, pour des violences aggravées (2011), la juridiction pouvant prononcer une peine inférieure dans les conditions fixées par la loi ; il a censuré les secondes pour les mineurs jamais condamnés. Un dispositif sans faculté de dérogation n'a pas été examiné.",
+   "fondement": "Décision n° 2007-554 DC du 9 août 2007, cons. 2 à 19 ; décision n° 2011-625 DC du 10 mars 2011, cons. 20 à 27",
    "source_url": "https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm",
    "archive_url": "http://web.archive.org/web/20261023172117/https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Cons. 9-19 : peines minimales conformes car le juge peut y déroger (première récidive ; nouvelle récidive en cas de garanties exceptionnelles d'insertion) ; art. 1, 2, 5, 7 à 11 conformes ; aucun dispositif sans faculté de dérogation n'est examiné.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Valeur gardée ; ajout de la décision de 2011 citée chez Polony.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -1708,7 +1708,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "philippe-securite_justice-003",
@@ -1946,15 +1946,15 @@
   "proposition": "philippe-immigration-001",
   "vehicule": {
    "valeur": "indetermine",
-   "constat": "Le véhicule dépend des instruments retenus (loi, décrets, accords) ; la fixation d'objectifs chiffrés par le Parlement a été censurée en 2024.",
+   "constat": "Le véhicule dépend des instruments retenus (loi, décrets, accords) ; le Conseil constitutionnel a jugé en 2024 que la loi ne peut pas imposer au Parlement de fixer des objectifs chiffrés d'immigration.",
    "fondement": "Décision n° 2023-863 DC du 25 janvier 2024, cons. 7 et 8",
    "source_url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "archive_url": "http://web.archive.org/web/20261130220745/https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Cons. 7-8 : la fixation d'objectifs chiffrés par le Parlement est censurée (art. 1er) ; le choix des instruments pour des limitations chiffrées reste ouvert.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Même inexactitude.",
+    "date": "2026-12-23"
    }
   },
   "droit_ue": {
@@ -1972,15 +1972,15 @@
   },
   "obstacle_constitutionnel": {
    "valeur": "debattu",
-   "constat": "Le Conseil constitutionnel a censuré des dispositions fixant des objectifs chiffrés d'immigration au regard des prérogatives sur l'ordre du jour ; une limitation chiffrée directe n'a pas été examinée.",
+   "constat": "Le Conseil constitutionnel a censuré en 2024, pour un motif de procédure parlementaire, l'obligation faite au Parlement de débattre chaque année de la politique d'immigration et de fixer des objectifs chiffrés ; une limitation chiffrée directe n'a pas été examinée.",
    "fondement": "Décision n° 2023-863 DC, cons. 7 et 8",
    "source_url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "archive_url": "http://web.archive.org/web/20261130220745/https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Cons. 7-8 : censure au regard des prérogatives sur l'ordre du jour ; aucune limitation chiffrée directe n'est examinée.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Même inexactitude.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -1999,7 +1999,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "philippe-immigration-002",
@@ -2155,15 +2155,15 @@
   },
   "obstacle_constitutionnel": {
    "valeur": "debattu",
-   "constat": "Des quotas chiffrés fixés par le législateur ont fait l'objet d'une censure en 2024 ; leur régime n'est pas fixé.",
+   "constat": "Le Conseil constitutionnel a censuré en 2024, pour un motif de procédure parlementaire, l'obligation faite au Parlement de débattre chaque année de la politique d'immigration et de fixer des objectifs chiffrés, sans examiner le grief d'égalité soulevé contre des quotas ; la portée de cette décision pour des quotas fixés par la loi reste discutée.",
    "fondement": "Décision n° 2023-863 DC, cons. 7 et 8",
    "source_url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "archive_url": "http://web.archive.org/web/20261130220745/https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Cons. 7-8 : censure de l'art. 1er (objectifs chiffrés) ; le régime de quotas fixés par le législateur n'est pas défini.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Inexactitude : la décision censure l'obligation faite au Parlement, pas des quotas fixés par la loi.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -2182,7 +2182,7 @@
    "accord": false,
    "note": "Harmonisation 2026-12-20 : « débattu » maintenu : des quotas fixés directement par la loi diffèrent du mécanisme périodique censuré par la décision 2023-863 DC."
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "philippe-immigration-005",
@@ -2318,16 +2318,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "compatible",
-   "constat": "Le choix du bouquet énergétique relève des États membres ; le financement public relève du contrôle des aides d'État.",
-   "fondement": "TFUE, art. 194 § 2 et 107",
+   "valeur": "indetermine",
+   "constat": "Le choix du bouquet énergétique relève des États membres ; un financement public de nouveaux réacteurs relève du contrôle des aides d'État, et les modalités ne sont pas précisées.",
+   "fondement": "TFUE, art. 194, § 2, 107 et 108",
    "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E194",
    "archive_url": "https://web.archive.org/web/20261218140047/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E194",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 194 §2 lu ; art. 107 et 108 (aides d'État) lus en complément.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Nouveaux réacteurs : Attal, Retailleau, Villepin et Dupont-Aignan sont « indetermine » pour la même question.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -2359,7 +2359,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "philippe-ecologie_energie-002",
@@ -2740,16 +2740,16 @@
    }
   },
   "obstacle_constitutionnel": {
-   "valeur": "debattu",
-   "constat": "Les droits de mutation constituent une ressource des collectivités ; une suppression suppose une compensation au titre de l'autonomie financière.",
-   "fondement": "Constitution, art. 72-2",
-   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
-   "archive_url": "http://web.archive.org/web/20261217150834/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; les droits de mutation sont une ressource des collectivités, mais il a jugé en 2019 qu'aucune exigence constitutionnelle n'impose de compenser une recette fiscale supprimée ou réduite par un montant comparable. Les ressources propres des collectivités doivent garder une part déterminante dans leurs ressources.",
+   "fondement": "Constitution, art. 72-2 ; décision n° 2019-796 DC du 27 décembre 2019, cons. 24",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2019/2019796DC.htm",
+   "archive_url": "http://web.archive.org/web/20261108232501/https://www.conseil-constitutionnel.fr/decision/2019/2019796DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Constitution art. 72-2 lu(s) : cadre cohérent avec le constat ; le caractère débattu relève de l'analyse, non du texte.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Inexactitude : le Conseil constitutionnel a jugé en 2019 qu'aucune exigence n'impose de compenser une recette locale supprimée par un montant comparable.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -2768,7 +2768,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "philippe-logement-003",
@@ -3086,15 +3086,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "sans_objet",
-   "constat": "Aucune règle de l'Union européenne faisant obstacle n'a été identifiée.",
-   "fondement": "Aucun texte de l'Union identifié comme applicable",
-   "source_url": null,
-   "archive_url": null,
-   "source_consultee": null,
+   "valeur": "indetermine",
+   "constat": "Un avantage fiscal réservé à la transmission d'exploitations agricoles peut être examiné au regard des aides d'État, dont l'application à l'agriculture est déterminée par le droit de l'Union ; les modalités ne sont pas précisées.",
+   "fondement": "TFUE, art. 42 et 107",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Même question que dupont-aignan-agriculture-004 : un avantage fiscal réservé aux exploitations agricoles.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -3126,7 +3127,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "philippe-agriculture-003",
@@ -5052,16 +5053,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "indetermine",
-   "constat": "Le traitement de données relatives aux condamnations pénales n'est permis que sous le contrôle de l'autorité publique ou s'il est autorisé par le droit avec des garanties appropriées ; le périmètre exact n'est pas précisé.",
-   "fondement": "Règlement (UE) 2016/679, art. 10",
-   "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
-   "archive_url": "http://web.archive.org/web/20261218111537/https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+   "valeur": "compatible",
+   "constat": "La directive sur la lutte contre les abus sexuels d'enfants impose de permettre aux employeurs, lorsqu'ils recrutent pour une activité professionnelle ou bénévole organisée au contact d'enfants, de demander des informations sur les condamnations pour infractions sexuelles sur mineurs. Le règlement sur la protection des données admet le traitement de données sur les condamnations sous le contrôle de l'autorité publique, ou si le droit national l'autorise avec des garanties appropriées.",
+   "fondement": "Directive 2011/93/UE, art. 10 ; règlement (UE) 2016/679, art. 10",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2011/93/oj",
+   "archive_url": "http://web.archive.org/web/20261110194948/https://eur-lex.europa.eu/eli/dir/2011/93/oj",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 10 lu (relu le 21/12 ; même critère que retailleau-securite_justice-004).",
-    "date": "2026-12-21"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : La directive sur la protection des enfants demande déjà ce type de vérification ; Polony est classée « compatible » pour une mesure proche.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -5093,7 +5094,7 @@
    "accord": true,
    "note": "écart justifié avec retailleau-securite_justice-004 et philippe-autres_sujets-002 : extension d'une vérification existante, sans fichier national nouveau ni communication à des particuliers."
   },
-  "date_analyse": "2026-12-21"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "philippe-autres_sujets-006",

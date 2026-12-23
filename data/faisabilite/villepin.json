@@ -146,16 +146,16 @@
    }
   },
   "obstacle_constitutionnel": {
-   "valeur": "debattu",
-   "constat": "La suppression d'impôts locaux doit respecter la part déterminante de ressources propres des collectivités ; la portée dépend de la nouvelle architecture.",
-   "fondement": "Constitution, art. 72-2 ; loi organique n° 2004-758",
-   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
-   "archive_url": "http://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; il a admis le remplacement de la taxe professionnelle (2009) et celui de la part départementale de la taxe foncière (2019). Les ressources propres des collectivités doivent garder une part déterminante dans leurs ressources ; l'effet de la réforme sur cette part n'est pas précisé.",
+   "fondement": "Constitution, art. 72-2 ; décision n° 2009-599 DC du 29 décembre 2009, cons. 61 à 64, 75 et 76 ; décision n° 2019-796 DC du 27 décembre 2019, cons. 24 et 34 à 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2019/2019796DC.htm",
+   "archive_url": "http://web.archive.org/web/20261108232501/https://www.conseil-constitutionnel.fr/decision/2019/2019796DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Articles cités lus ; le caractère débattu est une appréciation d'analyse que le texte lu ne contredit.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Même taxe foncière que villepin-logement-007.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -174,7 +174,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "villepin-economie_fiscalite-004",
@@ -684,15 +684,15 @@
   },
   "obstacle_constitutionnel": {
    "valeur": "aucun_identifie",
-   "constat": "Aucune décision du Conseil constitutionnel contraire identifiée.",
-   "fondement": "DDHC, art. 13",
-   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
-   "archive_url": "http://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; il a jugé conformes en 2017 des baisses de cotisations sociales accompagnées d'une hausse de 1,7 point de la CSG, dont étaient exceptées notamment les allocations de chômage et les pensions modestes.",
+   "fondement": "Décision n° 2017-756 DC du 21 décembre 2017, cons. 10 à 19 ; DDHC, art. 6 et 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2017/2017756DC.htm",
+   "archive_url": "http://web.archive.org/web/20261107102711/https://www.conseil-constitutionnel.fr/decision/2017/2017756DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Articles cités lus : ils posent la règle de compétence ou de procédure ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Une décision de 2017 porte sur un transfert du même type ; la fiche ne la citait pas.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -711,7 +711,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "villepin-pouvoir_achat-002",
@@ -1720,15 +1720,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "sans_objet",
-   "constat": "Aucune règle de l'Union identifiée comme encadrant directement la mesure.",
-   "fondement": "Répartition des compétences, art. 4 et 5 TUE",
-   "source_url": null,
-   "archive_url": null,
-   "source_consultee": null,
+   "valeur": "compatible",
+   "constat": "La directive sur la violence à l'égard des femmes et la violence domestique fixe des règles minimales sur la protection et le soutien des victimes, dont les enfants, l'hébergement et la formation des professionnels ; une loi nationale de même objet entre dans ce cadre, la transposition étant due au plus tard le 14 juin 2027. La directive ne fixe pas de montant.",
+   "fondement": "Directive (UE) 2024/1385, art. 1er, 16, 19, 30, 31, 36 et 49",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1385/oj",
+   "archive_url": "http://web.archive.org/web/20261106034934/https://eur-lex.europa.eu/eli/dir/2024/1385/oj",
+   "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Une directive de 2024 porte sur ce sujet ; melenchon-securite_justice-008, même objet et même montant, est déjà « compatible ».",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -1761,7 +1762,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "villepin-securite_justice-004",
@@ -2144,15 +2145,15 @@
   },
   "obstacle_constitutionnel": {
    "valeur": "debattu",
-   "constat": "Le droit d'asile et le droit à mener une vie familiale normale ont valeur constitutionnelle ; la portée dépend du caractère contraignant des objectifs.",
-   "fondement": "CC, 93-325 DC du 13 août 1993",
-   "source_url": "https://www.conseil-constitutionnel.fr/decision/1993/93325DC.htm",
-   "archive_url": "http://web.archive.org/web/20261022225502/https://www.conseil-constitutionnel.fr/decision/1993/93325DC.htm",
+   "constat": "Le Conseil constitutionnel a jugé en 2024 que la loi ne peut pas imposer au Parlement de fixer des objectifs chiffrés d'immigration ; cette décision n'examine pas des objectifs fixés directement par une loi de programmation. Le droit d'asile et le droit de mener une vie familiale normale ont valeur constitutionnelle ; la portée dépend du caractère contraignant des objectifs.",
+   "fondement": "Décision n° 2023-863 DC du 25 janvier 2024, cons. 7 et 8 ; décision n° 93-325 DC du 13 août 1993, cons. 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+   "archive_url": "http://web.archive.org/web/20261130220745/https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Cons. 70 (vie familiale normale, al. 10) et cons. 4 et 81 (droit d'asile, al. 4) : valeur constitutionnelle reconnue, le législateur pouvant en régler les conditions.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Des objectifs chiffrés d'immigration, sans citer la décision de 2024 retenue pour les autres candidats.",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -2172,7 +2173,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "villepin-immigration-005",
@@ -3014,15 +3015,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "sans_objet",
-   "constat": "Aucune règle de l'Union identifiée comme encadrant directement la mesure.",
-   "fondement": "Répartition des compétences, art. 4 et 5 TUE",
-   "source_url": null,
-   "archive_url": null,
-   "source_consultee": null,
+   "valeur": "indetermine",
+   "constat": "Selon ses modalités, le dispositif peut constituer une aide d'État soumise à notification à la Commission ; les modalités ne sont pas précisées.",
+   "fondement": "TFUE, art. 42, 107 et 108",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Écart trouvé par le relecteur : les deux autres mesures de soutien agricole du même candidat sont « indetermine » au titre des aides d'État.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -3054,7 +3056,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "villepin-agriculture-002",
@@ -3072,15 +3074,16 @@
    }
   },
   "droit_ue": {
-   "valeur": "sans_objet",
-   "constat": "Aucune règle de l'Union identifiée comme encadrant directement la mesure.",
-   "fondement": "Répartition des compétences, art. 4 et 5 TUE",
-   "source_url": null,
-   "archive_url": null,
-   "source_consultee": null,
+   "valeur": "indetermine",
+   "constat": "Le programme attache à ce statut des prêts, des avantages successoraux et un revenu minimum : selon leurs modalités, non précisées, ces avantages peuvent constituer des aides d'État, dont l'application à l'agriculture est déterminée par le droit de l'Union.",
+   "fondement": "TFUE, art. 42, 107 et 108",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Le programme attache à ce statut des prêts et des avantages successoraux.",
+    "date": "2026-12-23"
    }
   },
   "obstacle_constitutionnel": {
@@ -3112,7 +3115,7 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "villepin-agriculture-003",
@@ -5091,16 +5094,16 @@
    }
   },
   "obstacle_constitutionnel": {
-   "valeur": "debattu",
-   "constat": "Une réforme de l'impôt local doit respecter la part déterminante de ressources propres des collectivités et leur autonomie financière ; la portée dépend de la nouvelle architecture de la taxe et de la péréquation (même traitement que villepin-economie_fiscalite-003).",
-   "fondement": "Constitution, art. 72-2 ; loi organique n° 2004-758",
-   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
-   "archive_url": "http://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; il a admis le remplacement de la taxe professionnelle (2009) et celui de la part départementale de la taxe foncière (2019). Le programme prévoit d'affecter entièrement la nouvelle taxe aux collectivités, avec une modulation des taux. L'article 72-2 prévoit des dispositifs de péréquation, que la loi peut organiser selon des critères objectifs et rationnels ; les ressources propres doivent garder une part déterminante dans les ressources des collectivités.",
+   "fondement": "Constitution, art. 72-2 ; décision n° 2009-599 DC du 29 décembre 2009, cons. 61 à 64, 67, 75 et 76 ; décision n° 2019-796 DC du 27 décembre 2019, cons. 24 et 34 à 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2019/2019796DC.htm",
+   "archive_url": "http://web.archive.org/web/20261108232501/https://www.conseil-constitutionnel.fr/decision/2019/2019796DC.htm",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 72-2 lu : ressources propres représentant une part déterminante, péréquation prévue par la loi ; le caractère débattu est une appréciation d'analyse que le texte lu ne contredit pas ; la loi organique n'a pas été lue. Revue : même traitement que philippe-logement-002 (droits de mutation).",
-    "date": "2026-12-21"
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : C'est cette fiche qu'il faut aligner : le programme affecte entièrement la nouvelle taxe aux collectivités et leur laisse moduler les taux (proposition 77).",
+    "date": "2026-12-23"
    }
   },
   "delai_annonce_compatible": {
@@ -5119,7 +5122,7 @@
    "accord": true,
    "note": "Valeur confirmée ; note corrigée."
   },
-  "date_analyse": "2026-12-21"
+  "date_analyse": "2026-12-23"
  },
  {
   "proposition": "villepin-logement-008",

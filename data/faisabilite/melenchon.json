@@ -3857,12 +3857,12 @@
    "accord": true,
    "note": null
   },
-  "date_analyse": "2026-12-18",
+  "date_analyse": "2026-12-23",
   "annonce": {
-   "valeur": "oui",
-   "justification": "Le programme décrit un RIC permettant de « modifier la Constitution » : la révision est assumée.",
+   "valeur": "partiel",
+   "justification": "Le programme décrit un RIC permettant de « modifier la Constitution » et annonce, dans le même chapitre, une nouvelle Constitution via une Assemblée constituante ; il ne dit pas que la création du RIC suppose elle-même une révision.",
    "source_lue": true,
-   "date": "2026-12-20"
+   "date": "2026-12-23"
   }
  },
  {
