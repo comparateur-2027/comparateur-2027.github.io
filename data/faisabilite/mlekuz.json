@@ -1,0 +1,326 @@
+[
+ {
+  "proposition": "mlekuz-institutions_democratie-001",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "La Constitution ne prévoit pas de référendum national sur une simple question : l'art. 11 vise un projet ou une proposition de loi, l'art. 89 un texte de révision. Le programme présente trois voies sans en retenir une : l'art. 89, l'art. 11 ou un référendum hors du cadre actuel.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme lu (PDF, extraction PDFKit) : « Nous présentons ici 3 options pour déclencher un tel référendum d'initiative constituante » (art. 89 ; art. 11 ; changement de régime), sans choix arrêté. L'analyse supposait l'art. 11 retenu. Ancien : referendum_art11 ; nouveau : revision_constitutionnelle.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La voie de l'art. 89 ne fait pas débat ; celle de l'art. 11 est débattue, le Conseil constitutionnel s'étant déclaré incompétent pour contrôler une loi adoptée par référendum (décision n° 62-20 DC) mais ayant admis d'examiner avant le scrutin des décrets l'organisant (décision n° 2000-21 REF) ; une adoption hors de ces deux articles n'est prévue par aucun texte.",
+   "fondement": "Constitution, art. 11 et 89 ; décisions n° 62-20 DC du 6 novembre 1962 et n° 2000-21 REF du 25 juillet 2000",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme lu ; décisions 62-20 DC et 2000-21 REF lues (la seconde, citée par le programme, examine avant le scrutin des décrets organisant un référendum mais ne statue pas sur l'usage de l'art. 11 pour réviser). Constat complété ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Par l'art. 89, les deux assemblées doivent d'abord voter le même texte ; par l'art. 11, la proposition du Gouvernement suppose une session (la session ordinaire finit en juin) et une déclaration devant chaque assemblée, donc avant la dissolution de l'Assemblée nationale. La tenue en juin ou juillet 2027 dépend de cet enchaînement.",
+   "fondement": "Constitution, art. 11, 12, 28 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 11, 12, 28 et 89 lus. Constat précisé ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le programme expose lui-même les voies de la révision : l'article 89, l'article 11, dont il signale que l'usage est discuté, ou un changement de régime.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "véhicule passé de referendum_art11 à revision_constitutionnelle : le programme (PDF lu) présente l'art. 89, l'art. 11 et une voie hors cadre sans choisir ; obstacle et délai précisés (session, dissolution), valeurs maintenues ; champ annonce posé"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "mlekuz-institutions_democratie-002",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Le texte soumis au vote serait une loi constitutionnelle. Le programme présente trois voies sans en retenir une : l'art. 89 (vote des deux assemblées puis référendum), l'art. 11 (référendum direct) ou un référendum hors du cadre actuel.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme lu (PDF, extraction PDFKit) : « Nous présentons ici 3 options pour déclencher un tel référendum d'initiative constituante » (art. 89 ; art. 11 ; changement de régime), sans choix arrêté. L'analyse supposait l'art. 11 retenu. Ancien : referendum_art11 ; nouveau : revision_constitutionnelle.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La voie de l'art. 89 ne fait pas débat ; celle de l'art. 11 est débattue, le Conseil constitutionnel s'étant déclaré incompétent pour contrôler une loi adoptée par référendum (décision n° 62-20 DC) mais ayant admis d'examiner avant le scrutin des décrets l'organisant (décision n° 2000-21 REF) ; une adoption hors de ces deux articles n'est prévue par aucun texte.",
+   "fondement": "Constitution, art. 11 et 89 ; décisions n° 62-20 DC du 6 novembre 1962 et n° 2000-21 REF du 25 juillet 2000",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme lu ; décisions 62-20 DC et 2000-21 REF lues (la seconde, citée par le programme, examine avant le scrutin des décrets organisant un référendum mais ne statue pas sur l'usage de l'art. 11 pour réviser). Constat complété ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Par l'art. 89, les deux assemblées doivent d'abord voter le même texte ; par l'art. 11, la proposition du Gouvernement suppose une session (la session ordinaire finit en juin) et une déclaration devant chaque assemblée, donc avant la dissolution de l'Assemblée nationale. La tenue en juin ou juillet 2027 dépend de cet enchaînement.",
+   "fondement": "Constitution, art. 11, 12, 28 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 11, 12, 28 et 89 lus. Constat précisé ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le programme prévoit de soumettre à référendum « le projet de loi constitutionnelle détaillant le processus d'écriture de la nouvelle constitution ».",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "véhicule passé de referendum_art11 à revision_constitutionnelle : le programme (PDF lu) présente l'art. 89, l'art. 11 et une voie hors cadre sans choisir ; obstacle et délai précisés (session, dissolution), valeurs maintenues ; champ annonce posé"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "mlekuz-institutions_democratie-009",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le support juridique n'est pas précisé ; les missions de la Commission nationale du débat public sont fixées par la loi (code de l'environnement).",
+   "fondement": "Code de l'environnement, art. L. 121-1 et s.",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220",
+   "archive_url": "http://web.archive.org/web/20251124094138/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code de l'environnement L. 121-1 lu (OpenLegi) : la Commission nationale du débat public, autorité administrative indépendante, veille à la participation du public pour des projets et des plans ou programmes nationaux ; un débat de société sur la démocratie ne figure pas dans ces missions ; cohérent avec « support non précisé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34. Recherche OpenLegi (titres, « débat public », « participation du public ») : 2021-891 QPC, 2013-336 QPC, 2024-1120 QPC repérées par titre, sans rapport ; aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "L'ouverture en septembre 2027 dépend du support juridique, non précisé.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 ; cohérent avec « indéterminé » (support non précisé).",
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "mlekuz-institutions_democratie-015",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "L'assemblée serait instituée par la loi constitutionnelle soumise au référendum initial, pour laquelle le programme présente trois voies : l'art. 89, l'art. 11 ou un référendum hors du cadre actuel.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme lu (PDF, extraction PDFKit) : « Nous présentons ici 3 options pour déclencher un tel référendum d'initiative constituante » (art. 89 ; art. 11 ; changement de régime), sans choix arrêté. L'analyse supposait l'art. 11 retenu. Ancien : referendum_art11 ; nouveau : revision_constitutionnelle.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Confier à une assemblée tirée au sort le pouvoir de décider du système politique met en jeu l'art. 3, selon lequel aucune section du peuple ni aucun individu ne peut s'attribuer l'exercice de la souveraineté ; le projet est ensuite soumis au référendum.",
+   "fondement": "Constitution, art. 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 3 : « Aucune section du peuple ni aucun individu ne peut s'en attribuer l'exercice » ; cohérent avec « débattu » ; recherche OpenLegi (résumés, « tirage au sort ») : aucun résultat.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le programme confie à une « loi constitutionnelle soumise à référendum » le soin d'organiser l'assemblée constituante et de lui donner ses pouvoirs.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "véhicule passé de referendum_art11 à revision_constitutionnelle : le programme (PDF lu) présente l'art. 89, l'art. 11 et une voie hors cadre sans choisir ; champ annonce posé"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "mlekuz-institutions_democratie-026",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Le référendum final serait déclenché par l'assemblée constituante elle-même, pouvoir que la Constitution ne prévoit pas et que lui donnerait la loi constitutionnelle adoptée lors du référendum initial.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme lu (PDF, extraction PDFKit) : « Nous présentons ici 3 options pour déclencher un tel référendum d'initiative constituante » (art. 89 ; art. 11 ; changement de régime), sans choix arrêté. L'analyse supposait l'art. 11 retenu. Ancien : referendum_art11 ; nouveau : revision_constitutionnelle. La loi constitutionnelle initiale donnerait à l'assemblée constituante « le pouvoir référendaire ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La régularité de ce référendum dépend de celle de la loi constitutionnelle initiale ; si elle est adoptée par l'art. 11, cette voie est débattue, le Conseil constitutionnel s'étant déclaré incompétent pour contrôler une loi adoptée par référendum (décision n° 62-20 DC).",
+   "fondement": "Constitution, art. 11 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme lu ; décisions 62-20 DC et 2000-21 REF lues (la seconde, citée par le programme, examine avant le scrutin des décrets organisant un référendum mais ne statue pas sur l'usage de l'art. 11 pour réviser). Constat complété ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Aucune règle de la Constitution ne fixe de délai incompatible avec un référendum en décembre 2028.",
+   "fondement": "Constitution, art. 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 : aucun délai fixé, hors la proposition du Gouvernement « pendant la durée des sessions » ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le programme prévoit en décembre 2028 un « Référendum constituant : Adoption de la nouvelle constitution ».",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "véhicule passé de referendum_art11 à revision_constitutionnelle : selon le programme (PDF lu), l'assemblée constituante déclenche elle-même le référendum en vertu d'une loi constitutionnelle ; champ annonce posé"
+  },
+  "date_analyse": "2026-12-22"
+ }
+]

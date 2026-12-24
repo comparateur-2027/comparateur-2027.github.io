@@ -1,6 +1,6 @@
 # Faisabilité juridique des mesures : règles (version 1, juridique seulement)
 
-Statut : VALIDÉ le 2026-12-18 ; périmètre étendu aux 8 candidats le 2026-12-19.
+Statut : VALIDÉ le 2026-12-18 ; périmètre étendu à 8 candidats le 2026-12-19, puis à 19 les 2026-12-22 et 23 (pour les onze derniers : mesures retenues seulement).
 Couche distincte des propositions : elle ne modifie jamais `programmes.json`. Le volet budgétaire viendra dans un second temps.
 
 ## 1. Périmètre
@@ -53,9 +53,9 @@ Page « Faisabilité juridique » (faisabilite.html), sous-titre « Quels textes
 - Chaque critère porte aussi `source_consultee` (vrai seulement après lecture du texte) et `confirmation` `{verdict, note, date}`.
 
 ### Classement affiché (5 catégories, aucune note)
-1. **Condition lourde non évoquée par le candidat** : révision de la Constitution (y compris par l'article 11), renégociation, dérogation ou incompatibilité avec le droit de l'Union, ou décision contraire du Conseil constitutionnel, source vérifiée, et `annonce` différent de « oui ».
-2. **Réforme de la Constitution ou du droit européen annoncée** : mêmes conditions, `annonce` = « oui ».
-3. **Conformité débattue ou à confirmer** : `obstacle_constitutionnel` = débattu, ou condition lourde dont la source n'a pas été relue.
-4. **Modalités non précisées** : véhicule ou droit de l'Union indéterminé, ou accord international.
-5. **Décret, loi ou référendum prévu** : tout le reste.
-Le délai annoncé est affiché mais n'entre pas dans le classement. Le code de référence est `assets/commun.js` (fonction `classer`).
+1. **Constitution ou droit européen en jeu : ce n'est pas annoncé** (code `obstacle`, condition lourde non évoquée) : révision de la Constitution (y compris par l'article 11), renégociation, dérogation ou incompatibilité avec le droit de l'Union, ou décision contraire du Conseil constitutionnel, source vérifiée, et `annonce` différent de « oui ».
+2. **Constitution ou droit européen en jeu : c'est annoncé** (code `annonce`) : mêmes conditions, `annonce` = « oui ».
+3. **Débattu ou à confirmer** (code `debat`) : `obstacle_constitutionnel` = débattu, ou condition lourde dont la source n'a pas été relue.
+4. **Pas assez précis, ou accord avec d'autres États** (code `imprecis` ; chaque mesure indique lequel des deux cas la concerne) : véhicule ou droit de l'Union indéterminé, ou accord international.
+5. **Un décret ou une loi** (code `simple`, référendum prévu par la Constitution compris) : tout le reste.
+Le délai annoncé est affiché mais n'entre pas dans le classement. Le code de référence est `assets/commun.js` (fonction `classer`). Libellés simplifiés le 2026-12-24, sans changement de classement.

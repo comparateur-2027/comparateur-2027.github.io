@@ -1,0 +1,1224 @@
+{
+ "candidat": "collovati",
+ "mode": "programme",
+ "programme_partiel": true,
+ "interventions": {
+  "D00": {
+   "date": "2026-12-07",
+   "intervention": "site de campagne « Le Peuple français » (page unique, « Déroulé de mes actions dès ma prise de fonctions » et « Actions par thématiques ») et sa présentation vidéo",
+   "url": "https://www.xn--lepeuplefranais2027-hyb.fr/"
+  }
+ },
+ "themes": {
+  "agriculture": [
+   {
+    "id": "collovati-agriculture-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 128
+   },
+   {
+    "id": "collovati-agriculture-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 153
+   },
+   {
+    "id": "collovati-agriculture-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 154
+   },
+   {
+    "id": "collovati-agriculture-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 155
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "collovati-autres_sujets-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 68
+   },
+   {
+    "id": "collovati-autres_sujets-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 72
+   },
+   {
+    "id": "collovati-autres_sujets-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 74
+   },
+   {
+    "id": "collovati-autres_sujets-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 101
+   },
+   {
+    "id": "collovati-autres_sujets-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 158
+   },
+   {
+    "id": "collovati-autres_sujets-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 166
+   },
+   {
+    "id": "collovati-autres_sujets-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 179
+   },
+   {
+    "id": "collovati-autres_sujets-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 181
+   },
+   {
+    "id": "collovati-autres_sujets-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 182
+   },
+   {
+    "id": "collovati-autres_sujets-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 183
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "collovati-ecologie_energie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 69
+   },
+   {
+    "id": "collovati-ecologie_energie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 69
+   },
+   {
+    "id": "collovati-ecologie_energie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 69
+   },
+   {
+    "id": "collovati-ecologie_energie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 70
+   },
+   {
+    "id": "collovati-ecologie_energie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 70
+   },
+   {
+    "id": "collovati-ecologie_energie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 70
+   },
+   {
+    "id": "collovati-ecologie_energie-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 162
+   },
+   {
+    "id": "collovati-ecologie_energie-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 163
+   },
+   {
+    "id": "collovati-ecologie_energie-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 167
+   },
+   {
+    "id": "collovati-ecologie_energie-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 193
+   },
+   {
+    "id": "collovati-ecologie_energie-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 208
+   }
+  ],
+  "economie_fiscalite": [
+   {
+    "id": "collovati-economie_fiscalite-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 38
+   },
+   {
+    "id": "collovati-economie_fiscalite-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 41
+   },
+   {
+    "id": "collovati-economie_fiscalite-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 52
+   },
+   {
+    "id": "collovati-economie_fiscalite-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 52
+   },
+   {
+    "id": "collovati-economie_fiscalite-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 65
+   },
+   {
+    "id": "collovati-economie_fiscalite-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 71
+   },
+   {
+    "id": "collovati-economie_fiscalite-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 117
+   },
+   {
+    "id": "collovati-economie_fiscalite-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 119
+   },
+   {
+    "id": "collovati-economie_fiscalite-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 119
+   },
+   {
+    "id": "collovati-economie_fiscalite-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 119
+   },
+   {
+    "id": "collovati-economie_fiscalite-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 120
+   },
+   {
+    "id": "collovati-economie_fiscalite-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 121
+   },
+   {
+    "id": "collovati-economie_fiscalite-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 122
+   },
+   {
+    "id": "collovati-economie_fiscalite-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 124
+   },
+   {
+    "id": "collovati-economie_fiscalite-015",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 125
+   },
+   {
+    "id": "collovati-economie_fiscalite-016",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 126
+   },
+   {
+    "id": "collovati-economie_fiscalite-017",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 127
+   },
+   {
+    "id": "collovati-economie_fiscalite-018",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 127
+   },
+   {
+    "id": "collovati-economie_fiscalite-019",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 180
+   },
+   {
+    "id": "collovati-economie_fiscalite-020",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 184
+   },
+   {
+    "id": "collovati-economie_fiscalite-021",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 190
+   },
+   {
+    "id": "collovati-economie_fiscalite-022",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 196
+   },
+   {
+    "id": "collovati-economie_fiscalite-023",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 201
+   },
+   {
+    "id": "collovati-economie_fiscalite-024",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 210
+   }
+  ],
+  "education": [
+   {
+    "id": "collovati-education-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 58
+   },
+   {
+    "id": "collovati-education-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 103
+   },
+   {
+    "id": "collovati-education-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 104
+   },
+   {
+    "id": "collovati-education-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 104
+   },
+   {
+    "id": "collovati-education-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 105
+   },
+   {
+    "id": "collovati-education-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 106
+   },
+   {
+    "id": "collovati-education-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 106
+   },
+   {
+    "id": "collovati-education-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 106
+   },
+   {
+    "id": "collovati-education-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 107
+   },
+   {
+    "id": "collovati-education-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 107
+   },
+   {
+    "id": "collovati-education-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 108
+   },
+   {
+    "id": "collovati-education-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
+   },
+   {
+    "id": "collovati-education-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "collovati-education-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 113
+   },
+   {
+    "id": "collovati-education-015",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 114
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "collovati-europe_international_defense-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 98
+   },
+   {
+    "id": "collovati-europe_international_defense-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 99
+   },
+   {
+    "id": "collovati-europe_international_defense-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 100
+   },
+   {
+    "id": "collovati-europe_international_defense-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 133
+   },
+   {
+    "id": "collovati-europe_international_defense-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 151
+   },
+   {
+    "id": "collovati-europe_international_defense-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 197
+   },
+   {
+    "id": "collovati-europe_international_defense-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 198
+   }
+  ],
+  "immigration": [
+   {
+    "id": "collovati-immigration-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 53
+   },
+   {
+    "id": "collovati-immigration-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 54
+   },
+   {
+    "id": "collovati-immigration-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 54
+   },
+   {
+    "id": "collovati-immigration-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "collovati-immigration-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "collovati-immigration-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "collovati-immigration-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "collovati-immigration-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 60
+   },
+   {
+    "id": "collovati-immigration-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 63
+   },
+   {
+    "id": "collovati-immigration-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 63
+   },
+   {
+    "id": "collovati-immigration-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 64
+   },
+   {
+    "id": "collovati-immigration-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 88
+   },
+   {
+    "id": "collovati-immigration-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 92
+   },
+   {
+    "id": "collovati-immigration-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 171
+   },
+   {
+    "id": "collovati-immigration-015",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 172
+   },
+   {
+    "id": "collovati-immigration-016",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 172
+   },
+   {
+    "id": "collovati-immigration-017",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 173
+   },
+   {
+    "id": "collovati-immigration-018",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 174
+   },
+   {
+    "id": "collovati-immigration-019",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 175
+   },
+   {
+    "id": "collovati-immigration-020",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 189
+   },
+   {
+    "id": "collovati-immigration-021",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 191
+   },
+   {
+    "id": "collovati-immigration-022",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 205
+   },
+   {
+    "id": "collovati-immigration-023",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 206
+   },
+   {
+    "id": "collovati-immigration-024",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 207
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "collovati-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 46
+   },
+   {
+    "id": "collovati-institutions_democratie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 47
+   },
+   {
+    "id": "collovati-institutions_democratie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 47
+   },
+   {
+    "id": "collovati-institutions_democratie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 47
+   },
+   {
+    "id": "collovati-institutions_democratie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 47
+   },
+   {
+    "id": "collovati-institutions_democratie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 49
+   },
+   {
+    "id": "collovati-institutions_democratie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 63
+   },
+   {
+    "id": "collovati-institutions_democratie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 66
+   },
+   {
+    "id": "collovati-institutions_democratie-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 177
+   },
+   {
+    "id": "collovati-institutions_democratie-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 195
+   },
+   {
+    "id": "collovati-institutions_democratie-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 204
+   }
+  ],
+  "logement": [
+   {
+    "id": "collovati-logement-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 59
+   },
+   {
+    "id": "collovati-logement-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 161
+   },
+   {
+    "id": "collovati-logement-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 164
+   },
+   {
+    "id": "collovati-logement-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 165
+   },
+   {
+    "id": "collovati-logement-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 168
+   },
+   {
+    "id": "collovati-logement-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 169
+   },
+   {
+    "id": "collovati-logement-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 192
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "collovati-pouvoir_achat-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 53
+   },
+   {
+    "id": "collovati-pouvoir_achat-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 123
+   }
+  ],
+  "sante": [
+   {
+    "id": "collovati-sante-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 96
+   },
+   {
+    "id": "collovati-sante-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   },
+   {
+    "id": "collovati-sante-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 194
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "collovati-securite_justice-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 55
+   },
+   {
+    "id": "collovati-securite_justice-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "collovati-securite_justice-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "collovati-securite_justice-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "collovati-securite_justice-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 57
+   },
+   {
+    "id": "collovati-securite_justice-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 67
+   },
+   {
+    "id": "collovati-securite_justice-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 67
+   },
+   {
+    "id": "collovati-securite_justice-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 67
+   },
+   {
+    "id": "collovati-securite_justice-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 67
+   },
+   {
+    "id": "collovati-securite_justice-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 67
+   },
+   {
+    "id": "collovati-securite_justice-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 73
+   },
+   {
+    "id": "collovati-securite_justice-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 91
+   },
+   {
+    "id": "collovati-securite_justice-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 93
+   },
+   {
+    "id": "collovati-securite_justice-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 95
+   },
+   {
+    "id": "collovati-securite_justice-015",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 95
+   },
+   {
+    "id": "collovati-securite_justice-016",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 186
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "collovati-travail_retraites-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 75
+   },
+   {
+    "id": "collovati-travail_retraites-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 86
+   },
+   {
+    "id": "collovati-travail_retraites-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 87
+   },
+   {
+    "id": "collovati-travail_retraites-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 89
+   },
+   {
+    "id": "collovati-travail_retraites-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 131
+   },
+   {
+    "id": "collovati-travail_retraites-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 131
+   },
+   {
+    "id": "collovati-travail_retraites-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 135
+   },
+   {
+    "id": "collovati-travail_retraites-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 136
+   },
+   {
+    "id": "collovati-travail_retraites-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 137
+   },
+   {
+    "id": "collovati-travail_retraites-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 138
+   },
+   {
+    "id": "collovati-travail_retraites-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 139
+   },
+   {
+    "id": "collovati-travail_retraites-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 140
+   },
+   {
+    "id": "collovati-travail_retraites-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 200
+   },
+   {
+    "id": "collovati-travail_retraites-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 209
+   }
+  ]
+ }
+}

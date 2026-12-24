@@ -1,0 +1,662 @@
+[
+ {
+  "proposition": "rohou-ecologie_energie-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Toute autorité administrative indépendante est instituée par la loi, qui fixe aussi les règles relatives à sa composition et à ses attributions (loi organique n° 2017-54, art. 1er).",
+   "fondement": "Loi organique n° 2017-54 du 20 janvier 2017, art. 1er ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033898608",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Loi organique n° 2017-54 du 20 janvier 2017, art. 1er, lue (OpenLegi) : « Toute autorité administrative indépendante [...] est instituée par la loi », qui fixe aussi sa composition et ses attributions. Ancien : indetermine ; nouveau : loi_ordinaire.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La compatibilité d'un droit de veto suspensif sur des projets avec les procédures d'autorisation prévues par le droit de l'Union n'a pas été établie.",
+   "fondement": "Directive 2011/92/UE (évaluation des incidences)",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+   "archive_url": "https://web.archive.org/web/20250715211424/https://eur-lex.europa.eu/eli/dir/2011/92/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2011/92/UE lue (art. 2, 5 à 9 : consultation des autorités et du public, résultats pris en considération dans la procédure d'autorisation, information sur la décision) : aucune disposition ne traite d'un veto suspensif confié à une autorité distincte ; la compatibilité reste non établie, comme constaté.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Un veto suspensif confié à une autorité indépendante sur des décisions relevant du Gouvernement soulève la question de la répartition des compétences prévue aux articles 20 et 21 de la Constitution.",
+   "fondement": "Constitution, art. 20 et 21",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 20 (le Gouvernement détermine et conduit la politique de la Nation, dispose de l'administration) et art. 21 (le Premier ministre exerce le pouvoir réglementaire, assure l'exécution des lois) lus : ils fondent la question posée ; aucune décision lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "véhicule rétabli à loi_ordinaire : l'art. 1er de la loi organique n° 2017-54 (lu) réserve à la loi la création et les attributions d'une autorité administrative indépendante"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-ecologie_energie-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les principes fondamentaux de la préservation de l'environnement relèvent de la loi (Constitution, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Ancien : « Les principes fondamentaux de la protection de l'environnement et les règles de procédure relèvent de la loi (art. 34) ». Art. 34 lu : il vise les principes fondamentaux de la préservation de l'environnement ; les « règles de procédure » en général n'y figurent pas (seulement la procédure pénale). Nouveau : constat limité aux principes fondamentaux de la préservation de l'environnement ; valeur inchangée.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Mesure de droit interne (codification et motivation des décisions) sans texte de l'Union applicable identifié.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; en matière pénale, il juge que la Déclaration de 1789 impose elle-même la motivation des jugements de condamnation (décision n° 2017-694 QPC, cons. 8).",
+   "fondement": "Décision n° 2017-694 QPC du 2 mars 2018, cons. 8 ; Constitution, art. 34 et 64",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2018/2017694QPC.htm",
+   "archive_url": "http://web.archive.org/web/20241006223917/https://www.conseil-constitutionnel.fr/decision/2018/2017694QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 2017-694 QPC lue, cons. 8 : les art. 7, 8 et 9 DDHC « imposent la motivation des jugements et arrêts de condamnation ». La question de l'indépendance de l'autorité judiciaire ne reposait sur aucune décision. Ancien : debattu ; nouveau : aucun_identifie.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "obstacle passé de debattu à aucun_identifie : aucune position contraire sourcée, et la décision 2017-694 QPC (lue) fait de la motivation des condamnations une exigence constitutionnelle"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-ecologie_energie-012",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Un programme pluriannuel d'objectifs relève d'une loi de programmation (Constitution, art. 34, alinéa sur les lois de programmation) ; les principes fondamentaux de la préservation de l'environnement relèvent de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Ancien : « (Constitution, art. 34, dernier alinéa) ; le code forestier relève de la loi ». Art. 34 lu : les lois de programmation (« déterminent les objectifs de l'action de l'État ») ne figurent pas au dernier alinéa (qui renvoie à la loi organique) ; le code forestier n'est pas cité par le texte, qui vise les principes fondamentaux de la préservation de l'environnement. Nouveau : constat reformulé ; valeur inchangée.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Aucun texte de l'Union faisant obstacle à un programme public de transformation forestière n'a été identifié ; le règlement sur la restauration de la nature fixe des objectifs communs pour les écosystèmes forestiers.",
+   "fondement": "Règlement (UE) 2024/1991",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1991/oj",
+   "archive_url": "https://web.archive.org/web/20250924094504/https://eur-lex.europa.eu/eli/reg/2024/1991/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2024/1991 lu (art. 12 « Restauration des écosystèmes forestiers », considérants 61-62) : objectifs communs de restauration des écosystèmes forestiers, sans disposition faisant obstacle à un programme public de transformation forestière.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu, cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Un programme sur 25 ans avec objectifs quinquennaux peut être fixé par une loi de programmation.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu : « Des lois de programmation déterminent les objectifs de l'action de l'État » ; cohérent avec un programme de 25 ans à objectifs quinquennaux.",
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-agriculture-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les mesures d'accompagnement et d'objectifs de réduction relèvent de la loi (code rural et de la pêche maritime ; Constitution, art. 34) ; le financement relève des lois de finances.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 (principes fondamentaux de la préservation de l'environnement ; lois de finances) et art. 47 lus, cohérents avec le constat. Code rural non relu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Un accompagnement des agriculteurs vers la réduction des pesticides est prévu par le cadre de l'Union sur l'utilisation durable des pesticides ; l'approbation des substances actives reste de niveau européen.",
+   "fondement": "Directive 2009/128/CE ; règlement (CE) 1107/2009",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2009/128/oj",
+   "archive_url": "https://web.archive.org/web/20220625044458/https://eur-lex.europa.eu/eli/dir/2009/128/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2009/128/CE lue (art. 4 : plans d'action nationaux fixant objectifs, cibles, mesures et calendriers de réduction des risques liés aux pesticides) ; règlement (CE) 1107/2009 lu (art. 4, 7, 13 : approbation des substances actives par règlement de la Commission). Lus via publications.europa.eu. Actualité vérifiée au 23/12/2026 : règlement (UE) 2026/1120 lu (art. 1er : il ne modifie que l'annexe III du règlement (CE) n° 1107/2009, liste de coformulants), article cité inchangé.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu, cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Un horizon de sortie en 2040 peut être fixé par la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu : les lois de programmation déterminent les objectifs de l'action de l'État ; cohérent avec un horizon 2040.",
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-agriculture-012",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les paiements agro-environnementaux relèvent du plan stratégique national de la PAC et de textes d'application (arrêtés, décrets) ; le financement relève des lois de finances.",
+   "fondement": "Règlement (UE) 2021/2115 ; Constitution, art. 37",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/2115/oj",
+   "archive_url": "https://web.archive.org/web/20251107063129/https://eur-lex.europa.eu/eli/reg/2021/2115/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2021/2115 lu (art. 31 éco-régimes, art. 70 engagements agro-environnementaux « comme précisé dans les plans stratégiques relevant de la PAC ») ; Constitution, art. 37 lu (matières non législatives = règlement), art. 34 et 47 lus. Les arrêtés et décrets d'application ne sont pas des textes lus. Actualité vérifiée au 23/12/2026 : règlements (UE) 2024/1468 (art. 31 : § 1 bis inséré) et (UE) 2025/2649 (art. 31, § 5 et 7, et art. 70, § 3 et 8, modifiés, § 11 ajouté ; règlement en vigueur depuis le 1er janvier 2026) lus, la règle citée (engagements inscrits au plan stratégique national) est inchangée ; les règlements (UE) 2026/1768, 2026/1739, 2026/471, 2026/1 et 2024/946 ne touchent ni l'art. 31 ni l'art. 70.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Les engagements agro-environnementaux et climatiques sont prévus par le règlement ; leur revalorisation passe par une modification du plan stratégique national : soumise à l'approbation de la Commission pour une modification stratégique, notamment un changement de la contribution totale du Feader à un type d'intervention, et notifiée à la Commission pour les autres modifications.",
+   "fondement": "Règlement (UE) 2021/2115, art. 70, 118 et 119 (art. 119 remplacé par le règlement (UE) 2025/2649)",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/2115/oj",
+   "archive_url": "https://web.archive.org/web/20251107063129/https://eur-lex.europa.eu/eli/reg/2021/2115/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Règlement (UE) 2021/2115 lu : art. 70 (les États membres incluent des engagements agro-environnementaux et climatiques dans leur plan stratégique), art. 118 (le plan est évalué et approuvé par la Commission). Actualité vérifiée au 23/12/2026 : règlement (UE) 2025/2649 du 19 décembre 2025 lu (art. 1er : art. 119 remplacé ; § 2, d) et § 4 : approbation des modifications stratégiques ; § 9 : autres modifications notifiées, effet sauf objection de la Commission sous trente jours ouvrables ; art. 70, § 3, 8 et 11, modifiés ; art. 118 inchangé ; entrée en vigueur le jour suivant la publication du 31 décembre 2025), règlements (UE) 2024/1468, 2026/1768 (art. 119, § 2, c) et § 7) et 2026/471 (art. 119) lus. Avant : « leur revalorisation passe par le plan stratégique national approuvé par la Commission ». Après : approbation seulement pour les modifications stratégiques (art. 119, § 2 et 9) ; valeur « compatible » inchangée.",
+    "date": "2026-12-23"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu, cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-agriculture-020",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Le programme de haies et le bonus biodiversité relèvent du plan stratégique national et de textes d'application ; le renforcement des contrôles relève de textes réglementaires.",
+   "fondement": "Règlement (UE) 2021/2115 ; Constitution, art. 37",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/2115/oj",
+   "archive_url": "https://web.archive.org/web/20251107063129/https://eur-lex.europa.eu/eli/reg/2021/2115/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2021/2115 lu (art. 31, 70 ; annexe III, BCAE 8) ; Constitution, art. 37 lu (matières non législatives = règlement). Textes d'application nationaux non lus. Actualité vérifiée au 23/12/2026 : règlements (UE) 2024/1468 (art. 31 : § 1 bis inséré ; annexe III, BCAE 8 remplacée) et (UE) 2025/2649 (art. 31 et 70 modifiés) lus, la règle citée (programme relevant du plan stratégique national) est inchangée ; les règlements (UE) 2026/1768, 2026/1739, 2026/471, 2026/1 et 2024/946 ne touchent ni l'art. 31 ni l'art. 70.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La conditionnalité de la PAC comprend le maintien des particularités topographiques et l'interdiction de tailler les haies et les arbres pendant la période de nidification et de reproduction des oiseaux (norme BCAE 8) ; les États membres mettent en place un éco-régime volontaire couvrant, sur les terres arables, le maintien de zones non productives et l'implantation de nouveaux éléments topographiques (art. 31, § 1 bis) ; un programme national de haies n'est pas contraire au règlement.",
+   "fondement": "Règlement (UE) 2021/2115, art. 31 (§ 1 bis inséré par le règlement (UE) 2024/1468), art. 70 et annexe III, BCAE 8 (rédaction issue du règlement (UE) 2024/1468)",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/2115/oj",
+   "archive_url": "https://web.archive.org/web/20251107063129/https://eur-lex.europa.eu/eli/reg/2021/2115/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Règlement (UE) 2021/2115 lu : annexe III, norme BCAE 8 (part minimale de zones et éléments non productifs, conservation des particularités topographiques), art. 31 et 70 ; aucune disposition n'interdit un programme national de haies. Actualité vérifiée au 23/12/2026 : règlement (UE) 2024/1468 du 14 mai 2024 lu (art. 1er, point 3 : art. 31, § 1 bis inséré ; point 6 et annexe : BCAE 8 remplacée par trois exigences, la part minimale de terres arables consacrée à des surfaces et éléments non productifs n'y figure plus ; art. 4 : application dès l'année de demande 2024) et règlement (UE) 2025/2649 lu (art. 31 et 70 modifiés sans effet sur le constat ; annexe III : BCAE 1, 4 et 7 seules modifiées). Avant : note citant la BCAE 8 avec « part minimale de zones et éléments non productifs », rédaction d'origine. Après : constat et fondement fondés sur la BCAE 8 et l'art. 31, § 1 bis actuels ; valeur « compatible » inchangée.",
+    "date": "2026-12-23"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu, cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-institutions_democratie-009",
+  "vehicule": {
+   "valeur": "loi_organique",
+   "constat": "Le référendum local est encadré par l'article 72-1 de la Constitution, qui renvoie à une loi organique ; le texte lu ne désigne pas le véhicule de l'élargissement de l'intérêt à agir en justice.",
+   "fondement": "Constitution, art. 72-1 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Ancien : « ... l'intérêt à agir en justice relève de la loi ». Art. 72-1 lu : le référendum local est organisé « dans les conditions prévues par la loi organique » pour les projets relevant de la compétence d'une collectivité ; en revanche, ni l'art. 72-1 ni l'art. 34 ne désignent le véhicule de l'élargissement de l'intérêt à agir. Nouveau : seule la partie référendum local est retenue ; valeur loi_organique inchangée.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le droit de l'Union (convention d'Aarhus) prévoit un large accès à la justice en matière d'environnement ; son élargissement national n'est pas contraire.",
+   "fondement": "Directive 2003/35/CE",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2003/35/oj",
+   "archive_url": "https://web.archive.org/web/20260211042050/https://eur-lex.europa.eu/eli/dir/2003/35/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2003/35/CE lue (art. 3, point 7, insérant l'art. 10 bis dans la directive 85/337/CEE : accès à un recours pour le public concerné, objectif d'« un large accès à la justice », intérêt des ONG réputé suffisant). Lue en anglais sur la capture archive.org de la page EUR-Lex.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'article 72-1 limite les décisions locales par référendum aux compétences des collectivités ; un référendum local sur des projets relevant de l'État est à articuler avec ce cadre.",
+   "fondement": "Constitution, art. 72-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 72-1 lu : les projets de délibération ou d'acte « relevant de la compétence d'une collectivité territoriale » peuvent être soumis à référendum « à son initiative » ; cohérent avec le constat. Aucune décision lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-institutions_democratie-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les conditions de participation du public aux décisions ayant une incidence sur l'environnement sont définies par la loi (Charte de l'environnement, art. 7 ; Constitution, art. 34).",
+   "fondement": "Charte de l'environnement, art. 7 ; Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Charte de l'environnement, art. 7 lu (extrait cité dans la décision 2008-564 DC : droit de participer à l'élaboration des décisions publiques « dans les conditions et les limites définies par la loi ») ; Constitution, art. 34 lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le droit de l'Union fixe des durées minimales de consultation du public ; un délai national plus long n'est pas contraire.",
+   "fondement": "Directive 2011/92/UE",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+   "archive_url": "https://web.archive.org/web/20250715211424/https://eur-lex.europa.eu/eli/dir/2011/92/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2011/92/UE lue (art. 6 : information et participation du public, délais raisonnables) et directive 2014/52/UE (art. 1, point 6 : nouvel art. 6, §7, délai de consultation du public « ne peut être inférieur à 30 jours »).",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu, cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-autres_sujets-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Un sursis à statuer général sur une catégorie de projets suppose une disposition législative (Constitution, art. 34) ; le code de l'urbanisme limite les motifs de sursis.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code de l'urbanisme, art. L424-1 lu : les cas de sursis à statuer sont énumérés par la loi (art. cités et 1° à 3°), le sursis doit être motivé et ne peut excéder deux ans (trois au total) ; un sursis général sur une catégorie de projets suppose donc de modifier une disposition législative. Constitution, art. 34 lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La compatibilité d'un sursis non limité dans le temps avec la liberté d'établissement n'a pas été établie.",
+   "fondement": "Directive 2006/123/CE",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2006/123/oj",
+   "archive_url": "https://web.archive.org/web/20260304005013/https://eur-lex.europa.eu/eli/dir/2006/123/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2006/123/CE lue (art. 9 : régimes d'autorisation soumis à une raison impérieuse d'intérêt général ; art. 10 : critères clairs, objectifs, rendus publics à l'avance ; art. 11 : durée de l'autorisation). La compatibilité d'un sursis non limité dans le temps n'est pas tranchée par ces textes, comme constaté.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Un sursis subordonné à une condition d'acceptation par la population soulève la question de la liberté d'entreprendre et de la précision de la loi.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 4",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu ; DDHC, art. 4 lu en citation dans la décision 81-132 DC (considérant 16 : la liberté d'entreprendre ne saurait être soumise à des restrictions arbitraires ou abusives). Ils fondent la question posée ; le grief de précision de la loi n'a pas été examiné. Aucune décision spécifique lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La durée du sursis dépend de conditions (acceptation de la population, établissement des impacts) non définies.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-autres_sujets-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les conditions d'implantation d'installations relèvent de la loi pour les principes fondamentaux de la préservation de l'environnement (Constitution, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Ancien : « principes fondamentaux de l'environnement et de l'urbanisme (art. 34) ». Art. 34 lu : il vise les principes fondamentaux de la préservation de l'environnement, du régime de la propriété et des obligations civiles et commerciales ; l'urbanisme n'y figure pas. Nouveau : mention de l'urbanisme retirée ; valeur inchangée.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le droit de l'Union encadre l'efficacité énergétique des centres de données et la valorisation de la chaleur fatale ; la conformité d'une condition d'implantation n'a pas été établie.",
+   "fondement": "Directive (UE) 2023/1791",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2023/1791/oj",
+   "archive_url": "https://web.archive.org/web/20251006125724/https://eur-lex.europa.eu/eli/dir/2023/1791/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive (UE) 2023/1791 lue (art. 12 : transparence énergétique des centres de données ; art. 26, §6 : les centres de données de plus de 1 MW utilisent la chaleur fatale sauf démonstration d'infaisabilité). Une condition d'implantation liée à un réseau de chaleur n'y est pas traitée : conformité non établie, comme constaté. Actualité vérifiée au 23/12/2026 : directive (UE) 2024/1788 lue (art. 93 : seuls les art. 17 et 19, l'annexe VIII et l'art. 39 de la directive (UE) 2023/1791 sont touchés), art. 12 et 26, § 6, inchangés.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu, cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "rohou-autres_sujets-007",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La portée n'est pas précisée : une consultation locale pour avis relève de la loi, qui permet déjà à une partie des électeurs d'en demander l'organisation ; un référendum national ou un référendum local décisionnel à la seule initiative des citoyens supposerait de réviser la Constitution (art. 11 et 72-1).",
+   "fondement": "Code général des collectivités territoriales, art. L. 1112-15 et L. 1112-16 ; code de l'environnement, art. L. 123-20 ; Constitution, art. 11 et 72-1",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210334",
+   "archive_url": "http://web.archive.org/web/20240909074959/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045210334",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Source relue (« consultation populaire par le referendum d'initiatives citoyenne » sur « ces projets ») et textes lus (OpenLegi) : CGCT L. 1112-15 et L. 1112-16 (consultation locale demandée par une partie des électeurs, décidée par l'assemblée délibérante), code de l'environnement L. 123-20 (consultation locale organisée par l'État sur un projet) ; Constitution, art. 11 et 72-1. L'analyse supposait un RIC national. Ancien : revision_constitutionnelle ; nouveau : indetermine.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Mesure d'organisation des pouvoirs publics nationaux sans texte de l'Union applicable.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'article 11 ne prévoit pas de référendum national sur un projet individuel et l'article 72-1 réserve l'initiative du référendum local aux collectivités ; une consultation pour avis demandée par les électeurs est en revanche déjà prévue par la loi.",
+   "fondement": "Constitution, art. 11 et 72-1 ; code général des collectivités territoriales, art. L. 1112-16",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 11 et 72-1 lus ; CGCT L. 1112-16 lu. Constat complété par la voie locale ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "véhicule passé de revision_constitutionnelle à indetermine : la source vise une « consultation populaire » sur des projets locaux, possible par la loi si elle est consultative ; champ annonce retiré, la condition lourde n'étant plus établie"
+  },
+  "date_analyse": "2026-12-22"
+ }
+]

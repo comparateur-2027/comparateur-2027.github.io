@@ -35,7 +35,8 @@ var Arcom = (function () {
       var C = P.candidats, der = D.mois[D.mois.length - 1], H = new URLSearchParams(location.hash.slice(1));
       $("ar-resume").textContent = "Du temps de parole total le plus long au plus court, de " + nomMois(D.mois[0].mois) + " à " + nomMois(der.mois) + ". Toutes chaînes et radios relevées, même échelle pour tous. Dernier relevé publié : " + nomMois(der.mois) + ".";
       var cumul = function (c) { return D.mois.reduce(function (a, m) { var t = total(m, c.id); return t == null ? a : (a || 0) + t; }, null); };
-      $("ar-graph").innerHTML = trier(C, cumul).map(function (c) { var t = cumul(c); return '<div class="ar-cand"><h3><a href="candidat.html?c=' + esc(c.id) + '">' + esc(c.nom) + "</a>" + (t == null ? "" : ' <span class="cumul">' + duree(t) + " au total</span>") + "</h3>" + barres(D, c.id) + "</div>"; }).join("");
+      var sans = C.filter(function (c) { return cumul(c) == null; }), avec = C.filter(function (c) { return cumul(c) != null; });
+      $("ar-graph").innerHTML = trier(avec, cumul).map(function (c) { var t = cumul(c); return '<div class="ar-cand"><h3><a href="candidat.html?c=' + esc(c.id) + '">' + esc(c.nom) + "</a>" + (t == null ? "" : ' <span class="cumul">' + duree(t) + " au total</span>") + "</h3>" + barres(D, c.id) + "</div>"; }).join("") + (sans.length ? '<p class="ar-sans"><strong>Pas de ligne à leur nom dans ces relevés :</strong> ' + sans.map(function (c) { return '<a href="candidat.html?c=' + esc(c.id) + '">' + esc(c.nom) + "</a>"; }).join(", ") + ".</p>" : "");
       $("ar-sources").innerHTML = "Fichiers officiels : " + D.mois.map(function (m) { return '<a href="' + esc(sure(m.source_url)) + '" rel="noopener">' + nomMois(m.mois) + "</a>"; }).join(", ") + ". Durées arrondies à la minute.";
       $("ar-m").innerHTML = D.mois.slice().reverse().map(function (m) { return '<option value="' + esc(m.mois) + '">' + nomMois(m.mois) + "</option>"; }).join("");
       $("ar-c").innerHTML = C.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.nom) + "</option>"; }).join("");
@@ -46,10 +47,10 @@ var Arcom = (function () {
       choisir(H);
       function detail() {
         var m = D.mois.filter(function (x) { return x.mois === $("ar-m").value; })[0], id = $("ar-c").value, c = C.filter(function (x) { return x.id === id; })[0];
-        $("ar-types").innerHTML = '<div class="ar-table" tabindex="0" role="region" aria-label="Temps de parole par type de chaîne"><table><thead><tr><th scope="col">Candidat</th>' + TYPES.map(function (t) { return '<th scope="col">' + t[2] + "</th>"; }).join("") + '<th scope="col">Total</th></tr></thead><tbody>' + trier(C, function (x) { return total(m, x.id); }).map(function (x) {
+        $("ar-types").innerHTML = '<div class="ar-table" tabindex="0" role="region" aria-label="Temps de parole par type de chaîne"><table><thead><tr><th scope="col">Candidat</th>' + TYPES.map(function (t) { return '<th scope="col">' + t[2] + "</th>"; }).join("") + '<th scope="col">Total</th></tr></thead><tbody>' + trier(C.filter(function (x) { return total(m, x.id) != null || x.id === id; }), function (x) { return total(m, x.id); }).map(function (x) {
           var v = m.candidats[x.id];
           return "<tr" + (x.id === id ? ' class="actuel"' : "") + '><th scope="row">' + esc(x.nom) + "</th>" + (v ? TYPES.map(function (t) { return "<td>" + duree(Object.keys(v.services).reduce(function (a, s) { return a + (m.services[s] === t[0] ? v.services[s] : 0); }, 0)) + "</td>"; }).join("") + "<td>" + duree(v.total_s) + "</td>" : '<td colspan="4">pas de ligne dans le relevé</td>') + "</tr>";
-        }).join("") + "</tbody></table></div>";
+        }).join("") + "</tbody></table></div>" + (function (l) { return l.length ? '<p class="ar-sans"><strong>Pas de ligne dans le relevé de ce mois :</strong> ' + l.map(function (x) { return esc(x.nom); }).join(", ") + ".</p>" : ""; })(C.filter(function (x) { return total(m, x.id) == null && x.id !== id; }));
         $("ar-t-detail").textContent = c.nom + ", chaîne par chaîne, " + nomMois(m.mois);
         /* même échelle quel que soit le candidat choisi */
         var max = 1; Object.keys(m.candidats).forEach(function (i) { var v = m.candidats[i]; if (v) Object.keys(v.services).forEach(function (s) { max = Math.max(max, v.services[s]); }); });

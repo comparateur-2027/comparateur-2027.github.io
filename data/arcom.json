@@ -5,7 +5,7 @@
   {
    "mois": "2026-09",
    "source_url": "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/Export_web_Personnalites_avec_seuil_01-09-2026_30-09-2026.csv",
-   "releve_le": "2026-12-21",
+   "releve_le": "2026-12-23",
    "empreinte": "47750a2b6376c2b77a37b6d038e133a241f80b7077cfae004b01a999d5c8dc48",
    "services": {
     "TF1": "generaliste",
@@ -34,6 +34,12 @@
     "Sud Radio": "radio"
    },
    "candidats": {
+    "arthaud": {
+     "total_s": 1010,
+     "services": {
+      "BFMTV": 1010
+     }
+    },
     "attal": {
      "total_s": 71118,
      "services": {
@@ -59,6 +65,24 @@
       "Europe 1": 1998
      }
     },
+    "branco": null,
+    "collovati": null,
+    "dupont-aignan": {
+     "total_s": 7572,
+     "services": {
+      "TF1": 91,
+      "BFMTV": 2300,
+      "CNews": 1590,
+      "LCI": 717,
+      "franceinfo:": 103,
+      "France Info": 718,
+      "France Inter": 343,
+      "RTL": 74,
+      "Europe 1": 1031,
+      "Sud Radio": 605
+     }
+    },
+    "egger": null,
     "glucksmann": {
      "total_s": 15016,
      "services": {
@@ -112,6 +136,7 @@
       "Europe 1": 1292
      }
     },
+    "mathieu": null,
     "melenchon": {
      "total_s": 82713,
      "services": {
@@ -131,6 +156,13 @@
       "RMC": 341,
       "RTL": 220,
       "Europe 1": 13187
+     }
+    },
+    "mikolajczak": null,
+    "mlekuz": {
+     "total_s": 64,
+     "services": {
+      "M6": 64
      }
     },
     "philippe": {
@@ -155,6 +187,23 @@
       "Europe 1": 794
      }
     },
+    "philippot": {
+     "total_s": 825,
+     "services": {
+      "BFMTV": 374,
+      "LCI": 352,
+      "franceinfo:": 99
+     }
+    },
+    "polony": {
+     "total_s": 3698,
+     "services": {
+      "France 2": 314,
+      "BFMTV": 2318,
+      "LCI": 742,
+      "France Inter": 324
+     }
+    },
     "retailleau": {
      "total_s": 59496,
      "services": {
@@ -174,6 +223,7 @@
       "Europe 1": 4739
      }
     },
+    "rohou": null,
     "villepin": {
      "total_s": 17730,
      "services": {
@@ -192,7 +242,7 @@
   {
    "mois": "2026-10",
    "source_url": "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/Export_web_Personnalites_avec_seuil_01-10-2026_31-10-2026.csv",
-   "releve_le": "2026-12-21",
+   "releve_le": "2026-12-23",
    "empreinte": "8cc58ab4d76661aec856301924c651f07fbb81cfd20982a0aef72369bc303b26",
    "services": {
     "TF1": "generaliste",
@@ -221,6 +271,12 @@
     "Sud Radio": "radio"
    },
    "candidats": {
+    "arthaud": {
+     "total_s": 5606,
+     "services": {
+      "BFMTV": 5606
+     }
+    },
     "attal": {
      "total_s": 31486,
      "services": {
@@ -242,6 +298,21 @@
       "Europe 1": 2255
      }
     },
+    "branco": null,
+    "collovati": null,
+    "dupont-aignan": {
+     "total_s": 11438,
+     "services": {
+      "BFMTV": 3311,
+      "CNews": 2653,
+      "LCI": 1423,
+      "franceinfo:": 669,
+      "France Inter": 105,
+      "RMC": 1226,
+      "Europe 1": 2051
+     }
+    },
+    "egger": null,
     "glucksmann": {
      "total_s": 31096,
      "services": {
@@ -302,6 +373,7 @@
       "Europe 1": 4530
      }
     },
+    "mathieu": null,
     "melenchon": {
      "total_s": 45785,
      "services": {
@@ -323,6 +395,8 @@
       "Europe 1": 8304
      }
     },
+    "mikolajczak": null,
+    "mlekuz": null,
     "philippe": {
      "total_s": 15874,
      "services": {
@@ -342,6 +416,29 @@
       "RMC": 94,
       "RTL": 223,
       "Europe 1": 256
+     }
+    },
+    "philippot": {
+     "total_s": 502,
+     "services": {
+      "BFMTV": 502
+     }
+    },
+    "polony": {
+     "total_s": 13265,
+     "services": {
+      "France 5": 844,
+      "BFMTV": 3878,
+      "CNews": 752,
+      "T18": 175,
+      "RMC Story": 1047,
+      "LCI": 1363,
+      "franceinfo:": 2632,
+      "France Info": 202,
+      "France Inter": 481,
+      "RMC": 1095,
+      "RTL": 62,
+      "Europe 1": 734
      }
     },
     "retailleau": {
@@ -364,6 +461,7 @@
       "Europe 1": 3924
      }
     },
+    "rohou": null,
     "villepin": {
      "total_s": 12443,
      "services": {

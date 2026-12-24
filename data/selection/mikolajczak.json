@@ -1,0 +1,1109 @@
+{
+ "candidat": "mikolajczak",
+ "mode": "programme",
+ "programme_partiel": true,
+ "interventions": {
+  "D00": {
+   "date": "2026-11-06",
+   "intervention": "programme 2027 (livret « L'essentiel » en PDF, pages des 12 mesures du site de campagne) et sa présentation",
+   "url": "https://parti-equinoxe.fr/programme-2027/"
+  },
+  "D01": {
+   "date": "2026-08-25",
+   "intervention": "tribune signée dans Le Télégramme, « Clarté, moyens et confiance pour nos territoires »",
+   "url": "https://parti-equinoxe.fr/clarte-moyens-et-confiance-pour-nos-territoires/"
+  },
+  "D02": {
+   "date": "2026-11-18",
+   "intervention": "contre-budget 2027 et ses soirées de présentation à Paris et à Lyon",
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/"
+  },
+  "D03": {
+   "date": "2026-12-18",
+   "intervention": "réforme des retraites « Chaque génération compte »",
+   "url": "https://parti-equinoxe.fr/reforme-retraites/"
+  }
+ },
+ "themes": {
+  "agriculture": [
+   {
+    "id": "mikolajczak-agriculture-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 47
+   },
+   {
+    "id": "mikolajczak-agriculture-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 53
+   },
+   {
+    "id": "mikolajczak-agriculture-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 55
+   },
+   {
+    "id": "mikolajczak-agriculture-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "mikolajczak-agriculture-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 58
+   },
+   {
+    "id": "mikolajczak-agriculture-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 60
+   },
+   {
+    "id": "mikolajczak-agriculture-007",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 114
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "mikolajczak-autres_sujets-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 65
+   },
+   {
+    "id": "mikolajczak-autres_sujets-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 66
+   },
+   {
+    "id": "mikolajczak-autres_sujets-003",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 102
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "mikolajczak-ecologie_energie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 32
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 33
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 34
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 35
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 37
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 38
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-007",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 107
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-008",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 108
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-009",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 109
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-010",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 110
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-011",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 111
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-012",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 112
+   }
+  ],
+  "economie_fiscalite": [
+   {
+    "id": "mikolajczak-economie_fiscalite-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 23
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 24
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 25
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 26
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 27
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 30
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 31
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-009",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 74
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-010",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 75
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-011",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 76
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-012",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 77
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-013",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 78
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-014",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 79
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-015",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 80
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-016",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 81
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-017",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 82
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-018",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 83
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-019",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 84
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-020",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 85
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-021",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 86
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-022",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 87
+   }
+  ],
+  "education": [
+   {
+    "id": "mikolajczak-education-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 14
+   },
+   {
+    "id": "mikolajczak-education-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 39
+   },
+   {
+    "id": "mikolajczak-education-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 40
+   },
+   {
+    "id": "mikolajczak-education-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 43
+   },
+   {
+    "id": "mikolajczak-education-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 59
+   },
+   {
+    "id": "mikolajczak-education-006",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 100
+   },
+   {
+    "id": "mikolajczak-education-007",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 101
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "mikolajczak-europe_international_defense-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 28
+   },
+   {
+    "id": "mikolajczak-europe_international_defense-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 29
+   },
+   {
+    "id": "mikolajczak-europe_international_defense-003",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 106
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "mikolajczak-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 12
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-013",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 15
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-014",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 16
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-015",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 17
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-016",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 19
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-017",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 20
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-018",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 21
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-019",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 22
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-020",
+    "base": "annonce",
+    "interventions": [
+     "D01"
+    ],
+    "position": 131
+   },
+   {
+    "id": "mikolajczak-institutions_democratie-021",
+    "base": "annonce",
+    "interventions": [
+     "D01"
+    ],
+    "position": 132
+   }
+  ],
+  "logement": [
+   {
+    "id": "mikolajczak-logement-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 64
+   },
+   {
+    "id": "mikolajczak-logement-002",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 113
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "mikolajczak-pouvoir_achat-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 36
+   },
+   {
+    "id": "mikolajczak-pouvoir_achat-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 54
+   },
+   {
+    "id": "mikolajczak-pouvoir_achat-003",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 115
+   },
+   {
+    "id": "mikolajczak-pouvoir_achat-004",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 116
+   },
+   {
+    "id": "mikolajczak-pouvoir_achat-005",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 117
+   }
+  ],
+  "sante": [
+   {
+    "id": "mikolajczak-sante-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 46
+   },
+   {
+    "id": "mikolajczak-sante-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 48
+   },
+   {
+    "id": "mikolajczak-sante-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 49
+   },
+   {
+    "id": "mikolajczak-sante-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 50
+   },
+   {
+    "id": "mikolajczak-sante-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 51
+   },
+   {
+    "id": "mikolajczak-sante-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 52
+   },
+   {
+    "id": "mikolajczak-sante-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 57
+   },
+   {
+    "id": "mikolajczak-sante-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 61
+   },
+   {
+    "id": "mikolajczak-sante-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 62
+   },
+   {
+    "id": "mikolajczak-sante-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 63
+   },
+   {
+    "id": "mikolajczak-sante-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 67
+   },
+   {
+    "id": "mikolajczak-sante-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 68
+   },
+   {
+    "id": "mikolajczak-sante-013",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 69
+   },
+   {
+    "id": "mikolajczak-sante-014",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 70
+   },
+   {
+    "id": "mikolajczak-sante-015",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 71
+   },
+   {
+    "id": "mikolajczak-sante-016",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 72
+   },
+   {
+    "id": "mikolajczak-sante-017",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 73
+   },
+   {
+    "id": "mikolajczak-sante-018",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 94
+   },
+   {
+    "id": "mikolajczak-sante-019",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 95
+   },
+   {
+    "id": "mikolajczak-sante-020",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 96
+   },
+   {
+    "id": "mikolajczak-sante-021",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 97
+   },
+   {
+    "id": "mikolajczak-sante-022",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 98
+   },
+   {
+    "id": "mikolajczak-sante-023",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 99
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "mikolajczak-securite_justice-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 18
+   },
+   {
+    "id": "mikolajczak-securite_justice-002",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 103
+   },
+   {
+    "id": "mikolajczak-securite_justice-003",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 104
+   },
+   {
+    "id": "mikolajczak-securite_justice-004",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 105
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "mikolajczak-travail_retraites-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 41
+   },
+   {
+    "id": "mikolajczak-travail_retraites-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 42
+   },
+   {
+    "id": "mikolajczak-travail_retraites-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 44
+   },
+   {
+    "id": "mikolajczak-travail_retraites-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 45
+   },
+   {
+    "id": "mikolajczak-travail_retraites-005",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 88
+   },
+   {
+    "id": "mikolajczak-travail_retraites-006",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 89
+   },
+   {
+    "id": "mikolajczak-travail_retraites-007",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 90
+   },
+   {
+    "id": "mikolajczak-travail_retraites-008",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 91
+   },
+   {
+    "id": "mikolajczak-travail_retraites-009",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 92
+   },
+   {
+    "id": "mikolajczak-travail_retraites-010",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 93
+   },
+   {
+    "id": "mikolajczak-travail_retraites-011",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 118
+   },
+   {
+    "id": "mikolajczak-travail_retraites-012",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 119
+   },
+   {
+    "id": "mikolajczak-travail_retraites-013",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 120
+   },
+   {
+    "id": "mikolajczak-travail_retraites-014",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 121
+   },
+   {
+    "id": "mikolajczak-travail_retraites-015",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 122
+   },
+   {
+    "id": "mikolajczak-travail_retraites-016",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 123
+   },
+   {
+    "id": "mikolajczak-travail_retraites-017",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 124
+   },
+   {
+    "id": "mikolajczak-travail_retraites-018",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 125
+   },
+   {
+    "id": "mikolajczak-travail_retraites-019",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 126
+   },
+   {
+    "id": "mikolajczak-travail_retraites-020",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 127
+   },
+   {
+    "id": "mikolajczak-travail_retraites-021",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 128
+   },
+   {
+    "id": "mikolajczak-travail_retraites-022",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 129
+   },
+   {
+    "id": "mikolajczak-travail_retraites-023",
+    "base": "aucune",
+    "interventions": [
+     "D03"
+    ],
+    "position": 130
+   }
+  ]
+ }
+}

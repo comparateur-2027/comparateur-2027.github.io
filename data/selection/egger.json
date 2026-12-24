@@ -1,0 +1,572 @@
+{
+ "candidat": "egger",
+ "mode": "programme",
+ "programme_partiel": false,
+ "interventions": {
+  "D00": {
+   "date": "2026-11-03",
+   "intervention": "programme officiel « Programme de Solution Démocratique à l'élection présidentielle 2027 » (PDF de 28 pages) et sa présentation sur le site de campagne",
+   "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+  },
+  "D01": {
+   "date": "2026-11-03",
+   "intervention": "page « Engagements et calendrier » du site de campagne (calendrier d'un président démocrate ; première capture Wayback du 03/11/2026, page non datée)",
+   "url": "https://solutiondemocratique.fr/notre-solution/calendrier-president/"
+  },
+  "D02": {
+   "date": "2026-07-03",
+   "intervention": "page du site de campagne « À quelle condition nous sommes prêts à retirer notre candidature » (RIC constituant en première promesse, référendum dès la nomination du premier Premier ministre)",
+   "url": "https://solutiondemocratique.fr/a-quelle-condition-nous-sommes-pret-a-retirer-notre-candidature-a-la-presidentielle/"
+  }
+ },
+ "themes": {
+  "institutions_democratie": [
+   {
+    "id": "egger-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D02"
+    ],
+    "position": 1
+   },
+   {
+    "id": "egger-institutions_democratie-018",
+    "base": "priorite",
+    "interventions": [
+     "D01"
+    ],
+    "position": 63
+   },
+   {
+    "id": "egger-institutions_democratie-019",
+    "base": "priorite",
+    "interventions": [
+     "D01"
+    ],
+    "position": 64
+   },
+   {
+    "id": "egger-institutions_democratie-020",
+    "base": "priorite",
+    "interventions": [
+     "D01"
+    ],
+    "position": 65
+   },
+   {
+    "id": "egger-institutions_democratie-021",
+    "base": "priorite",
+    "interventions": [
+     "D01"
+    ],
+    "position": 66
+   },
+   {
+    "id": "egger-institutions_democratie-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "egger-institutions_democratie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "egger-institutions_democratie-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "egger-institutions_democratie-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "egger-institutions_democratie-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "egger-institutions_democratie-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "egger-institutions_democratie-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "egger-institutions_democratie-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 17
+   },
+   {
+    "id": "egger-institutions_democratie-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 26
+   },
+   {
+    "id": "egger-institutions_democratie-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 28
+   },
+   {
+    "id": "egger-institutions_democratie-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 29
+   },
+   {
+    "id": "egger-institutions_democratie-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 30
+   },
+   {
+    "id": "egger-institutions_democratie-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 31
+   },
+   {
+    "id": "egger-institutions_democratie-015",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 51
+   },
+   {
+    "id": "egger-institutions_democratie-016",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 52
+   },
+   {
+    "id": "egger-institutions_democratie-017",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 53
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "egger-securite_justice-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "egger-securite_justice-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 23
+   },
+   {
+    "id": "egger-securite_justice-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 24
+   },
+   {
+    "id": "egger-securite_justice-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 27
+   },
+   {
+    "id": "egger-securite_justice-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 54
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "egger-europe_international_defense-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "egger-europe_international_defense-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 19
+   },
+   {
+    "id": "egger-europe_international_defense-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 20
+   },
+   {
+    "id": "egger-europe_international_defense-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 21
+   },
+   {
+    "id": "egger-europe_international_defense-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 22
+   },
+   {
+    "id": "egger-europe_international_defense-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 25
+   },
+   {
+    "id": "egger-europe_international_defense-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 55
+   },
+   {
+    "id": "egger-europe_international_defense-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 56
+   },
+   {
+    "id": "egger-europe_international_defense-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 57
+   }
+  ],
+  "economie_fiscalite": [
+   {
+    "id": "egger-economie_fiscalite-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "egger-economie_fiscalite-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 12
+   },
+   {
+    "id": "egger-economie_fiscalite-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   },
+   {
+    "id": "egger-economie_fiscalite-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 14
+   },
+   {
+    "id": "egger-economie_fiscalite-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 15
+   },
+   {
+    "id": "egger-economie_fiscalite-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 16
+   },
+   {
+    "id": "egger-economie_fiscalite-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 18
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "egger-travail_retraites-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 32
+   },
+   {
+    "id": "egger-travail_retraites-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 33
+   },
+   {
+    "id": "egger-travail_retraites-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 34
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "egger-ecologie_energie-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 35
+   },
+   {
+    "id": "egger-ecologie_energie-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 36
+   },
+   {
+    "id": "egger-ecologie_energie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 37
+   },
+   {
+    "id": "egger-ecologie_energie-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 38
+   },
+   {
+    "id": "egger-ecologie_energie-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 39
+   },
+   {
+    "id": "egger-ecologie_energie-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 40
+   },
+   {
+    "id": "egger-ecologie_energie-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 41
+   }
+  ],
+  "immigration": [
+   {
+    "id": "egger-immigration-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 42
+   },
+   {
+    "id": "egger-immigration-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 43
+   },
+   {
+    "id": "egger-immigration-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 44
+   },
+   {
+    "id": "egger-immigration-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 45
+   }
+  ],
+  "education": [
+   {
+    "id": "egger-education-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 46
+   },
+   {
+    "id": "egger-education-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 47
+   },
+   {
+    "id": "egger-education-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 48
+   },
+   {
+    "id": "egger-education-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 49
+   },
+   {
+    "id": "egger-education-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 50
+   }
+  ],
+  "sante": [
+   {
+    "id": "egger-sante-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 58
+   },
+   {
+    "id": "egger-sante-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 59
+   },
+   {
+    "id": "egger-sante-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 60
+   },
+   {
+    "id": "egger-sante-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 61
+   },
+   {
+    "id": "egger-sante-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 62
+   }
+  ]
+ }
+}

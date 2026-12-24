@@ -1,0 +1,488 @@
+[
+ {
+  "proposition": "arthaud-economie_fiscalite-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève de la loi (régime des obligations commerciales, Constitution, art. 34) ; le secret des affaires est protégé par le code de commerce.",
+   "fondement": "Constitution, art. 34 ; Code de commerce, art. L. 151-1 et s.",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (régime de la propriété, obligations civiles et commerciales) ; cohérent. Code de commerce L. 151-1 et s. non lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le droit de l'Union impose déjà la publication des comptes annuels et protège le secret des affaires tout en réservant les règles nationales de divulgation d'intérêt public ; l'étendue de la levée du secret n'est pas précisée.",
+   "fondement": "Directive (UE) 2013/34 ; directive (UE) 2016/943, art. 1",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016L0943",
+   "archive_url": "https://web.archive.org/web/20261221221345/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32016L0943",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2013/34/UE lue, art. 30 (les États veillent à la publication des états financiers annuels) ; directive (UE) 2016/943 lue, art. 1er §1 (protection plus étendue permise) et §2 b) (sans préjudice des règles nationales exigeant la révélation d'informations pour motifs d'intérêt public) ; cohérent avec « indéterminé ». Actualité vérifiée au 23/12/2026 : directives (UE) 2026/470, 2025/2 et 2024/1306 lues (la 2026/470 modifie notamment les art. 1, 3, 19, 19 bis, 29 bis à 29 quinquies, 33, 34, 40 bis et 49 de la directive 2013/34/UE ; la 2024/1306, les art. 29 ter et 40 ter ; la 2025/2 ne modifie pas la directive 2013/34/UE), art. 30 inchangé.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil a jugé disproportionnée, au regard de la liberté d'entreprendre, la publication d'indicateurs économiques et fiscaux par pays de grandes entreprises ; cet objet diffère de la publication des comptes.",
+   "fondement": "Décision n° 2016-741 DC du 8 décembre 2016, cons. 101 à 103",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2016/2016741DC.htm",
+   "archive_url": "http://web.archive.org/web/20261110030151/https://www.conseil-constitutionnel.fr/decision/2016/2016741DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 2016-741 DC lue, cons. 101 à 103 : l'obligation de rendre publics des indicateurs économiques et fiscaux pays par pays porte à la liberté d'entreprendre une atteinte manifestement disproportionnée ; cohérent (objet différent de la publication des comptes).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "arthaud-economie_fiscalite-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève de la loi (régime de la propriété, obligations civiles et commerciales, Constitution, art. 34) ; le secret bancaire est fixé par le code monétaire et financier.",
+   "fondement": "Constitution, art. 34 ; Code monétaire et financier",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (régime de la propriété, obligations civiles et commerciales) ; cohérent. Code monétaire et financier (secret bancaire) non lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La publication de la comptabilité de personnes privées met en jeu la protection des données personnelles ; la Cour de justice a invalidé l'accès public généralisé aux registres de bénéficiaires effectifs.",
+   "fondement": "Charte des droits fondamentaux, art. 7 et 8 ; règlement (UE) 2016/679 ; CJUE, 22 novembre 2022, C-37/20 et C-601/20",
+   "source_url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2022-11/cp220188fr.pdf",
+   "archive_url": "http://web.archive.org/web/20251101163053/https://curia.europa.eu/jcms/upload/docs/application/pdf/2022-11/cp220188fr.pdf",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Arrêt CJUE (grande chambre) du 22 novembre 2022, C-37/20 et C-601/20, lu en texte intégral (publications.europa.eu) et non le communiqué cité : l'accès de tout membre du grand public aux informations sur les bénéficiaires effectifs est invalide (art. 7 et 8 de la Charte) ; cohérent. Charte non lue séparément.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a censuré un registre public des trusts, dont l'accès n'était pas limité, au nom du respect de la vie privée (décision n° 2016-591 QPC, cons. 3 à 6), et la publication d'indicateurs par pays de grandes entreprises au nom de la liberté d'entreprendre (décision n° 2016-741 DC) ; il reconnaît l'objectif de lutte contre l'évasion fiscale et n'a pas statué sur la publication de comptabilités privées.",
+   "fondement": "Décisions n° 2016-591 QPC du 21 octobre 2016, cons. 3 à 6, et n° 2016-741 DC du 8 décembre 2016, cons. 101 à 103",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2016/2016591QPC.htm",
+   "archive_url": "http://web.archive.org/web/20260625104348/https://www.conseil-constitutionnel.fr/decision/2016/2016591QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 2016-591 QPC lue, cons. 3 à 6 : censure d'un registre public des trusts pour atteinte manifestement disproportionnée au respect de la vie privée. Décision plus proche que 2016-741 DC, qui n'examine pas la vie privée ; valeur maintenue, l'objet (comptabilité) n'étant pas identique.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "décision 2016-591 QPC (lue), oubliée, ajoutée pour la vie privée ; valeur debattu maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "arthaud-economie_fiscalite-003",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Relève de la loi, l'assiette et le taux des impositions de toute nature étant fixés par la loi (Constitution, art. 34), le plus souvent en loi de finances.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (assiette, taux et modalités de recouvrement des impositions) et art. 47 ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "L'Union a prévu pour les exercices 2022 et 2023 une contribution temporaire sur les seuls bénéfices excédentaires des secteurs du pétrole, du gaz, du charbon et du raffinage ; hors de ce cadre, une mesure nationale reste soumise aux libertés de circulation, et son effet sur elles n'a pas été établi.",
+   "fondement": "Règlement (UE) 2022/1854, art. 14 et 15 ; TFUE, art. 49 et 63",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R1854",
+   "archive_url": "http://web.archive.org/web/20260215222603/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R1854",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Règlement (UE) 2022/1854 lu : contribution de solidarité temporaire sur les bénéfices excédentaires du pétrole, du gaz, du charbon et du raffinage, exercices 2022 et/ou 2023. Le constat s'y référait sans le citer. Fondement complété ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil juge qu'une imposition ne doit pas revêtir de caractère confiscatoire ni faire peser une charge excessive au regard des facultés contributives ; il n'a pas statué sur une confiscation des bénéfices d'un secteur.",
+   "fondement": "Décision n° 2012-662 DC du 29 décembre 2012, cons. 15",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2012/2012662DC.htm",
+   "archive_url": "http://web.archive.org/web/20261110030135/https://www.conseil-constitutionnel.fr/decision/2012/2012662DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 2012-662 DC lue, cons. 15 : l'exigence de l'art. 13 de la Déclaration n'est pas respectée si l'impôt revêt un caractère confiscatoire ou fait peser une charge excessive au regard des facultés contributives ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "règlement (UE) 2022/1854 (lu) ajouté au fondement et portée de la contribution précisée ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "arthaud-economie_fiscalite-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève de la loi (nationalisations d'entreprises, Constitution, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (« les nationalisations d'entreprises et les transferts de propriété d'entreprises du secteur public au secteur privé ») ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "La Cour de justice a jugé contraire à l'art. 63 TFUE, combiné à l'art. 17 de la Charte, une loi supprimant sans juste indemnité des droits acquis par des ressortissants d'autres États membres ; ce raisonnement vaut pour les actionnaires de ces États, l'art. 345 laissant par ailleurs aux États le choix du régime de propriété.",
+   "fondement": "CJUE, 21 mai 2019, Commission c. Hongrie, C-235/17, points 123 à 131 ; TFUE, art. 63 et 345",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62017CJ0235",
+   "archive_url": "http://web.archive.org/web/20251225052352/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62017CJ0235",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "CJUE, grande chambre, 21 mai 2019, Commission c. Hongrie, C-235/17, lu (points 86 et 123 à 131, dispositif) : une privation de propriété sans juste indemnité touchant des ressortissants d'autres États membres est contraire à l'art. 63 TFUE combiné à l'art. 17 de la Charte. Ancien : indetermine ; nouveau : incompatible_en_l_etat.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "jurisprudence_contraire",
+   "constat": "Le Conseil constitutionnel juge que la privation de propriété exige une juste et préalable indemnité, y compris pour une nationalisation, et a censuré des règles d'indemnisation des actionnaires qu'il a jugées insuffisantes ; la mesure ne prévoit aucune indemnité.",
+   "fondement": "Décision n° 81-132 DC du 16 janvier 1982, cons. 17, 18 et 44 à 61 ; DDHC, art. 17",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "archive_url": "http://web.archive.org/web/20250113123928/https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 81-132 DC relue : cons. 17 et 18 (l'art. 17 DDHC s'impose aux nationalisations), 44 à 61 (indemnité « juste et préalable », règles d'évaluation censurées). La décision porte sur une nationalisation indemnisée : l'absence totale d'indemnité méconnaît a fortiori la même exigence. Constat précisé ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "non",
+   "justification": "La brochure (p. 12) demande l'« Expropriation sans indemnité ni rachat de leurs actionnaires » ; elle ne mentionne ni la Constitution ni les règles européennes.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "droit de l'Union passé de indetermine à incompatible_en_l_etat (CJUE, C-235/17, lu) ; portée de la décision 81-132 DC précisée, valeur maintenue ; champ annonce posé"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "arthaud-travail_retraites-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève de la loi (principes fondamentaux du droit du travail, Constitution, art. 34).",
+   "fondement": "Constitution, art. 34 ; Code du travail, art. L. 3121-27",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (droit du travail) ; Code du travail L. 3121-27 lu (OpenLegi) : la durée légale du travail effectif est fixée à trente-cinq heures par semaine ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive fixe des durées maximales et des repos minimaux, sans interdire une durée du travail plus courte.",
+   "fondement": "Directive 2003/88/CE",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2003/88/oj",
+   "archive_url": "https://web.archive.org/web/20261005211215/https://eur-lex.europa.eu/eli/dir/2003/88/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2003/88/CE lue (capture archive.org de la page EUR-Lex, version anglaise) : art. 3 (repos quotidien), art. 6 (durée hebdomadaire maximale de 48 heures) et art. 15 (dispositions plus favorables) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; le maintien du salaire imposé par la loi n'a pas été examiné.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34. Recherche OpenLegi (titres, « durée du travail », « réduction », « salaire », « maintien ») : 2022-1006 QPC (régimes de temps de travail de la fonction publique territoriale), 2019-796 QPC, 2014-402 QPC et autres, repérées par titre, non lues ; aucune décision faisant obstacle identifiée. Le maintien du salaire imposé par la loi n'a pas été examiné.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "arthaud-pouvoir_achat-001",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Le SMIC peut être relevé par voie réglementaire au-delà de la revalorisation automatique ; le montant net dépend aussi des cotisations, fixées par la loi.",
+   "fondement": "Code du travail, art. L. 3231-10 ; Constitution, art. 34 et 37",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902841",
+   "archive_url": "http://web.archive.org/web/20241005084753/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902841",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Code du travail, art. L. 3231-10 lu (OpenLegi) : le SMIC peut être porté « par voie réglementaire » à un niveau supérieur. Article exact cité ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le droit de l'Union encadre la fixation des salaires minimaux légaux sans en plafonner le niveau.",
+   "fondement": "Directive (UE) 2022/2041",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2022/2041/oj",
+   "archive_url": "https://web.archive.org/web/20251114014406/https://eur-lex.europa.eu/eli/dir/2022/2041/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive (UE) 2022/2041 lue, art. 1er (cadre sur le caractère adéquat des salaires minimaux légaux) et art. 5 (procédures et critères de fixation définis par les États membres) ; aucun plafond de niveau ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 et 37. Recherche OpenLegi (titres, « indexation », « salaire minimum de croissance ») : 2019-781 DC, 2003-487 DC, 2015-715 DC repérées par titre, non lues ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "article du code du travail lu et cité précisément (L. 3231-10) ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "arthaud-pouvoir_achat-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Le code monétaire et financier interdit l'indexation sur le niveau général des prix ; la modifier, et modifier les règles de revalorisation des pensions et allocations, relève de la loi.",
+   "fondement": "Code monétaire et financier, art. L. 112-1 et L. 112-2 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026",
+   "archive_url": "http://web.archive.org/web/20250124011127/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code monétaire et financier lu (OpenLegi) : art. L. 112-1 (indexation automatique des prix de biens ou de services interdite, sauf exceptions) et art. L. 112-2 (clauses d'indexation sur le salaire minimum de croissance ou le niveau général des prix interdites dans les dispositions statutaires ou conventionnelles) ; Constitution art. 34 lu ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale (salaires, pensions, prestations) ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; l'indice retenu n'est pas précisé.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34. Même recherche OpenLegi que pour pouvoir_achat-001 (indexation) : aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "arthaud-pouvoir_achat-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les prix sont librement déterminés par la concurrence ; un décret en Conseil d'État peut réglementer les prix dans les secteurs où la concurrence par les prix est limitée, ou arrêter des mesures temporaires d'au plus six mois en cas de crise ; une obligation permanente de prix coûtant visant une entreprise relève de la loi.",
+   "fondement": "Code de commerce, art. L. 410-2 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379",
+   "archive_url": "http://web.archive.org/web/20251230223123/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Code de commerce L. 410-2 lu (OpenLegi) : les prix sont librement déterminés par la concurrence ; mais un décret en Conseil d'État peut réglementer les prix dans les secteurs ou zones où la concurrence par les prix est limitée (monopole, difficultés durables d'approvisionnement, dispositions législatives ou réglementaires) après consultation de l'Autorité de la concurrence, et arrêter des mesures temporaires de six mois au plus en cas de crise. Ancien constat : décret limité aux mesures temporaires de crise ; nouveau : constat complété. Valeur « loi ordinaire » inchangée (obligation permanente visant une seule entreprise).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte de l'Union spécifique aux prix de détail des carburants n'a été identifié ; les libertés d'établissement et de circulation des capitaux restent applicables.",
+   "fondement": "TFUE, art. 49 et 63",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E345",
+   "archive_url": "http://web.archive.org/web/20250404191146/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E345",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE art. 49 et 63 lus (liberté d'établissement, libre circulation des capitaux) ; aucun texte lu propre aux prix des carburants ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Une obligation visant une seule entreprise met en jeu la liberté d'entreprendre et l'égalité ; aucune décision du Conseil sur un dispositif de ce type n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; Déclaration de 1789, art. 4 et 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 ; Déclaration de 1789 lue, art. 4 et 6 ; cohérent avec « débattu ». Recherche OpenLegi (titres, « prix des carburants », « tarifs réglementés ») : 2019-774 QPC (contrôle des prix et des marges en Nouvelle-Calédonie, non-conformité partielle) et 2014-434 QPC repérées par titre, non lues : voisines, non vérifiées comme applicables.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ }
+]

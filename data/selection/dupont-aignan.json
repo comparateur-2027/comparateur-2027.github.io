@@ -1,0 +1,1254 @@
+{
+ "candidat": "dupont-aignan",
+ "mode": "programme",
+ "programme_partiel": true,
+ "interventions": {
+  "D00": {
+   "date": "2026-12-15",
+   "intervention": "programme officiel (pages et livrets du projet présidentiel) et sa présentation",
+   "url": "https://www.debout-la-france.fr/notre-projet/"
+  },
+  "D01": {
+   "date": "2026-05-18",
+   "intervention": "interview Sud Radio, « L'invité politique »",
+   "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-les-regles-de-lue-sont-devenues-une-prison-pour-la-france"
+  },
+  "D02": {
+   "date": "2025-05-30",
+   "intervention": "interview Sud Radio, « L'invité politique »",
+   "url": "https://www.sudradio.fr/linvite-politique/aide-a-mourir-cest-de-leugenisme-on-liquidera-ceux-qui-coutent-trop-cher-denonce-nicolas-dupont-aignan"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "dupont-aignan-economie_fiscalite-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 12
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-013",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-014",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 14
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-015",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 15
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-016",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 16
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-017",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 17
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-018",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 18
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-019",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 19
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-020",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 20
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-021",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 21
+   },
+   {
+    "id": "dupont-aignan-economie_fiscalite-022",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 22
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "dupont-aignan-travail_retraites-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "dupont-aignan-travail_retraites-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 12
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "dupont-aignan-pouvoir_achat-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-pouvoir_achat-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   }
+  ],
+  "sante": [
+   {
+    "id": "dupont-aignan-sante-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-sante-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-sante-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-sante-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-sante-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-sante-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-sante-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-sante-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-sante-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-sante-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "dupont-aignan-sante-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "dupont-aignan-sante-012",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 12
+   },
+   {
+    "id": "dupont-aignan-sante-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   },
+   {
+    "id": "dupont-aignan-sante-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 14
+   },
+   {
+    "id": "dupont-aignan-sante-015",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 15
+   }
+  ],
+  "education": [
+   {
+    "id": "dupont-aignan-education-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-education-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-education-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-education-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-education-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-education-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-education-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-education-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-education-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-education-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "dupont-aignan-education-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "dupont-aignan-securite_justice-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-securite_justice-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-securite_justice-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-securite_justice-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-securite_justice-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-securite_justice-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-securite_justice-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-securite_justice-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-securite_justice-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-securite_justice-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "dupont-aignan-securite_justice-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "dupont-aignan-securite_justice-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 12
+   },
+   {
+    "id": "dupont-aignan-securite_justice-013",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   },
+   {
+    "id": "dupont-aignan-securite_justice-014",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 14
+   },
+   {
+    "id": "dupont-aignan-securite_justice-015",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 15
+   },
+   {
+    "id": "dupont-aignan-securite_justice-016",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 16
+   },
+   {
+    "id": "dupont-aignan-securite_justice-017",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 17
+   },
+   {
+    "id": "dupont-aignan-securite_justice-018",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 18
+   },
+   {
+    "id": "dupont-aignan-securite_justice-021",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 19
+   },
+   {
+    "id": "dupont-aignan-securite_justice-019",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 20
+   },
+   {
+    "id": "dupont-aignan-securite_justice-020",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 21
+   }
+  ],
+  "immigration": [
+   {
+    "id": "dupont-aignan-immigration-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-immigration-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-immigration-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-immigration-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-immigration-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-immigration-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-immigration-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-immigration-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-immigration-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-immigration-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "dupont-aignan-immigration-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "dupont-aignan-ecologie_energie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-ecologie_energie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-ecologie_energie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-ecologie_energie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-ecologie_energie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-ecologie_energie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   }
+  ],
+  "logement": [
+   {
+    "id": "dupont-aignan-logement-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-logement-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-logement-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-logement-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-logement-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-logement-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-logement-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-logement-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-logement-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-logement-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "dupont-aignan-logement-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "dupont-aignan-agriculture-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-agriculture-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-agriculture-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-agriculture-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-agriculture-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-agriculture-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-agriculture-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "dupont-aignan-europe_international_defense-001",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D01",
+     "D02"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D02"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-003",
+    "base": "annonce",
+    "interventions": [
+     "D01"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "dupont-aignan-europe_international_defense-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "dupont-aignan-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-institutions_democratie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-institutions_democratie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-institutions_democratie-004",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 4
+   },
+   {
+    "id": "dupont-aignan-institutions_democratie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "dupont-aignan-institutions_democratie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "dupont-aignan-institutions_democratie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "dupont-aignan-institutions_democratie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "dupont-aignan-institutions_democratie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "dupont-aignan-autres_sujets-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "dupont-aignan-autres_sujets-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "dupont-aignan-autres_sujets-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "dupont-aignan-autres_sujets-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   }
+  ]
+ },
+ "note_harmonisation": "22/12/2026 : toutes les listes « Nos N mesures » des pages du projet sont traitées comme priorités de la campagne (règle homogène) ; Santé et Affaires européennes n'ont pas de liste. D03 et D04 retirées (connues seulement par des agrégateurs)."
+}

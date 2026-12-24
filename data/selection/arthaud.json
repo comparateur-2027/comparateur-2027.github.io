@@ -1,0 +1,195 @@
+{
+  "candidat": "arthaud",
+  "mode": "programme",
+  "programme_partiel": false,
+  "interventions": {
+    "D00": {
+      "date": "2026-06-26",
+      "intervention": "programme officiel de la campagne (brochure du 26/06/2026, dépliant du 03/11/2026, vidéos « Un programme de lutte » du 18/12/2026) et sa présentation",
+      "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+    },
+    "D01": {
+      "date": "2026-09-26",
+      "intervention": "discours au meeting de Paris du 26/09/2026",
+      "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html"
+    },
+    "D02": {
+      "date": "2026-12-02",
+      "intervention": "débat avec les étudiants de Sciences Po Bordeaux le 02/12/2026 (compte rendu du journal de campagne du 09/12/2026)",
+      "url": "https://www.lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html"
+    },
+    "D03": {
+      "date": "2026-11-10",
+      "intervention": "réunions publiques des 10 au 15/11/2026 à Vesoul, Montbéliard, Belfort, Nancy, Metz, Caen et Dijon (compte rendu du journal de campagne du 18/11/2026)",
+      "url": "https://www.lutte-ouvriere.org/portail/journal/2-200-euros-serait-luxe-209985.html"
+    }
+  },
+  "themes": {
+    "economie_fiscalite": [
+      {
+        "id": "arthaud-economie_fiscalite-001",
+        "base": "priorite",
+        "interventions": [
+          "D00",
+          "D01"
+        ],
+        "position": 1
+      },
+      {
+        "id": "arthaud-economie_fiscalite-003",
+        "base": "priorite",
+        "interventions": [
+          "D00",
+          "D01"
+        ],
+        "position": 2
+      },
+      {
+        "id": "arthaud-economie_fiscalite-004",
+        "base": "priorite",
+        "interventions": [
+          "D00"
+        ],
+        "position": 3
+      },
+      {
+        "id": "arthaud-economie_fiscalite-006",
+        "base": "annonce",
+        "interventions": [
+          "D00",
+          "D01"
+        ],
+        "position": 4
+      },
+      {
+        "id": "arthaud-economie_fiscalite-002",
+        "base": "priorite",
+        "interventions": [
+          "D00"
+        ],
+        "position": 5
+      },
+      {
+        "id": "arthaud-economie_fiscalite-005",
+        "base": "annonce",
+        "interventions": [
+          "D01"
+        ],
+        "position": 6
+      }
+    ],
+    "travail_retraites": [
+      {
+        "id": "arthaud-travail_retraites-001",
+        "base": "priorite",
+        "interventions": [
+          "D00",
+          "D01"
+        ],
+        "position": 1
+      },
+      {
+        "id": "arthaud-travail_retraites-002",
+        "base": "aucune",
+        "interventions": [
+          "D00"
+        ],
+        "position": 2
+      }
+    ],
+    "pouvoir_achat": [
+      {
+        "id": "arthaud-pouvoir_achat-001",
+        "base": "priorite",
+        "interventions": [
+          "D00",
+          "D01",
+          "D02",
+          "D03"
+        ],
+        "position": 1
+      },
+      {
+        "id": "arthaud-pouvoir_achat-002",
+        "base": "priorite",
+        "interventions": [
+          "D00"
+        ],
+        "position": 2
+      },
+      {
+        "id": "arthaud-pouvoir_achat-003",
+        "base": "priorite",
+        "interventions": [
+          "D00"
+        ],
+        "position": 3
+      },
+      {
+        "id": "arthaud-pouvoir_achat-004",
+        "base": "annonce",
+        "interventions": [
+          "D01"
+        ],
+        "position": 4
+      }
+    ],
+    "immigration": [
+      {
+        "id": "arthaud-immigration-001",
+        "base": "aucune",
+        "interventions": [
+          "D00"
+        ],
+        "position": 1
+      },
+      {
+        "id": "arthaud-immigration-002",
+        "base": "annonce",
+        "interventions": [
+          "D00",
+          "D02"
+        ],
+        "position": 2
+      },
+      {
+        "id": "arthaud-immigration-003",
+        "base": "aucune",
+        "interventions": [
+          "D00"
+        ],
+        "position": 3
+      }
+    ],
+    "ecologie_energie": [
+      {
+        "id": "arthaud-ecologie_energie-001",
+        "base": "annonce",
+        "interventions": [
+          "D01"
+        ],
+        "position": 1
+      }
+    ],
+    "europe_international_defense": [
+      {
+        "id": "arthaud-europe_international_defense-001",
+        "base": "annonce",
+        "interventions": [
+          "D00",
+          "D01"
+        ],
+        "position": 1
+      },
+      {
+        "id": "arthaud-europe_international_defense-002",
+        "base": "annonce",
+        "interventions": [
+          "D00",
+          "D01"
+        ],
+        "position": 2
+      }
+    ]
+  }
+}

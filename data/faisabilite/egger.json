@@ -1,0 +1,314 @@
+[
+ {
+  "proposition": "egger-institutions_democratie-001",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "Un référendum organisé sur proposition du Premier ministre sans vote préalable des assemblées relève de l'art. 11 ; l'art. 89 exige un vote des deux assemblées en termes identiques avant le référendum.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 (référendum sur proposition du Gouvernement pendant les sessions, déclaration devant chaque assemblée suivie d'un débat) et art. 89 (révision votée en termes identiques par les deux assemblées puis approuvée par référendum ; ou Congrès à la majorité des trois cinquièmes) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'usage de l'art. 11 pour réviser la Constitution, hors procédure de l'art. 89, fait l'objet d'un débat ; le Conseil s'est déclaré incompétent pour contrôler une loi adoptée par référendum.",
+   "fondement": "Constitution, art. 11 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 62-20 DC du 6 novembre 1962 lue (site du Conseil constitutionnel ; identifiant CONSTEXT000017665198 confirmé par OpenLegi) : le Conseil se déclare incompétent pour se prononcer sur une loi adoptée par référendum, expression directe de la souveraineté nationale ; cohérent avec « débattu » (le débat sur l'usage de l'art. 11 pour réviser la Constitution n'est pas tranché par ce texte).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Le Gouvernement doit faire une déclaration devant chaque assemblée, suivie d'un débat (art. 11) ; la compatibilité du délai d'une semaine n'a pas été établie.",
+   "fondement": "Constitution, art. 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 al. 2 (déclaration du Gouvernement devant chaque assemblée suivie d'un débat) ; cohérent avec « indéterminé » (aucun délai en jours fixé par l'article).",
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le programme (p. 7) : inscrire ces principes dans la Constitution « exige de réviser l'article 89, et nous proposons de le faire par la voie de l'article 11 », voie présentée comme exceptionnelle.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "egger-institutions_democratie-018",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Engagement personnel du candidat ; aucun texte identifié ne prévoit un tel engagement ni ne lui attache d'effet juridique sur l'exercice du mandat.",
+   "fondement": "Constitution, art. 5",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 5 : aucune disposition sur un engagement notarié du candidat ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 5",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 5. Recherche OpenLegi (titres, « tirage au sort » et sujets voisins) sans rapport avec un engagement notarié ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "L'engagement est pris pendant la campagne ; le candidat ne fixe pas d'autre délai.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "egger-institutions_democratie-019",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "La nomination du Premier ministre relève d'un décret du Président de la République, non soumis à contreseing.",
+   "fondement": "Constitution, art. 8, al. 1, et art. 19",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 8 al. 1 (le Président nomme le Premier ministre) et art. 19 (cet acte n'est pas contresigné) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; le Gouvernement reste responsable devant l'Assemblée nationale et sa mission n'est limitée par aucun texte.",
+   "fondement": "Constitution, art. 8, 20 et 49",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 8, 20 (le Gouvernement détermine et conduit la politique de la nation) et 49 (responsabilité devant l'Assemblée nationale) ; aucun texte lu ne limite la mission du Gouvernement. Recherche OpenLegi (titres, « rémunération membres du Gouvernement ») sans rapport ; aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Le Président en exercice a été proclamé élu à compter du 14 mai 2022 pour cinq ans : son mandat expire au plus tard le 13 mai 2027 à minuit, avant la date annoncée.",
+   "fondement": "Décision n° 2022-197 PDR du 27 avril 2022 ; Constitution, art. 6 et 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm",
+   "archive_url": "http://web.archive.org/web/20261212234947/https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 2022-197 PDR lue : M. Macron proclamé élu « à compter du 14 mai 2022 à 0 heure » ; Constitution, art. 6 et 7 lus. Ancien : indetermine ; nouveau : oui.",
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "délai passé de indetermine à oui : la décision 2022-197 PDR (lue) fixe le début du mandat en cours au 14 mai 2022"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "egger-institutions_democratie-020",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "Un projet de loi modifiant le code général des collectivités territoriales peut être soumis au référendum de l'art. 11 s'il relève de l'organisation des pouvoirs publics ; une loi organique peut aussi être requise (art. 72-1).",
+   "fondement": "Constitution, art. 11 et 72-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 (projet de loi sur l'organisation des pouvoirs publics) et art. 72-1 al. 2 (référendum local décisionnel « dans les conditions prévues par la loi organique ») ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'art. 72-1 renvoie à une loi organique le référendum local décisionnel ; la conformité d'une démocratie directe communale instituée par loi référendaire aux art. 3 et 72-1 n'a pas été tranchée.",
+   "fondement": "Constitution, art. 3, 11 et 72-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 3, 11 et 72-1 ; cohérent avec « débattu » ; aucune décision trouvée sur ce point.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Le délai dépend de la convention entre la commune et l'État, dont le contenu n'est pas précisé.",
+   "fondement": "Constitution, art. 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 : aucune règle de délai ; cohérent avec « indéterminé » (dépend de la convention commune-État, non précisée).",
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "egger-institutions_democratie-021",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "La convocation de référendums sur projets de loi relève de l'art. 11 ; le Conseil constitutionnel veille à la régularité des opérations (art. 60).",
+   "fondement": "Constitution, art. 11 et 60",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 et art. 60 (le Conseil constitutionnel veille à la régularité des opérations de référendum et en proclame les résultats) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'usage de l'art. 11 pour réviser la Constitution, hors procédure de l'art. 89, fait l'objet d'un débat ; le Conseil s'est déclaré incompétent pour contrôler une loi adoptée par référendum.",
+   "fondement": "Constitution, art. 11 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 62-20 DC du 6 novembre 1962 lue (site du Conseil constitutionnel ; identifiant CONSTEXT000017665198 confirmé par OpenLegi) : le Conseil se déclare incompétent pour se prononcer sur une loi adoptée par référendum, expression directe de la souveraineté nationale ; cohérent avec « débattu » (le débat sur l'usage de l'art. 11 pour réviser la Constitution n'est pas tranché par ce texte).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La procédure de l'art. 11 précède le scrutin ; le 9 octobre 2027 est un samedi, ce qui n'a pas été examiné au regard des usages d'organisation des scrutins.",
+   "fondement": "Constitution, art. 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 : aucune règle sur le jour de la semaine ; le 9 octobre 2027 est un samedi ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "« Ces textes sont la réforme de l'article 89 de la constitution [...] et la réforme du code des collectivités territoriales » soumis à référendum « conformément à l'article 11 de la Constitution ».",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ }
+]

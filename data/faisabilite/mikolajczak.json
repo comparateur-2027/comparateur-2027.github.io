@@ -1,0 +1,2582 @@
+[
+  {
+    "proposition": "mikolajczak-institutions_democratie-001",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "L'art. 7 prévoit l'élection à la majorité absolue des suffrages exprimés, avec un second tour, et l'art. 6 fixe le mandat à cinq ans, renouvelable une fois consécutivement ; le jugement majoritaire et un mandat unique de sept ans supposent de réviser ces articles.",
+      "fondement": "Constitution, art. 6, 7 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 6 (cinq ans, pas plus de deux mandats consécutifs), art. 7 (majorité absolue, second tour) et art. 89 lus, cohérents avec le constat. Page du programme relue : « jugement majoritaire, pour un mandat unique de sept ans », aucun texte à modifier précisé.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "L'élection du chef de l'État relève du droit constitutionnel national.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "L'art. 89 n'exclut de la révision que l'atteinte à l'intégrité du territoire et la forme républicaine du Gouvernement ; aucun obstacle n'a été identifié.",
+      "fondement": "Constitution, art. 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 89 lu : seules l'atteinte à l'intégrité du territoire et la forme républicaine du Gouvernement échappent à la révision ; cohérent avec le constat. Recherche de décision contraire (OpenLegi, 23/12) : deux recherches (« référendum article 11 révision de la Constitution… », « pouvoir constituant dérivé limites de la révision… ») sans décision pertinente dans les premiers résultats ; décisions lues sur conseil-constitutionnel.fr : 92-312 DC (cons. 19 et 34 : hors les limites de l'art. 89 et des périodes où la révision est interdite, le pouvoir constituant est souverain et peut déroger à une règle ou à un principe de valeur constitutionnelle) et 62-20 DC (cons. 2 à 5 : la loi adoptée par référendum est l'expression directe de la souveraineté nationale). Aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "non",
+      "justification": "« Il ou elle est élu au jugement majoritaire, pour un mandat unique de sept ans » : la page ne mentionne ni la Constitution ni une révision.",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-institutions_democratie-002",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "L'art. 8 fait dépendre l'entrée en fonction du Gouvernement de la seule nomination par le Président de la République, et l'art. 49, al. 1, dispose que le Premier ministre « engage » la responsabilité du Gouvernement sur son programme ; un vote sollicité juste après la nomination peut être lu comme une application de cet article, tandis qu'un vote conditionnant l'entrée en fonction suppose une révision selon l'art. 89.",
+      "fondement": "Constitution, art. 8, 49 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Constitution, art. 8, 49 et 89 lus. Art. 8 (oublié) : le Premier ministre et les autres membres du Gouvernement entrent en fonction par leur nomination par le Président de la République, sans vote ; il pèse en faveur d'une révision si le vote conditionne l'entrée en fonction elle-même. Valeur « indetermine » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 49 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 49 et 89 lus. Recherche de décision contraire (OpenLegi, 23/12) : « responsabilité du Gouvernement investiture déclaration de politique générale article 49 nomination du Premier ministre » dans les titres (3 409 résultats en mode « un des mots », 4 affichés) : aucune décision pertinente parmi les titres affichés ; aucune décision faisant obstacle identifiée (recherche peu discriminante).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "art. 8 de la Constitution (lu), oublié, ajouté : l'entrée en fonction dépend aujourd'hui de la seule nomination ; valeur indetermine maintenue, comme glucksmann-institutions_democratie-002"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-institutions_democratie-003",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "L'art. 49 prévoit une motion de censure adoptée à la majorité des membres de l'Assemblée nationale ; exiger la désignation d'une majorité de remplacement modifie le texte constitutionnel.",
+      "fondement": "Constitution, art. 49 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 49 al. 2 (motion adoptée « à la majorité des membres composant l'Assemblée ») et art. 89 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 49 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 49 et 89 lus. Recherche de décision contraire (OpenLegi, 23/12) : deux recherches (« référendum article 11 révision de la Constitution… », « pouvoir constituant dérivé limites de la révision… ») sans décision pertinente dans les premiers résultats ; décisions lues sur conseil-constitutionnel.fr : 92-312 DC (cons. 19 et 34 : hors les limites de l'art. 89 et des périodes où la révision est interdite, le pouvoir constituant est souverain et peut déroger à une règle ou à un principe de valeur constitutionnelle) et 62-20 DC (cons. 2 à 5 : la loi adoptée par référendum est l'expression directe de la souveraineté nationale). Aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "non",
+      "justification": "« Une motion de censure constructive permet à l'Assemblée de renverser le gouvernement » : la page ne mentionne ni la Constitution ni une révision.",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-institutions_democratie-004",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "Le régime électoral des assemblées parlementaires relève de la loi ; l'art. 24 fixe à 577 au plus le nombre de députés, élus au suffrage direct.",
+      "fondement": "Constitution, art. 24 et 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 24 (577 députés au plus, élus au suffrage direct) et art. 34 (régime électoral des assemblées parlementaires fixé par la loi) lus. Page du programme relue : scrutin mixte, partie des sièges à la proportionnelle nationale, partie en circonscription ; aucun texte précisé.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Le mode de scrutin des élections nationales relève de la compétence nationale.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; la loi doit respecter le suffrage universel, égal et secret et le plafond de 577 députés.",
+      "fondement": "Constitution, art. 3 et 24",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 3 (suffrage universel, égal et secret) et art. 24 (577 députés au plus) lus. Recherche de décision contraire (OpenLegi, 23/12) : « mode de scrutin élection des députés représentation proportionnelle égalité devant le suffrage pluralisme » (4 résultats). Décision 2010-618 DC lue (cons. 34 et 38) : la loi fixe le régime électoral des assemblées locales ; l'organe délibérant local doit être élu sur des bases essentiellement démographiques ; aucune des 4 décisions ne porte sur un scrutin à deux voix pour l'Assemblée nationale (2013-667 DC, 2003-468 DC et 2015-717 DC non lues en détail) ; aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-institutions_democratie-005",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "L'art. 24 prévoit que les députés sont élus au suffrage direct et l'art. 3 que le suffrage est universel, égal et secret ; l'attribution de sièges à des citoyens tirés au sort suppose de réviser ces articles.",
+      "fondement": "Constitution, art. 3, 24 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 3 (suffrage direct ou indirect, universel, égal et secret), art. 24 (députés au suffrage direct, Sénat au suffrage indirect) et art. 89 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "L'art. 89 n'exclut de la révision que l'atteinte à l'intégrité du territoire et la forme républicaine du Gouvernement ; aucun obstacle n'a été identifié. Le nombre de sièges attribués par tirage au sort varierait avec la proportion de votes blancs, dans la limite de 577 députés fixée par l'art. 24.",
+      "fondement": "Constitution, art. 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 89 et art. 24 (577 députés au plus) lus ; la compatibilité du tirage au sort avec les principes de l'art. 3 relève de la révision elle-même. Recherche de décision contraire (OpenLegi, 23/12) : deux recherches (« référendum article 11 révision de la Constitution… », « pouvoir constituant dérivé limites de la révision… ») sans décision pertinente dans les premiers résultats ; décisions lues sur conseil-constitutionnel.fr : 92-312 DC (cons. 19 et 34 : hors les limites de l'art. 89 et des périodes où la révision est interdite, le pouvoir constituant est souverain et peut déroger à une règle ou à un principe de valeur constitutionnelle) et 62-20 DC (cons. 2 à 5 : la loi adoptée par référendum est l'expression directe de la souveraineté nationale). Aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "non",
+      "justification": "« une part des sièges, correspondant à la proportion de votes blancs, est attribuée à des citoyennes et citoyens tirés au sort » : la page ne mentionne ni la Constitution ni une révision.",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-institutions_democratie-006",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "L'art. 24 dispose que le Sénat est élu au suffrage indirect ; la composition du Sénat par tirage au sort parmi les élus locaux suppose de réviser cet article.",
+      "fondement": "Constitution, art. 24 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 3 (suffrage direct ou indirect, universel, égal et secret), art. 24 (députés au suffrage direct, Sénat au suffrage indirect) et art. 89 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "L'art. 89 n'exclut de la révision que l'atteinte à l'intégrité du territoire et la forme républicaine du Gouvernement ; aucun obstacle n'a été identifié.",
+      "fondement": "Constitution, art. 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 89 lu. Recherche de décision contraire (OpenLegi, 23/12) : deux recherches (« référendum article 11 révision de la Constitution… », « pouvoir constituant dérivé limites de la révision… ») sans décision pertinente dans les premiers résultats ; décisions lues sur conseil-constitutionnel.fr : 92-312 DC (cons. 19 et 34 : hors les limites de l'art. 89 et des périodes où la révision est interdite, le pouvoir constituant est souverain et peut déroger à une règle ou à un principe de valeur constitutionnelle) et 62-20 DC (cons. 2 à 5 : la loi adoptée par référendum est l'expression directe de la souveraineté nationale). Aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "non",
+      "justification": "« Le Sénat est composé de représentants tirés au sort parmi les élus locaux » : la page ne mentionne ni la Constitution ni une révision.",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-001",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les impositions de toutes natures relèvent de la loi (art. 34) ; la suppression de deux taxes locales et la création d'une taxe unique relèvent des lois de finances et du code général des impôts.",
+      "fondement": "Constitution, art. 34 et 47 ; code général des impôts",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (assiette, taux et recouvrement des impositions de toutes natures) et art. 47 lus ; partie du fondement non lue ici : code général des impôts (connecteur OpenLegi bloqué le 22/12/2026 (limite de requêtes PISTE, reprise dans plus de 8 h) et Légifrance renvoie 403 en brut). Page du programme relue : « Une taxe Territoire, unique et progressive, remplace la taxe d'habitation et la taxe foncière » ; pas de délai ni de texte précisé.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "La fiscalité directe locale relève de la compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; il a admis le remplacement de la taxe professionnelle (2009) et celui de la part départementale de la taxe foncière (2019). Les ressources propres des collectivités doivent garder une part déterminante dans leurs ressources ; l'effet de la nouvelle taxe sur cette part n'est pas précisé.",
+      "fondement": "Constitution, art. 72-2 ; décision n° 2009-599 DC du 29 décembre 2009, cons. 61 à 64, 75 et 76 ; décision n° 2019-796 DC du 27 décembre 2019, cons. 24 et 34 à 37",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2019/2019796DC.htm",
+      "archive_url": "http://web.archive.org/web/20261108232501/https://www.conseil-constitutionnel.fr/decision/2019/2019796DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Valeur gardée ; le constat cite les deux décisions qui ont admis le remplacement d'impôts locaux.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-23"
+  },
+  {
+    "proposition": "mikolajczak-education-001",
+    "vehicule": {
+      "valeur": "reglementaire",
+      "constat": "Les programmes et le contenu du socle commun sont fixés par voie réglementaire ; la loi fixe les principes fondamentaux de l'enseignement.",
+      "fondement": "Constitution, art. 34 et 37 ; code de l'éducation",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+      "archive_url": "https://web.archive.org/web/20230313201138/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Code de l'éducation, art. L122-1-1 lu (OpenLegi) : « les éléments de ce socle commun et les modalités de son acquisition progressive sont fixés par décret, après avis du Conseil supérieur des programmes » ; soutient la voie réglementaire. Avant (22/12) : non_lu.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Le contenu de l'enseignement relève de la responsabilité des États membres.",
+      "fondement": "TFUE, art. 165, § 1",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "archive_url": "http://web.archive.org/web/20250429231032/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 165 § 1 lu (respect de la responsabilité des États membres pour le contenu de l'enseignement et l'organisation du système éducatif), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-securite_justice-001",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "Les magistrats du parquet sont nommés après un simple avis de la formation du Conseil supérieur de la magistrature compétente à leur égard, et le garde des sceaux prend les sanctions disciplinaires après avis ; une indépendance complète à l'égard du ministère suppose de réviser l'art. 65, le statut relevant d'une loi organique.",
+      "fondement": "Constitution, art. 64 et 65 ; décision n° 2017-680 QPC du 8 décembre 2017, cons. 8 à 11",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2017/2017680QPC.htm",
+      "archive_url": "http://web.archive.org/web/20250211092420/https://www.conseil-constitutionnel.fr/decision/2017/2017680QPC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 64 et art. 65 (al. 4 à 7 : simple avis de la formation du CSM compétente pour les parquetiers, nominations et sanctions) lus ; décision 2017-680 QPC cons. 8 à 11 lus : décrets de nomination pris sur proposition du garde des sceaux après avis du CSM (art. 28 de l'ordonnance de 1958) et sanction prise par le garde des sceaux après avis (art. 66). Le cons. 9 rattache l'indépendance du parquet à une conciliation avec l'art. 20 ; une partie des règles contestées relève de la loi organique (ordonnance de 1958). Page du programme relue : « les magistrats du parquet seront complètement indépendants du ministère de la Justice » ; aucun texte précisé.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Le Conseil constitutionnel juge conforme l'organisation actuelle, qui concilie l'indépendance de l'autorité judiciaire et les prérogatives du Gouvernement (art. 20) ; la révision de la Constitution lèverait cet obstacle textuel.",
+      "fondement": "Décision n° 2017-680 QPC du 8 décembre 2017, cons. 9 et 14 ; Constitution, art. 20, 64 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2017/2017680QPC.htm",
+      "archive_url": "http://web.archive.org/web/20250211092420/https://www.conseil-constitutionnel.fr/decision/2017/2017680QPC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Alignement sur villepin-securite_justice-008 (indépendance du parquet par une révision, même décision lue) : la décision 2017-680 QPC juge conforme l'organisation actuelle, elle ne s'oppose pas à une révision qui la modifierait. Avant : debattu. Valeur : debattu → aucun_identifie.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "obstacle passé de debattu à aucun_identifie : la mesure étant qualifiée en révision, la décision 2017-680 QPC n'y fait plus obstacle, même analyse que villepin-securite_justice-008 ; véhicule maintenu (art. 65 : simple avis du Conseil supérieur de la magistrature)"
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "non",
+      "justification": "« les magistrats du parquet seront complètement indépendants du ministère de la Justice » : la page ne mentionne ni la Constitution ni une révision.",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-004",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "Des conditions et des objectifs attachés aux aides publiques aux entreprises relèvent de la loi pour les obligations commerciales et, selon l'aide, des lois de finances.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (obligations civiles et commerciales, impositions) lu, cohérent avec le constat. Page du programme relue : conditions ex ante et ex post pour les aides ; pas de véhicule précisé.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Les aides aux entreprises sont soumises au contrôle des aides d'État ; une condition d'activité en France est à apprécier au regard de l'interdiction des discriminations fondées sur la nationalité et de la liberté d'établissement.",
+      "fondement": "TFUE, art. 18, 49 et 107",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 18 (non-discrimination en raison de la nationalité), art. 49 (liberté d'établissement) et art. 107 § 1 (aides d'État) lus, cohérents avec le constat ; valeur indetermine maintenue.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Une exclusion automatique des aides après une condamnation peut être lue comme une punition, que le juge doit prononcer (2010-6/7 QPC, cons. 4 et 5, à propos d'une incapacité électorale) ; à l'inverse, la loi permet déjà à l'administration de refuser certaines aides après un procès-verbal relevant des infractions comme le travail dissimulé, pour cinq ans au plus et selon la gravité des faits (code du travail, art. L. 8272-1). Aucune décision portant sur des conditions d'octroi d'aides n'a été identifiée.",
+      "fondement": "DDHC, art. 4 et 8 ; décision n° 2010-6/7 QPC du 11 juin 2010, cons. 4 et 5 ; code du travail, art. L. 8272-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2010/20106_7QPC.htm",
+      "archive_url": "http://web.archive.org/web/20250316125059/https://www.conseil-constitutionnel.fr/decision/2010/20106_7QPC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Code du travail, art. L. 8272-1 lu (OpenLegi) : l'administration peut déjà refuser certaines aides publiques, pour cinq ans au plus et selon la gravité des faits, à l'auteur d'un travail illégal constaté par procès-verbal. Seconde position ajoutée ; la décision 2010-6/7 QPC reste citée par analogie. Valeur « debattu » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "seconde position ajoutée à l'obstacle : l'art. L. 8272-1 du code du travail (lu) prévoit déjà un refus d'aides, modulé selon la gravité ; valeur debattu maintenue"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-005",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le texte ne précise pas si la coordination avec les élus et la priorité aux friches relèvent d'une loi (aménagement, libre administration des collectivités) ou de dispositions réglementaires.",
+      "fondement": "Constitution, art. 34 et 37",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 et 37 lus ; valeur indetermine maintenue. Page du programme relue : « en coordination avec les élus, en priorité sur les friches industrielles » ; aucun texte ni véhicule précisé.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée. Les collectivités s'administrent librement dans les conditions prévues par la loi.",
+      "fondement": "Constitution, art. 72",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 72 al. 3 (libre administration « dans les conditions prévues par la loi ») lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-006",
+    "vehicule": {
+      "valeur": "reglementaire",
+      "constat": "Le champ des activités soumises au contrôle des investissements étrangers est défini par un décret en Conseil d'État, dans les domaines que fixe l'art. L. 151-3 du code monétaire et financier (ordre public, sécurité publique, défense nationale).",
+      "fondement": "Code monétaire et financier, art. L. 151-3",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026",
+      "archive_url": "https://web.archive.org/web/20250124011127/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_confirmation",
+        "note": "Code monétaire et financier, art. L151-3 lu (OpenLegi) : l'autorisation préalable vise les investissements étrangers dans les activités relevant de l'ordre public, de la sécurité publique ou de la défense nationale, et « un décret en Conseil d'État définit la nature des activités » concernées. Avant : « précisé par voie réglementaire sur la base du code monétaire et financier ». Après : constat précisé (décret en Conseil d'État, dans les domaines fixés par la loi) ; valeur « reglementaire » maintenue. L'art. R151-3 n'a pas été lu (sa version affichée est en vigueur différée).",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "Le règlement (UE) 2026/1386, applicable à partir du 17 janvier 2028 à la place du règlement (UE) 2019/452, impose à chaque État membre un mécanisme de filtrage des investissements étrangers, que des dispositions nationales peuvent compléter ; les critères d'examen comprennent les technologies critiques, les données sensibles, les médias et la sécurité alimentaire. Le règlement 2019/452 permet déjà ce filtrage pour des motifs de sécurité ou d'ordre public.",
+      "fondement": "Règlement (UE) 2026/1386, art. 3, 19, 30 et 31 ; règlement (UE) 2019/452, art. 3 et 4",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1386/oj",
+      "archive_url": "https://web.archive.org/web/20260903171015/https://eur-lex.europa.eu/eli/reg/2026/1386/oj",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Règlement (UE) 2026/1386 du 17 juin 2026 lu (art. 3, 19, 30 et 31) : il abroge le règlement (UE) 2019/452 au 17 janvier 2028 et impose à chaque État membre un mécanisme de filtrage, que des dispositions nationales peuvent compléter. Avant : seul le règlement 2019/452 était cité. Valeur « compatible » maintenue. Actualité vérifiée au 23/12/2026 : règlement (UE) 2026/1386 relu (art. 30, § 1 : abrogation du règlement (UE) 2019/452 avec effet au 17 janvier 2028, § 2 et 3 : dispositions transitoires ; art. 31 : application à partir du 17 janvier 2028, certaines dispositions dès le 16 juillet 2026 ; règle équivalente : art. 3, § 1, et art. 19) et règlement délégué (UE) 2026/2565 lu (art. 1er : il ne remplace que l'annexe du règlement (UE) 2019/452), art. 3 et 4 de ce dernier inchangés jusqu'au 17 janvier 2028.",
+        "date": "2026-12-23"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée. La loi fixe les règles concernant la liberté, le pluralisme et l'indépendance des médias.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (« la liberté, le pluralisme et l'indépendance des médias » relèvent de la loi) lu. Recherche de décision contraire (OpenLegi, 23/12) : « investissements étrangers autorisation préalable liberté d'entreprendre » (3 résultats). L'extrait lu de la décision 2017-749 DC mentionne seulement le contrôle des investissements étrangers que les États peuvent conserver ; 2016-741 DC et 2000-436 DC (extraits) portent sur d'autres objets ; aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "texte oublié : le règlement (UE) 2026/1386 (lu) remplace le règlement 2019/452 au 17 janvier 2028 ; valeur compatible maintenue"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-europe_international_defense-001",
+    "vehicule": {
+      "valeur": "accord_international",
+      "constat": "Les accords commerciaux de l'Union sont négociés par la Commission sur autorisation du Conseil ; leur suspension fait l'objet d'une décision du Conseil.",
+      "fondement": "TFUE, art. 207 et 218, § 9",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E218",
+      "archive_url": "https://web.archive.org/web/20260222083435/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E218",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE (publications.europa.eu) : art. 207 § 3 (négociation par la Commission sur autorisation du Conseil), art. 218 § 2, 3, 6 et § 9 (décision du Conseil sur proposition de la Commission pour suspendre l'application d'un accord) lus, cohérents avec le constat. Page du programme relue : mécanismes de défense commerciale de l'Union rendus plus réactifs, traités de libre-échange « suspendus, ou renégociés ».",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "renegociation_necessaire",
+      "constat": "La politique commerciale relève de la compétence exclusive de l'Union ; l'introduction de clauses de sauvegarde et la suspension ou la renégociation d'accords de libre-échange dépendent de décisions des institutions de l'Union.",
+      "fondement": "TFUE, art. 207 et 218",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+      "archive_url": "https://web.archive.org/web/20251018092314/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E207",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 207 (politique commerciale commune) et art. 218 lus ; art. 3 § 1, e) lu (compétence exclusive de l'Union pour la politique commerciale commune), qui porte le terme « exclusive » du constat. Cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 53 et 88-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 53 (traités de commerce ratifiés ou approuvés en vertu d'une loi) et art. 88-1 lus. Pas de recherche ciblée : affectation de recettes par la loi de finances, ou mesure relevant du droit de l'Union (droits de douane, mécanisme d'ajustement carbone, clause de sauvegarde, traités) et couverte par le critère droit_ue ; aucune décision nationale comparable repérée sans recherche.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "oui",
+      "justification": "« les traités de libre-échange sont donc suspendus, ou renégociés » et « Les mécanismes de défense commerciale de l'Union européenne sont rendus plus réactifs ».",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-europe_international_defense-002",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Les droits du tarif douanier commun sont fixés par le Conseil sur proposition de la Commission ; leur modification relève des procédures de l'Union, sans catégorie nationale correspondante.",
+      "fondement": "TFUE, art. 28 et 31",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E031",
+      "archive_url": "http://web.archive.org/web/20251210213617/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E031",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE (publications.europa.eu) : art. 28 § 1 (tarif douanier commun) et art. 31 (« Les droits du tarif douanier commun sont fixés par le Conseil, sur proposition de la Commission ») lus, cohérents avec le constat. Page du programme relue : « des prix minimum d'importation sont instaurés grâce à des droits de douane calés sur les coûts de production européens », avec « coordination au niveau européen » ; pas de texte précisé. Valeur indetermine maintenue.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "renegociation_necessaire",
+      "constat": "L'union douanière comporte un tarif douanier commun dans les relations avec les pays tiers ; des droits de douane propres à un État membre ne sont pas prévus, et un prix minimum d'importation suppose une décision de l'Union.",
+      "fondement": "TFUE, art. 28, 30 et 31",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E028",
+      "archive_url": "http://web.archive.org/web/20250609115019/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E028",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 28 § 1 (union douanière, tarif douanier commun dans les relations avec les pays tiers), art. 30 et 31 lus ; art. 3 § 1, a) lu (compétence exclusive pour l'union douanière). Cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 88-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 88-1 lu. Pas de recherche ciblée : affectation de recettes par la loi de finances, ou mesure relevant du droit de l'Union (droits de douane, mécanisme d'ajustement carbone, clause de sauvegarde, traités) et couverte par le critère droit_ue ; aucune décision nationale comparable repérée sans recherche.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "partiel",
+      "justification": "« Un rapport de force face au statu quo législatif international est assumé, le temps des négociations » et « coordination au niveau européen » ; la page ne dit pas que le tarif douanier commun serait modifié.",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-001",
+    "vehicule": {
+      "valeur": "loi_organique",
+      "constat": "La composition et les règles de fonctionnement du Conseil économique, social et environnemental sont fixées par une loi organique.",
+      "fondement": "Constitution, art. 69 et 71",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 71 (composition du CESE et règles de fonctionnement fixées par loi organique, 233 membres au plus) et art. 69 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Le Conseil constitutionnel a admis que le Conseil économique, social et environnemental consulte des citoyens tirés au sort pour éclairer ses avis, et qu'ils participent à ses commissions pour une mission déterminée, en nombre limité (2020-812 DC, § 8 à 11 et 23 à 27) ; une chambre permanente de 150 personnes tirées au sort va au-delà des dispositifs examinés. Si ces personnes étaient membres du Conseil, le plafond de 233 membres (art. 71) s'appliquerait.",
+      "fondement": "Décision n° 2020-812 DC du 14 janvier 2021, § 8 à 11 et 23 à 27 ; Constitution, art. 69, 70 et 71",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2021/2020812DC.htm",
+      "archive_url": "https://web.archive.org/web/20261104045046/https://www.conseil-constitutionnel.fr/decision/2021/2020812DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Décision 2020-812 DC lue (§ 8 à 11 et 23 à 27) : la consultation de citoyens tirés au sort organisée par le Conseil économique, social et environnemental est conforme si elle éclaire ce Conseil dans son rôle consultatif, et les personnes tirées au sort ne peuvent être qu'une part limitée des membres d'une commission, pour une mission déterminée. Avant : seul le plafond de 233 membres (art. 71) était cité. Valeur « debattu » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "décision oubliée : 2020-812 DC (lue) encadre la participation de citoyens tirés au sort aux travaux du CESE ; elle remplace le seul argument du plafond de 233 membres ; valeur debattu maintenue"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-002",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "L'art. 69 donne au Conseil économique, social et environnemental un rôle consultatif, et l'art. 10 réserve au Président de la République la demande de nouvelle délibération d'une loi, que le Parlement ne peut refuser ; un veto d'une chambre citoyenne obligeant le Parlement à réexaminer une loi n'est pas prévu par la Constitution.",
+      "fondement": "Constitution, art. 10, 24, 69 et 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 10 al. 2 (nouvelle délibération demandée par le Président de la République, qui « ne peut être refusée »), art. 24, art. 69 (rôle consultatif du CESE) et art. 89 lus ; aucune disposition ne prévoit un veto d'une chambre citoyenne. Page du programme relue : « droit de veto sur les lois votées, afin d'obliger le réexamen d'une loi contraire aux orientations » ; la page ne parle pas de révision.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "L'art. 89 n'exclut de la révision que l'atteinte à l'intégrité du territoire et la forme républicaine du Gouvernement ; aucun obstacle n'a été identifié.",
+      "fondement": "Constitution, art. 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 89 lu. Recherche de décision contraire (OpenLegi, 23/12) : deux recherches (« référendum article 11 révision de la Constitution… », « pouvoir constituant dérivé limites de la révision… ») sans décision pertinente dans les premiers résultats ; décisions lues sur conseil-constitutionnel.fr : 92-312 DC (cons. 19 et 34 : hors les limites de l'art. 89 et des périodes où la révision est interdite, le pouvoir constituant est souverain et peut déroger à une règle ou à un principe de valeur constitutionnelle) et 62-20 DC (cons. 2 à 5 : la loi adoptée par référendum est l'expression directe de la souveraineté nationale). Aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "non",
+      "justification": "« droit de veto sur les lois votées, afin d'obliger le réexamen d'une loi » : la page ne mentionne ni la Constitution ni une révision.",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-003",
+    "vehicule": {
+      "valeur": "reglementaire",
+      "constat": "La page confie ces conventions au Conseil économique, social et environnemental, que la loi organique autorise déjà à organiser des consultations, à son initiative ou à la demande du Premier ministre ou du président d'une assemblée ; aucune loi nouvelle n'est identifiée comme nécessaire.",
+      "fondement": "Constitution, art. 69 et 70 ; ordonnance n° 58-1360 du 29 décembre 1958, art. 4-3, d'après la décision n° 2020-812 DC, § 8 et 9",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2021/2020812DC.htm",
+      "archive_url": "https://web.archive.org/web/20261104045046/https://www.conseil-constitutionnel.fr/decision/2021/2020812DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Page du programme relue : les conventions sont organisées par le Conseil économique, social et environnemental, et non par le Gouvernement. Décision 2020-812 DC lue (§ 8 et 9) : la loi organique permet déjà à ce Conseil d'organiser des consultations, à son initiative ou à la demande du Premier ministre ou des présidents des assemblées. Valeur « reglementaire » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 20 et 21",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 20 et 21 lus. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "constat du véhicule corrigé d'après la page du programme : l'organisateur est le CESE, non le Gouvernement ; valeur reglementaire maintenue"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-004",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les impositions de toutes natures relèvent de la loi (art. 34) ; le remplacement des taxes carbone existantes et la fixation d'un prix relèvent des lois de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (impositions de toutes natures) et art. 47 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "La directive sur la taxation de l'énergie fixe des niveaux minima et permet des niveaux supérieurs. Pour les installations soumises aux quotas d'émission, la Cour de justice s'oppose à une taxe visant spécifiquement les bénéficiaires de quotas gratuits et neutralisant leur effet ; la page du programme prévoit d'éviter la double taxation avec ces quotas.",
+      "fondement": "Directive 2003/96/CE, art. 4 et 5 ; CJUE, 16 avril 2026, Nitrogénművek, C-519/24 ; directive 2003/87/CE, art. 30 sexies, § 3",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2003/96/oj",
+      "archive_url": "https://web.archive.org/web/20221006050030/https://eur-lex.europa.eu/eli/dir/2003/96/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Directive 2003/87/CE consolidée, art. 30 sexies, § 3, et arrêt CJUE C-519/24 du 16 avril 2026 (dispositif) lus : articulation avec le système d'échange de quotas, laissée de côté à la confirmation. Page relue : la taxe agit « en complément » des quotas européens, « en évitant la double taxation ». Valeur « compatible » maintenue. Actualité vérifiée au 23/12/2026 : règlement (UE) 2024/795 lu (art. 9 : il ne modifie que l'art. 10 bis, § 8, de la directive 2003/87/CE, par un alinéa sur le Fonds pour l'innovation), art. 30 sexies, § 3, non modifié.",
+        "date": "2026-12-23"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Le Conseil constitutionnel admet une taxe sur les énergies fossiles visant à réduire les émissions, mais a censuré en 2009 une contribution carbone dont les exemptions totales, notamment celles d'installations soumises aux quotas européens, créaient une rupture caractérisée de l'égalité devant les charges publiques ; la page prévoit une taxe « quel que soit » l'utilisateur, tout en évitant la double taxation avec ces quotas, sans en préciser les modalités.",
+      "fondement": "Décision n° 2009-599 DC du 29 décembre 2009, cons. 80 à 83",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2009/2009599DC.htm",
+      "archive_url": "http://web.archive.org/web/20241008210602/https://www.conseil-constitutionnel.fr/decision/2009/2009599DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Décision 2009-599 DC relue (cons. 80 à 83) et page du programme relue. Avant : le constat disait que les exemptions n'étaient pas précisées ; après : la page prévoit une taxe pour tous les utilisateurs, en évitant la double taxation avec les quotas européens, point en cause en 2009. Valeur « debattu » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Plusieurs lois de finances annuelles peuvent intervenir d'ici 2030.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution art. 47 lu (lois de finances annuelles) ; la mesure vise « à l'horizon 2030 » et la page relue dit « en visant a minima 100€/tCO2e à horizon 2030 » : plusieurs lois de finances (2028 à 2030) peuvent intervenir dans le mandat.",
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "droit de l'Union : quotas d'émission et arrêt C-519/24 (lus), oubliés, ajoutés ; obstacle : constat complété d'après la page (taxe pour tous les utilisateurs, sans double taxation avec les quotas) ; valeurs maintenues"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-pouvoir_achat-001",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "La redistribution du produit d'une imposition aux ménages sous forme d'un versement mensuel relève des lois de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 et art. 47 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Le versement aux ménages du produit d'une taxe nationale relève de la compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Recherche de décision contraire (OpenLegi, 23/12) : « contribution carbone taxe énergies fossiles égalité devant les charges publiques Charte de l'environnement » dans les titres (aucun résultat pertinent). Décision 2009-599 DC (cons. 80 à 83) lue : elle porte sur les exemptions de la contribution carbone, non sur la redistribution du produit aux ménages ; aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-005",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "L'affectation d'une part du produit d'une taxe à un organisme et la création de prêts à taux zéro relèvent des lois de finances ; la création d'une caisse suppose aussi une loi.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (impositions, catégories d'établissements publics) et art. 47 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Des prêts à taux zéro financés par des ressources publiques peuvent constituer des aides d'État selon leurs bénéficiaires, qui ne sont pas tous précisés.",
+      "fondement": "TFUE, art. 107",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 107 § 1 lu (aides d'État selon leur effet sur les échanges), cohérent avec le constat ; valeur indetermine maintenue.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : affectation de recettes par la loi de finances, ou mesure relevant du droit de l'Union (droits de douane, mécanisme d'ajustement carbone, clause de sauvegarde, traités) et couverte par le critère droit_ue ; aucune décision nationale comparable repérée sans recherche.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-006",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le mécanisme d'ajustement carbone aux frontières est fixé par un règlement de l'Union ; son extension relève des procédures législatives européennes, sans catégorie nationale correspondante.",
+      "fondement": "Règlement (UE) 2023/956, art. 2 ; TFUE, art. 192",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/956/oj",
+      "archive_url": "https://web.archive.org/web/20251210061716/https://eur-lex.europa.eu/eli/reg/2023/956/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Règlement (UE) 2023/956 art. 2 (champ : marchandises de l'annexe I) et TFUE art. 192 § 1 (procédure législative ordinaire) lus, cohérents avec le constat. Valeur indetermine maintenue. Page du programme relue : « en cohérence avec le mécanisme d'ajustement carbone aux frontières déjà développé à l'échelle de l'UE » ; la page ne dit pas si la mesure est nationale ou européenne. Actualité vérifiée au 23/12/2026 : règlement (UE) 2025/2083 lu (art. 1er : l'art. 2 est modifié aux § 3 et 3 ter, l'art. 3 aux points 15 et 31, l'art. 2 bis de minimis est inséré ; l'art. 2, § 1, et l'art. 3, § 1, point a), ne sont pas modifiés ; annexe I : un seul code NC remplacé), constat inchangé.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "renegociation_necessaire",
+      "constat": "Le règlement (UE) 2023/956 s'applique aux marchandises de son annexe I ; taxer d'autres produits à la douane suppose de modifier le règlement, un droit propre à un État membre n'étant pas prévu par l'union douanière.",
+      "fondement": "Règlement (UE) 2023/956, art. 2 ; TFUE, art. 28 et 30",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/956/oj",
+      "archive_url": "https://web.archive.org/web/20251210061716/https://eur-lex.europa.eu/eli/reg/2023/956/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Règlement (UE) 2023/956 art. 2 § 1 (marchandises de l'annexe I) et TFUE art. 28 et 30 lus ; art. 3 § 1, a) lu. Cohérent avec le constat. Actualité vérifiée au 23/12/2026 : règlement (UE) 2025/2083 lu (art. 1er : l'art. 2 est modifié aux § 3 et 3 ter, l'art. 3 aux points 15 et 31, l'art. 2 bis de minimis est inséré ; l'art. 2, § 1, et l'art. 3, § 1, point a), ne sont pas modifiés ; annexe I : un seul code NC remplacé), constat inchangé.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 88-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 88-1 lu. Pas de recherche ciblée : affectation de recettes par la loi de finances, ou mesure relevant du droit de l'Union (droits de douane, mécanisme d'ajustement carbone, clause de sauvegarde, traités) et couverte par le critère droit_ue ; aucune décision nationale comparable repérée sans recherche.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "non",
+      "justification": "« en cohérence avec le mécanisme d'ajustement carbone aux frontières déjà développé à l'échelle de l'UE » : la page ne mentionne aucune modification du règlement européen.",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-education-003",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le texte ne précise pas si l'orientation des missions des centres d'information et d'orientation relève de la loi (code de l'éducation) ou de dispositions réglementaires.",
+      "fondement": "Code de l'éducation",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+      "archive_url": "https://web.archive.org/web/20230313201138/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Code de l'éducation lu par recherche « centres d'information et d'orientation » (21 articles trouvés ; 4 lus : D341-6, D331-28, D934-1, R241-21) : les CIO sont mentionnés dans des articles réglementaires, le statut de leurs personnels renvoyant à un décret (D934-1) ; aucun article lu ne fixe leurs missions par la loi ou par décret, l'indétermination est donc maintenue. Les 17 autres articles trouvés n'ont pas été lus. Avant (22/12) : non_lu.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Le contenu de l'enseignement et l'organisation du système éducatif relèvent de la responsabilité des États membres.",
+      "fondement": "TFUE, art. 165, § 1",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "archive_url": "http://web.archive.org/web/20250429231032/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 165 § 1 lu (respect de la responsabilité des États membres pour le contenu de l'enseignement et l'organisation du système éducatif), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-travail_retraites-001",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le texte ne précise pas si l'augmentation des capacités de formation passe par la loi de finances, par la loi ou par des conventions entre l'État et les opérateurs de compétences.",
+      "fondement": "Code du travail",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050",
+      "archive_url": "https://web.archive.org/web/20250426214943/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Code du travail, art. L6332-1 lu (OpenLegi, version du 27/06/2026) : les missions des opérateurs de compétences sont fixées par la loi (I) et ils peuvent conclure des conventions avec l'État et les régions (II) ; le programme ne précise pas le véhicule, l'indétermination est maintenue. Avant (22/12) : non_lu.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Le droit de l'Union laisse aux États membres la responsabilité du contenu et de l'organisation de la formation professionnelle.",
+      "fondement": "TFUE, art. 166, § 1",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E166",
+      "archive_url": "http://web.archive.org/web/20250404004757/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E166",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 166 § 1 lu (respect de la responsabilité des États membres pour le contenu et l'organisation de la formation professionnelle), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-travail_retraites-002",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le texte ne précise pas si la réservation d'une part des certifications relève de la loi (code du travail) ou des règles de l'organisme concerné.",
+      "fondement": "Code du travail",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050",
+      "archive_url": "https://web.archive.org/web/20250426214943/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Code du travail, art. L6123-5 lu (OpenLegi) : les missions de France compétences sont fixées par la loi, dont l'établissement du répertoire national des certifications (8°) ; aucun passage lu ne traite d'une part réservée de certifications, l'indétermination est maintenue. Point relevé : la version lue (14.0, du 21/02/2026) porte l'état « ABROGE_DIFF » avec fin de vigueur au 01/01/2027, le texte qui lui succède n'a pas été recherché. Avant (22/12) : non_lu.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "L'Union respecte la responsabilité des États membres pour le contenu et l'organisation de la formation professionnelle.",
+      "fondement": "TFUE, art. 166, § 1",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E166",
+      "archive_url": "http://web.archive.org/web/20250404004757/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E166",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 166 § 1 lu (respect de la responsabilité des États membres pour le contenu et l'organisation de la formation professionnelle), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-travail_retraites-003",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le texte ne précise pas si l'accompagnement par le conseil en évolution professionnelle et la validation des acquis de l'expérience relèvent de la loi ou de dispositions réglementaires.",
+      "fondement": "Code du travail",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050",
+      "archive_url": "https://web.archive.org/web/20250426214943/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Code du travail, art. L6111-6 lu (OpenLegi) : le conseil en évolution professionnelle est prévu par la loi, son offre de service définie par un cahier des charges arrêté par le ministre chargé de la formation professionnelle ; la validation des acquis de l'expérience (code du travail, partie VI livre IV) n'a pas été lue. L'indétermination est maintenue. Avant (22/12) : non_lu.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "L'Union respecte la responsabilité des États membres pour le contenu et l'organisation de la formation professionnelle.",
+      "fondement": "TFUE, art. 166, § 1",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E166",
+      "archive_url": "http://web.archive.org/web/20250404004757/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E166",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 166 § 1 lu (respect de la responsabilité des États membres pour le contenu et l'organisation de la formation professionnelle), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-education-004",
+    "vehicule": {
+      "valeur": "reglementaire",
+      "constat": "Les diplômes de l'enseignement agricole et leurs référentiels sont fixés par voie réglementaire.",
+      "fondement": "Code rural et de la pêche maritime ; code de l'éducation",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367",
+      "archive_url": "https://web.archive.org/web/20250224100347/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071367",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Code rural et de la pêche maritime, art. D811-138 lu (OpenLegi) : chaque spécialité du brevet de technicien supérieur agricole est créée par arrêté du ministre chargé de l'agriculture, avec son référentiel de diplôme en annexe ; code de l'éducation, art. D341-42 lu (diplôme national du brevet des élèves de l'enseignement agricole). Les textes des autres diplômes (bac professionnel, CAP, brevet professionnel) n'ont pas été lus. Avant (22/12) : non_lu.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Le contenu de l'enseignement relève de la responsabilité des États membres.",
+      "fondement": "TFUE, art. 165, § 1",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "archive_url": "http://web.archive.org/web/20250429231032/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 165 § 1 lu (respect de la responsabilité des États membres pour le contenu de l'enseignement et l'organisation du système éducatif), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-sante-001",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "Le statut général des autorités administratives indépendantes est fixé par la loi du 20 janvier 2017, dont une annexe, de niveau législatif, en liste les autorités ; une nouvelle autorité y serait inscrite par la loi.",
+      "fondement": "Loi n° 2017-55 du 20 janvier 2017, art. 1er ; Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_confirmation",
+        "note": "Loi n° 2017-55 du 20 janvier 2017, art. 1er lu (OpenLegi) : ses titres Ier à IV constituent le statut général des autorités administratives indépendantes « dont la liste est annexée à la présente loi » ; art. 2 lu (sans lien avec la création). Avant : « instituée par la loi, qui fixe aussi sa composition et ses attributions ». Après : seule la liste annexée à la loi est établie par le texte lu ; composition et attributions non lues. Valeur « loi_ordinaire » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "La page vise par exemple de grands travaux autoroutiers ; les projets ayant des incidences notables sur l'environnement suivent une procédure d'autorisation et d'évaluation prévue par le droit de l'Union, avec laquelle l'articulation d'un pouvoir de suspension n'a pas été établie.",
+      "fondement": "Directive 2011/92/UE, art. 1er, 2 et 8 (évaluation des incidences)",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2011/92/oj",
+      "archive_url": "https://web.archive.org/web/20250715211424/https://eur-lex.europa.eu/eli/dir/2011/92/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Page du programme relue : les projets suspendus sont par exemple de « grands travaux autoroutiers », donc des projets au sens de la directive 2011/92/UE (art. 1er, 2 et 8 lus). Même analyse que rohou-ecologie_energie-001. Avant : sans_objet (politique de santé, TFUE, art. 168, § 7). Valeur : sans_objet → indetermine.",
+        "date": "2026-12-23"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Un pouvoir de suspendre des projets confié à une autorité indépendante soulève la question de la répartition des compétences entre le Gouvernement, qui détermine et conduit la politique de la nation, et le Premier ministre, qui exerce le pouvoir réglementaire.",
+      "fondement": "Constitution, art. 20 et 21",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 20 (le Gouvernement détermine et conduit la politique de la nation) et art. 21 (le Premier ministre exerce le pouvoir réglementaire) lus, cohérents avec la question posée ; aucune décision sur ce point lue, valeur debattu cohérente.",
+        "date": "2026-12-22"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "droit de l'Union passé de sans_objet à indetermine : la page (relue) vise des projets de travaux, soumis à la directive 2011/92/UE (lue), même analyse que rohou-ecologie_energie-001"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-agriculture-001",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "La dérogation par décret à l'interdiction des néonicotinoïdes (art. L. 253-8 du code rural) a été censurée par la décision 2025-891 DC ; l'art. 6 de la loi d'urgence agricole, jugé conforme sous réserves par la décision 2026-914 DC, prévoit des dérogations autorisées par l'ANSES, abrogées trois ans après la promulgation ; la page vise les « dérogations d'urgence » (art. 53 du règlement 1107/2009) sans dire si leur fin passe par la loi ou par la pratique administrative.",
+      "fondement": "Code rural, art. L. 253-8 ; décisions 2025-891 DC (cons. 83) et 2026-914 DC (cons. 39 s.) ; règlement (CE) n° 1107/2009, art. 53",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025891DC.htm",
+      "archive_url": "http://web.archive.org/web/20261128211822/https://www.conseil-constitutionnel.fr/decision/2025/2025891DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_confirmation",
+        "note": "Décision 2026-914 DC du 14 août 2026 lue sur conseil-constitutionnel.fr (cons. 39 et dispositif, art. 2) : l'art. 6 de la loi d'urgence agricole insère aux II ter à II quinquies de l'art. L. 253-8 du code rural un régime de dérogations aux néonicotinoïdes autorisées par l'ANSES, abrogé trois ans après la promulgation, jugé conforme sous réserves. Avant (22/12) : « la dérogation par décret (II ter) a été censurée par 2025-891 DC ». Après : état postérieur ajouté ; valeur « indetermine » maintenue (la page ne dit pas si la fin des dérogations passe par la loi ou par la pratique administrative). La promulgation et l'état en vigueur du texte n'ont pas été vérifiés. Actualité vérifiée au 23/12/2026 : règlement (UE) 2026/1120 lu (art. 1er : il ne modifie que l'annexe III du règlement (CE) n° 1107/2009, liste de coformulants), article cité inchangé.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "Le règlement permet à un État membre, sans l'y obliger, d'autoriser un produit en urgence pour 120 jours au plus ; la Cour de justice juge que cette faculté ne permet pas de déroger à une interdiction expresse de l'Union visant des semences traitées.",
+      "fondement": "Règlement (CE) n° 1107/2009, art. 53, § 1 ; CJUE, 19 janvier 2023, Pesticide Action Network Europe, C-162/21",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1107/oj",
+      "archive_url": "https://web.archive.org/web/20251126181104/https://eur-lex.europa.eu/eli/reg/2009/1107/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Arrêt CJUE C-162/21 du 19 janvier 2023 lu (points 30 à 54 et dispositif), oublié : l'art. 53, § 1, ne permet pas de déroger, pour des semences traitées, à une interdiction expresse de l'Union. Valeur « compatible » maintenue. Actualité vérifiée au 23/12/2026 : règlement (UE) 2026/1120 lu (art. 1er : il ne modifie que l'annexe III du règlement (CE) n° 1107/2009, liste de coformulants), article cité inchangé.",
+        "date": "2026-12-23"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle à la fin de dérogations n'a été identifiée ; le Conseil a censuré une dérogation à l'interdiction des néonicotinoïdes pour méconnaissance du droit de vivre dans un environnement équilibré et respectueux de la santé (art. 1er de la Charte de l'environnement).",
+      "fondement": "Décision n° 2025-891 DC du 7 août 2025, cons. 83",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025891DC.htm",
+      "archive_url": "http://web.archive.org/web/20261128211822/https://www.conseil-constitutionnel.fr/decision/2025/2025891DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Décision 2025-891 DC lue : cons. 68 (II ter de l'art. L. 253-8 permettant de déroger par décret à l'interdiction des néonicotinoïdes), cons. 73 et 74 (limites du législateur au regard de l'art. 1er de la Charte), cons. 79 à 83 (dérogation privée de garanties légales, contraire à la Constitution). Elle censure une dérogation, elle ne fait pas obstacle à sa suppression ; cohérent avec le constat. Recherche de décision contraire (OpenLegi, 23/12) : décision 2026-914 DC trouvée par la recherche « taxe grande distribution… » et lue (cons. 39 à 51 sur l'art. 6) ; décision 2025-891 DC lue le 22/12 : le Conseil examine, sous l'angle des art. 1er et 2 de la Charte de l'environnement, des dérogations à l'interdiction des néonicotinoïdes ; ces décisions encadrent les dérogations mais ne s'opposent pas à leur suppression ; aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "arrêt C-162/21 (lu), oublié, ajouté : il limite les dérogations d'urgence et va dans le sens de la mesure ; valeur compatible maintenue"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-sante-002",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "La prise en charge intégrale d'un bilan de prévention relève des lois de financement de la sécurité sociale, qui fixent les objectifs de dépenses.",
+      "fondement": "Constitution, art. 34 et 47-1 ; code de la sécurité sociale",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (lois de financement de la sécurité sociale : objectifs de dépenses) et art. 47-1 lus ; partie du fondement non lue : code de la sécurité sociale (connecteur OpenLegi bloqué le 22/12/2026 (limite de requêtes PISTE, reprise dans plus de 8 h) et Légifrance renvoie 403 en brut). Page du programme relue : bilan « entièrement pris en charge ».",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "L'Union respecte la responsabilité des États membres pour l'organisation des services de santé et des soins médicaux.",
+      "fondement": "TFUE, art. 168, § 7",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E168",
+      "archive_url": "http://web.archive.org/web/20251025152752/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E168",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 168 § 7 lu (action de l'Union menée dans le respect des responsabilités des États membres pour la politique de santé et l'organisation des services de santé), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-sante-003",
+    "vehicule": {
+      "valeur": "reglementaire",
+      "constat": "La page vise tous les programmes de formation initiale et continue, au titre du socle commun ; les éléments du socle commun et les programmes d'enseignement sont fixés par voie réglementaire, les principes fondamentaux de l'enseignement relevant de la loi.",
+      "fondement": "Constitution, art. 34 et 37 ; code de l'éducation, art. L. 122-1-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Page du programme relue : « intégrée dans tous les programmes de formation initiale et continue, au titre du socle commun de connaissances et compétences ». Avant : le constat ne visait que la formation des professionnels de santé. Code de l'éducation, art. L. 122-1-1, lu le 23/12 pour education-001 (socle commun fixé par décret). Valeur « reglementaire » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Le contenu de l'enseignement relève de la responsabilité des États membres.",
+      "fondement": "TFUE, art. 165, § 1",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "archive_url": "http://web.archive.org/web/20250429231032/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 165 § 1 lu (respect de la responsabilité des États membres pour le contenu de l'enseignement et l'organisation du système éducatif), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "constat du véhicule corrigé d'après la page : la mesure vise tous les programmes de formation, et non ceux des professionnels de santé ; valeur maintenue"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-sante-004",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "Une interdiction de publicité pour des produits alimentaires met en cause les garanties fondamentales pour l'exercice des libertés publiques et le régime des obligations commerciales, qui relèvent de la loi.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (garanties fondamentales pour l'exercice des libertés publiques ; obligations civiles et commerciales) lu, cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "La directive 2010/13/UE permet à un État d'édicter des règles plus strictes pour les fournisseurs de services de médias relevant de sa compétence ; une interdiction visant aussi la presse, l'affichage ou les services d'autres États membres est à apprécier au regard de la libre circulation.",
+      "fondement": "Directive 2010/13/UE, art. 4 ; TFUE, art. 34 et 36",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2010/13/oj",
+      "archive_url": "https://web.archive.org/web/20260213071627/https://eur-lex.europa.eu/eli/dir/2010/13/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Directive 2010/13/UE art. 4 § 1 (règles plus strictes pour les fournisseurs relevant de la compétence de l'État, conformes au droit de l'Union) et art. 9 § 1 lus ; TFUE art. 34 et 36 lus. Cohérent avec le constat ; valeur indetermine maintenue. Texte lu : version publiée au CELEX 32010L0013 (la directive a été modifiée en 2018, modifications non lues). Actualité vérifiée au 23/12/2026 : règlement (UE) 2024/1083 lu (art. 28 : seul l'art. 30 ter de la directive 2010/13/UE est supprimé) ; directive (UE) 2018/1808 lue (hors période, art. 4, 9 et 20, § 2, remplacés en 2018 : art. 4, § 1, règles plus strictes pour les fournisseurs relevant de la compétence de l'État ; art. 20, § 2, trente minutes), article cité inchangé.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Le Conseil constitutionnel a admis l'interdiction de la publicité pour le tabac et une limitation de celle pour l'alcool, en relevant pour cette dernière que la publicité n'était pas prohibée de façon générale et absolue (90-283 DC, cons. 11 et 29) ; aucune décision portant sur une interdiction générale visant des produits alimentaires n'a été identifiée.",
+      "fondement": "Décision n° 90-283 DC du 8 janvier 1991 ; DDHC, art. 4 et 11",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/1991/90283DC.htm",
+      "archive_url": "http://web.archive.org/web/20251102123744/https://www.conseil-constitutionnel.fr/decision/1991/90283DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Décision 90-283 DC (cons. 11 et 29, lue à la confirmation). Constat précisé pour distinguer la mesure de villepin-sante-009, limitée à la publicité visant les enfants et les jeunes. Valeur « debattu » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "constat précisé : la mesure est une interdiction générale, ce qui la distingue de villepin-sante-009 (publicité visant les enfants et les jeunes) ; valeurs maintenues"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-sante-005",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "Le message sanitaire précisant que « l'abus d'alcool est dangereux pour la santé » est imposé par la loi pour les publicités en faveur des boissons alcooliques ; le remplacer suppose de modifier cet article de loi.",
+      "fondement": "Code de la santé publique, art. L. 3323-4",
+      "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049070860",
+      "archive_url": "https://web.archive.org/web/20240702224441/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049070860",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Code de la santé publique, art. L. 3323-4 lu (OpenLegi) : le message « l'abus d'alcool est dangereux pour la santé » est fixé par la loi elle-même. Avant : indetermine, le code n'ayant pas été lu. Valeur : indetermine → loi_ordinaire.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Le règlement (UE) n° 1169/2011 permet à un État membre d'exiger des mentions obligatoires complémentaires pour des catégories de denrées pour des motifs de santé publique, selon la procédure de notification de son art. 45 ; son application à un message sanitaire sur l'alcool n'a pas été établie.",
+      "fondement": "Règlement (UE) n° 1169/2011, art. 39",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj",
+      "archive_url": "https://web.archive.org/web/20261216024543/https://eur-lex.europa.eu/eli/reg/2011/1169/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Règlement (UE) n° 1169/2011 art. 39 § 1 (mentions obligatoires complémentaires pour des catégories de denrées, pour motif de protection de la santé publique) et art. 45 (notification préalable, délai de trois mois) lus ; l'art. 41 ne vise que les ingrédients des boissons alcoolisées. L'application à un message sanitaire sur l'alcool n'est pas établie par ces textes : valeur indetermine maintenue. Actualité vérifiée au 23/12/2026 : règlement délégué (UE) 2024/2512 lu (il ne modifie que l'annexe II, point 10, du règlement (UE) n° 1169/2011, applicable depuis le 1er avril 2025), art. 39 et 45 inchangés.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "véhicule passé de indetermine à loi_ordinaire : le message est fixé par l'art. L. 3323-4 du code de la santé publique (lu)"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-sante-006",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "La fixation d'un prix minimum de vente et l'encadrement des marges relèvent de la loi pour le régime des obligations commerciales.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (obligations civiles et commerciales) lu, cohérent avec le constat. Page du programme relue : prix minimum de 0,5 € pour 10 g d'alcool pur, marges « strictement encadrées ».",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "La Cour de justice a jugé que les art. 34 et 36 TFUE s'opposent à un prix minimum par unité d'alcool lorsqu'une augmentation des droits d'accise, moins restrictive des échanges, permet d'atteindre le même objectif de santé ; l'appréciation revient au juge national.",
+      "fondement": "CJUE, 23 décembre 2015, Scotch Whisky Association, C-333/14",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62014CJ0333",
+      "archive_url": "https://web.archive.org/web/20251219195802/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62014CJ0333",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Arrêt C-333/14 (23 décembre 2015), dispositif points 1 à 3 lus : les art. 34 et 36 TFUE s'opposent à un prix minimum par unité d'alcool lorsqu'une mesure moins restrictive comme l'augmentation des droits d'accise peut atteindre l'objectif ; il revient à la juridiction nationale de vérifier. Cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Un prix minimum et un encadrement des marges touchent la liberté d'entreprendre, que le législateur peut limiter pour la protection de la santé ; pour les marges, le Conseil constitutionnel a admis un encadrement limité à certains produits et a censuré un mécanisme large et renouvelable sans limite, en Nouvelle-Calédonie. Aucune décision portant sur un prix minimum de l'alcool n'a été identifiée.",
+      "fondement": "DDHC, art. 4 ; décisions n° 90-283 DC du 8 janvier 1991, cons. 14 et 29, et n° 2019-774 QPC du 12 avril 2019, § 13 à 21 et 33 à 38",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/1991/90283DC.htm",
+      "archive_url": "http://web.archive.org/web/20251102123744/https://www.conseil-constitutionnel.fr/decision/1991/90283DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Décision 2019-774 QPC lue (§ 13 à 21 et 29 à 38), oubliée pour la partie « marges » ; déjà citée pour dupont-aignan-pouvoir_achat-002. Valeur « debattu » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "décision 2019-774 QPC (lue), oubliée, ajoutée pour l'encadrement des marges ; valeur debattu maintenue"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-agriculture-002",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "Inscrire l'alimentation durable dans la Constitution suppose une révision selon l'art. 89.",
+      "fondement": "Constitution, art. 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 89 lu. Page du programme relue : « L'alimentation durable devient un droit structurant, inscrit dans la Constitution ».",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "L'art. 89 n'exclut de la révision que l'atteinte à l'intégrité du territoire et la forme républicaine du Gouvernement ; aucun obstacle n'a été identifié.",
+      "fondement": "Constitution, art. 89",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 89 lu. Recherche de décision contraire (OpenLegi, 23/12) : deux recherches (« référendum article 11 révision de la Constitution… », « pouvoir constituant dérivé limites de la révision… ») sans décision pertinente dans les premiers résultats ; décisions lues sur conseil-constitutionnel.fr : 92-312 DC (cons. 19 et 34 : hors les limites de l'art. 89 et des périodes où la révision est interdite, le pouvoir constituant est souverain et peut déroger à une règle ou à un principe de valeur constitutionnelle) et 62-20 DC (cons. 2 à 5 : la loi adoptée par référendum est l'expression directe de la souveraineté nationale). Aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22",
+    "annonce": {
+      "valeur": "oui",
+      "justification": "« L'alimentation durable devient un droit structurant, inscrit dans la Constitution ».",
+      "source_lue": true,
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "proposition": "mikolajczak-pouvoir_achat-002",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Le financement de versements mensuels aux foyers relève des lois de finances ou de financement de la sécurité sociale ; la généralisation du dispositif suppose une loi.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34, art. 47 et art. 37-1 (expérimentations) lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Une aide sociale aux consommateurs est compatible avec le marché intérieur si elle est accordée sans discrimination liée à l'origine des produits ; les critères de conventionnement des commerces ne sont pas précisés.",
+      "fondement": "TFUE, art. 107, § 2, a)",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 107 § 2, a) lu (aides à caractère social aux consommateurs individuels, sans discrimination liée à l'origine des produits), cohérent avec le constat ; valeur indetermine maintenue.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée. La loi peut prévoir des expérimentations pour un objet et une durée limités.",
+      "fondement": "Constitution, art. 34 et 37-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 et art. 37-1 (dispositions expérimentales « pour un objet et une durée limités ») lus. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-agriculture-003",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "La sécurisation du foncier agricole relève de la loi pour le régime de la propriété, et le soutien financier aux collectivités et aux exploitations des lois de finances.",
+      "fondement": "Constitution, art. 34 ; code rural et de la pêche maritime",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (régime de la propriété, principes fondamentaux) lu ; partie du fondement non lue : code rural (connecteur OpenLegi bloqué le 22/12/2026 (limite de requêtes PISTE, reprise dans plus de 8 h) et Légifrance renvoie 403 en brut).",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Une aide à l'installation de fermes et aux structures de transformation est soumise au contrôle des aides d'État selon ses bénéficiaires et ses montants, qui ne sont pas précisés.",
+      "fondement": "TFUE, art. 107",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 107 § 1 lu, cohérent avec le constat ; valeur indetermine maintenue.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-agriculture-004",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le texte ne précise pas si la clause de sauvegarde est une mesure nationale ou une décision de l'Union ; elle toucherait des produits de pays tiers (politique commerciale, art. 207 TFUE) et des produits d'autres États membres (art. 34 et 36 TFUE).",
+      "fondement": "TFUE, art. 34, 36 et 207",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E036",
+      "archive_url": "http://web.archive.org/web/20251125200755/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E036",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 34, 36 (restrictions justifiées par la santé, sous conditions) et 207 (politique commerciale commune) lus, cohérents avec le constat. Page du programme relue : « clause de sauvegarde sanitaire » sans précision sur son échelon. Valeur indetermine maintenue.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Une restriction à l'importation justifiée par la protection de la santé est admise par l'art. 36 TFUE sous conditions ; pour les pays tiers, la politique commerciale relève de la compétence exclusive de l'Union.",
+      "fondement": "TFUE, art. 34, 36 et 207",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E036",
+      "archive_url": "http://web.archive.org/web/20251125200755/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E036",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 34, 36 et 207 lus, cohérents avec le constat ; valeur indetermine maintenue.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34 et 88-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 et 88-1 lus. Pas de recherche ciblée : affectation de recettes par la loi de finances, ou mesure relevant du droit de l'Union (droits de douane, mécanisme d'ajustement carbone, clause de sauvegarde, traités) et couverte par le critère droit_ue ; aucune décision nationale comparable repérée sans recherche.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-agriculture-005",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "La transparence imposée aux distributeurs et l'encadrement des marges relèvent de la loi pour le régime des obligations commerciales (code de commerce).",
+      "fondement": "Constitution, art. 34 ; code de commerce",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379",
+      "archive_url": "https://web.archive.org/web/20251230223123/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379/",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Code de commerce lu (OpenLegi) : art. L441-1 (obligations de communication des conditions générales de vente, de niveau législatif, sanction administrative) et art. L410-2 (prix librement déterminés « sauf dans les cas où la loi en dispose autrement » ; décret en Conseil d'État possible dans les seuls cas de monopole ou de difficultés d'approvisionnement, et mesures temporaires de crise) : soutient la voie législative pour un encadrement des marges. Avant (22/12) : non_lu.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "La directive (UE) 2019/633 permet aux États membres d'introduire des règles plus strictes sur les pratiques commerciales déloyales, à condition qu'elles soient compatibles avec le marché intérieur ; l'effet d'un encadrement des marges sur les échanges n'a pas été établi.",
+      "fondement": "Directive (UE) 2019/633, art. 9, § 1 ; TFUE, art. 34",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2019/633/oj",
+      "archive_url": "https://web.archive.org/web/20231023155241/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A32019L0633",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Directive (UE) 2019/633 art. 9 § 1 lu (règles nationales plus strictes permises si compatibles avec le marché intérieur) ; TFUE art. 34 lu. Cohérent avec le constat ; valeur indetermine maintenue.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Le Conseil constitutionnel a admis, en Nouvelle-Calédonie, un encadrement des marges commerciales limité à certains produits et l'obligation de déclarer des marges à l'administration sans les rendre publiques ; il a censuré un mécanisme large et renouvelable sans limite. Les conditions de la mesure (produits, durée, publicité des données) ne sont pas précisées.",
+      "fondement": "Décision n° 2019-774 QPC du 12 avril 2019, § 12 à 27 et 33 à 38 ; DDHC, art. 4",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2019/2019774QPC.htm",
+      "archive_url": "http://web.archive.org/web/20241008180129/https://www.conseil-constitutionnel.fr/decision/2019/2019774QPC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Décision 2019-774 QPC lue (§ 12 à 27 et 29 à 38). Avant : « aucune décision portant sur un encadrement des marges de la distribution n'a été identifiée », ce qui était inexact. Valeur « debattu » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "affirmation inexacte retirée : la décision 2019-774 QPC (lue) porte sur l'encadrement et la déclaration des marges ; valeur debattu maintenue"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-education-005",
+    "vehicule": {
+      "valeur": "reglementaire",
+      "constat": "Les programmes de l'école primaire sont fixés par voie réglementaire ; la loi fixe les principes fondamentaux de l'enseignement.",
+      "fondement": "Constitution, art. 34 et 37",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 et 37 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Le contenu de l'enseignement relève de la responsabilité des États membres.",
+      "fondement": "TFUE, art. 165, § 1",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "archive_url": "http://web.archive.org/web/20250429231032/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "TFUE art. 165 § 1 lu (respect de la responsabilité des États membres pour le contenu de l'enseignement et l'organisation du système éducatif), cohérent avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-agriculture-006",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "Une obligation de repas végétariens en restauration collective, notamment scolaire, relève de la loi pour les principes fondamentaux de la libre administration des collectivités territoriales et de leurs compétences.",
+      "fondement": "Constitution, art. 34 et 72",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (libre administration des collectivités, principes fondamentaux) et art. 72 lus, cohérents avec le constat.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Le nombre de repas végétariens relève du droit national ; favoriser les produits locaux dans les achats publics de restauration collective est à concilier avec l'égalité de traitement et la non-discrimination des opérateurs économiques, selon des modalités non précisées.",
+      "fondement": "Directive 2014/24/UE, art. 18, § 1",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2014/24/oj",
+      "archive_url": "https://web.archive.org/web/20220622042111/https://eur-lex.europa.eu/eli/dir/2014/24/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Directive 2014/24/UE, art. 18, § 1 lu, oublié : la restauration collective publique passe par des marchés, où les opérateurs sont traités sans discrimination. Avant : sans_objet. Valeur : sans_objet → indetermine. Actualité vérifiée au 23/12/2026 : règlement délégué (UE) 2025/2152 lu (seuils des art. 4 et 13 abaissés à 5 404 000, 140 000 et 216 000 EUR, applicables depuis le 1er janvier 2026) et directive (UE) 2026/806 lue (art. 10 seul modifié, services de valorisation en résolution bancaire), art. 18, § 1, inchangé.",
+        "date": "2026-12-23"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée. Toute création ou extension de compétences augmentant les dépenses des collectivités est accompagnée de ressources déterminées par la loi.",
+      "fondement": "Constitution, art. 72-2",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 72-2 al. 4 lu (« Toute création ou extension de compétences ayant pour conséquence d'augmenter les dépenses des collectivités territoriales est accompagnée de ressources déterminées par la loi »). Recherche de décision contraire (OpenLegi, 23/12) : « menu végétarien restauration collective » (1 résultat) : décision 2021-825 DC (extrait lu), qui n'évoque le menu végétarien (art. 59 du projet de loi) que pour apprécier le lien d'autres dispositions avec le texte ; aucune décision faisant obstacle identifiée.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "droit de l'Union passé de sans_objet à indetermine : la préférence pour les produits locaux dans les achats publics relève de la directive 2014/24/UE (lue), même question que villepin-pouvoir_achat-006 et dupont-aignan-agriculture-006"
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-logement-001",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le texte ne précise pas si la simplification du partage d'habitat passe par la loi (code de la construction et de l'habitation) ou par des dispositions réglementaires.",
+      "fondement": "Code de la construction et de l'habitation",
+      "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096",
+      "archive_url": "http://web.archive.org/web/20230308172219/https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Code de la construction et de l'habitation lu par recherche « colocation » (10 articles trouvés ; 3 lus : L822-9, L442-8-1-2 de niveau législatif, D842-3 de niveau réglementaire) : le partage d'habitat est traité à la fois par des articles législatifs et réglementaires ; le programme ne dit pas lesquels seraient modifiés, l'indétermination est maintenue. Avant (22/12) : non_lu.",
+        "date": "2026-12-23"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+      "fondement": "Compétence nationale",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 lu. Pas de recherche ciblée : mesure réglementaire, expérimentation, conventions ou dispositif de financement sans enjeu constitutionnel propre identifié (message sanitaire, formation, orientation, soutien aux collectivités, expérimentation budgétaire).",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": null
+    },
+    "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-autres_sujets-001",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "Une autorisation parentale pour l'usage d'un service numérique par les mineurs relève de la loi pour les garanties fondamentales des libertés publiques.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution (conseil-constitutionnel.fr, texte en vigueur) : art. 34 (garanties fondamentales pour l'exercice des libertés publiques) lu. Page du programme relue : « soumis à une autorisation parentale » ; aucun texte précisé.",
+        "date": "2026-12-22"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Pour les prestataires établis dans un autre État membre, la Cour de justice s'oppose à une obligation pénale générale et abstraite visant à prévenir l'accès des mineurs à certains contenus, mais admet des mesures visant un service donné (directive sur le commerce électronique, art. 3, § 4) ; la mesure ne précise pas sur qui pèserait l'obligation, et le règlement sur les services numériques harmonise la protection des mineurs sur les plateformes en ligne.",
+      "fondement": "CJUE, grande chambre, 16 juin 2026, C-188/24 et C-190/24 ; directive 2000/31/CE, art. 3 ; règlement (UE) 2022/2065, art. 28",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62024CJ0188",
+      "archive_url": "https://web.archive.org/web/20260809011635/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62024CJ0188",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Arrêt CJUE C-188/24 et C-190/24 du 16 juin 2026 lu (dispositif), déjà cité pour attal-autres_sujets-001 et philippe-autres_sujets-006, oublié ici. La valeur reste « indetermine » car la mesure ne dit pas si l'obligation pèse sur les prestataires, ni sur quels services. Valeur « indetermine » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Le Conseil constitutionnel a censuré en août 2026 l'interdiction générale des réseaux sociaux aux moins de quinze ans, en relevant l'absence de prise en compte des risques propres à chaque service et d'autorisation par les parents, tout en admettant que la protection des mineurs peut justifier une limitation (2026-911 DC, § 9 à 18) ; la mesure vise un seul type de service et repose sur l'autorisation parentale. Les garanties sur la preuve de l'âge ne sont pas précisées.",
+      "fondement": "Décision n° 2026-911 DC du 14 août 2026, § 7 à 21 ; DDHC, art. 11",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2026/2026911DC.htm",
+      "archive_url": "http://web.archive.org/web/20261210000059/https://www.conseil-constitutionnel.fr/decision/2026/2026911DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Décision 2026-911 DC du 14 août 2026 lue (§ 7 à 21), déjà citée pour attal-autres_sujets-001 et philippe-autres_sujets-006, oubliée ici. Elle censure une interdiction générale, notamment parce que les parents ne pouvaient autoriser l'accès (§ 15) : la mesure, fondée sur l'autorisation parentale et limitée à un type de service, n'a pas le même objet. Valeur « debattu » maintenue.",
+        "date": "2026-12-23"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-22"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "textes oubliés ajoutés : arrêt C-188/24 et décision 2026-911 DC (lus), déjà cités pour attal-autres_sujets-001 et philippe-autres_sujets-006 ; valeurs maintenues, la mesure étant une autorisation parentale et non une interdiction"
+    },
+    "date_analyse": "2026-12-22"
+  }
+]

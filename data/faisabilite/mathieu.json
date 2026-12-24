@@ -1,0 +1,314 @@
+[
+ {
+  "proposition": "mathieu-institutions_democratie-002",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "Le candidat retient le référendum de l'art. 11 pour adopter une nouvelle Constitution, sans passer par la procédure de l'art. 89.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 (référendum sur proposition du Gouvernement pendant les sessions, déclaration devant chaque assemblée suivie d'un débat) et art. 89 (révision votée en termes identiques par les deux assemblées puis approuvée par référendum ; ou Congrès à la majorité des trois cinquièmes) ; cohérent. Art. 89 lu aussi : « La forme républicaine du Gouvernement ne peut faire l'objet d'une révision ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'usage de l'art. 11 pour réviser la Constitution, hors procédure de l'art. 89, fait l'objet d'un débat ; le Conseil s'est déclaré incompétent pour contrôler une loi adoptée par référendum.",
+   "fondement": "Constitution, art. 11 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 62-20 DC du 6 novembre 1962 lue (site du Conseil constitutionnel ; identifiant CONSTEXT000017665198 confirmé par OpenLegi) : le Conseil se déclare incompétent pour se prononcer sur une loi adoptée par référendum, expression directe de la souveraineté nationale ; cohérent avec « débattu » (le débat sur l'usage de l'art. 11 pour réviser la Constitution n'est pas tranché par ce texte).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat ne donne pas de calendrier d'ensemble.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "« écrire un nouveau texte [...] soumettre cette nouvelle Constitution au vote des Français » ; « Engager la procédure constitutionnelle de référendum prévue par l'article 11 ».",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "mathieu-institutions_democratie-005",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le support juridique de la convention (loi ou décret) n'est pas précisé par le candidat.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 et 37 ; aucun texte lu ne prévoit une convention citoyenne ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le texte rédigé est soumis ensuite au vote du peuple (art. 3) ; aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 3 : « La souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum » ; le texte rédigé est soumis ensuite au vote. Recherche OpenLegi (résumés, « tirage au sort, citoyens, souveraineté nationale ») : aucun résultat ; aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La durée de neuf mois est celle de la délibération, non un délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "mathieu-institutions_democratie-008",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "Le texte issu de la convention serait soumis au référendum de l'art. 11, sans passage par la procédure de l'art. 89.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 11 (référendum sur proposition du Gouvernement pendant les sessions, déclaration devant chaque assemblée suivie d'un débat) et art. 89 (révision votée en termes identiques par les deux assemblées puis approuvée par référendum ; ou Congrès à la majorité des trois cinquièmes) ; cohérent. Art. 89 lu aussi : « La forme républicaine du Gouvernement ne peut faire l'objet d'une révision ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'usage de l'art. 11 pour réviser la Constitution, hors procédure de l'art. 89, fait l'objet d'un débat ; le Conseil s'est déclaré incompétent pour contrôler une loi adoptée par référendum.",
+   "fondement": "Constitution, art. 11 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198",
+   "archive_url": "http://web.archive.org/web/20260324142535/https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017665198/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 62-20 DC du 6 novembre 1962 lue (site du Conseil constitutionnel ; identifiant CONSTEXT000017665198 confirmé par OpenLegi) : le Conseil se déclare incompétent pour se prononcer sur une loi adoptée par référendum, expression directe de la souveraineté nationale ; cohérent avec « débattu » (le débat sur l'usage de l'art. 11 pour réviser la Constitution n'est pas tranché par ce texte).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "« Engager la procédure constitutionnelle de référendum prévue par l'article 11 [...] se prononcent sur le texte issu des travaux à la fin ».",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "mathieu-institutions_democratie-015",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Acte personnel du Président ; l'art. 7 envisage la vacance de la Présidence « pour quelque cause que ce soit ».",
+   "fondement": "Constitution, art. 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 7 al. 4 (vacance de la Présidence « pour quelque cause que ce soit » : fonctions exercées provisoirement par le président du Sénat, « à l'exception de celles prévues aux articles 11 et 12 ») ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 7. Recherche OpenLegi (titres, « vacance de la Présidence de la République », « démission ») : décisions 2021-150 ORGA, 2012-122 ORGA, 2016-735 DC repérées par titre, sans rapport ; aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "La démission est prévue après l'accomplissement de la refonte, sans date.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "mathieu-institutions_democratie-016",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Les règles de l'élection dépendraient des dispositions transitoires de la nouvelle Constitution, non précisées.",
+   "fondement": "Constitution, art. 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 7 ; les règles de l'élection dépendraient de dispositions transitoires non précisées ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée ; la compatibilité avec les délais de l'art. 7 en cas de vacance n'a pas été examinée.",
+   "fondement": "Constitution, art. 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 7 (délais, et dernier alinéa : l'art. 89 ne peut s'appliquer durant la vacance) ; même recherche OpenLegi que pour mathieu-015 : aucune décision faisant obstacle identifiée ; la compatibilité des délais n'est pas examinée, comme le dit le constat.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Selon l'art. 7 actuel, le scrutin se tient vingt à trente-cinq jours après l'ouverture de la vacance, et ni l'art. 11 ni l'art. 89 ne peuvent être utilisés pendant celle-ci : la nouvelle Constitution devrait être en vigueur avant la démission pour que ses règles s'appliquent ; ses dispositions transitoires ne sont pas précisées.",
+   "fondement": "Constitution, art. 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 7 et 89 lus : pendant la vacance, les art. 11 et 12 ne peuvent être mis en œuvre par le président du Sénat et l'art. 89 est inapplicable. Point ajouté ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "règle de l'art. 7 sur la vacance (ni art. 11, ni art. 89) ajoutée au délai ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ }
+]

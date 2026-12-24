@@ -1,0 +1,135 @@
+[
+ {
+  "proposition": "philippot-europe_international_defense-001",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "La Constitution consacre la participation de la République à l'Union (art. 88-1) ; la sortie s'accompagne en pratique d'une révision du titre XV selon l'art. 89, la voie de l'art. 11 étant débattue.",
+   "fondement": "Constitution, art. 88-1 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 88-1 (« La République participe à l'Union européenne... ») et art. 89 ; TUE art. 50 §1 lu : le retrait se décide « conformément à [les] règles constitutionnelles » de l'État ; cohérent. Le rattachement au titre XV et l'incertitude sur l'art. 11 relèvent de l'analyse, non d'un texte lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le traité prévoit le retrait volontaire d'un État membre, par notification et négociation d'un accord de retrait.",
+   "fondement": "TUE, art. 50",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M050",
+   "archive_url": "http://web.archive.org/web/20240705173154/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016M050",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TUE art. 50 lu : §1 retrait volontaire, §2 notification au Conseil européen et accord de retrait, §3 fin de l'applicabilité des traités à l'entrée en vigueur de l'accord ou deux ans après la notification ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Aucune décision du Conseil constitutionnel sur un retrait de l'Union au regard de l'art. 88-1 n'a été identifiée ; la question est débattue.",
+   "fondement": "Constitution, art. 88-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 88-1. Recherche OpenLegi, « monnaie unique » : décision 92-308 DC (traité sur l'Union européenne, entrée dans l'Union, non lue au fond) ; aucune décision sur un retrait ; cohérent avec « débattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le livret (« Juridiquement, comment faire ? ») dit que les règles internes « imposent de supprimer le titre XV de la Constitution », par le Congrès, un référendum ou une nouvelle Constitution, avec l'article 50 du traité.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "philippot-economie_fiscalite-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Relève de la loi (régime d'émission de la monnaie, Constitution, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 : la loi fixe les règles concernant « le régime d'émission de la monnaie » ; cohérent. L'incompatibilité avec le droit de l'Union (autre critère) pourrait impliquer d'autres actes ; non examiné ici.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "Les traités ne prévoient pas de sortie de l'euro pour un État qui reste membre de l'Union ; une sortie suppose une modification des traités ou un retrait de l'Union, que le candidat prévoit.",
+   "fondement": "TFUE, art. 3, 119, 128 et 140 ; TUE, art. 50",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E140",
+   "archive_url": "http://web.archive.org/web/20250709225701/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E140",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Même constat que branco-europe_international_defense-002 : le site affichait deux conclusions différentes pour la même sortie de l'euro.",
+    "date": "2026-12-23"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34. Recherche OpenLegi, « monnaie unique » : 92-308 DC (traité de Maastricht, non lue au fond) et 2000-94 PDR, sans rapport avec une sortie de l'euro ; aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai de mise en œuvre.",
+   "fondement": "—",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le livret inscrit la sortie de l'euro dans la sortie de l'Union (article 50 du traité) et annonce « une grande loi monétaire nationale, instituant le nouveau franc ».",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "precision_affichage": "Cette condition vaut tant que la France est membre de l'Union, dont le candidat prévoit la sortie.",
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-23"
+ }
+]

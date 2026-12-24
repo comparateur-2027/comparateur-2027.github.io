@@ -1,0 +1,1012 @@
+{
+ "candidat": "rohou",
+ "mode": "programme",
+ "programme_partiel": true,
+ "interventions": {
+  "D00": {
+   "date": "2026-10-22",
+   "intervention": "projet politique du MEI pour 2027 (chapitres « Nos priorités ») et page candidat « Son programme présidentiel », avec leur présentation",
+   "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+  },
+  "D01": {
+   "date": "2026-10-03",
+   "intervention": "Livre blanc pour la protection de l'environnement, présenté à la presse le 02/10/2026 (communiqué cosigné par le candidat)",
+   "url": "https://les-ecologistes-mei.org/le-livre-blanc-du-mouvement-ecologiste-independant/"
+  },
+  "D02": {
+   "date": "2026-09-29",
+   "intervention": "tribune signée du candidat « Décarboner sans dénaturer »",
+   "url": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/"
+  },
+  "D03": {
+   "date": "2026-10-23",
+   "intervention": "déplacement à Rantilly et texte remis à la presse sur les data centers (cosigné par le candidat)",
+   "url": "https://les-ecologistes-mei.org/le-mei-sexprime-sur-les-data-centers-a-rantilly/"
+  },
+  "D04": {
+   "date": "2026-12-09",
+   "intervention": "texte signé du candidat sur les pesticides",
+   "url": "https://les-ecologistes-mei.org/pesticides-accompagner-les-agriculteurs-plutot-que-contraindre/"
+  },
+  "D05": {
+   "date": "2026-12-09",
+   "intervention": "lettre du candidat au Syndicat des exploitants de la filière bois",
+   "url": "https://les-ecologistes-mei.org/reponse-au-syndicat-des-exploitants-de-la-filiere-bois/"
+  },
+  "D06": {
+   "date": "2026-12-09",
+   "intervention": "réponses du candidat aux questions du collectif La Colère des Sans Trains",
+   "url": "https://les-ecologistes-mei.org/reponses-aux-questions-du-collectif-la-colere-des-sans-trains/"
+  },
+  "D07": {
+   "date": "2026-12-18",
+   "intervention": "lettre du candidat à un maire sur le maintien de l'ordre",
+   "url": "https://les-ecologistes-mei.org/reponse-derwan-rohou-sur-les-violences-du-17-octobre-2026/"
+  }
+ },
+ "themes": {
+  "economie_fiscalite": [
+   {
+    "id": "rohou-economie_fiscalite-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "rohou-economie_fiscalite-002",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 2
+   },
+   {
+    "id": "rohou-economie_fiscalite-003",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 3
+   },
+   {
+    "id": "rohou-economie_fiscalite-004",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 4
+   },
+   {
+    "id": "rohou-economie_fiscalite-005",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 5
+   },
+   {
+    "id": "rohou-economie_fiscalite-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "rohou-economie_fiscalite-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "rohou-economie_fiscalite-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "rohou-travail_retraites-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "rohou-travail_retraites-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "rohou-travail_retraites-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "rohou-travail_retraites-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   }
+  ],
+  "pouvoir_achat": [],
+  "sante": [
+   {
+    "id": "rohou-sante-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   }
+  ],
+  "education": [
+   {
+    "id": "rohou-education-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "rohou-securite_justice-001",
+    "base": "annonce",
+    "interventions": [
+     "D07"
+    ],
+    "position": 1
+   },
+   {
+    "id": "rohou-securite_justice-002",
+    "base": "annonce",
+    "interventions": [
+     "D07"
+    ],
+    "position": 2
+   },
+   {
+    "id": "rohou-securite_justice-003",
+    "base": "annonce",
+    "interventions": [
+     "D07"
+    ],
+    "position": 3
+   },
+   {
+    "id": "rohou-securite_justice-004",
+    "base": "annonce",
+    "interventions": [
+     "D07"
+    ],
+    "position": 4
+   },
+   {
+    "id": "rohou-securite_justice-005",
+    "base": "annonce",
+    "interventions": [
+     "D07"
+    ],
+    "position": 5
+   }
+  ],
+  "immigration": [],
+  "ecologie_energie": [
+   {
+    "id": "rohou-ecologie_energie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 1
+   },
+   {
+    "id": "rohou-ecologie_energie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 2
+   },
+   {
+    "id": "rohou-ecologie_energie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 3
+   },
+   {
+    "id": "rohou-ecologie_energie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 4
+   },
+   {
+    "id": "rohou-ecologie_energie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 5
+   },
+   {
+    "id": "rohou-ecologie_energie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 6
+   },
+   {
+    "id": "rohou-ecologie_energie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 7
+   },
+   {
+    "id": "rohou-ecologie_energie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 8
+   },
+   {
+    "id": "rohou-ecologie_energie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 9
+   },
+   {
+    "id": "rohou-ecologie_energie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 10
+   },
+   {
+    "id": "rohou-ecologie_energie-011",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 11
+   },
+   {
+    "id": "rohou-ecologie_energie-012",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D05"
+    ],
+    "position": 12
+   },
+   {
+    "id": "rohou-ecologie_energie-013",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D05"
+    ],
+    "position": 13
+   },
+   {
+    "id": "rohou-ecologie_energie-014",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D05"
+    ],
+    "position": 14
+   },
+   {
+    "id": "rohou-ecologie_energie-015",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D05"
+    ],
+    "position": 15
+   },
+   {
+    "id": "rohou-ecologie_energie-016",
+    "base": "annonce",
+    "interventions": [
+     "D05"
+    ],
+    "position": 16
+   },
+   {
+    "id": "rohou-ecologie_energie-017",
+    "base": "annonce",
+    "interventions": [
+     "D05"
+    ],
+    "position": 17
+   },
+   {
+    "id": "rohou-ecologie_energie-018",
+    "base": "annonce",
+    "interventions": [
+     "D05"
+    ],
+    "position": 18
+   },
+   {
+    "id": "rohou-ecologie_energie-019",
+    "base": "annonce",
+    "interventions": [
+     "D05"
+    ],
+    "position": 19
+   },
+   {
+    "id": "rohou-ecologie_energie-020",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 20
+   },
+   {
+    "id": "rohou-ecologie_energie-021",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 21
+   },
+   {
+    "id": "rohou-ecologie_energie-022",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 22
+   },
+   {
+    "id": "rohou-ecologie_energie-023",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 23
+   },
+   {
+    "id": "rohou-ecologie_energie-024",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 24
+   },
+   {
+    "id": "rohou-ecologie_energie-025",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 25
+   },
+   {
+    "id": "rohou-ecologie_energie-029",
+    "base": "annonce",
+    "interventions": [
+     "D02"
+    ],
+    "position": 29
+   },
+   {
+    "id": "rohou-ecologie_energie-030",
+    "base": "annonce",
+    "interventions": [
+     "D02"
+    ],
+    "position": 30
+   },
+   {
+    "id": "rohou-ecologie_energie-031",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 31
+   },
+   {
+    "id": "rohou-ecologie_energie-032",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 32
+   },
+   {
+    "id": "rohou-ecologie_energie-033",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D02"
+    ],
+    "position": 33
+   },
+   {
+    "id": "rohou-ecologie_energie-034",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 34
+   },
+   {
+    "id": "rohou-ecologie_energie-036",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 36
+   },
+   {
+    "id": "rohou-ecologie_energie-037",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 37
+   },
+   {
+    "id": "rohou-ecologie_energie-039",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 39
+   },
+   {
+    "id": "rohou-ecologie_energie-040",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 40
+   },
+   {
+    "id": "rohou-ecologie_energie-041",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 41
+   },
+   {
+    "id": "rohou-ecologie_energie-042",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 42
+   },
+   {
+    "id": "rohou-ecologie_energie-043",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 43
+   },
+   {
+    "id": "rohou-ecologie_energie-044",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 44
+   },
+   {
+    "id": "rohou-ecologie_energie-045",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 45
+   },
+   {
+    "id": "rohou-ecologie_energie-046",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 46
+   },
+   {
+    "id": "rohou-ecologie_energie-047",
+    "base": "annonce",
+    "interventions": [
+     "D06"
+    ],
+    "position": 47
+   },
+   {
+    "id": "rohou-ecologie_energie-048",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 48
+   },
+   {
+    "id": "rohou-ecologie_energie-049",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 49
+   }
+  ],
+  "logement": [
+   {
+    "id": "rohou-logement-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "rohou-logement-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "rohou-logement-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "rohou-logement-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "rohou-logement-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "rohou-logement-013",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "rohou-agriculture-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "rohou-agriculture-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "rohou-agriculture-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "rohou-agriculture-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "rohou-agriculture-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "rohou-agriculture-008",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "rohou-agriculture-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "rohou-agriculture-010",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D04"
+    ],
+    "position": 10
+   },
+   {
+    "id": "rohou-agriculture-011",
+    "base": "annonce",
+    "interventions": [
+     "D04"
+    ],
+    "position": 11
+   },
+   {
+    "id": "rohou-agriculture-012",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01",
+     "D04"
+    ],
+    "position": 12
+   },
+   {
+    "id": "rohou-agriculture-013",
+    "base": "annonce",
+    "interventions": [
+     "D04"
+    ],
+    "position": 13
+   },
+   {
+    "id": "rohou-agriculture-014",
+    "base": "annonce",
+    "interventions": [
+     "D04"
+    ],
+    "position": 14
+   },
+   {
+    "id": "rohou-agriculture-015",
+    "base": "annonce",
+    "interventions": [
+     "D04"
+    ],
+    "position": 15
+   },
+   {
+    "id": "rohou-agriculture-016",
+    "base": "annonce",
+    "interventions": [
+     "D04"
+    ],
+    "position": 16
+   },
+   {
+    "id": "rohou-agriculture-017",
+    "base": "annonce",
+    "interventions": [
+     "D04"
+    ],
+    "position": 17
+   },
+   {
+    "id": "rohou-agriculture-018",
+    "base": "annonce",
+    "interventions": [
+     "D04"
+    ],
+    "position": 18
+   },
+   {
+    "id": "rohou-agriculture-019",
+    "base": "annonce",
+    "interventions": [
+     "D04"
+    ],
+    "position": 19
+   },
+   {
+    "id": "rohou-agriculture-020",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 20
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "rohou-europe_international_defense-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "rohou-europe_international_defense-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "rohou-europe_international_defense-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "rohou-europe_international_defense-009",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "rohou-europe_international_defense-010",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "rohou-europe_international_defense-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "rohou-europe_international_defense-013",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   }
+  ],
+  "institutions_democratie": [
+   {
+    "id": "rohou-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "rohou-institutions_democratie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "rohou-institutions_democratie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "rohou-institutions_democratie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "rohou-institutions_democratie-009",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 9
+   },
+   {
+    "id": "rohou-institutions_democratie-010",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 10
+   },
+   {
+    "id": "rohou-institutions_democratie-011",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "rohou-institutions_democratie-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 12
+   },
+   {
+    "id": "rohou-institutions_democratie-013",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   },
+   {
+    "id": "rohou-institutions_democratie-014",
+    "base": "annonce",
+    "interventions": [
+     "D07"
+    ],
+    "position": 14
+   },
+   {
+    "id": "rohou-institutions_democratie-015",
+    "base": "annonce",
+    "interventions": [
+     "D07"
+    ],
+    "position": 15
+   },
+   {
+    "id": "rohou-institutions_democratie-016",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 16
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "rohou-autres_sujets-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "rohou-autres_sujets-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "rohou-autres_sujets-004",
+    "base": "annonce",
+    "interventions": [
+     "D03"
+    ],
+    "position": 4
+   },
+   {
+    "id": "rohou-autres_sujets-005",
+    "base": "annonce",
+    "interventions": [
+     "D03"
+    ],
+    "position": 5
+   },
+   {
+    "id": "rohou-autres_sujets-006",
+    "base": "annonce",
+    "interventions": [
+     "D03"
+    ],
+    "position": 6
+   },
+   {
+    "id": "rohou-autres_sujets-007",
+    "base": "annonce",
+    "interventions": [
+     "D03"
+    ],
+    "position": 7
+   },
+   {
+    "id": "rohou-autres_sujets-008",
+    "base": "annonce",
+    "interventions": [
+     "D03"
+    ],
+    "position": 8
+   }
+  ]
+ }
+}

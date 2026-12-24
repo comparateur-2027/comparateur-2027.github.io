@@ -26,3 +26,4 @@
   .ar-table thead th { font-size: .68rem; }
   .ar-table th, .ar-table td { padding: .35rem .15rem; }
 }
+.ar-sans { font-size: .9rem; color: var(--texte-2); margin: .9rem 0; }

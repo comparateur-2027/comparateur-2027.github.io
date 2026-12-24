@@ -1,0 +1,1172 @@
+[
+ {
+  "proposition": "branco-institutions_democratie-002",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le programme prévoit cette création par un référendum fondé sur l'article 11, sans dire si le défenseur serait inscrit dans la Constitution (comme le Défenseur des droits, art. 71-1) ou dans la loi (art. 34).",
+   "fondement": "Constitution, art. 11, 34 et 71-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme relu (ruches.org, « Les Normes », Démocratie) : le défenseur des peuples figure dans la liste soumise à un « Référendum fondé sur l'article 11 de la Constitution ». Constat complété ; valeur maintenue, le niveau de norme n'étant pas indiqué.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Institution nationale sans texte de l'Union applicable identifié.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'élection au suffrage universel d'une autorité hors des cas prévus par la Constitution est à articuler avec ses articles 3 et 6.",
+   "fondement": "Constitution, art. 3 et 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 3 (suffrage direct ou indirect « dans les conditions prévues par la Constitution ») et art. 6 (élection du Président au suffrage universel direct) lus : ils fondent la question posée ; aucune décision lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat complété : le programme relu désigne la voie (référendum de l'art. 11) mais pas le niveau de norme ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-pouvoir_achat-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les principes fondamentaux de la sécurité sociale relèvent de la loi (Constitution, art. 34) ; le financement relève des lois de finances et de financement de la sécurité sociale.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Ancien : « Les règles de la sécurité sociale et les garanties fondamentales relèvent de la loi (art. 34) ». Art. 34 lu : la loi détermine les principes fondamentaux de la sécurité sociale ; les « garanties fondamentales » visées par l'art. 34 concernent les libertés publiques et les fonctionnaires. Art. 47 lu (lois de finances). Nouveau : constat reformulé ; valeur inchangée.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les prestations de solidarité relèvent d'une compétence nationale ; l'échange automatisé de données personnelles reste encadré par le droit de l'Union.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-sante-001",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le contenu du plan d'urgence n'est pas précisé ; selon les mesures retenues (incitations, régulation de l'installation), le véhicule relève de la loi, de la loi de financement de la sécurité sociale ou du règlement.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 37 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat. Contenu du plan non précisé : véhicule indéterminé.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La directive 2006/123/CE exclut les services de soins de santé de son champ (art. 2, §2, point f) ; les mesures du plan n'étant pas précisées, leur compatibilité avec la liberté d'établissement des professionnels n'a pas été établie.",
+   "fondement": "Directive 2006/123/CE, art. 2, §2, point f)",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2006/123/oj",
+   "archive_url": "https://web.archive.org/web/20260304005013/https://eur-lex.europa.eu/eli/dir/2006/123/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Ancien : fondement « Directive 2006/123/CE » seul, constat sur la liberté d'établissement. Art. 2, §2, point f) lu : la directive 2006/123/CE exclut de son champ les services de soins de santé. Nouveau : fondement précisé ; valeur indetermine inchangée (compatibilité avec la liberté d'établissement non établie, aucun texte de remplacement lu).",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée pour un plan dont le contenu n'est pas précisé.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-economie_fiscalite-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "La suppression d'impositions relève de la loi (assiette, taux : Constitution, art. 34) et des lois de finances et de financement de la sécurité sociale.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La liste des taxes n'ayant pas été examinée une à une, la présence d'impositions harmonisées par le droit de l'Union (TVA, accises) n'a pas été établie.",
+   "fondement": "Directive 2006/112/CE",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj",
+   "archive_url": "https://web.archive.org/web/20260921212611/https://eur-lex.europa.eu/eli/dir/2006/112/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2006/112/CE lue (art. 1 : système commun de TVA) : des impositions harmonisées par l'Union existent ; leur présence parmi les taxes visées n'est pas établie, comme constaté. Actualité vérifiée au 23/12/2026 : directives (UE) 2026/2653, 2025/1539, 2025/516 et 2025/425 lues (aucune ne modifie l'art. 1er de la directive 2006/112/CE), article cité inchangé.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La suppression d'impositions locales est à articuler avec l'autonomie financière des collectivités (art. 72-2).",
+   "fondement": "Constitution, art. 72-2",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 72-2 lu (les collectivités bénéficient de ressources propres, dont tout ou partie du produit d'impositions, et celles-ci représentent une part déterminante de leurs ressources) : fonde la question posée ; aucune décision lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-institutions_democratie-003",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "L'article 72 cite les régions parmi les collectivités territoriales : leur suppression suppose de réviser la Constitution. La procédure prévue est celle de l'art. 89 ; le candidat retient une assemblée constituante convoquée par un référendum de l'art. 11.",
+   "fondement": "Constitution, art. 11, 72 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme relu : constitution élaborée par une assemblée constituante convoquée par « référendum fondé sur l'article 11 ». Voie du candidat ajoutée ; valeur maintenue (niveau de norme : la Constitution).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Organisation territoriale nationale sans texte de l'Union applicable.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le recours à l'art. 11 pour réviser la Constitution, hors procédure de l'art. 89, est débattu ; le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum, sans trancher ce point.",
+   "fondement": "Constitution, art. 11, 72 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 11, 72 et 89 lus ; décision 62-20 DC lue. L'ancien constat (mention des régions, déconcentration) ne disait pas ce qui est débattu.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le programme prévoit une constitution « supprimant les régions et consacrant la commune comme échelon de gouvernance principal », élaborée par une assemblée constituante convoquée par référendum fondé sur l'article 11.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "voie choisie par le candidat (art. 11 et assemblée constituante) ajoutée au véhicule, et objet du débat précisé ; valeurs maintenues : la révision est requise quelle que soit la procédure"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-institutions_democratie-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La création de catégories d'établissements publics relève de la loi (Constitution, art. 34) ; la fusion d'organismes d'une même catégorie peut relever du règlement (art. 37).",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Ancien : « La création et la suppression de catégories d'établissements publics et d'autorités indépendantes relèvent de la loi ». Art. 34 et 37 lus : l'art. 34 vise la création de catégories d'établissements publics ; les autorités indépendantes n'y sont pas citées. Nouveau : mention retirée ; valeur inchangée.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Certains organismes de régulation sont prévus par des textes de l'Union ; la liste des organismes concernés n'est pas précisée.",
+   "fondement": "Directive (UE) 2018/1972",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2018/1972/oj",
+   "archive_url": "https://web.archive.org/web/20251127055334/https://eur-lex.europa.eu/eli/dir/2018/1972/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive (UE) 2018/1972 lue (art. 5 et 8 : autorités de régulation nationales indépendantes, tâches obligatoires) : des organismes de régulation sont prévus par un texte de l'Union ; la liste des organismes visés n'est pas précisée, comme constaté.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-institutions_democratie-007",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Le référendum d'initiative citoyenne n'est pas prévu par la Constitution ; sa création suppose de la réviser. La procédure prévue est celle de l'art. 89 ; le candidat retient un référendum de l'art. 11.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme relu : « Référendum fondé sur l'article 11 de la Constitution proposant [...] ». Voie du candidat ajoutée ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Mesure d'organisation des pouvoirs publics nationaux ; un référendum en toutes matières pourrait toutefois porter sur des domaines régis par le droit de l'Union.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le recours à l'art. 11 pour réviser la Constitution, hors procédure de l'art. 89, est débattu ; le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum, sans trancher ce point.",
+   "fondement": "Constitution, art. 11 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 11 et 89 lus ; décision 62-20 DC lue. Débat sur la voie de l'art. 11 ajouté.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Référendum fondé sur l'article 11 proposant la « Création d'un RIC en toutes matières », dans le cadre de « mesures de rupture constitutionnelles ».",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "voie choisie par le candidat (référendum de l'art. 11) ajoutée au véhicule et à l'obstacle ; valeurs maintenues"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-institutions_democratie-008",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "L'article 27 dispose que tout mandat impératif est nul ; la transformation du mandat représentatif en mandat impératif suppose de réviser la Constitution. La procédure prévue est celle de l'art. 89 ; le candidat retient un référendum de l'art. 11.",
+   "fondement": "Constitution, art. 11, 27 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme relu : « Référendum fondé sur l'article 11 de la Constitution proposant [...] ». Voie du candidat ajoutée ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Mesure d'organisation des pouvoirs publics sans texte de l'Union applicable identifié.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'article 27 déclare nul tout mandat impératif ; l'effet de la mesure sur les mandats locaux n'a pas été établi. Le recours à l'art. 11 pour réviser la Constitution, hors procédure de l'art. 89, est débattu ; le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum, sans trancher ce point.",
+   "fondement": "Constitution, art. 11, 27 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 11 et 89 lus ; décision 62-20 DC lue. Débat sur la voie de l'art. 11 ajouté.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le même référendum propose l'« Instauration du principe de mandat révocable » et la transformation du mandat en mandat impératif.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "voie choisie par le candidat (référendum de l'art. 11) ajoutée au véhicule et à l'obstacle ; valeurs maintenues"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-securite_justice-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La procédure pénale et la création de nouveaux ordres de juridiction relèvent de la loi (Constitution, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu (procédure pénale ; création de nouveaux ordres de juridiction).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Organisation de la justice nationale sans texte de l'Union applicable identifié.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'extension de jurés populaires à toute juridiction est à articuler avec l'indépendance de l'autorité judiciaire et les principes de la justice administrative ; aucune décision de principe n'a été lue.",
+   "fondement": "Constitution, art. 64 et 66",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 64 (indépendance de l'autorité judiciaire) et art. 66 (autorité judiciaire gardienne de la liberté individuelle) lus : ils fondent la question posée ; aucune décision lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-europe_international_defense-001",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "Un référendum sur l'appartenance à l'Union européenne serait organisé sur le fondement de l'article 11 ; le retrait suppose ensuite la procédure de l'article 50 du traité sur l'Union européenne.",
+   "fondement": "Constitution, art. 11 ; TUE, art. 50",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 11 lu et TUE, art. 50 lu (retrait « conformément à ses règles constitutionnelles », notification, accord de retrait, deux ans).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le traité prévoit une procédure de retrait volontaire d'un État membre (notification, négociation d'un accord de retrait).",
+   "fondement": "TUE, art. 50",
+   "source_url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_50/oj",
+   "archive_url": "https://web.archive.org/web/20240705173154/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016M050",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TUE, art. 50 lu (procédure de retrait volontaire : notification au Conseil européen, négociation d'un accord, cessation d'application des traités à son entrée en vigueur ou deux ans après notification).",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'article 88-1 inscrit la participation de la France à l'Union dans la Constitution ; le champ de l'article 11 pour une telle question n'est pas explicite.",
+   "fondement": "Constitution, art. 11 et 88-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 88-1 (participation de la République à l'Union « telle qu'elle résulte du traité signé à Lisbonne ») et art. 11 (objets du référendum non explicites sur ce point) lus. Aucune décision lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-europe_international_defense-002",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "Un référendum sur l'appartenance à l'euro serait organisé sur le fondement de l'article 11 ; la monnaie relève de la loi (art. 34, régime d'émission de la monnaie).",
+   "fondement": "Constitution, art. 11 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 11 lu et art. 34 lu (« le régime d'émission de la monnaie »).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "Les traités ne prévoient pas de procédure de sortie de la zone euro pour un État membre ; une sortie suppose une modification des traités ou un retrait de l'Union.",
+   "fondement": "TFUE, art. 127 ; TUE, art. 3 §4",
+   "source_url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_127/oj",
+   "archive_url": "https://web.archive.org/web/20260221141401/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E127",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TUE, art. 3, §4 lu (« L'Union établit une union économique et monétaire dont la monnaie est l'euro ») ; TFUE, art. 127 lu (missions du SEBC) ; TUE, art. 50 lu (retrait de l'Union seulement). Aucune procédure de sortie de la zone euro dans ces articles ; l'absence de toute procédure dans l'ensemble des traités n'est pas démontrée par ces seuls articles.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le champ de l'article 11 pour une telle question n'est pas explicite et l'article 88-1 mentionne l'Union ; aucune décision de principe n'a été identifiée.",
+   "fondement": "Constitution, art. 11 et 88-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 11 et 88-1 lus (objets du référendum non explicites sur ce point). Aucune décision lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le programme propose un référendum fondé sur l'article 11 pour la « Sortie de l'Union européenne, de l'euro », en prévoyant des politiques de transition.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-ecologie_energie-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les nationalisations relèvent de la loi (Constitution, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat. L'art. 34 vise « les nationalisations d'entreprises ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "La directive sur le marché de l'électricité garantit à tous les clients le libre choix de leur fournisseur ; le programme annonce la « fin de la concurrence dans le secteur énergétique ». Les traités laissent par ailleurs aux États le régime de propriété des entreprises.",
+   "fondement": "Directive (UE) 2019/944, art. 4 ; TFUE, art. 345",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+   "archive_url": "https://web.archive.org/web/20251218025316/https://eur-lex.europa.eu/eli/dir/2019/944/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Alignement entre candidats du 23/12/2026, texte cité relu : Le programme précise la mesure : « nationalisation du marché de la distribution de l'électricité : fin de la concurrence dans le secteur énergétique ». C'est la même mesure que Dupont-Aignan et Polony.",
+    "date": "2026-12-23"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel admet des nationalisations pour nécessité publique, sous condition d'une juste et préalable indemnité ; il a censuré dans la même décision les règles d'évaluation de l'indemnité alors prévues. Le programme ne précise pas l'indemnisation.",
+   "fondement": "Décision n° 81-132 DC du 16 janvier 1982, cons. 16 à 20 et 44 à 61 ; DDHC, art. 17",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "archive_url": "http://web.archive.org/web/20250113123928/https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 81-132 DC relue (site du Conseil constitutionnel) : cons. 16 à 20 et 44 à 61 ; art. 6, 18 et 32 de la loi jugés non conformes quant au caractère juste de l'indemnité. Censure ajoutée au constat ; valeur maintenue, comme melenchon-economie_fiscalite-011 : c'est l'indemnisation, non la nationalisation, qui a été censurée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "Alignement entre candidats du 23/12/2026 : droit de l'Union passé de « indetermine » à « incompatible_en_l_etat », le programme annonçant la « fin de la concurrence dans le secteur énergétique » ; même traitement que dupont-aignan-ecologie_energie-001 et polony-ecologie_energie-011. Obstacle constitutionnel : constat complété après lecture de la décision 81-132 DC, valeur maintenue."
+  },
+  "date_analyse": "2026-12-23",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Source : « fin de la concurrence dans le secteur énergétique » et « Sortie du marché européen de l'électricité » ; le candidat annonce lui-même la sortie du cadre européen.",
+   "source_lue": true,
+   "date": "2026-12-23"
+  }
+ },
+ {
+  "proposition": "branco-ecologie_energie-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les nationalisations relèvent de la loi (Constitution, art. 34) ; les services d'eau relèvent aujourd'hui des collectivités.",
+   "fondement": "Constitution, art. 34 et 72",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 72 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat. Code général des collectivités territoriales, art. L2224-7-1 lu : les communes sont compétentes en matière de distribution d'eau potable.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Les traités ne préjugent pas du régime de propriété dans les États membres (art. 345) ; l'entreprise publique ou titulaire de droits exclusifs reste soumise aux règles des traités, dans la mesure où elles ne font pas échec à sa mission d'intérêt général (art. 106).",
+   "fondement": "TFUE, art. 106 et 345",
+   "source_url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_345/oj",
+   "archive_url": "https://web.archive.org/web/20250404191146/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E345",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "TFUE, art. 106 §1 et §2 et art. 345 lus : l'art. 345 ne suffisait pas à fonder le constat. Art. 106 ajouté ; valeur maintenue, comme melenchon-economie_fiscalite-011 et villepin-economie_fiscalite-008.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La reprise par l'État de services relevant des collectivités est à articuler avec leur libre administration (art. 72) et avec l'indemnisation des propriétaires (décision 81-132 DC).",
+   "fondement": "Constitution, art. 72 ; décision n° 81-132 DC du 16 janvier 1982",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "archive_url": "http://web.archive.org/web/20250113123928/https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 72 lu (libre administration par des conseils élus, compétences à l'échelon le mieux adapté) ; décision 81-132 DC lue (indemnisation juste et préalable, art. 17 DDHC). Ils fondent la question posée ; aucune décision spécifique sur l'eau lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "art. 106 TFUE (lu) ajouté au fondement du droit de l'Union ; valeur compatible maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-economie_fiscalite-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les nationalisations relèvent de la loi (Constitution, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le cadre européen des communications électroniques impose des règles de marché et de régulation ; la compatibilité d'une nationalisation n'a pas été établie.",
+   "fondement": "Directive (UE) 2018/1972 ; TFUE, art. 345",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2018/1972/oj",
+   "archive_url": "https://web.archive.org/web/20251127055334/https://eur-lex.europa.eu/eli/dir/2018/1972/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive (UE) 2018/1972 lue (art. 1 : cadre harmonisé des réseaux et services de communications électroniques ; art. 5 et 8 : autorités de régulation nationales) ; TFUE, art. 345 lu. Compatibilité non tranchée, comme constaté.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel admet des nationalisations pour nécessité publique, sous condition d'une juste et préalable indemnité ; il a censuré dans la même décision les règles d'évaluation de l'indemnité alors prévues. Le programme ne précise pas l'indemnisation.",
+   "fondement": "Décision n° 81-132 DC du 16 janvier 1982, cons. 16 à 20 et 44 à 61 ; DDHC, art. 17",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "archive_url": "http://web.archive.org/web/20250113123928/https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 81-132 DC relue (site du Conseil constitutionnel) : cons. 16 à 20 et 44 à 61 ; art. 6, 18 et 32 de la loi jugés non conformes quant au caractère juste de l'indemnité. Censure ajoutée au constat ; valeur maintenue, comme melenchon-economie_fiscalite-011 : c'est l'indemnisation, non la nationalisation, qui a été censurée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat complété : la décision 81-132 DC (relue) admet les nationalisations mais censure les règles d'indemnisation de la loi examinée ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-economie_fiscalite-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Le transfert au secteur public d'entreprises concessionnaires relève de la loi (Constitution, art. 34).",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Les traités ne préjugent pas du régime de propriété dans les États membres (art. 345) ; l'entreprise publique ou titulaire de droits exclusifs reste soumise aux règles des traités, dans la mesure où elles ne font pas échec à sa mission d'intérêt général (art. 106).",
+   "fondement": "TFUE, art. 106 et 345",
+   "source_url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_345/oj",
+   "archive_url": "https://web.archive.org/web/20250404191146/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E345",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "TFUE, art. 106 §1 et §2 et art. 345 lus : l'art. 345 ne suffisait pas à fonder le constat. Art. 106 ajouté ; valeur maintenue, comme melenchon-economie_fiscalite-011 et villepin-economie_fiscalite-008.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel admet des nationalisations pour nécessité publique, sous condition d'une juste et préalable indemnité ; il a censuré dans la même décision les règles d'évaluation de l'indemnité alors prévues. Le programme ne précise pas l'indemnisation.",
+   "fondement": "Décision n° 81-132 DC du 16 janvier 1982, cons. 16 à 20 et 44 à 61 ; DDHC, art. 17",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "archive_url": "http://web.archive.org/web/20250113123928/https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 81-132 DC relue (site du Conseil constitutionnel) : cons. 16 à 20 et 44 à 61 ; art. 6, 18 et 32 de la loi jugés non conformes quant au caractère juste de l'indemnité. Censure ajoutée au constat ; valeur maintenue, comme melenchon-economie_fiscalite-011 : c'est l'indemnisation, non la nationalisation, qui a été censurée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "art. 106 TFUE ajouté au droit de l'Union et censure partielle de la décision 81-132 DC ajoutée à l'obstacle ; valeurs maintenues"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-education-001",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Les crédits relèvent des lois de finances (Constitution, art. 34 et 47).",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La compatibilité d'une hausse de dépenses de cette ampleur avec la trajectoire de dépenses nettes dépend de son financement, non précisé.",
+   "fondement": "Règlement (UE) 2024/1263",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "archive_url": "https://web.archive.org/web/20250217003059/https://eur-lex.europa.eu/eli/reg/2024/1263/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2024/1263 lu (art. 5 : trajectoire de référence des dépenses nettes lorsque la dette dépasse 60 % du PIB ou le déficit 3 %) ; l'effet d'un doublement de budgets dépend du financement non précisé, comme constaté.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-sante-002",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les principes fondamentaux de la sécurité sociale relèvent de la loi (Constitution, art. 34) ; le financement relève des lois de financement de la sécurité sociale.",
+   "fondement": "Constitution, art. 34 et 47-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47-1 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation des services de santé relève des États membres ; l'Union ne dispose que d'une compétence d'appui.",
+   "fondement": "TFUE, art. 168 §7",
+   "source_url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_168/oj",
+   "archive_url": "https://web.archive.org/web/20251024125402/https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_168/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE, art. 168, §7 lu (l'action de l'Union respecte les responsabilités des États membres pour l'organisation et la fourniture de services de santé ; mesures d'encouragement au §5).",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 lu(s) sur Légifrance via OpenLegi (Constitution, version en vigueur), cohérent avec le constat. L'absence de décision contraire du Conseil constitutionnel ne se démontre pas par ce seul texte (aucune décision n'a été recherchée ici).",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-europe_international_defense-003",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "Un référendum sur la sortie de l'OTAN serait organisé sur le fondement de l'article 11 ; la dénonciation du traité est prévue par son article 13.",
+   "fondement": "Constitution, art. 11 ; Traité de l'Atlantique Nord, art. 13",
+   "source_url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm",
+   "archive_url": "http://web.archive.org/web/20251113033244/https://www.nato.int/cps/en/natohq/official_texts_17120.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 11 lu ; Traité de l'Atlantique Nord, art. 13 lu (après vingt ans, toute partie peut cesser d'être partie un an après notification de dénonciation au gouvernement des États-Unis). Texte lu en anglais sur la capture archive.org de nato.int.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La sortie d'une alliance militaire relève de la souveraineté nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'article 11 vise notamment la ratification de traités ; son application à la dénonciation d'un traité n'est pas explicite.",
+   "fondement": "Constitution, art. 11 et 52",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 11 (ratification de traités) et art. 52 (le Président négocie et ratifie les traités) lus : l'art. 52 ne traite pas de la dénonciation, ce qui fonde la question posée. Aucune décision lue, d'où « debattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "branco-europe_international_defense-006",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le programme prévoit un référendum organisé par une assemblée constituante, procédure que la Constitution ne prévoit pas ; l'art. 11 ne mentionne pas la défense parmi ses objets, et les sujétions imposées aux citoyens pour la défense nationale relèvent de la loi (art. 34).",
+   "fondement": "Constitution, art. 11 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Programme relu (« Les Normes », Société) : « Référendum interlocutoire de l'Assemblée constituante proposant : Instauration d'un service d'État » ; l'art. 11 n'est pas invoqué par le candidat pour cet objet et ne mentionne pas la défense. Ancien : referendum_art11 ; nouveau : indetermine, comme lepen-securite_justice-006.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation du service national relève de la compétence nationale ; aucun texte de l'Union applicable n'a été identifié.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le champ de l'art. 11 (pouvoirs publics, politique économique, sociale ou environnementale, traités) ne mentionne pas la défense, et l'inclusion d'un service civil et militaire est à établir ; le Conseil constitutionnel ne contrôle pas une loi adoptée par référendum (décision n° 62-20 DC).",
+   "fondement": "Constitution, art. 11 et 34 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 11 et 34 lus. Objet absent de l'art. 11 : même traitement que lepen-immigration-002 et lepen-securite_justice-006. Ancien : aucun_identifie ; nouveau : debattu.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce aucun délai.",
+   "fondement": "Sans objet",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "véhicule passé de referendum_art11 à indetermine et obstacle de aucun_identifie à debattu : le programme relu parle d'un référendum de l'assemblée constituante, et l'art. 11 ne mentionne pas la défense"
+  },
+  "date_analyse": "2026-12-22"
+ }
+]

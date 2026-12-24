@@ -1,0 +1,160 @@
+{
+ "candidat": "mathieu",
+ "mode": "programme",
+ "programme_partiel": false,
+ "interventions": {
+  "D00": {
+   "date": "2026-12-08",
+   "intervention": "programme officiel (page « Le programme » du site de campagne) et sa présentation sur la page d'accueil",
+   "url": "https://benoitmathieu2027.fr/programme/"
+  },
+  "D01": {
+   "date": "2026-12-17",
+   "intervention": "page « Le candidat » du site de campagne, synthèse en cinq étapes (« Une conviction, pas un programme »)",
+   "url": "https://benoitmathieu2027.fr/le-candidat/"
+  }
+ },
+ "themes": {
+  "institutions_democratie": [
+   {
+    "id": "mathieu-institutions_democratie-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "mathieu-institutions_democratie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 2
+   },
+   {
+    "id": "mathieu-institutions_democratie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "mathieu-institutions_democratie-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "mathieu-institutions_democratie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 5
+   },
+   {
+    "id": "mathieu-institutions_democratie-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "mathieu-institutions_democratie-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "mathieu-institutions_democratie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 8
+   },
+   {
+    "id": "mathieu-institutions_democratie-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "mathieu-institutions_democratie-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "mathieu-institutions_democratie-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "mathieu-institutions_democratie-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 12
+   },
+   {
+    "id": "mathieu-institutions_democratie-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   },
+   {
+    "id": "mathieu-institutions_democratie-014",
+    "base": "aucune",
+    "interventions": [
+     "D01"
+    ],
+    "position": 14
+   },
+   {
+    "id": "mathieu-institutions_democratie-015",
+    "base": "priorite",
+    "interventions": [
+     "D01"
+    ],
+    "position": 15
+   },
+   {
+    "id": "mathieu-institutions_democratie-016",
+    "base": "priorite",
+    "interventions": [
+     "D01"
+    ],
+    "position": 16
+   },
+   {
+    "id": "mathieu-institutions_democratie-017",
+    "base": "aucune",
+    "interventions": [
+     "D01"
+    ],
+    "position": 17
+   }
+  ]
+ }
+}

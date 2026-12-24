@@ -1,0 +1,1273 @@
+{
+ "candidat": "branco",
+ "mode": "programme",
+ "programme_partiel": false,
+ "interventions": {
+  "D00": {
+   "date": "2026-07-13",
+   "intervention": "programme officiel « La Voie » et sa présentation (page « Nos priorités », 26 mesures)",
+   "url": "https://ruches.org/le-projet"
+  },
+  "D01": {
+   "date": "2025-12-19",
+   "intervention": "interview accordée à Sud Radio (André Bercoff) le 19/12/2025, jour de l'annonce de candidature",
+   "url": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle"
+  }
+ },
+ "themes": {
+  "institutions_democratie": [
+   {
+    "id": "branco-institutions_democratie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "branco-institutions_democratie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "branco-institutions_democratie-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "branco-institutions_democratie-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "branco-institutions_democratie-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "branco-institutions_democratie-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   },
+   {
+    "id": "branco-institutions_democratie-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 14
+   },
+   {
+    "id": "branco-institutions_democratie-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 15
+   },
+   {
+    "id": "branco-institutions_democratie-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 34
+   },
+   {
+    "id": "branco-institutions_democratie-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 35
+   },
+   {
+    "id": "branco-institutions_democratie-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 39
+   },
+   {
+    "id": "branco-institutions_democratie-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 40
+   },
+   {
+    "id": "branco-institutions_democratie-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 41
+   },
+   {
+    "id": "branco-institutions_democratie-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 42
+   },
+   {
+    "id": "branco-institutions_democratie-015",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 43
+   },
+   {
+    "id": "branco-institutions_democratie-016",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 44
+   },
+   {
+    "id": "branco-institutions_democratie-017",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 45
+   },
+   {
+    "id": "branco-institutions_democratie-018",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 46
+   },
+   {
+    "id": "branco-institutions_democratie-019",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 47
+   },
+   {
+    "id": "branco-institutions_democratie-020",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 53
+   }
+  ],
+  "pouvoir_achat": [
+   {
+    "id": "branco-pouvoir_achat-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "branco-pouvoir_achat-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "branco-pouvoir_achat-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "branco-pouvoir_achat-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "branco-pouvoir_achat-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "branco-pouvoir_achat-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   }
+  ],
+  "agriculture": [
+   {
+    "id": "branco-agriculture-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "branco-agriculture-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 153
+   },
+   {
+    "id": "branco-agriculture-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 154
+   },
+   {
+    "id": "branco-agriculture-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 155
+   },
+   {
+    "id": "branco-agriculture-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 156
+   },
+   {
+    "id": "branco-agriculture-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 157
+   },
+   {
+    "id": "branco-agriculture-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 158
+   },
+   {
+    "id": "branco-agriculture-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 159
+   },
+   {
+    "id": "branco-agriculture-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 160
+   },
+   {
+    "id": "branco-agriculture-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 161
+   }
+  ],
+  "sante": [
+   {
+    "id": "branco-sante-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "branco-sante-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 27
+   },
+   {
+    "id": "branco-sante-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 139
+   },
+   {
+    "id": "branco-sante-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 140
+   },
+   {
+    "id": "branco-sante-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 141
+   },
+   {
+    "id": "branco-sante-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 142
+   },
+   {
+    "id": "branco-sante-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 143
+   },
+   {
+    "id": "branco-sante-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 144
+   },
+   {
+    "id": "branco-sante-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 145
+   },
+   {
+    "id": "branco-sante-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 146
+   }
+  ],
+  "economie_fiscalite": [
+   {
+    "id": "branco-economie_fiscalite-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "branco-economie_fiscalite-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "branco-economie_fiscalite-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 21
+   },
+   {
+    "id": "branco-economie_fiscalite-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 22
+   },
+   {
+    "id": "branco-economie_fiscalite-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 23
+   },
+   {
+    "id": "branco-economie_fiscalite-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 25
+   },
+   {
+    "id": "branco-economie_fiscalite-007",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 26
+   },
+   {
+    "id": "branco-economie_fiscalite-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 38
+   },
+   {
+    "id": "branco-economie_fiscalite-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 89
+   },
+   {
+    "id": "branco-economie_fiscalite-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 90
+   },
+   {
+    "id": "branco-economie_fiscalite-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 91
+   },
+   {
+    "id": "branco-economie_fiscalite-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 92
+   },
+   {
+    "id": "branco-economie_fiscalite-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 93
+   },
+   {
+    "id": "branco-economie_fiscalite-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 94
+   },
+   {
+    "id": "branco-economie_fiscalite-015",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 95
+   },
+   {
+    "id": "branco-economie_fiscalite-016",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 96
+   },
+   {
+    "id": "branco-economie_fiscalite-017",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 97
+   }
+  ],
+  "securite_justice": [
+   {
+    "id": "branco-securite_justice-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 12
+   },
+   {
+    "id": "branco-securite_justice-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 13
+   },
+   {
+    "id": "branco-securite_justice-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 16
+   },
+   {
+    "id": "branco-securite_justice-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 36
+   },
+   {
+    "id": "branco-securite_justice-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 37
+   },
+   {
+    "id": "branco-securite_justice-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 48
+   },
+   {
+    "id": "branco-securite_justice-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 49
+   },
+   {
+    "id": "branco-securite_justice-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 51
+   },
+   {
+    "id": "branco-securite_justice-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 57
+   },
+   {
+    "id": "branco-securite_justice-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 59
+   },
+   {
+    "id": "branco-securite_justice-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 60
+   },
+   {
+    "id": "branco-securite_justice-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 61
+   },
+   {
+    "id": "branco-securite_justice-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 62
+   },
+   {
+    "id": "branco-securite_justice-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 63
+   },
+   {
+    "id": "branco-securite_justice-015",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 64
+   },
+   {
+    "id": "branco-securite_justice-016",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 66
+   },
+   {
+    "id": "branco-securite_justice-017",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 68
+   },
+   {
+    "id": "branco-securite_justice-018",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 71
+   }
+  ],
+  "europe_international_defense": [
+   {
+    "id": "branco-europe_international_defense-001",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 17
+   },
+   {
+    "id": "branco-europe_international_defense-002",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D01"
+    ],
+    "position": 18
+   },
+   {
+    "id": "branco-europe_international_defense-003",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 28
+   },
+   {
+    "id": "branco-europe_international_defense-004",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 29
+   },
+   {
+    "id": "branco-europe_international_defense-005",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 30
+   },
+   {
+    "id": "branco-europe_international_defense-006",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 31
+   },
+   {
+    "id": "branco-europe_international_defense-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 32
+   },
+   {
+    "id": "branco-europe_international_defense-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 33
+   },
+   {
+    "id": "branco-europe_international_defense-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 79
+   },
+   {
+    "id": "branco-europe_international_defense-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 80
+   },
+   {
+    "id": "branco-europe_international_defense-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 81
+   },
+   {
+    "id": "branco-europe_international_defense-012",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 82
+   },
+   {
+    "id": "branco-europe_international_defense-013",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 83
+   },
+   {
+    "id": "branco-europe_international_defense-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 84
+   }
+  ],
+  "ecologie_energie": [
+   {
+    "id": "branco-ecologie_energie-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "branco-ecologie_energie-002",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "branco-ecologie_energie-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "branco-ecologie_energie-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "branco-ecologie_energie-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "branco-ecologie_energie-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "branco-ecologie_energie-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "branco-ecologie_energie-011",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "branco-ecologie_energie-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "branco-ecologie_energie-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   },
+   {
+    "id": "branco-ecologie_energie-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 11
+   }
+  ],
+  "education": [
+   {
+    "id": "branco-education-001",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 24
+   },
+   {
+    "id": "branco-education-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 127
+   },
+   {
+    "id": "branco-education-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 128
+   },
+   {
+    "id": "branco-education-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 129
+   },
+   {
+    "id": "branco-education-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 130
+   },
+   {
+    "id": "branco-education-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 131
+   },
+   {
+    "id": "branco-education-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 132
+   },
+   {
+    "id": "branco-education-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 133
+   },
+   {
+    "id": "branco-education-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 134
+   },
+   {
+    "id": "branco-education-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 135
+   }
+  ],
+  "immigration": [
+   {
+    "id": "branco-immigration-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 72
+   },
+   {
+    "id": "branco-immigration-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 73
+   },
+   {
+    "id": "branco-immigration-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 74
+   },
+   {
+    "id": "branco-immigration-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 75
+   },
+   {
+    "id": "branco-immigration-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 76
+   },
+   {
+    "id": "branco-immigration-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 77
+   },
+   {
+    "id": "branco-immigration-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 78
+   }
+  ],
+  "travail_retraites": [
+   {
+    "id": "branco-travail_retraites-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 98
+   },
+   {
+    "id": "branco-travail_retraites-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 102
+   },
+   {
+    "id": "branco-travail_retraites-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 104
+   },
+   {
+    "id": "branco-travail_retraites-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 105
+   },
+   {
+    "id": "branco-travail_retraites-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 107
+   },
+   {
+    "id": "branco-travail_retraites-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 108
+   },
+   {
+    "id": "branco-travail_retraites-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
+   },
+   {
+    "id": "branco-travail_retraites-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 110
+   },
+   {
+    "id": "branco-travail_retraites-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 111
+   },
+   {
+    "id": "branco-travail_retraites-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 112
+   }
+  ],
+  "logement": [
+   {
+    "id": "branco-logement-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 1
+   },
+   {
+    "id": "branco-logement-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 2
+   },
+   {
+    "id": "branco-logement-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 3
+   },
+   {
+    "id": "branco-logement-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 4
+   },
+   {
+    "id": "branco-logement-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 5
+   },
+   {
+    "id": "branco-logement-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 6
+   },
+   {
+    "id": "branco-logement-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 7
+   },
+   {
+    "id": "branco-logement-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
+   },
+   {
+    "id": "branco-logement-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 9
+   },
+   {
+    "id": "branco-logement-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10
+   }
+  ],
+  "autres_sujets": [
+   {
+    "id": "branco-autres_sujets-001",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 122
+   },
+   {
+    "id": "branco-autres_sujets-002",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 123
+   },
+   {
+    "id": "branco-autres_sujets-003",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 124
+   },
+   {
+    "id": "branco-autres_sujets-004",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 125
+   },
+   {
+    "id": "branco-autres_sujets-005",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 126
+   },
+   {
+    "id": "branco-autres_sujets-006",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 149
+   },
+   {
+    "id": "branco-autres_sujets-007",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 150
+   },
+   {
+    "id": "branco-autres_sujets-008",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 151
+   },
+   {
+    "id": "branco-autres_sujets-009",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 152
+   },
+   {
+    "id": "branco-autres_sujets-010",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 165
+   }
+  ]
+ }
+}

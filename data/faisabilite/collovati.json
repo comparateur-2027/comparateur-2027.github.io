@@ -1,0 +1,1773 @@
+[
+ {
+  "proposition": "collovati-autres_sujets-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Des obligations de programmation et de publicité imposées à toutes les chaînes, assorties d'une sanction de suspension de fréquence, relèvent de la loi sur la communication audiovisuelle.",
+   "fondement": "Constitution, art. 34 (liberté de communication) ; loi n° 86-1067 du 30 septembre 1986",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000512205",
+   "archive_url": "http://web.archive.org/web/20250410063828/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000512205",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 : la loi fixe les règles concernant « la liberté, le pluralisme et l'indépendance des médias » ; cohérent. Partie du fondement non lue : loi n° 86-1067 (la sanction de suspension de fréquence n'a pas été vérifiée dans le texte).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le droit de l'Union fixe des règles minimales sur la publicité audiovisuelle et laisse aux États des règles plus strictes pour les fournisseurs relevant de leur compétence.",
+   "fondement": "Directive 2010/13/UE, art. 4 et 20",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2010/13/oj",
+   "archive_url": "https://web.archive.org/web/20260213071627/https://eur-lex.europa.eu/eli/dir/2010/13/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2010/13/UE lue (publications.europa.eu) : art. 4 §1 (faculté de prévoir des règles plus détaillées ou plus strictes pour les fournisseurs relevant de la compétence de l'État) et art. 20 §2 (interruption des films par la publicité une fois par tranche programmée de trente minutes au moins) ; cohérent. Limite : l'art. 4 ne vise que les fournisseurs relevant de la compétence de l'État. Actualité vérifiée au 23/12/2026 : règlement (UE) 2024/1083 lu (art. 28 : seul l'art. 30 ter de la directive 2010/13/UE est supprimé) ; directive (UE) 2018/1808 lue (hors période, art. 4, 9 et 20, § 2, remplacés en 2018 : art. 4, § 1, règles plus strictes pour les fournisseurs relevant de la compétence de l'État ; art. 20, § 2, trente minutes), article cité inchangé.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Une obligation d'horaire et d'interdiction de publicité pour les chaînes privées touche la liberté de communication et la liberté d'entreprise ; aucune décision directement applicable n'a été identifiée.",
+   "fondement": "DDHC, art. 4 et 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Déclaration de 1789 lue : art. 4 (bornes de la liberté déterminées par la loi) et art. 11 (libre communication des pensées et des opinions) ; cohérent avec « débattu ». La liberté d'entreprendre ne figure pas dans ces articles ; aucune recherche spécifique de décision sur un horaire imposé n'a été faite dans cette passe.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-ecologie_energie-002",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "L'instrument (aides, régime minier, programmation de l'énergie) n'est pas précisé.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (principes fondamentaux de la préservation de l'environnement) et art. 37 (matières réglementaires) ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le droit de l'Union encourage la production de chaleur renouvelable, géothermie comprise.",
+   "fondement": "Directive (UE) 2018/2001",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj",
+   "archive_url": "https://web.archive.org/web/20251122094049/https://eur-lex.europa.eu/eli/dir/2018/2001/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive (UE) 2018/2001 lue : considérant 46 (l'énergie géothermique est une source d'énergie renouvelable locale importante) et art. 23 (augmentation de la part d'énergie renouvelable dans le chauffage et le refroidissement) ; cohérent. Actualité vérifiée au 23/12/2026 : directive (UE) 2024/1711 lue (art. 1er : seul l'art. 4, § 3, deuxième alinéa, de la directive (UE) 2018/2001 est remplacé) et directive déléguée (UE) 2024/1405 lue (annexe IX seule), art. 3, § 1, et art. 23 inchangés.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34. Recherche OpenLegi dans les décisions constitutionnelles, mot « géothermie » : un seul résultat (2013-346 QPC, fracturation hydraulique, géothermie citée incidemment) ; aucune décision faisant obstacle trouvée. L'absence ne se démontre pas par cette recherche.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-ecologie_energie-003",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Une sortie du marché européen de l'électricité ne se réalise pas par un acte national seul : les règles de ce marché sont fixées par des actes de l'Union.",
+   "fondement": "Règlement (UE) 2019/943 ; directive (UE) 2019/944",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj",
+   "archive_url": "https://web.archive.org/web/20251218025413/https://eur-lex.europa.eu/eli/reg/2019/943/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2019/943 (art. 1er et considérants) et directive (UE) 2019/944 (art. 1er) lus : règles communes du marché intérieur de l'électricité fixées par des actes de l'Union ; cohérent avec « une sortie ne se réalise pas par un acte national seul ». Actualité vérifiée au 23/12/2026 : règlement (UE) 2024/1747 lu (art. 2, point 1 : l'art. 1er du règlement (UE) 2019/943 a ses points a) et b) remplacés et des points e) et f) ajoutés ; le point c), échanges transfrontaliers, est inchangé) et directive (UE) 2024/1711 lue (art. 1er de la directive (UE) 2019/944 inchangé), constat inchangé.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "renegociation_necessaire",
+   "constat": "Les échanges transfrontaliers d'électricité sont régis par le règlement (UE) 2019/943 et la directive (UE) 2019/944 ; en sortir suppose de modifier ces actes ou d'obtenir une dérogation.",
+   "fondement": "Règlement (UE) 2019/943 ; directive (UE) 2019/944",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj",
+   "archive_url": "https://web.archive.org/web/20251218025413/https://eur-lex.europa.eu/eli/reg/2019/943/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2019/943 lu (art. 1er : principes du marché de l'électricité et échanges transfrontaliers, considérants) et directive (UE) 2019/944 lue (art. 1er : règles communes de production, transport, fourniture) ; ces actes s'imposent à l'État membre, d'où la nécessité de les modifier ou d'obtenir une dérogation ; cohérent. Aucun article précis sur une sortie n'existe dans ces textes. Actualité vérifiée au 23/12/2026 : règlement (UE) 2024/1747 lu (art. 2, point 1 : l'art. 1er du règlement (UE) 2019/943 a ses points a) et b) remplacés et des points e) et f) ajoutés ; le point c), échanges transfrontaliers, est inchangé) et directive (UE) 2024/1711 lue (art. 1er de la directive (UE) 2019/944 inchangé), constat inchangé.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34. Recherche OpenLegi (titres, « marché de l'électricité », « tarifs régulés ») : 2020-843 QPC et 2014-419 QPC repérées par leur titre (non lues), sans rapport apparent avec une sortie du marché européen ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Source : « il faut sortir du marché européen de l'électricité » ; le candidat annonce lui-même la sortie du cadre européen.",
+   "source_lue": true,
+   "date": "2026-12-23"
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-23"
+ },
+ {
+  "proposition": "collovati-ecologie_energie-005",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le porteur, le financement et le régime des installations ne sont pas précisés.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (préservation de l'environnement) et art. 37 ; cohérent avec « indéterminé ». Partie non lue : Charte de l'environnement.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Les rejets de saumure et l'évaluation environnementale des projets relèvent du droit de l'Union de l'eau et de l'environnement ; la directive (UE) 2026/805, à transposer au plus tard le 21 décembre 2027, modifie l'article 4 de la directive 2000/60/CE et y insère un paragraphe 7 bis sur les incidences négatives de courte durée de projets, sous la condition qu'elles ne résultent pas de rejets directs d'un polluant ; la compatibilité dépend des projets.",
+   "fondement": "Directive 2000/60/CE, art. 1er et 4, tels que modifiés par la directive (UE) 2026/805 (art. 1er, points 1 et 3)",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2000/60/oj",
+   "archive_url": "https://web.archive.org/web/20260905231352/https://eur-lex.europa.eu/eli/dir/2000/60/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Directive 2000/60/CE lue (version consolidée, publications.europa.eu) : art. 1er (protection des eaux côtières et de transition) et art. 4 (objectifs environnementaux) ; cohérent. L'évaluation environnementale des projets relève d'autres textes de l'Union, non lus. Actualité vérifiée au 23/12/2026 : directive (UE) 2026/805 du 30 mars 2026 lue (art. 1er, point 1 : art. 1er, point e), quatrième tiret, remplacé ; point 3 : art. 4 modifié, § 7 bis et 7 ter insérés, § 8 et 9 remplacés ; art. 4 de la directive : transposition au plus tard le 21 décembre 2027). Avant : constat et fondement fondés sur l'art. 4 d'origine (« objectifs environnementaux »). Après : art. 4 modifié et § 7 bis cités ; valeur « indetermine » inchangée.",
+    "date": "2026-12-23"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; Charte de l'environnement",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34. Charte de l'environnement non lue. Recherche OpenLegi, « dessalement eau de mer » : 3 résultats sans rapport (moulins à eau, cours d'eau, octroi de mer) ; aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-ecologie_energie-006",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "L'instrument (incitation ou obligation) n'est pas précisé ; les règles de construction du neuf sont fixées par voie réglementaire.",
+   "fondement": "Code de la construction et de l'habitation ; Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096",
+   "archive_url": "http://web.archive.org/web/20250208195229/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 37 (matières autres que celles de la loi : caractère réglementaire) et art. 34 (préservation de l'environnement) ; cohérent. Code de la construction et de l'habitation non lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union n'a été identifié sur l'usage de réducteurs de débit dans les logements.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34. Recherche OpenLegi (titres, « règles de construction », « économies d'eau », « équipements neufs ») : décisions sans rapport (2010-84 QPC, 2016-605 QPC, 2025-896 DC, repérées par titre) ; aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-economie_fiscalite-003",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les grilles de rémunération des agents publics sont fixées par décret ; le statut de certains corps (magistrats) relève de lois organiques.",
+   "fondement": "Code général de la fonction publique ; Constitution, art. 34 et 37",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000044416551",
+   "archive_url": "http://web.archive.org/web/20250309232224/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000044416551",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (garanties fondamentales accordées aux fonctionnaires civils et militaires) et art. 37 ; cohérent. Code général de la fonction publique non lu (les grilles par décret ne sont pas vérifiées dans le code).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La rémunération des agents publics relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 et 37. Recherche OpenLegi (titres, « traitement des fonctionnaires », « rémunération », « plafonnement ») : 2012-281 QPC, 2011-134 QPC, 2026-1226 QPC repérées par titre, sans rapport avec un plafonnement de grilles ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-economie_fiscalite-004",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les grilles indiciaires des trois fonctions publiques sont fixées par décret ; les garanties fondamentales du statut relèvent de la loi.",
+   "fondement": "Code général de la fonction publique ; Constitution, art. 34 et 37",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000044416551",
+   "archive_url": "http://web.archive.org/web/20250309232224/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000044416551",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (garanties fondamentales accordées aux fonctionnaires civils et militaires) et art. 37 ; cohérent. Code général de la fonction publique non lu (les grilles par décret ne sont pas vérifiées dans le code).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La rémunération des agents publics relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 et 37. Recherche OpenLegi (titres, « traitement des fonctionnaires », « rémunération », « plafonnement ») : 2012-281 QPC, 2011-134 QPC, 2026-1226 QPC repérées par titre, sans rapport avec un plafonnement de grilles ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-economie_fiscalite-005",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "L'institution d'une imposition nouvelle relève de la loi (loi de finances).",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (assiette, taux et modalités de recouvrement des impositions de toutes natures) et art. 47 (lois de finances) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "Entre États membres, une taxe frappant seulement les commandes extérieures est interdite, soit comme taxe d'effet équivalent à un droit de douane (art. 30), soit comme imposition supérieure à celle des produits nationaux (art. 110) ; pour les pays tiers, le tarif douanier et la politique commerciale relèvent de l'Union (art. 28 et 207).",
+   "fondement": "TFUE, art. 28, 30, 110 et 207",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E028",
+   "archive_url": "http://web.archive.org/web/20250609115019/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E028",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "TFUE, art. 110 lu, en plus des art. 28, 30 et 207 : une taxe qui ne frappe que les achats extérieurs est interdite entre États membres comme taxe d'effet équivalent (art. 30) ou comme imposition intérieure supérieure à celle des produits nationaux (art. 110). Fondement complété ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Un taux de 100 % soulève la question du respect du principe d'égalité devant les charges publiques et du caractère confiscatoire de l'impôt ; aucune décision directement applicable n'a été identifiée.",
+   "fondement": "DDHC, art. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Déclaration de 1789 lue : art. 13 (contribution commune également répartie en raison des facultés). Décision 2012-662 DC, cons. 15, lue : l'exigence de l'art. 13 n'est pas respectée si l'impôt revêt un caractère confiscatoire ou fait peser une charge excessive ; cette décision n'est pas citée dans le fichier mais éclaire le constat « débattu » ; aucune décision sur un taux de 100 % de ce type n'a été trouvée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "non",
+   "justification": "« Taxation à 100% pour toutes les commandes effectuées à l'extérieur du territoire » ; aucune mention des règles de l'Union.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "art. 110 TFUE (lu) ajouté : que la taxe relève de l'art. 30 ou de l'art. 110, l'incompatibilité demeure ; distinction Union et pays tiers précisée ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-education-001",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les programmes d'enseignement sont arrêtés par voie réglementaire.",
+   "fondement": "Code de l'éducation ; Constitution, art. 37",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071191",
+   "archive_url": "http://web.archive.org/web/20251224155211/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071191/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 37 et art. 34 (principes fondamentaux de l'enseignement) ; cohérent. Code de l'éducation non lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'enseignement scolaire relève de la compétence nationale.",
+   "fondement": "TFUE, art. 165",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+   "archive_url": "http://web.archive.org/web/20250429231032/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E165",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE art. 165 §1 lu : l'Union respecte « la responsabilité des États membres pour le contenu de l'enseignement et l'organisation du système éducatif » ; cohérent avec « sans objet ». Texte lu sans que source_url ait été renseigné à l'étape 2 : URL EUR-Lex ajoutée.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 et 37. Recherche OpenLegi (titres, « programmes d'enseignement », « enseignement scolaire ») : 2024-1103 QPC, 2025-1145 QPC, 2018-710 QPC repérées par titre, sans rapport avec la rédaction des programmes ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "Les programmes ne peuvent entrer en vigueur que douze mois au moins après leur publication, sauf décision expresse du ministre prise après avis du Conseil supérieur de l'éducation ; la rentrée 2027-2028 suppose cette dérogation, si les cours rédigés modifient les programmes.",
+   "fondement": "Code de l'éducation, art. D. 311-5",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006526702",
+   "archive_url": "http://web.archive.org/web/20240605164109/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006526702",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Code de l'éducation, art. D. 311-5 lu (OpenLegi). Le critère n'avait pas de source lue. Valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "délai : règle des douze mois (code de l'éducation, art. D. 311-5, lu) ajoutée à la place d'un renvoi au code sans article ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-immigration-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les conditions du service des pensions et des aides sociales relèvent de la loi, notamment du droit de la sécurité sociale.",
+   "fondement": "Constitution, art. 34 ; code de la sécurité sociale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189",
+   "archive_url": "http://web.archive.org/web/20250304085410/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (principes fondamentaux de la sécurité sociale) ; cohérent. Code de la sécurité sociale non lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "Pour les ressortissants de l'Union relevant du règlement, les prestations en espèces ne peuvent être supprimées au motif que le bénéficiaire réside dans un autre État membre ; la situation des résidents de pays tiers et les conventions bilatérales relèvent d'autres textes.",
+   "fondement": "Règlement (CE) n° 883/2004, art. 7",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "archive_url": "https://web.archive.org/web/20220517153851/https://eur-lex.europa.eu/eli/reg/2004/883/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Règlement (CE) n° 883/2004 lu, art. 7 : les prestations en espèces ne peuvent faire l'objet d'aucune réduction, suspension ou suppression du fait que le bénéficiaire réside dans un autre État membre. Ancien constat : « quel que soit l'État de résidence » ; nouveau : limité à la résidence dans un autre État membre (le texte lu ne vise pas les résidents de pays tiers). Les conventions bilatérales ne sont dans aucun texte lu. Valeur inchangée (incompatible en l'état pour les ressortissants de l'Union résidant dans l'Union). Actualité vérifiée au 23/12/2026 : règlement (UE) 2026/2359 du 7 octobre 2026 lu (art. 1er : il modifie notamment les art. 1, 3, 9, 11 à 13, 19, 20, 30, 32, 34, 50, 61 à 65, 68, 72, 88 et 91 ; l'art. 7 n'en fait pas partie), article cité inchangé.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a censuré l'exclusion des étrangers résidant régulièrement en France d'une allocation non contributive (décision n° 89-269 DC, cons. 33 à 36), tout en admettant des dispositions spécifiques aux étrangers ; aucune décision sur l'arrêt du versement de pensions acquises par cotisation n'a été identifiée.",
+   "fondement": "Décision n° 89-269 DC du 22 janvier 1990, cons. 33 à 36 ; DDHC, art. 6 et 17",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1990/89269DC.htm",
+   "archive_url": "http://web.archive.org/web/20250316131812/https://www.conseil-constitutionnel.fr/decision/1990/89269DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 89-269 DC lue, cons. 33 à 36 : censure de l'exclusion des étrangers résidant régulièrement en France d'une allocation non contributive. Position ajoutée ; valeur maintenue comme lepen-immigration-004.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "non",
+   "justification": "« plus de pension de retraite pour les étrangers résidant à l'étranger » ; aucune mention des règles de l'Union.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "décision 89-269 DC (lue), oubliée, ajoutée à l'obstacle pour la partie « toute aide à un étranger » ; valeur debattu maintenue, comme lepen-immigration-004"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-immigration-002",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le rétablissement de contrôles aux frontières relève d'une décision de l'exécutif notifiée à l'Union ; l'appui de formations militaires aux douanes suppose de préciser le cadre juridique.",
+   "fondement": "Règlement (UE) 2016/399 ; code des douanes",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2016/399/oj",
+   "archive_url": "https://web.archive.org/web/20260716235937/https://eur-lex.europa.eu/eli/reg/2016/399/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2016/399 lu, art. 25 §1 : l'État membre peut réintroduire le contrôle aux frontières intérieures en cas de menace grave ; cohérent avec « décision de l'exécutif ». Code des douanes non lu. Actualité vérifiée au 23/12/2026 : règlement (UE) 2024/1717 relu (art. 1er : il remplace l'art. 25 et insère l'art. 25 bis du règlement (UE) 2016/399, rédaction citée par la fiche ; l'art. 22 n'est pas modifié ; entrée en vigueur le vingtième jour suivant la publication) ; aucun autre acte modificatif depuis 2024, articles cités inchangés.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Aux frontières intérieures de l'espace Schengen, les contrôles ne sont permis qu'en cas de menace grave et à titre temporaire : six mois renouvelables, deux ans au plus sauf situation exceptionnelle ; la mesure ne précise ni durée ni motif.",
+   "fondement": "Règlement (UE) 2016/399, art. 25 et 25 bis, modifié par le règlement (UE) 2024/1717",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1717",
+   "archive_url": "http://web.archive.org/web/20260205052513/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32024R1717",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Règlement (UE) 2024/1717 lu : il remplace l'art. 25 du règlement 2016/399 et insère l'art. 25 bis ; la durée de trente jours relevée à la confirmation est celle de l'ancienne version. Valeur maintenue. Actualité vérifiée au 23/12/2026 : règlement (UE) 2024/1717 relu (art. 1er : il remplace l'art. 25 et insère l'art. 25 bis du règlement (UE) 2016/399, rédaction citée par la fiche ; l'art. 22 n'est pas modifié ; entrée en vigueur le vingtième jour suivant la publication) ; aucun autre acte modificatif depuis 2024, articles cités inchangés.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 et 37. Recherche OpenLegi (résumés, « contrôles frontières intérieures Schengen ») : aucun résultat ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "droit de l'Union : version de l'art. 25 du code frontières Schengen mise à jour (règlement (UE) 2024/1717, lu) ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-immigration-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les conditions d'entrée sur le territoire relèvent de la loi (code de l'entrée et du séjour des étrangers).",
+   "fondement": "Constitution, art. 34 ; CESEDA",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070158",
+   "archive_url": "http://web.archive.org/web/20250920183131/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070158",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (droits civiques et garanties fondamentales des libertés publiques) ; cohérent. CESEDA non lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "Pour les ressortissants de l'Union, limiter l'accès au territoire et soumettre le déplacement à une demande préalable se heurte au droit de libre circulation et d'entrée.",
+   "fondement": "TFUE, art. 21 et 45 ; directive 2004/38/CE, art. 4 et 5",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2004/38/oj",
+   "archive_url": "https://web.archive.org/web/20251228020038/https://eur-lex.europa.eu/eli/dir/2004/38/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE art. 21 et 45 lus ; directive 2004/38/CE lue, art. 4 §2 (aucun visa de sortie ni obligation équivalente) et art. 5 §1 (« Aucun visa d'entrée ni obligation équivalente ne peuvent être imposés au citoyen de l'Union ») ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel juge qu'aucun principe constitutionnel n'assure aux étrangers un droit général et absolu d'accès au territoire (décision n° 93-325 DC, cons. 2) ; il contrôle par ailleurs la proportionnalité des restrictions à la liberté d'aller et venir (décision n° 2015-527 QPC, cons. 8 et 12).",
+   "fondement": "Décisions n° 93-325 DC du 13 août 1993, cons. 2, et n° 2015-527 QPC du 22 décembre 2015, cons. 8 et 12",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2015/2015527QPC.htm",
+   "archive_url": "http://web.archive.org/web/20260829174246/https://www.conseil-constitutionnel.fr/decision/2015/2015527QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 93-325 DC lue, cons. 2 : aucun principe constitutionnel n'assure aux étrangers des droits généraux et absolus d'accès et de séjour. Position ajoutée ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "non",
+   "justification": "« contrôle des personnes des pays de l'UE avec un accès limité, demande en amont [...] auprès du ministère des Affaires Étrangères » ; aucune mention d'un changement des règles de libre circulation (la page évoque ailleurs, pour le retour des détenus étrangers, de « mettre en sommeil [...] les traités européens »).",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "décision 93-325 DC (lue), oubliée, ajoutée comme seconde position ; renvoi au cons. 10 de la décision 2015-527 QPC, descriptif, remplacé par le cons. 12 ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-immigration-004",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La nationalité relève de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (« la nationalité, l'état et la capacité des personnes ») ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "L'acquisition et la perte de la nationalité relèvent des États membres, sous réserve du droit de l'Union lorsque la perte entraîne celle de la citoyenneté de l'Union ; la portée de cette réserve n'a pas été examinée.",
+   "fondement": "TFUE, art. 20",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E020",
+   "archive_url": "http://web.archive.org/web/20260711101650/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E020",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE art. 20 §1 lu : est citoyen de l'Union toute personne ayant la nationalité d'un État membre ; la réserve du droit de l'Union en cas de perte de nationalité découle de la jurisprudence de la CJUE, non lue ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Aucune décision portant sur la suppression de la double nationalité n'a été identifiée ; la mesure toucherait des personnes déjà françaises.",
+   "fondement": "Constitution, art. 34 ; DDHC, art. 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 ; Déclaration de 1789 lue : art. 6. Aucune décision sur la suppression de la double nationalité trouvée ; cohérent avec « débattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-immigration-005",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La nationalité relève de la loi (code civil, art. 25 et 25-1 sur la déchéance).",
+   "fondement": "Constitution, art. 34 ; code civil, art. 25 et 25-1",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721",
+   "archive_url": "http://web.archive.org/web/20250807125851/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (nationalité) ; cohérent. Code civil art. 25 et 25-1 non lus directement (art. 25-1 décrit dans la décision 2014-439 QPC, cons. 14 et 15).",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La nationalité relève des États membres, sous réserve du droit de l'Union lorsque la déchéance entraîne la perte de la citoyenneté de l'Union ; la portée de cette réserve n'a pas été examinée.",
+   "fondement": "TFUE, art. 20",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E020",
+   "archive_url": "http://web.archive.org/web/20260711101650/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E020",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE art. 20 §1 lu (citoyenneté de l'Union liée à la nationalité d'un État membre) ; la réserve jurisprudentielle de la CJUE n'a pas été lue ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a jugé que la déchéance de nationalité de personnes naturalisées, limitée à des faits d'une gravité particulière et à un délai de quinze ans, ne méconnaît pas l'égalité ; l'extension à « certaines infractions » non précisées n'a pas été examinée.",
+   "fondement": "Décision n° 2014-439 QPC du 23 janvier 2015, cons. 13 à 16",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2015/2014439QPC.htm",
+   "archive_url": "http://web.archive.org/web/20261116115219/https://www.conseil-constitutionnel.fr/decision/2015/2014439QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 2014-439 QPC lue, cons. 13 à 16 : déchéance de nationalité de personnes naturalisées, faits d'une gravité toute particulière, délai de quinze ans, grief d'égalité écarté ; cohérent. L'extension à des infractions non précisées n'est pas examinée dans cette décision.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-immigration-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La nationalité relève de la loi ; l'acquisition par la naissance en France est fixée par le code civil.",
+   "fondement": "Constitution, art. 34 ; code civil, art. 19-3 et 21-7",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (nationalité) ; cohérent. Code civil art. 19-3 et 21-7 non lus.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'acquisition de la nationalité relève de la compétence des États membres.",
+   "fondement": "TFUE, art. 20",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E020",
+   "archive_url": "http://web.archive.org/web/20260711101650/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E020",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE art. 20 §1 lu : la citoyenneté de l'Union découle de la nationalité d'un État membre ; la compétence des États sur l'attribution de la nationalité n'y est pas énoncée en toutes lettres (jurisprudence de la CJUE non lue) ; cohérent avec « sans objet ». Texte lu sans que source_url ait été renseigné à l'étape 2 : URL EUR-Lex ajoutée.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a jugé que la législation de 1889 et 1927 ne consacre pas un principe fondamental reconnu par les lois de la République garantissant sans restriction la nationalité par la naissance en France ; une suppression générale n'a pas été examinée.",
+   "fondement": "Décision n° 2025-881 DC du 7 mai 2025, cons. 9 et 10",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
+   "archive_url": "http://web.archive.org/web/20261106085012/https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 2025-881 DC lue, cons. 9 et 10 : les lois de 1889 et 1927 ne sauraient avoir donné naissance à un principe fondamental reconnu par les lois de la République garantissant sans restriction l'accès à la nationalité des personnes nées en France ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-institutions_democratie-001",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte imposant le versement du traitement n'a été examiné ; la renonciation relève de la décision de l'intéressé.",
+   "fondement": "Constitution, art. 5 et 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 5 et 6 : aucune disposition sur la rémunération du Président ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La rémunération du chef de l'État relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 5 et 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 5 et 6. Recherche OpenLegi (titres, « traitement du Président de la République », « rémunération », « Gouvernement ») : 2017-655 QPC, 2022-197 PDR, 2021-150 ORGA, sans rapport ; aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-institutions_democratie-002",
+  "vehicule": {
+   "valeur": "loi_organique",
+   "constat": "Le nombre de membres de chaque assemblée est fixé par loi organique, dans la limite de 577 députés et de 348 sénateurs ; la loi organique relative au Sénat doit être votée dans les mêmes termes par les deux assemblées.",
+   "fondement": "Constitution, art. 24, 25 et 46",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 24, 25 et 46 lus : la loi organique relative au Sénat est votée dans les mêmes termes par les deux assemblées. Point ajouté ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La composition du Parlement national relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "jurisprudence_contraire",
+   "constat": "L'Assemblée nationale doit être élue sur des bases essentiellement démographiques ; à ce titre, le Conseil constitutionnel a censuré un minimum de deux députés pour chaque département (décision n° 2008-573 DC, cons. 21 à 23). Un député par département, quelle que soit sa population, s'écarte de cette règle ; l'article 24 impose aussi de représenter les Français établis hors de France.",
+   "fondement": "Décision n° 2008-573 DC du 8 janvier 2009, cons. 21 à 23 ; Constitution, art. 3 et 24",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2009/2008573DC.htm",
+   "archive_url": "http://web.archive.org/web/20250117214837/https://www.conseil-constitutionnel.fr/decision/2009/2008573DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décisions 86-208 DC (cons. 21) et 2008-573 DC (cons. 21 à 23) lues. La seconde déclare contraire à la Constitution un minimum de deux députés par département, sans lien avec la population ; un député par département suit la même logique. Ancien : debattu ; nouveau : jurisprudence_contraire.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "annonce": {
+   "valeur": "non",
+   "justification": "La page prévoit « 1 par département, nouvelle définition des circonscriptions » par « la modification des règlements organiques internes et des lois afférentes », sans mentionner de révision de la Constitution pour cette mesure.",
+   "source_lue": true,
+   "date": "2026-12-22"
+  },
+  "precision_affichage": "La décision citée concerne les députés ; pour les sénateurs, aucune décision contraire n'a été identifiée.",
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "obstacle passé de debattu à jurisprudence_contraire : la décision 2008-573 DC (lue), oubliée, censure un nombre minimal de députés par département indépendant de la population ; art. 46 ajouté au véhicule ; champ annonce posé"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-institutions_democratie-003",
+  "vehicule": {
+   "valeur": "loi_organique",
+   "constat": "Les indemnités des membres du Parlement sont fixées par loi organique.",
+   "fondement": "Constitution, art. 25",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 25 : une loi organique fixe l'indemnité des membres de chaque assemblée (et non le règlement de l'assemblée) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le statut des parlementaires nationaux relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 25",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 25. Recherche OpenLegi (titres, « indemnité parlementaire ») : 2021-915/916 QPC (indemnité d'expropriation), 2021-42 I et 2021-43 I (incompatibilités), sans rapport ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-institutions_democratie-004",
+  "vehicule": {
+   "valeur": "loi_organique",
+   "constat": "La dissolution relève d'un décret du Président de la République ; la réduction du nombre de parlementaires qu'elle vise suppose une loi organique.",
+   "fondement": "Constitution, art. 12 et 25",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 12 (dissolution prononcée par le Président après consultation du Premier ministre et des présidents des assemblées) et art. 25 (loi organique) ; l'art. 19 exclut l'art. 12 du contreseing ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le fonctionnement du Parlement national relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision faisant obstacle à la dissolution elle-même n'a été identifiée : le Président peut dissoudre l'Assemblée nationale après consultation du Premier ministre et des présidents des assemblées, sauf dans l'année qui suit des élections consécutives à une dissolution. La réduction à un député par département, que la dissolution doit mettre en œuvre, se heurte à la décision n° 2008-573 DC.",
+   "fondement": "Constitution, art. 12 ; décision n° 2008-573 DC du 8 janvier 2009, cons. 21 à 23",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 12 lu ; décision 2008-573 DC lue, cons. 21 à 23. Renvoi ajouté ; valeur maintenue, l'obstacle portant sur la réduction (institutions_democratie-002) et non sur la dissolution.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La loi organique de réduction devrait être adoptée avant le scrutin ; le calendrier de novembre 2027 dépend de son adoption par les deux assemblées.",
+   "fondement": "Constitution, art. 12 et 25",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 12 (élections générales 20 à 40 jours après la dissolution) et art. 25 ; cohérent avec « indéterminé » (calendrier de novembre 2027 non vérifiable par le texte).",
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat complété par le lien avec institutions_democratie-002 (décision 2008-573 DC) et par le libellé exact de la limite d'un an ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-institutions_democratie-005",
+  "vehicule": {
+   "valeur": "loi_organique",
+   "constat": "La durée du mandat, le nombre de membres et le remplacement des sénateurs sont fixés par loi organique ; relative au Sénat, elle doit être votée dans les mêmes termes par les deux assemblées.",
+   "fondement": "Constitution, art. 25 et 46",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 25 et 46 lus. Vote en termes identiques ajouté ; valeur maintenue.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le fonctionnement du Sénat relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Laisser des sièges vacants sans élection est à rapprocher du rôle du Sénat, élu au suffrage indirect pour représenter les collectivités territoriales ; aucune décision directement applicable n'a été identifiée.",
+   "fondement": "Constitution, art. 24 et 25",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 24 (Sénat élu au suffrage indirect, représentation des collectivités territoriales) et art. 25 ; cohérent avec « débattu ». Recherche OpenLegi : décisions 2003-476 DC et 2005-529 DC (lois organiques sur la durée du mandat et les dates de renouvellement du Sénat, repérées par titre, non lues) ; aucune décision sur l'absence de renouvellement.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "art. 46 (lu) ajouté : la loi organique relative au Sénat suppose l'accord des deux assemblées ; valeur maintenue"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-institutions_democratie-006",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les membres du gouvernement sont nommés par décret du Président de la République ; le non-versement de leur rémunération n'a pas été examiné.",
+   "fondement": "Constitution, art. 8",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 8 al. 2 : le Président nomme les autres membres du Gouvernement sur proposition du Premier ministre (le texte ne parle pas de « décret » ; la rémunération n'est pas traitée), cohérent avec le constat qui réserve ce point.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La composition du gouvernement relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 8",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 8. Même recherche OpenLegi que pour institutions_democratie-001 (rémunération, Gouvernement) : aucune décision faisant obstacle.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-logement-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Un recensement exceptionnel de l'ensemble des citoyens et la constitution d'un référentiel des habitants et des logements relèvent de la loi, qui encadre le recensement de la population et les libertés publiques.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (garanties fondamentales pour l'exercice des libertés publiques) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Le traitement de données personnelles à grande échelle est encadré par le règlement général sur la protection des données ; la compatibilité dépend des finalités et garanties retenues.",
+   "fondement": "Règlement (UE) 2016/679",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+   "archive_url": "https://web.archive.org/web/20261019223506/https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2016/679 lu : art. 6 (licéité du traitement) et art. 35 (analyse d'impact pour les traitements à risque élevé) ; cohérent avec « indéterminé ».",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Un référentiel nominatif de la population touche au respect de la vie privée ; aucune décision directement applicable n'a été identifiée.",
+   "fondement": "DDHC, art. 2",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Déclaration de 1789 lue : art. 2 (liberté, sûreté). Le rattachement du respect de la vie privée à cet article relève de la jurisprudence, non lue ici ; cohérent avec « débattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-pouvoir_achat-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La suspension temporaire de prestations sociales, de pensions et de subventions relève de la loi et des textes financiers.",
+   "fondement": "Constitution, art. 34 ; code de la sécurité sociale",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189",
+   "archive_url": "http://web.archive.org/web/20250304085410/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (principes fondamentaux de la sécurité sociale) ; cohérent. Code de la sécurité sociale non lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Pour les bénéficiaires relevant du droit de l'Union (pensions, prestations exportables), l'effet d'une suspension d'un mois n'a pas été examiné.",
+   "fondement": "Règlement (CE) n° 883/2004",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2004/883/oj",
+   "archive_url": "https://web.archive.org/web/20220517153851/https://eur-lex.europa.eu/eli/reg/2004/883/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (CE) n° 883/2004 lu, art. 7 : pas de suspension ou suppression de prestations en espèces en raison de la résidence dans un autre État membre ; l'effet d'une suspension générale d'un mois n'est pas traité par ce texte ; cohérent avec « indéterminé ». Actualité vérifiée au 23/12/2026 : règlement (UE) 2026/2359 du 7 octobre 2026 lu (art. 1er : il modifie notamment les art. 1, 3, 9, 11 à 13, 19, 20, 30, 32, 34, 50, 61 à 65, 68, 72, 88 et 91 ; l'art. 7 n'en fait pas partie), article cité inchangé.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La suspension de prestations et de pensions touche le droit à la sécurité matérielle (Préambule de 1946) et la protection des droits acquis ; aucune décision directement applicable n'a été identifiée.",
+   "fondement": "Préambule de 1946, al. 10 et 11 ; DDHC, art. 17",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Préambule de 1946 lu, al. 10 et 11 (conditions nécessaires au développement, sécurité matérielle, moyens convenables d'existence) ; Déclaration de 1789 lue, art. 17 ; cohérent avec « débattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-securite_justice-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Un état d'urgence au-delà de douze jours suppose une loi de prorogation ; l'article 16 est subordonné à des conditions propres.",
+   "fondement": "Loi n° 55-385 du 3 avril 1955 ; Constitution, art. 16",
+   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000695350",
+   "archive_url": "http://web.archive.org/web/20250827115500/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000695350",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Loi n° 55-385 lue (OpenLegi), art. 2 : l'état d'urgence est déclaré par décret en conseil des ministres ; sa prorogation au-delà de douze jours ne peut être autorisée que par la loi. Constitution lue, art. 16 : conditions propres (menace grave et immédiate, fonctionnement régulier des pouvoirs publics interrompu) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La sécurité intérieure relève de la compétence nationale.",
+   "fondement": "TUE, art. 4 § 2",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M004",
+   "archive_url": "http://web.archive.org/web/20250228014841/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M004",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TUE art. 4 §2 lu : l'Union respecte les fonctions essentielles de l'État, notamment maintenir l'ordre public ; cohérent avec « sans objet ». Texte lu sans que source_url ait été renseigné à l'étape 2 : URL EUR-Lex ajoutée.",
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a admis des mesures restrictives de la liberté d'aller et venir sous l'état d'urgence, en relevant que l'état d'urgence doit être déclaré et que les mesures doivent être justifiées et proportionnées ; l'usage de l'état d'urgence ou de l'article 16 contre la délinquance n'a pas été examiné.",
+   "fondement": "Décision n° 2015-527 QPC du 22 décembre 2015, cons. 11 à 14 ; Constitution, art. 16",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2015/2015527QPC.htm",
+   "archive_url": "http://web.archive.org/web/20260829174246/https://www.conseil-constitutionnel.fr/decision/2015/2015527QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 2015-527 QPC lue, cons. 11 à 14 : l'assignation à résidence suppose l'état d'urgence déclaré, doit être justifiée et proportionnée, la prorogation au-delà de douze jours exige une loi ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-securite_justice-003",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La définition des peines et la procédure pénale relèvent de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (crimes, délits et peines ; procédure pénale) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le droit pénal général relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le principe d'individualisation (art. 8 de la Déclaration de 1789) implique qu'une peine soit prononcée par le juge en tenant compte des circonstances propres à chaque espèce ; une peine appliquée de plein droit a été censurée à ce titre (décision n° 2010-6/7 QPC). Des peines minimales que le juge peut écarter ont été admises (décision n° 2007-554 DC). Un barème appliqué par le juge sans faculté de l'écarter n'a pas été examiné.",
+   "fondement": "Décisions n° 2010-6/7 QPC du 11 juin 2010, cons. 4 et 5, et n° 2007-554 DC du 9 août 2007, cons. 13 à 18",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2010/20106_7QPC.htm",
+   "archive_url": "http://web.archive.org/web/20250316125059/https://www.conseil-constitutionnel.fr/decision/2010/20106_7QPC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décisions 2010-6/7 QPC (cons. 4 et 5) et 2017-694 QPC (cons. 8) lues, en plus de 2007-554 DC : censure d'une peine attachée de plein droit à une condamnation. Position contraire ajoutée ; valeur maintenue comme philippe-securite_justice-002 et lepen-securite_justice-001, le barème appliqué par un juge n'ayant pas été jugé.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "décision 2010-6/7 QPC (lue), oubliée, ajoutée comme position contraire ; valeur debattu maintenue par cohérence avec les analyses publiées sur les peines minimales"
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-securite_justice-004",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le retrait du permis relève de la loi comme peine complémentaire d'un délit, et du pouvoir réglementaire pour les contraventions ; la qualification retenue n'est pas précisée.",
+   "fondement": "Constitution, art. 34 et 37 ; code de la route",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074228",
+   "archive_url": "https://web.archive.org/web/20250228232318/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074228/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (crimes, délits et peines) et art. 37 ; cohérent. Code de la route non lu.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les sanctions de la conduite relèvent de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 et 37. Recherche OpenLegi, « permis de conduire » : 2010-40 QPC (annulation du permis, conformité) et 2024-308 L (nature juridique de dispositions du code de la route, partiellement réglementaire), repérées par titre et extrait, non lues ; aucune décision faisant obstacle identifiée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-securite_justice-005",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Le juge de l'application des peines relève de l'organisation judiciaire et de la procédure pénale, domaines de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (procédure pénale, statut des magistrats) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation de la justice pénale relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le transfert des attributions de ce juge suppose de maintenir l'intervention de l'autorité judiciaire, gardienne de la liberté individuelle ; aucune décision sur sa suppression n'a été identifiée.",
+   "fondement": "Constitution, art. 66 ; DDHC, art. 8",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 66 (autorité judiciaire gardienne de la liberté individuelle) ; Déclaration de 1789 lue, art. 8 ; cohérent avec « débattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-securite_justice-006",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Le régime des peines et de leur exécution relève de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (peines) ; cohérent.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'exécution des peines relève de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La suppression générale des remises de peine et des parloirs touche le principe d'individualisation des peines et le maintien des liens familiaux des personnes détenues ; aucune décision directement applicable n'a été identifiée.",
+   "fondement": "Décision n° 2007-554 DC du 9 août 2007, cons. 13 à 18 ; décision n° 2005-520 DC du 22 juillet 2005, cons. 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm",
+   "archive_url": "http://web.archive.org/web/20261023172117/https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_confirmation",
+    "note": "Décision 2005-520 DC lue, cons. 3 : ne traite que de l'individualisation des peines (grief écarté), pas du maintien des liens familiaux. Décision 2007-554 DC lue, cons. 13 à 18 : l'individualisation ne fait pas obstacle à des peines minimales laissant une faculté d'atténuer. Décision 2020-874/875/876/877 QPC (maintien des liens familiaux durant la détention provisoire, conformité) repérée par son titre, non lue : voisine, non directement applicable. Ancien fondement : 2005-520 DC cons. 3 ; nouveau : 2007-554 DC cons. 13 à 18 et 2005-520 DC cons. 3. Valeur « débattu » inchangée.",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ },
+ {
+  "proposition": "collovati-travail_retraites-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La définition de sanctions pénales et de peines applicables aux personnes morales relève de la loi.",
+   "fondement": "Constitution, art. 34 ; code du travail ; code pénal",
+   "source_url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050",
+   "archive_url": "http://web.archive.org/web/20250426214943/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution (texte en vigueur, site du Conseil constitutionnel) lue : art. 34 (détermination des crimes et délits et des peines ; droit du travail) ; cohérent. Code du travail et code pénal non lus.",
+    "date": "2026-12-22"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les sanctions du travail dissimulé relèvent de la compétence nationale.",
+   "fondement": "Compétence nationale",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La dissolution de l'entreprise et la sanction des personnes employées soulèvent la question de la proportionnalité des peines ; aucune décision directement applicable n'a été identifiée.",
+   "fondement": "DDHC, art. 8",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "http://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Déclaration de 1789 lue, art. 8 (peines strictement et évidemment nécessaires) ; décision 2014-439 QPC (cons. 17) rappelle que l'art. 8 s'applique à toute sanction ayant le caractère d'une punition ; cohérent avec « débattu ».",
+    "date": "2026-12-22"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Le candidat n'annonce pas de délai.",
+   "fondement": null,
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null,
+    "date": "2026-12-22"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-22"
+ }
+]

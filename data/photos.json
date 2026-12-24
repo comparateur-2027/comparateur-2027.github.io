@@ -54,5 +54,82 @@
   "licence": "CC0",
   "annee": "2025",
   "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg"
+ },
+ "arthaud": {
+  "fichier": "assets/photos/arthaud.jpg",
+  "auteur": "Kokluts",
+  "licence": "CC BY-SA 4.0",
+  "annee": "2024",
+  "page": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg"
+ },
+ "branco": {
+  "fichier": "assets/photos/branco.jpg",
+  "auteur": "UPOP Marseille",
+  "licence": "CC BY 4.0",
+  "annee": "2024",
+  "page": "https://commons.wikimedia.org/wiki/File:Juan_Branco_Pick.jpg"
+ },
+ "dupont-aignan": {
+  "fichier": "assets/photos/dupont-aignan.jpg",
+  "auteur": "Debout la France",
+  "licence": "CC BY-SA 4.0",
+  "annee": "2019",
+  "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg"
+ },
+ "egger": {
+  "fichier": "assets/photos/egger.jpg",
+  "auteur": "Thomas Binet",
+  "licence": "CC BY-SA 4.0",
+  "annee": "2021",
+  "page": "https://commons.wikimedia.org/wiki/File:ClaraEgger_2021-12-29_18-16-03.jpg"
+ },
+ "philippot": {
+  "fichier": "assets/photos/philippot.jpg",
+  "auteur": "Films et documetnaires",
+  "licence": "CC BY 4.0",
+  "annee": "2024",
+  "page": "https://commons.wikimedia.org/wiki/File:Florian_Philippot.jpg"
+ },
+ "polony": {
+  "fichier": "assets/photos/polony.jpg",
+  "auteur": "Georges Biard",
+  "licence": "CC BY-SA 3.0",
+  "annee": "2015",
+  "page": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg"
+ },
+ "mathieu": {
+  "fichier": "assets/photos/mathieu.jpg",
+  "auteur": "Delphine Herbin",
+  "licence": "photo presse de la campagne, utilisation autorisée avec crédit",
+  "annee": "2026",
+  "page": "https://benoitmathieu2027.fr/espace-presse"
+ },
+ "mikolajczak": {
+  "fichier": "assets/photos/mikolajczak.jpg",
+  "auteur": "Parti Équinoxe",
+  "licence": "droits réservés (D.R.)",
+  "annee": "2026",
+  "page": "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/"
+ },
+ "mlekuz": {
+  "fichier": "assets/photos/mlekuz.jpg",
+  "auteur": "Trajectoire",
+  "licence": "droits réservés (D.R.)",
+  "annee": "2026",
+  "page": "https://trajectoire2027.fr/equipe"
+ },
+ "rohou": {
+  "fichier": "assets/photos/rohou.jpg",
+  "auteur": "Franck Buchy (Mouvement écologiste indépendant)",
+  "licence": "droits réservés (D.R.)",
+  "annee": "2026",
+  "page": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+ },
+ "collovati": {
+  "fichier": "assets/photos/collovati.jpg",
+  "auteur": "auteur inconnu",
+  "licence": "droits réservés (D.R.)",
+  "annee": "",
+  "page": "https://2027presidentielle.fr/christian-collovati"
  }
 }
