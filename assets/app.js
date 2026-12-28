@@ -22,17 +22,17 @@
   function accueil(choisis, theme) {
     titre("");
     var sel = [(choisis || [])[0] || null, (choisis || [])[1] || null];
-    var h = '<section class="arene heros" id="duel" aria-labelledby="t-heros"><div class="heros-texte"><h2 class="grand" id="t-heros">Les programmes, face à face</h2>' +
-      "<p>Qui propose quoi pour la présidentielle de 2027 ? Choisissez deux candidats et comparez leurs propositions, thème par thème.</p>" +
-      '<p class="heros-faits">' + D.candidats.length + " candidats, " + D.themes.length + " thèmes, " + D.propositions.length.toLocaleString("fr-FR") + " propositions avec leur source. Aucune note, aucun conseil de vote.</p></div>" +
+    var h = '<section class="idee" aria-labelledby="t-idee"><h2 class="grand" id="t-idee">Les programmes, face à face</h2><p class="idee-intro"><strong>L\'idée du site :</strong> les programmes sont longs, dispersés et difficiles à comparer. Ici, ils sont résumés de la même façon pour tous les candidats, pour que vous puissiez juger par vous-même.</p>' +
+      '<ul class="principes"><li><h3>Chaque proposition a sa source</h3><p>Un clic ouvre le document d\'origine : programme, discours ou interview.</p></li><li><h3>Personne n\'est noté</h3><p>Le site reformule sans commenter. Il ne dit jamais pour qui voter.</p></li><li><h3>Les mêmes règles pour tous</h3><p>Même recherche, même rédaction, même nombre maximal de propositions affichées. <a href="methode.html">La méthode</a></p></li></ul></section>';
+    h += '<section class="arene heros" id="duel" aria-labelledby="t-heros"><div class="heros-texte"><h2 id="t-heros">Choisissez deux candidats</h2><p>Comparez leurs propositions, thème par thème.</p>' +
+      '<p class="heros-faits">' + D.candidats.length + " candidats, " + D.themes.length + " thèmes, " + D.propositions.length.toLocaleString("fr-FR") + " propositions.</p></div>" +
       '<div class="heros-jeu"><div class="scene" id="scene" aria-live="polite"></div><div class="actions"><a class="bouton gros" id="go">Comparer</a><button type="button" class="leger" id="hasard">Au hasard</button></div></div></section>';
     h += '<section aria-labelledby="t-equipe"><h2 id="t-equipe" class="sr-only">Choisir les candidats</h2><ul class="equipe" id="equipe">' + D.candidats.map(function (c) {
       return '<li><button type="button" class="perso" data-id="' + esc(c.id) + '" aria-pressed="false">' + portrait(c) + '<span class="perso-nom">' + esc(c.nom) + "<small>" + esc(c.parti) + "</small></span></button></li>";
     }).join("") + '</ul></section><div class="barre-duel" id="barre" hidden></div>';
-    h += '<section class="idee" aria-labelledby="t-idee"><h2 id="t-idee">L\'idée du site</h2><p class="idee-intro">Les programmes sont longs, dispersés et difficiles à comparer. Ici, ils sont résumés de la même façon pour tous les candidats, pour que vous puissiez juger par vous-même.</p>' +
-      '<ul class="principes"><li><h3>Chaque proposition a sa source</h3><p>Un clic ouvre le document d\'origine : programme, discours ou interview.</p></li><li><h3>Personne n\'est noté</h3><p>Le site reformule sans commenter. Il ne dit jamais pour qui voter.</p></li><li><h3>Les mêmes règles pour tous</h3><p>Même recherche, même rédaction, au plus six propositions affichées d\'emblée par thème. <a href="methode.html">Lire la méthode</a></p></li></ul>' +
+    h += '<div class="reperes">' +
       '<p class="meta">Mise à jour : <strong>' + M.dateFr(D.maj) + "</strong> · 1<sup>er</sup> tour le 11 avril 2027, 2<sup>nd</sup> tour le 25 avril 2027</p>" +
-      '<p class="avertissement" role="note">Le nombre de propositions n\'est pas un indicateur de qualité : il dépend surtout de l\'avancement de la publication des programmes.</p></section>';
+      '<p class="avertissement" role="note">Le nombre de propositions n\'est pas un indicateur de qualité : il dépend surtout de l\'avancement de la publication des programmes.</p></div>';
     h += '<section id="themes" aria-labelledby="t-themes"><h2 id="t-themes">Explorer un thème</h2><ul class="tuiles">' + D.themes.map(function (t) { return '<li><a href="#theme=' + t.id + '">' + esc(t.libelle) + "</a></li>"; }).join("") + "</ul>" +
       '<form class="recherche" role="search" data-recherche><label for="q2" class="sr-only">Rechercher une proposition</label><input id="q2" type="search" placeholder="Rechercher : retraite, SMIC, nucléaire…" autocomplete="off"><button type="submit">Rechercher</button></form></section>';
     h += '<section class="arene appel-jeu" aria-labelledby="t-jeu"><div><h2 id="t-jeu">Qui propose ça ?</h2><p>Huit propositions, quatre visages : saurez-vous retrouver qui l\'a dit ?</p></div><a class="bouton gros" href="jeu.html">Jouer</a></section>';
@@ -136,17 +136,17 @@
   function candidatsDe(txt) { return String(txt || "").split(",").filter(function (x, i, t) { return CA[x] && t.indexOf(x) === i; }).slice(0, MAX); }
 
   function route(premier) {
-    var ch, cible = null, p = params(), prop = p.p && D.propositions.filter(function (x) { return x.id === p.p; })[0], ac = false;
+    var ch, cible = null, versDuel = null, p = params(), prop = p.p && D.propositions.filter(function (x) { return x.id === p.p; })[0], ac = false;
     if (!("q" in p)) champ.value = "";
     if (prop) { niveau = "tous"; pageTheme(prop.theme_principal, prop.id); }
     else if (TH[p.theme]) pageTheme(p.theme);
     else if ("q" in p) recherche(p.q);
     else if ("comparer" in p && (ch = candidatsDe(p.comparer)).length > 1) comparer(ch, p.theme_ouvert);
-    else { accueil(candidatsDe("comparer" in p ? p.comparer : p.duel), p.theme_ouvert); ac = true; if ("themes" in p) cible = document.getElementById("themes"); }
+    else { accueil(candidatsDe("comparer" in p ? p.comparer : p.duel), p.theme_ouvert); ac = true; if ("themes" in p) cible = document.getElementById("themes"); else if ("duel" in p || "comparer" in p) versDuel = document.getElementById("duel"); }
     document.body.classList.toggle("vue-accueil", ac);
     document.getElementById("menu-index").toggleAttribute("aria-current", false); document.getElementById("menu-themes").toggleAttribute("aria-current", false);
     if (!("q" in p)) document.getElementById(prop || TH[p.theme] || cible ? "menu-themes" : "menu-index").setAttribute("aria-current", "page");
-    if (cible) { cible.scrollIntoView(); return; }
+    if (cible || versDuel) { (cible || versDuel).scrollIntoView(); return; }
     if (prop || premier === true && ac) return;
     if (garder) { var g = document.getElementById(garder); garder = null; if (g) { g.focus({ preventScroll: true }); return; } }
     window.scrollTo(0, 0); var t = vue.querySelector(".titre-vue"); if (t) t.focus({ preventScroll: true });

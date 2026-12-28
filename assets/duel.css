@@ -5,7 +5,7 @@
 .vue-accueil .bandeau { justify-content: space-between; }
 .vue-accueil header.site { display: none; }
 
-.arene { background: var(--encre); color: var(--creme); border-radius: 14px; padding: 1.8rem 2rem; }
+.arene { background: var(--encre); color: var(--creme); border-radius: 14px; padding: 1.5rem 2rem; }
 .arene a:not(.bouton) { color: inherit; }
 .arene :focus-visible { outline-color: #fff; }
 .gros, .bouton.gros { background: var(--texte); color: var(--creme); border: 0; border-radius: 8px; padding: .8rem 1.8rem; font-size: 1.05rem; font-weight: 700; text-transform: none; letter-spacing: normal; transition: transform .15s; }
@@ -19,11 +19,12 @@
 
 /* Accueil */
 .heros { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 1.5rem 2.6rem; align-items: center; }
-#vue h2.grand { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.05; letter-spacing: -.01em; margin: 0 0 .8rem; text-wrap: balance; }
+#vue h2.grand { font-size: clamp(2rem, 4.2vw, 3rem); line-height: 1.05; letter-spacing: -.01em; margin: 0 0 .6rem; text-wrap: balance; }
+#vue .heros h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.1; margin: 0 0 .5rem; text-wrap: balance; } .heros { scroll-margin-top: 1rem; }
 .heros-texte p { font-size: 1.12rem; margin: 0 0 .7rem; text-wrap: pretty; }
 .heros-texte .heros-faits { font-size: .95rem; color: var(--creme-2); margin: 0; }
 .scene { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 1rem; margin-bottom: 1.1rem; }
-.place { height: 205px; width: 100%; padding: 0; border: 2px dashed; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; text-align: center; color: var(--creme-2); font-family: var(--serif); font-style: italic; text-transform: none; letter-spacing: normal; font-size: 1rem; }
+.place { height: 180px; width: 100%; padding: 0; border: 2px dashed; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; text-align: center; color: var(--creme-2); font-family: var(--serif); font-style: italic; text-transform: none; letter-spacing: normal; font-size: 1rem; }
 .place:first-child { border-color: var(--g); } .place:last-child { border-color: var(--d); }
 .place.plein { border: 3px solid var(--g); background: var(--encre-2); justify-content: flex-start; font-style: normal; animation: pose .36s cubic-bezier(.2, 1.6, .5, 1); }
 .place.plein:last-child { border-color: var(--d); }
@@ -48,12 +49,12 @@
 .barre-duel[hidden] { display: none; }
 .barre-duel .gros { background: var(--creme); color: var(--encre); padding: .6rem 1.2rem; font-family: system-ui, sans-serif; }
 .barre-duel .gros:hover { background: #fff; color: var(--encre); }
-.idee { margin-top: 3.2rem; }
-.idee-intro { font-family: var(--serif); font-size: 1.3rem; line-height: 1.45; max-width: 46rem; margin: 0 0 1.6rem; text-wrap: pretty; }
-.principes { list-style: none; margin: 0 0 1.4rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem 2.2rem; }
-.principes li { border-top: 2px solid var(--texte); padding-top: .8rem; }
-.principes h3 { font-family: var(--serif); font-size: 1.2rem; margin: 0 0 .3rem; }
-.principes p { margin: 0; color: var(--texte-2); }
+.idee { margin: .9rem 0 1.4rem; } .reperes { margin-top: 1.8rem; }
+.idee-intro { font-family: var(--serif); font-size: 1.2rem; line-height: 1.42; max-width: 56rem; margin: 0 0 1rem; text-wrap: pretty; }
+.principes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem 2.2rem; }
+.principes li { border-top: 2px solid var(--texte); padding-top: .5rem; }
+.principes h3 { font-family: var(--serif); font-size: 1.1rem; margin: 0 0 .15rem; }
+.principes p { margin: 0; color: var(--texte-2); font-size: .94rem; }
 #themes { margin-top: 3rem; scroll-margin-top: 1rem; }
 #themes .recherche { margin-top: 1.5rem; }
 .appel-jeu { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 3rem; }
