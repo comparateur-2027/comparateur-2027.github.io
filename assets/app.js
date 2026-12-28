@@ -33,8 +33,6 @@
     h += '<div class="reperes">' +
       '<p class="meta">Mise à jour : <strong>' + M.dateFr(D.maj) + "</strong> · 1<sup>er</sup> tour le 11 avril 2027, 2<sup>nd</sup> tour le 25 avril 2027</p>" +
       '<p class="avertissement" role="note">Le nombre de propositions n\'est pas un indicateur de qualité : il dépend surtout de l\'avancement de la publication des programmes.</p></div>';
-    h += '<section id="themes" aria-labelledby="t-themes"><h2 id="t-themes">Explorer un thème</h2><ul class="tuiles">' + D.themes.map(function (t) { return '<li><a href="#theme=' + t.id + '">' + esc(t.libelle) + "</a></li>"; }).join("") + "</ul>" +
-      '<form class="recherche" role="search" data-recherche><label for="q2" class="sr-only">Rechercher une proposition</label><input id="q2" type="search" placeholder="Rechercher : retraite, SMIC, nucléaire…" autocomplete="off"><button type="submit">Rechercher</button></form></section>';
     h += '<section class="arene appel-jeu" aria-labelledby="t-jeu"><div><h2 id="t-jeu">Qui propose ça ?</h2><p>Huit propositions, quatre visages : saurez-vous retrouver qui l\'a dit ?</p></div><a class="bouton gros" href="jeu.html">Jouer</a></section>';
     h += '<section aria-labelledby="t-cands"><h2 id="t-cands">Les fiches des candidats</h2><ul class="cands fiches">' + D.candidats.map(function (c) {
       return '<li class="cand"><a class="nom-cand" href="candidat.html?c=' + esc(c.id) + '">' + esc(c.nom) + '</a><span class="statut">' + M.statut(c) + '</span><span class="credit">' + M.credit(c) + "</span></li>";
@@ -69,6 +67,12 @@
     maj();
   }
   function portrait(c) { var ph = M.PHOTOS()[c.id]; return ph ? '<img src="' + esc(ph.fichier) + '" alt="" width="220" height="330">' : '<span class="avatar ini" aria-hidden="true">' + esc(M.initiales(c)) + "</span>"; }
+
+  /* Page « Thèmes » : la recherche est au-dessus, dans l'en-tête commun. */
+  function pageThemes() {
+    titre("Thèmes");
+    vue.innerHTML = '<h2 class="titre-vue" tabindex="-1">Explorer un thème</h2><p class="aide">Choisissez un thème pour lire les propositions de tous les candidats, ou cherchez un mot ci-dessus.</p><ul class="tuiles">' + D.themes.map(function (t) { return '<li><a href="#theme=' + t.id + '">' + esc(t.libelle) + "</a></li>"; }).join("") + "</ul>";
+  }
 
   function pageTheme(id, cible) {
     titre(TH[id]);
@@ -136,17 +140,18 @@
   function candidatsDe(txt) { return String(txt || "").split(",").filter(function (x, i, t) { return CA[x] && t.indexOf(x) === i; }).slice(0, MAX); }
 
   function route(premier) {
-    var ch, cible = null, versDuel = null, p = params(), prop = p.p && D.propositions.filter(function (x) { return x.id === p.p; })[0], ac = false;
+    var ch, versDuel = null, p = params(), prop = p.p && D.propositions.filter(function (x) { return x.id === p.p; })[0], ac = false;
     if (!("q" in p)) champ.value = "";
     if (prop) { niveau = "tous"; pageTheme(prop.theme_principal, prop.id); }
     else if (TH[p.theme]) pageTheme(p.theme);
+    else if ("themes" in p) pageThemes();
     else if ("q" in p) recherche(p.q);
     else if ("comparer" in p && (ch = candidatsDe(p.comparer)).length > 1) comparer(ch, p.theme_ouvert);
-    else { accueil(candidatsDe("comparer" in p ? p.comparer : p.duel), p.theme_ouvert); ac = true; if ("themes" in p) cible = document.getElementById("themes"); else if ("duel" in p || "comparer" in p) versDuel = document.getElementById("duel"); }
+    else { accueil(candidatsDe("comparer" in p ? p.comparer : p.duel), p.theme_ouvert); ac = true; if ("duel" in p || "comparer" in p) versDuel = document.getElementById("duel"); }
     document.body.classList.toggle("vue-accueil", ac);
     document.getElementById("menu-index").toggleAttribute("aria-current", false); document.getElementById("menu-themes").toggleAttribute("aria-current", false);
-    if (!("q" in p)) document.getElementById(prop || TH[p.theme] || cible ? "menu-themes" : "menu-index").setAttribute("aria-current", "page");
-    if (cible || versDuel) { (cible || versDuel).scrollIntoView(); return; }
+    if (!("q" in p)) document.getElementById(prop || TH[p.theme] || "themes" in p ? "menu-themes" : "menu-index").setAttribute("aria-current", "page");
+    if (versDuel) { versDuel.scrollIntoView(); return; }
     if (prop || premier === true && ac) return;
     if (garder) { var g = document.getElementById(garder); garder = null; if (g) { g.focus({ preventScroll: true }); return; } }
     window.scrollTo(0, 0); var t = vue.querySelector(".titre-vue"); if (t) t.focus({ preventScroll: true });

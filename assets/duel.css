@@ -55,8 +55,6 @@
 .principes li { border-top: 2px solid var(--texte); padding-top: .5rem; }
 .principes h3 { font-family: var(--serif); font-size: 1.1rem; margin: 0 0 .15rem; }
 .principes p { margin: 0; color: var(--texte-2); font-size: .94rem; }
-#themes { margin-top: 3rem; scroll-margin-top: 1rem; }
-#themes .recherche { margin-top: 1.5rem; }
 .appel-jeu { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 3rem; }
 #vue .appel-jeu h2 { margin: 0; } .appel-jeu p { margin: .3rem 0 0; color: var(--creme-2); font-size: 1.08rem; }
 .fiches .cand { display: block; padding: .8rem 0; } .fiches .cand > * { display: block; } .fiches .nom-cand { font-size: 1.15rem; }
