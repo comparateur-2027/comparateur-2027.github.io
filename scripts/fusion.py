@@ -13,7 +13,7 @@ DATA = RACINE / "data"
 INTERDITS = ["ambitieu", "irréalis", "irrealis", "choc", "radical", "radicaux", "extrême", "extreme",
              "populis", "démagog", "demagog", "courage", "historique", "flou", "coûteu", "couteu",
              "généreu", "genereu", "phare", "emblémat", "emblemat", "controvers"]
-TYPES = {"programme_officiel", "discours", "interview", "presse_citation", "proposition_loi"}
+TYPES = {"programme_officiel", "discours", "interview", "presse_citation"}
 CHAMPS_CAND = ["programme_publie", "url_programme", "date_programme", "date_candidature", "source_candidature"]
 
 

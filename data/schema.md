@@ -44,7 +44,7 @@ Comparateur neutre et sourcé des propositions des candidats à l'élection pré
     "archive_url": "URL Wayback Machine ou null",
     "archive_note": null,
     "source_titre": "Titre de la source",
-    "type_source": "programme_officiel | discours | interview | presse_citation | proposition_loi",
+    "type_source": "programme_officiel | discours | interview | presse_citation",
     "porte_parole": null,
     "date": "AAAA-MM-JJ",
     "historique": [],
@@ -105,7 +105,8 @@ Ne retenir que les déclarations faites depuis la déclaration de candidature (c
 Une mesure d'un allié ou d'un accord entre partis (par exemple l'accord LFI-Écologistes) n'est attribuée au candidat que s'il l'a reprise publiquement. On cite alors la source de cette reprise.
 
 ### Sources
-- Acceptées : programme officiel, site de campagne, discours, interviews du candidat ou de ses porte-parole, propositions de loi déposées par lui.
+- Acceptées : programme officiel, site de campagne, discours, interviews du candidat ou de ses porte-parole.
+- Une proposition de loi déposée par le candidat n'est pas une source : seuls les parlementaires peuvent en déposer. S'il la reprend pendant la campagne, on cite cette prise de parole (règle du 28 décembre 2026).
 - Un article de presse n'est accepté que s'il cite directement le candidat : `type_source = "presse_citation"`.
 - Une tribune **signée par le candidat** est acceptée : c'est sa parole directe (`type_source = "discours"`, « tribune » indiqué dans `source_titre`).
 - Jamais acceptés : éditoriaux, tribunes de tiers, chroniques et analyses, quel que soit le média.

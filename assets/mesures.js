@@ -2,7 +2,7 @@
    Le détail (source, archive, analyse juridique) est construit seulement quand on l'ouvre. */
 window.Mesures = (function () {
   "use strict";
-  var TYPES = { programme_officiel: "Programme officiel", discours: "Discours", interview: "Interview", presse_citation: "Presse (citation directe)", proposition_loi: "Proposition de loi" };
+  var TYPES = { programme_officiel: "Programme officiel", discours: "Discours", interview: "Interview", presse_citation: "Presse (citation directe)" };
   var MOTIF = { priorite_campagne: "mesure mise en avant par la campagne", annonce_campagne: "annoncée par le candidat pendant la campagne", selection_provisoire: "sélection provisoire, en attendant le programme complet" };
   var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
   var P = {}, JUR = {}, ANA = {}, THEME = {}, PHOTOS = {}, prets = false;
