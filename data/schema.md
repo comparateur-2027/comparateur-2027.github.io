@@ -1,6 +1,6 @@
 # Schéma des données et règles de collecte
 
-Comparateur neutre et sourcé des propositions des candidats à l'élection présidentielle française de 2027 (1er tour le 18 avril 2027, 2nd tour le 2 mai 2027).
+Comparateur neutre et sourcé des propositions des candidats à l'élection présidentielle française de 2027 (1er tour le 11 avril 2027, 2nd tour le 25 avril 2027).
 
 ## 1. Fichiers
 

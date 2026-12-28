@@ -8,7 +8,7 @@ Tu mets à jour le comparateur neutre des programmes présidentiels 2027. Toutes
 
 Date du jour : utilise `date +%F` (notée AUJ ci-dessous). Date de la dernière mise à jour : champ `maj` de `data/programmes.json` (notée MAJ).
 
-**Période de réserve électorale (gel)** : si AUJ est le samedi 17 ou le dimanche 18 avril 2027, ou le samedi 1er ou le dimanche 2 mai 2027, ARRÊTE-TOI sans rien modifier et explique que la publication est gelée jusqu'au dimanche 20 h (veille et jour du scrutin). Si AUJ tombe dans les jours qui précèdent (du lundi au vendredi d'une semaine de scrutin), fais la mise à jour normalement mais rappelle dans le compte rendu qu'il faut publier (Push) avant le vendredi soir minuit, ou attendre le dimanche après 20 h.
+**Période de réserve électorale (gel)** : si AUJ est le samedi 10 ou le dimanche 11 avril 2027, ou le samedi 24 ou le dimanche 25 avril 2027, ARRÊTE-TOI sans rien modifier et explique que la publication est gelée jusqu'au dimanche 20 h (veille et jour du scrutin). Si AUJ tombe dans les jours qui précèdent (du lundi au vendredi d'une semaine de scrutin), fais la mise à jour normalement mais rappelle dans le compte rendu qu'il faut publier (Push) avant le vendredi soir minuit, ou attendre le dimanche après 20 h.
 
 ## 0. Choix des modèles (économie de tokens)
 Indique le modèle de chaque sous-agent avec le paramètre `model` de l'outil Agent. N'utilise jamais opus ni fable pour un sous-agent, sauf pour la revue contradictoire de l'analyse juridique (étape 3 bis), comme le prévoit `data/faisabilite_schema.md`.
