@@ -82,6 +82,11 @@
    "date": "2026-10-14",
    "intervention": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027 » (conférence de presse du 14/10/2026)",
    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  },
+  "D13": {
+   "date": "2026-12-21",
+   "intervention": "entretien au Grand Continent, 21/12/2026",
+   "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/"
   }
  },
  "themes": {
@@ -212,6 +217,14 @@
      "src-melenchon-economie_fiscalite-006"
     ],
     "position": 114
+   },
+   {
+    "id": "melenchon-economie_fiscalite-013",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 115
    }
   ],
   "travail_retraites": [
@@ -723,14 +736,13 @@
     "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2#sortir-de-l-etat-d-urgence-permanent"
    },
    {
-    "id": null,
+    "id": "melenchon-securite_justice-012",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
-    "position": 9,
-    "texte": "Refonder le service public de la police pour garantir le droit à la sûreté",
-    "source_url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2#refonder-une-police-republicaine"
+    "position": 9
    },
    {
     "id": "melenchon-securite_justice-002",
@@ -1180,6 +1192,14 @@
      "D00"
     ],
     "position": 110
+   },
+   {
+    "id": "melenchon-agriculture-008",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 111
    }
   ],
   "europe_international_defense": [
@@ -1312,6 +1332,46 @@
      "D00"
     ],
     "position": 114
+   },
+   {
+    "id": "melenchon-europe_international_defense-012",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 115
+   },
+   {
+    "id": "melenchon-europe_international_defense-013",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 116
+   },
+   {
+    "id": "melenchon-europe_international_defense-014",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 117
+   },
+   {
+    "id": "melenchon-europe_international_defense-015",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 118
+   },
+   {
+    "id": "melenchon-europe_international_defense-016",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 119
    }
   ],
   "institutions_democratie": [
@@ -1328,7 +1388,8 @@
     "id": "melenchon-institutions_democratie-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 3
    },
@@ -1336,7 +1397,8 @@
     "id": "melenchon-institutions_democratie-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 4
    },
@@ -1344,7 +1406,8 @@
     "id": "melenchon-institutions_democratie-008",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 5
    },
@@ -1417,6 +1480,54 @@
      "D00"
     ],
     "position": 111
+   },
+   {
+    "id": "melenchon-institutions_democratie-011",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 112
+   },
+   {
+    "id": "melenchon-institutions_democratie-012",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 113
+   },
+   {
+    "id": "melenchon-institutions_democratie-013",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 114
+   },
+   {
+    "id": "melenchon-institutions_democratie-014",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 115
+   },
+   {
+    "id": "melenchon-institutions_democratie-015",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 116
+   },
+   {
+    "id": "melenchon-institutions_democratie-016",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 117
    }
   ],
   "autres_sujets": [

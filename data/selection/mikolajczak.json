@@ -22,6 +22,11 @@
    "date": "2026-12-18",
    "intervention": "réforme des retraites « Chaque génération compte »",
    "url": "https://parti-equinoxe.fr/reforme-retraites/"
+  },
+  "D04": {
+   "date": "2026-12-25",
+   "intervention": "article de La Croix « Équinoxe, le pari d'une démocratie renouvelée », citations directes du candidat (extraits repris sur le site de campagne le 26/12)",
+   "url": "https://parti-equinoxe.fr/equinoxe-le-pari-dune-democratie-renouvelee-la-croix/"
   }
  },
  "themes": {
@@ -530,7 +535,8 @@
     "id": "mikolajczak-institutions_democratie-008",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D04"
     ],
     "position": 8
    },

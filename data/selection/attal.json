@@ -52,6 +52,11 @@
    "date": "2026-12-18",
    "intervention": "« Le destin de l'Ukraine est européen » : Gabriel Attal sur BFMTV depuis Kyiv (attalpresident.fr)",
    "url": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen"
+  },
+  "D10": {
+   "date": "2026-12-26",
+   "intervention": "Vidéo de Gabriel Attal sur le « droit au brut », publiée sur X le 26/12/2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-video-fiche-de-paie-droit-au-brut"
   }
  },
  "themes": {
@@ -271,7 +276,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D01"
+     "D01",
+     "D10"
     ],
     "position": 1
    },

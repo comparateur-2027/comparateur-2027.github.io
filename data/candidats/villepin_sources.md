@@ -173,3 +173,60 @@ Aucun indice de retrait, de ralliement ou d'abandon. Les sources rappellent seul
 - Les résultats de recherche sont dominés par la couverture du 20/11 ; aucun contenu daté du 18 au 21/12 n'est ressorti.
 - Plafond de requêtes web atteint avant les trois requêtes de contrôle (voir ci-dessus).
 - Le site villepin.fr n'a pas de section actualités détaillée.
+
+## Mise à jour 2026-12-28
+
+Période couverte : 21 au 28 décembre 2026. Aucune entrée ajoutée ni modifiée dans `villepin.json` ; `selection/villepin.json` inchangé.
+
+### Requêtes réellement exécutées (31 recherches web, mode standard)
+Générales (7) :
+1. « Dominique de Villepin candidat présidentielle décembre 2026 »
+2. « Villepin programme « Réussir à nouveau » nouveau volet annonce décembre 2026 »
+3. « Villepin meeting discours campagne 22 décembre 2026 »
+4. « Villepin invité interview 23 décembre 2026 « je propose » »
+5. « Villepin dernières annonces 26 décembre 2026 parrainages ralliement retrait »
+6. « Villepin communiqué Noël vœux 2027 La France humaniste décembre 2026 »
+7. « "Villepin" franceinfo OR "France Inter" OR BFMTV invité 21 décembre 2026 »
+
+Thématiques (24, 2 par thème) :
+- economie_fiscalite : « Villepin fiscalité impôts héritage candidat déclaration 22 décembre 2026 » ; « Villepin budget 2027 dette déficit réaction candidat décembre 2026 »
+- travail_retraites : « Villepin retraites référendum interview fin décembre 2026 » ; « Villepin travail emploi salaires SMIC candidat propose décembre 2026 »
+- pouvoir_achat : « Villepin pouvoir d'achat fêtes prix carburants décembre 2026 » ; « Villepin électricité inflation ménages candidat annonce »
+- sante : « Villepin hôpital urgences épidémie grippe candidat décembre 2026 » ; « Villepin santé déserts médicaux sécurité sociale proposition 2026 »
+- education : « Villepin école enseignants éducation déclaration décembre 2026 » ; « Villepin jeunesse bourse 400 euros étudiants Brevet présidentiel »
+- securite_justice : « Villepin sécurité narcotrafic police candidat 24 décembre 2026 » ; « Villepin justice prisons violences faites aux femmes candidat décembre 2026 »
+- immigration : « Villepin immigration OQTF déclaration décembre 2026 » ; « Villepin asile régularisation étrangers interview candidat 2027 »
+- ecologie_energie : « Villepin écologie climat candidat déclaration décembre 2026 » ; « Villepin nucléaire énergie éolien proposition décembre 2026 »
+- logement : « Villepin logement crise loyers candidat décembre 2026 » ; « Villepin logement construction HLM propriétaires annonce 2027 »
+- agriculture : « Villepin agriculteurs colère agriculture candidat décembre 2026 » ; « Villepin Mercosur PAC élevage déclaration 2026 décembre »
+- europe_international_defense : « Villepin Ukraine Russie Gaza déclaration 27 décembre 2026 » ; « Villepin Trump Europe défense interview décembre 2026 »
+- institutions_democratie : « Villepin référendum institutions dissolution candidat décembre 2026 » ; « Villepin démocratie proportionnelle parrainages vote 16 ans décembre 2026 »
+
+### Pages consultées
+- https://villepin.fr/ : pas de rubrique d'actualités, rien de daté dans la période.
+- https://lafrancehumaniste.fr/ : derniers contenus datés du 18/10, 21/10 et 12/11/2026 ; aucun porte-parole mentionné.
+- https://lafrancehumaniste.fr/france2027.html : dernière chronique datée relevée le 01/09/2026.
+- https://lafrancehumaniste.fr/programme/reussir-a-nouveau/ : 4 parties, 25 chapitres, 258 propositions ; aucun volet annoncé « à venir », aucune date de mise à jour.
+- LCP, 21/12/2026, « Faut-il davantage taxer les grandes fortunes et les héritages ? » (https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les).
+- lagazettefrance.fr, « Salaires, carburants, mobilisations... » : accès refusé par une protection anti-robots ; non lu, non contourné.
+
+### Sources retenues
+Aucune : aucune déclaration nouvelle du candidat datée du 21 au 28/12/2026 n'a été trouvée.
+
+### Sources écartées et raison
+- LCP 21/12/2026 (fortunes et héritages) : panorama des positions des candidats, sans prise de parole nouvelle datée de Villepin ; reprend le programme (economie_fiscalite-004 et -005). Non compté comme intervention.
+- LCP 17/12 (Brevet présidentiel, déjà compté en D08), LCP 01/12, AP fin novembre, couverture du 20/11 : antérieurs à la période.
+- Agrégateurs et fiches (votons-2027.fr, elyseescope.com, parlons-politique.fr, mediaterranee, unidivers, seloger, ifrap) : seconde main.
+- Résultats antérieurs (mandats 2005-2007, 2012, 2025, début 2026) : hors période.
+
+### Reformulations
+Aucune.
+
+### Thèmes sans nouveauté
+Les 12 thèmes recherchés (aucune recherche dédiée à autres_sujets).
+
+### Programme et candidature
+Statut inchangé (`programme_publie = true`, daté du 20/11/2026). Aucun indice de retrait ni de ralliement dans les résultats datés de la campagne 2027.
+
+### Difficultés
+Les recherches ne filtrent pas par date et font surtout remonter la couverture du 20/11 ; aucune émission ou réunion de la semaine n'a pu être identifiée.

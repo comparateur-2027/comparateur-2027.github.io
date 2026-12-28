@@ -92,3 +92,63 @@ Résultat : 5 propositions mises en avant, avec six au plus par thème. Les 28 a
 
 ## Corrections faites après vérification
 32 propositions confirmées, 1 reformulée sans changement de contenu, aucune retirée. Le statut du programme est passé de « publié » à « partiel », à cause de la mention « version non définitive ».
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28 décembre 2026. **Aucune proposition nouvelle** : aucune proposition ajoutée ou modifiée. Une intervention ajoutée après vérification (voir ci-dessous). Statut du programme inchangé (partiel, `date_programme` 08/12/2026).
+
+### Requêtes exécutées (33 recherches web, aucun refus de quota)
+Générales (7) :
+- « Manolo Mlekuz candidat présidentielle 2027 décembre 2026 »
+- « Mlekuz Trajectoire 2027 programme mise à jour »
+- « Manolo Mlekuz meeting discours décembre 2026 »
+- « Manolo Mlekuz interview 2026 constituante »
+- « Mlekuz annonce alliance Egger Mathieu Damien candidature retrait ralliement décembre 2026 »
+- « "Mon fils président" Manolo Mlekuz entretien film candidat décembre 2026 »
+- « Manolo Mlekuz Le Parisien OR ICI OR actu.fr candidat 20 ans parrainages maires décembre 2026 »
+
+Thématiques (26, deux par thème) :
+- economie_fiscalite : « Mlekuz économie impôts dette budget candidat décembre 2026 » ; « "Mlekuz" fiscalité entreprises proposition Trajectoire 2027 »
+- travail_retraites : « Mlekuz retraites âge de départ déclaration candidat décembre 2026 » ; « Mlekuz travail emploi chômage salaires Trajectoire décembre 2026 »
+- pouvoir_achat : « Mlekuz pouvoir d'achat prix candidat présidentielle décembre 2026 » ; « Mlekuz SMIC inflation factures énergie déclaration »
+- sante : « Mlekuz santé hôpital déserts médicaux candidat 2027 décembre 2026 » ; « Manolo Mlekuz sécurité sociale médecins soins propos »
+- education : « Mlekuz école université Parcoursup lycéens candidat décembre 2026 » ; « Manolo Mlekuz éducation enseignants jeunesse interview »
+- securite_justice : « Mlekuz sécurité police délinquance candidat présidentielle » ; « Mlekuz justice prisons magistrats déclaration 2026 »
+- immigration : « Mlekuz immigration asile frontières candidat 2027 » ; « Manolo Mlekuz étrangers nationalité régularisation propos décembre 2026 »
+- ecologie_energie : « Mlekuz écologie climat candidat décembre 2026 » ; « Mlekuz nucléaire énergies renouvelables Trajectoire position »
+- logement : « Mlekuz logement loyers crise du logement candidat » ; « Manolo Mlekuz logement étudiant HLM déclaration 2026 »
+- agriculture : « Mlekuz agriculture agriculteurs candidat présidentielle décembre 2026 » ; « Mlekuz ruralité maires parrainages alimentation PAC »
+- europe_international_defense : « Mlekuz Europe Union européenne position candidat 2027 » ; « Mlekuz défense armée Ukraine OTAN déclaration décembre 2026 »
+- institutions_democratie : « Mlekuz VIe République référendum tirage au sort décembre 2026 » ; « Manolo Mlekuz "président sans pouvoir" institutions entretien »
+- autres_sujets : « Mlekuz numérique intelligence artificielle culture candidat » ; « Mlekuz handicap protection de l'enfance égalité femmes hommes candidat »
+
+### Sites et pages consultés
+- trajectoire2027.fr : accueil, programme, presse, FAQ, équipe, tour de France, soutenir, sitemap.xml, data/actualites.json, data/maires.json.
+- PDF du programme : en ligne, identique octet pour octet (même empreinte SHA-1) à la copie archivée du 20/12 ; dernière modification indiquée par le serveur : 08/12/2026. La copie archivée existante a été téléchargée pour cette comparaison (aucune demande d'archivage).
+- Revue de presse du site (data/actualites.json, 24 entrées, fichier daté du 08/12) : l'élément le plus récent est du 19/11/2026.
+- publicsenat.fr (article sur les parrainages, 25/11/2026) et solutiondemocratique.substack.com/archive.
+- Réseaux sociaux du mouvement (Instagram, TikTok, Facebook) : non consultés.
+
+### Sources retenues
+Aucune.
+
+### Sources écartées
+- ÉlyséeScope (elyseescope.com), y compris les pages datées des 22 et 24/12 : agrégateur sans citation ni source primaire ; les « positions » qu'il prête au candidat (retraites, fiscalité, santé, Europe, etc.) sont absentes des documents de la campagne. Aucune reprise.
+- Public Sénat (25/11) : hors période, ne mentionne pas le candidat.
+- Solution Démocratique (lettre) : aucune mention du candidat dans la liste des articles de la période.
+- Pages sur le film « Mon fils président » (cinéma, unifrance, unidivers) : aucune déclaration du candidat datée de la période.
+
+### Reformulations, changements de position
+Aucun.
+
+### Thèmes sans nouveauté
+Les treize thèmes, institutions_democratie compris.
+
+### Retrait ou ralliement
+Aucun indice trouvé. Aucune suite trouvée à l'alliance envisagée « en décembre » (Le Parisien, 28/10/2026).
+
+### Difficultés
+Très peu de résultats pertinents en dehors de l'agrégateur écarté ; les réseaux sociaux, principal canal de la campagne selon sa page « Soutenir », n'ont pas été consultés.
+
+### Ajout du vérificateur (28/12)
+- Communiqué commun du 22/12, cosigné par le candidat (lu en entier) : https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf. Intervention D04, rattachée à `-015` (assemblée tirée au sort) et `-026` (référendum sur le projet), comme pour mathieu (`-002`, `-008`). Le communiqué prévoit qu'une seule candidature portée par l'alliance sera désignée d'ici la mi-janvier 2027 : retrait ou maintien à vérifier à la prochaine mise à jour.

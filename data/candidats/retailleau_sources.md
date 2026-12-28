@@ -265,3 +265,41 @@ Aucune nouvelle entrée ni modification dans `retailleau.json` : aucune annonce 
 7. Statut du programme : inchangé (`programme_publie = false`, six thèmes « À venir »). Thèmes sans nouveauté : les 12.
 8. Signalement (rien modifié) : La Gazette de France du 16/12 évoque un ralliement « probable » à David Lisnard, décision possible en janvier/février ; Wauquiez demande qu'il « sache se retirer ». Citation directe rapportée : « Je continue ma campagne ». Aucune annonce officielle de retrait. Équipe de porte-parole annoncée en septembre 2026 (Evren, Dumont, Niasme, Haddad, Imart, Didier, Garnier ; coordination Nasrou), non vérifiée en détail.
 9. Difficultés : le moteur ne filtre pas par date, les résultats sont majoritairement antérieurs au 18/12 ; première série thématique bloquée par le quota puis refaite.
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28/12/2026. Aucune nouvelle entrée, aucune modification de `retailleau.json` ni de `data/selection/retailleau.json` : aucune annonce ni reformulation de mesure datée de la période n'a été trouvée.
+
+1. Requêtes exécutées (WebSearch standard) : 33, sans refus pour quota.
+   - Générales (6) : candidature ; programme et nouveaux volets ; meeting et vœux ; interview (JDD du 27/12) ; retrait ou ralliement ; porte-parole.
+   - Thématiques (24, 2 par thème) :
+     - economie_fiscalite : impôts, dette, budget 2027 ; emprunt de 340 milliards.
+     - travail_retraites : retraites, chômage, RSA ; salaires, temps de travail, fonctionnaires.
+     - pouvoir_achat : carburants, énergie ; familles, cotisations.
+     - sante : hôpital, médecins ; aide à mourir, AME.
+     - education : école, professeurs ; université, sélection.
+     - securite_justice : Crépol, peines, police ; narcotrafic, prisons.
+     - immigration : regroupement familial, nationalité ; expulsions, asile, Algérie.
+     - ecologie_energie : nucléaire, éoliennes ; climat, ZFE.
+     - logement : HLM, loyers ; DPE, propriétaires.
+     - agriculture : agriculteurs ; PAC, Mercosur, pesticides, eau.
+     - europe_international_defense : Ukraine, armée ; OTAN, dissuasion, Union européenne.
+     - institutions_democratie : référendum, Constitution ; proportionnelle, laïcité.
+   - Complémentaires (3) : réaction sur Crépol ; déclarations des 24 et 26/12 ; marché de Noël de Strasbourg.
+2. Pages lues (WebFetch) : avecretailleau.fr (accueil, /projet, /projet/faq, /direct, /presse, /presse/communiques, sitemap.xml) ; dhnet.be (dépêche du 07/12/2026).
+3. Constat sur le site :
+   - /direct : messages de Noël, visite du marché de Noël de Strasbourg, dîner à Marseille, partage d'articles du Figaro (Crépol, 23/12 ; emprunt de 340 milliards, 22/12), hommage. Dates affichées en relatif, donc approximatives. Aucune mesure dans les extraits visibles. Le reste du fil (« Voir plus ») n'a pas été lu.
+   - /presse/communiques : dernier communiqué daté du 08/09/2026.
+   - sitemap.xml : 150 pages de mesure ; aucune modification après le 15/12/2026. Les pages de mesure n'ont donc pas été relues une à une.
+4. Sources retenues : aucune.
+5. Sources écartées ou non lues :
+   - Résultats de recherche antérieurs au 21/12, sites de synthèse (ÉlyséeScope, votons-2027), homonymes et textes sans rapport : hors période ou non recevables.
+   - Message X du candidat d'environ 23/12 (« Mieux vaut tard que jamais… », texte tronqué sur /direct) : lecture impossible (HTTP 402), non retenu.
+   - Vidéos Instagram de la période : contenu non consultable, seuls les titres ont été vus sur le site.
+   - La Gazette de France (article sur David Lisnard) : accès refusé par une protection anti-robots, non lu.
+6. Signalements hors période, non ajoutés :
+   - Quotas de logements sociaux (loi SRU) : la dépêche dhnet.be du 07/12/2026 indique qu'il propose de les assouplir, sans citation directe ni date de la proposition. À vérifier sur une source primaire.
+   - La FAQ du site (non datée) évoque un allègement des droits de succession pour les classes moyennes ; aucune entrée correspondante dans le fichier.
+7. Statut du programme : inchangé (`programme_publie = false` ; Justice, Sécurité, Culture, Santé, Tourisme, Écologie toujours « À venir »). Thèmes sans nouveauté : les 12.
+8. Retrait ou ralliement : aucune annonce trouvée sur la période. Les éléments repérés (ralliement évoqué à David Lisnard, pression de Laurent Wauquiez, propos d'Annie Genevard du 15/12, vus seulement en extrait de recherche) sont antérieurs au 21/12.
+9. Difficultés : le moteur ne filtre pas par date ; les résultats sont en grande majorité antérieurs au 21/12.

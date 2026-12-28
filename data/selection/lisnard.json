@@ -67,6 +67,16 @@
    "date": "2026-12-18",
    "intervention": "« Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative » – entretien republié par Nouvelle Énergie (date de l'entretien non précisée ; date retenue = publication sur le site, 18/12/2026)",
    "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+  },
+  "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/": {
+   "date": "2026-12-28",
+   "intervention": "Le Grand Continent – « Comment David Lisnard veut présider la France. Entretien exclusif » (publié le 28/12/2026)",
+   "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+  },
+  "2026-12-21 https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants": {
+   "date": "2026-12-21",
+   "intervention": "20 Minutes – « Présidentielle 2027 : David Lisnard confirme qu'il veut expulser des HLM les familles de « délinquants » » (propos tenus en direct sur YouTube, DLIVE de Noël)",
+   "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants"
   }
  },
  "themes": {
@@ -118,6 +128,30 @@
      "2026-12-01 https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/"
     ],
     "position": 6
+   },
+   {
+    "id": "lisnard-economie_fiscalite-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 7
+   },
+   {
+    "id": "lisnard-economie_fiscalite-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 8
+   },
+   {
+    "id": "lisnard-economie_fiscalite-009",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 9
    }
   ],
   "travail_retraites": [
@@ -267,7 +301,8 @@
     "id": "lisnard-education-002",
     "base": "annonce",
     "interventions": [
-     "2026-12-10 https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
+     "2026-12-10 https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 2
    },
@@ -302,6 +337,22 @@
      "2026-12-18 https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
     ],
     "position": 6
+   },
+   {
+    "id": "lisnard-education-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 7
+   },
+   {
+    "id": "lisnard-education-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 8
    }
   ],
   "securite_justice": [
@@ -352,6 +403,46 @@
      "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
     ],
     "position": 6
+   },
+   {
+    "id": "lisnard-securite_justice-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 7
+   },
+   {
+    "id": "lisnard-securite_justice-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 8
+   },
+   {
+    "id": "lisnard-securite_justice-009",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 9
+   },
+   {
+    "id": "lisnard-securite_justice-010",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 10
+   },
+   {
+    "id": "lisnard-securite_justice-011",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 11
    }
   ],
   "immigration": [
@@ -367,7 +458,8 @@
     "id": "lisnard-immigration-002",
     "base": "annonce",
     "interventions": [
-     "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
+     "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 2
    },
@@ -391,7 +483,8 @@
     "id": "lisnard-immigration-005",
     "base": "annonce",
     "interventions": [
-     "2026-06-17 https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/"
+     "2026-06-17 https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/",
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 5
    },
@@ -402,6 +495,38 @@
      "2026-06-29 https://www.unenouvelleenergie.fr/le-grand-entretien-avec-david-lisnard-quelle-strategie-pour-la-france-dans-le-nouveau-desordre-mondial/"
     ],
     "position": 6
+   },
+   {
+    "id": "lisnard-immigration-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 7
+   },
+   {
+    "id": "lisnard-immigration-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 8
+   },
+   {
+    "id": "lisnard-immigration-009",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 9
+   },
+   {
+    "id": "lisnard-immigration-010",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 10
    }
   ],
   "ecologie_energie": [
@@ -470,6 +595,14 @@
      "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
     ],
     "position": 2
+   },
+   {
+    "id": "lisnard-logement-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-21 https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants"
+    ],
+    "position": 3
    }
   ],
   "agriculture": [
@@ -512,6 +645,14 @@
      "2026-10-27 https://www.unenouvelleenergie.fr/lenergie-doit-reconcilier-lindustrie-et-lecologie/"
     ],
     "position": 5
+   },
+   {
+    "id": "lisnard-agriculture-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 6
    }
   ],
   "europe_international_defense": [
@@ -562,6 +703,22 @@
      "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
     ],
     "position": 6
+   },
+   {
+    "id": "lisnard-europe_international_defense-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 7
+   },
+   {
+    "id": "lisnard-europe_international_defense-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 8
    }
   ],
   "institutions_democratie": [
@@ -569,7 +726,8 @@
     "id": "lisnard-institutions_democratie-001",
     "base": "annonce",
     "interventions": [
-     "2026-12-13 https://publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens"
+     "2026-12-13 https://publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens",
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 1
    },
@@ -577,7 +735,8 @@
     "id": "lisnard-institutions_democratie-002",
     "base": "annonce",
     "interventions": [
-     "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
+     "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 2
    },
@@ -593,7 +752,8 @@
     "id": "lisnard-institutions_democratie-004",
     "base": "annonce",
     "interventions": [
-     "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
+     "2026-12-13 https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 4
    },
@@ -612,6 +772,118 @@
      "2026-12-10 https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
     ],
     "position": 6
+   },
+   {
+    "id": "lisnard-institutions_democratie-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 7
+   },
+   {
+    "id": "lisnard-institutions_democratie-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 8
+   },
+   {
+    "id": "lisnard-institutions_democratie-009",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 9
+   },
+   {
+    "id": "lisnard-institutions_democratie-010",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 10
+   },
+   {
+    "id": "lisnard-institutions_democratie-011",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 11
+   },
+   {
+    "id": "lisnard-institutions_democratie-012",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 12
+   },
+   {
+    "id": "lisnard-institutions_democratie-013",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 13
+   },
+   {
+    "id": "lisnard-institutions_democratie-014",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 14
+   },
+   {
+    "id": "lisnard-institutions_democratie-015",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 15
+   },
+   {
+    "id": "lisnard-institutions_democratie-016",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 16
+   },
+   {
+    "id": "lisnard-institutions_democratie-017",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 17
+   },
+   {
+    "id": "lisnard-institutions_democratie-018",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 18
+   },
+   {
+    "id": "lisnard-institutions_democratie-019",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 19
+   },
+   {
+    "id": "lisnard-institutions_democratie-020",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 20
    }
   ],
   "autres_sujets": []

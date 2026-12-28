@@ -170,3 +170,77 @@ Total : 29 requêtes WebSearch (5 générales, 24 thématiques, 2 par thème). A
 **Situation de la candidature** : aucun indice de retrait de Glucksmann. Contexte : soutien de Bernard Cazeneuve annoncé le 18/12 (conférence de presse à Paris, « non-ralliement » selon lui) ; le candidat dit vouloir rassembler jusqu'aux centristes ; l'éventuelle candidature de François Hollande (non déclaré) est évoquée ; Karim Bouamrane s'est retiré le 03/12 et l'a rallié (hors période). Rien de tout cela n'a été reporté dans les fichiers de données.
 
 **Difficultés** : résultats de recherche pauvres en contenu daté de la période (peu d'articles du 18 au 21/12) ; archives non demandées (consigne).
+
+## Mise à jour 2026-12-28
+Période couverte : 21 au 28 décembre 2026.
+
+**Requêtes exécutées (WebSearch) : 41**, dont au moins 2 par thème sur les 12 premiers thèmes (24) ; les autres sont générales ou de vérification.
+1. Glucksmann candidat présidentielle décembre 2026 annonce
+2. Glucksmann programme 2027 nouveau volet publié 22 décembre 2026
+3. Glucksmann discours meeting 23 décembre 2026
+4. Glucksmann interview 27 décembre 2026
+5. Raphaël Glucksmann dernières annonces Noël 2026 propose
+6. Glucksmann entretien décembre 2026 "je propose" impôts fiscalité budget
+7. Glucksmann budget 2027 dette entreprises déclaration 24 décembre 2026
+8. Glucksmann retraites travail décembre 2026 candidat déclare
+9. Glucksmann SMIC salaires chômage annonce fin décembre 2026
+10. Glucksmann pouvoir d'achat carburants prix fêtes décembre 2026
+11. Glucksmann vie chère salaire net annonce 22 décembre 2026
+12. Glucksmann santé hôpital urgences décembre 2026
+13. Glucksmann épidémie grippe soignants Ehpad handicap candidat fin 2026
+14. Glucksmann école enseignants rentrée décembre 2026 déclaration
+15. Glucksmann université jeunesse culture éducation proposition 26 décembre 2026
+16. Glucksmann sécurité police narcotrafic violences décembre 2026
+17. Glucksmann justice prisons magistrats terrorisme annonce 22 décembre 2026
+18. Glucksmann immigration asile régularisation décembre 2026
+19. Glucksmann frontières OQTF Mayotte Manche migrants candidat déclaration fin décembre 2026
+20. Glucksmann écologie nucléaire énergie climat décembre 2026 annonce candidat
+21. Glucksmann eau biodiversité pesticides deuxième volet écologique 2027
+22. Glucksmann logement loyers HLM décembre 2026
+23. Glucksmann sans-abri crise du logement hiver proposition candidat 23 décembre 2026
+24. Glucksmann agriculteurs dermatose Mercosur décembre 2026
+25. Glucksmann agriculture revenu paysans PAC candidat fin décembre 2026
+26. Glucksmann Ukraine défense Europe déclaration 23 décembre 2026
+27. Glucksmann Trump Russie Chine sanctions communiqué 27 décembre 2026
+28. Glucksmann proportionnelle référendum institutions décembre 2026 après le 21
+29. Glucksmann démocratie ingérences réseaux sociaux Conseil constitutionnel annonce fin 2026
+30. Glucksmann Hollande Faure ralliement retrait candidature décembre 2026
+31. Glucksmann "cahier de Noël" 2026
+32. Glucksmann déclare AFP 24 décembre 2026 Raphaël Glucksmann a dit
+33. Glucksmann 22 décembre 2026 Kessaci soutien Glucksmann annonce narcotrafic
+34. Glucksmann candidat interview 23 OR 24 décembre 2026 matinale TF1 franceinfo RTL
+35. Glucksmann budget censure "en tant que candidat à la présidentielle" décembre 2026
+36. Glucksmann cahier de Noël militants lancement 18 décembre propositions familles
+37. Glucksmann Marseille 22 décembre narcotrafiquants plan janvier Paternelle Kessaci "Glucksmann" mafias saisir avoirs
+38. Glucksmann marché de Noël Strasbourg Trautmann décembre 2026
+39. Glucksmann Finlande espace aérien Poutine 27 décembre 2026 candidats soumettre
+40. "La Tribune Dimanche" Glucksmann 27 décembre 2026 entretien
+41. Glucksmann décembre 2026 narcotrafic plan janvier annonce Kessaci programme
+
+Deux autres requêtes ont été refusées par l'outil à cause d'un filtre de domaines (domaines inaccessibles à l'agent), pas pour quota ; la seconde a été relancée sans le domaine en cause (n° 41), la première (dépêches du 21/12) n'a pas été relancée.
+
+**Pages consultées** : glucks2027.fr (accueil, /revolution-ecologique/, /presse/, liste des pages par l'interface WordPress publique) ; cahierdenoel.glucks2027.fr (page, fichier de contenu cahier.json lu en texte, listes des pages et médias) ; place-publique.eu (accueil) ; La Libre/AFP 22/12 ; Blick 22/12 ; Boursorama/AFP 22/12 et 27/12 ; i24News 22/12 ; Marsactu 22/12 ; France 3 Provence-Alpes-Côte d'Azur 22/12 ; franceinfo (bilan des ralliements ; émission du 08/12) ; Public Sénat 18/12 (repas de Noël) ; Parlons-politique 16/12. La Gazette France (2 pages) et une page Sud Radio n'ont pas pu être lues (page de blocage anti-robot ; erreur 404).
+
+**Source retenue**
+- La Libre (AFP), 22/12/2026, déplacement à Marseille pour le ralliement d'Amine Kessaci, citation directe du candidat : entrée securite_justice-003 (orientation). Archive à faire.
+
+**Sources écartées**
+- Marsactu 22/12 : « faire comme à la Paternelle partout en France » et lutte contre le narcotrafic « au cœur du projet » : pas de mesure précise. Plan narcotrafic détaillé annoncé pour janvier 2027 (i24News).
+- Boursorama/AFP 27/12 (message sur X après l'incident aérien en Finlande) : prise de position sans mesure.
+- France 3, i24News, Blick, Boursorama 22/12 : reprises du même déplacement, comptées une fois.
+- franceinfo (ralliements) : propos du candidat rapportés indirectement seulement.
+- Cahier de Noël : document antérieur à la période (mis en ligne vers le 17-18/12) ; voir ci-dessous.
+- Franceinfo/France 24/Boursorama 10/12 (pas favorable à la censure), LCP et franceinfo début décembre, Le Grand Continent 18/12 : antérieurs au 21/12.
+- ÉlyséeScope, votons-2027.fr, lessentieldeleco, Toute l'Europe : agrégateurs ou analyses.
+
+**Antérieur au 21/12 et absent des données (signalé, non ajouté)** : le Cahier de Noël (cahierdenoel.glucks2027.fr, pages créées le 17/12, fichier de contenu modifié le 23/12 sans qu'on puisse savoir ce qui a changé) présente « nos propositions », notamment : 100 produits du quotidien à prix coûtant et transparence des marges ; loi sur la dignité des travailleurs ; droits de douane et mesures miroirs sur les produits chinois ; loi « Achetez européen » ; stages payés au moins 1 000 euros ; abrogation de Parcoursup ; aucun poste d'enseignant supprimé ; « Colo pour tous » ; loi intégrale contre les violences sexuelles ; fonds souverain pour l'IA, « CECA de la tech » et réseau social européen ; sanctions et suspension des plateformes, fin de la publicité ciblée ; service civique de dix mois (grille de mots croisés).
+
+**Reformulations d'entrées existantes (21-28/12)** : aucune identifiée.
+
+**Programme** : aucun volet nouveau dans la période ; la page « Révolution écologique » reste une « première partie ». franceinfo annonce la présentation du programme en janvier. `programme_publie`, `url_programme`, `date_programme` inchangés.
+
+**Thèmes sans nouveauté** : economie_fiscalite, travail_retraites, pouvoir_achat, sante, education, immigration, ecologie_energie, logement, agriculture, europe_international_defense, institutions_democratie, autres_sujets.
+
+**Candidature** : aucun indice de retrait. Ralliement d'Amine Kessaci (22/12). François Hollande, non déclaré, doit se décider fin janvier selon franceinfo.
+
+**Difficultés** : peu de contenu daté de la période (fêtes) ; résultats de recherche souvent antérieurs ou sans rapport.

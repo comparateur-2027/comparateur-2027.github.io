@@ -162,3 +162,46 @@ Inchangé : `programme_publie = false` (volume 1 du 18 novembre 2026 ; le site i
 - Plafond de recherches web atteint avant la fin ; le compte rendu de la réunion de Colmar du 21 décembre n'a donc pas pu être cherché.
 - La plupart des pages d'articles n'ont pas été ouvertes (les résultats ne contenaient pas d'annonce datée de la période), d'où l'absence d'entrée.
 - Le résumé de recherche d'un résultat désigne à tort Philippe comme « maire de Cannes » (erreur du moteur, il s'agit de David Lisnard).
+
+## Mise à jour 2026-12-28
+Période couverte : 21 au 28 décembre 2026. Aucune entrée ajoutée ni modifiée ; `philippe.json` et `selection/philippe.json` inchangés.
+
+### Requêtes réellement exécutées (WebSearch, mode standard) : 40
+Générales et de vérification (16) : candidature 2027 ; programme volume 2 ; réunions de Colmar et Haguenau ; interview du 27 décembre ; dernières annonces « je propose » ; primaire, retrait, ralliement ; « je jugerai fin février » ; Haguenau et DNA ; Gaspard G « Les Dossiers » ; Gaspard G (retraites, logement, immigration) ; « 22 décembre » (La Gazette, Sud Radio, Boursedirect, Public Sénat, LCP, Euronews) ; vidéo logement ; vœux et entretiens du 24 au 26 ; Nathalie Loiseau porte-parole ; La Tribune Dimanche et JDD du 27 ; porte-parole de campagne.
+
+Thématiques (24, 2 par thème) : impôts, dette et budget ; retraites et capitalisation, chômage et emploi ; salaires, familles et carburants ; hôpital et médecins, déserts médicaux et fin de vie ; enseignants, université et apprentissage ; police et marchés de Noël, justice et narcotrafic ; immigration, Mayotte et asile ; nucléaire, climat et transports ; construction, loyers et HLM ; colère agricole, Mercosur et eau ; Ukraine et défense, Allemagne et service national ; référendum et Constitution, dissolution et proportionnelle.
+
+Une requête supplémentaire incluant tf1info.fr dans les domaines a été refusée par l'outil (domaine inaccessible) ; tf1info.fr n'a pas été consulté autrement.
+
+### Sites et pages consultés
+- edouardphilippe.fr (accueil, /actualites, /programme et 17 pages thématiques ; un 18e essai, sur une adresse supposée /programme/protection-enfance, renvoie 404). La page /programme affiche « mise à jour le 21 décembre 2026 » ; les pages thématiques lues affichent toujours les 18, 20 ou 30 novembre. Aucun volume 2 ni nouveau volet. Aucune actualité écrite entre le 21 et le 28 (dernière : 17 décembre) ; album « Strasbourg et Colmar » daté du 22 décembre.
+- lcp.fr (page mot-clé : aucun article du 21 au 28 dans la page lue).
+- Boursedirect (dépêche AFP du 21 déc., Colmar) ; stephanelarue.com (deux articles sur l'entretien avec Gaspard G) ; Sud Radio (22 déc. et 4 déc.) ; Euronews (22 déc.) ; Public Sénat (15 déc.).
+
+### Sources retenues
+Aucune.
+
+### Sources écartées
+- AFP, 21 déc. (Colmar) : propos sur les sondages et la campagne, aucune mesure.
+- Entretien « Les Dossiers » de Gaspard G (TF1 Info, 23 déc., 47 min) : connu seulement par stephanelarue.com (agrégateur), vidéo et transcription non consultées. La seule citation rapportée porte sur le maintien de la candidature, pas sur une mesure.
+- Sud Radio, 22 déc. : chronique d'un tiers sur une vidéo « logement et famille » présentée par Nathalie Loiseau (porte-parole). Aucune mesure détaillée ; vidéo non consultée, donc aucune intervention ajoutée.
+- Euronews, 22 déc. : application et jeu « À table ! », aucune mesure.
+- Public Sénat, 15 déc. (Ehpad) et actualités BFMTV du 9 au 15 déc. : antérieurs à la période.
+- Sud Radio, 4 déc. : antérieur à la période.
+- ÉlyséeScope, votons-2027.fr, parlons-politique.fr : agrégateurs.
+
+### Reformulations
+Aucune reformulation datée de la période avec une preuve lue.
+
+### Thèmes sans nouveauté
+Les 12 thèmes (et autres_sujets).
+
+### Annonces antérieures au 21/12 manquantes
+Aucune identifiée avec une source lue.
+
+### Signalements
+- Candidature : selon stephanelarue.com (25 déc.), dans l'entretien du 23 déc., Philippe dit qu'il « prendra ses responsabilités » s'il juge fin février ou début mars 2027 ne pas pouvoir gagner. Pas de retrait à ce jour. À confirmer sur la vidéo.
+
+### Difficultés
+- Contenu de l'entretien du 23 déc. et de la vidéo logement-famille non consultable ; des reprises de mesures existantes peuvent y figurer.
+- Aucun compte rendu trouvé sur une réunion à Haguenau.

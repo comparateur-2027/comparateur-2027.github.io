@@ -85,3 +85,49 @@ Résultat : 15 propositions mises en avant, avec six au plus par thème. Les 3 a
 
 ## Corrections faites après vérification
 Les 18 propositions ont été confirmées, sans correction ni retrait. La date de candidature a été précisée : 8 décembre 2025, jour de la conférence de presse, au lieu du 7 décembre 2025, jour du vote du congrès.
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28/12/2026.
+
+### Résultat
+Aucune proposition nouvelle, aucune reformulation d'une proposition existante, aucun changement de position. Statut du programme inchangé (publié ; aucun nouveau volet repéré). `data/candidats/arthaud.json` non modifié.
+
+### Requêtes exécutées (WebSearch standard, 33)
+- Générales : « Nathalie Arthaud candidature présidentielle 2027 décembre 2026 » ; « … programme 2027 nouveau décembre 2026 » ; « … meeting discours 22 décembre 2026 » ; « … interview invitée 23 décembre 2026 » ; « … annonce déclare cette semaine Noël 2026 ».
+- Thématiques (chacune précédée de « Nathalie Arthaud ») :
+  - economie_fiscalite : « fiscalité impôts entreprises décembre 2026 » ; « dette budget banques déclaration décembre 2026 »
+  - travail_retraites : « retraites âge de départ décembre 2026 » ; « licenciements chômage temps de travail décembre 2026 »
+  - pouvoir_achat : « SMIC salaires prix décembre 2026 » ; « carburants pouvoir d'achat 2026 décembre »
+  - sante : « hôpital santé décembre 2026 » ; « Sécurité sociale médicaments soignants proposition 2027 »
+  - education : « école enseignants jeunesse lycéens décembre 2026 » ; « Parcoursup université étudiants proposition 2027 »
+  - securite_justice : « police sécurité violences décembre 2026 » ; « justice prison narcotrafic 2027 déclaration »
+  - immigration : « immigration sans-papiers décembre 2026 » ; « migrants frontières régularisation 2027 interview »
+  - ecologie_energie : « écologie climat décembre 2026 » ; « nucléaire énergie transports proposition 2027 »
+  - logement : « logement loyers décembre 2026 » ; « mal-logement sans-abri réquisition 2027 »
+  - agriculture : « agriculteurs colère décembre 2026 » ; « Mercosur agriculture PAC 2027 »
+  - europe_international_defense : « guerre armée budget militaire Ukraine décembre 2026 » ; « Union européenne Gaza Iran service militaire 2027 »
+  - institutions_democratie : « démocratie élections vote utile décembre 2026 » ; « institutions référendum parrainages Constitution 2027 »
+- Complémentaires : « lutte-ouvriere.org journal 23 décembre 2026 Nathalie Arthaud campagne réunion » ; « "La campagne de Nathalie Arthaud" décembre 2026 journal n° 3047 » ; « éditorial … "rien dans la hotte du Père Noël" » ; « Quimper Lanester Saint-Brieuc … réunions décembre 2026 ».
+
+### Sites consultés (pages lues)
+nathalie-arthaud.info (accueil) ; portail lutte-ouvriere.org (accueil, rubrique campagne) ; sommaire du journal n° 3047 (25/12) ; éditorial du 21/12 (texte intégral) et page de sa vidéo ; article « Une dictature du grand patronat… » (22/12) ; article « Retrouvez Nathalie Arthaud… » (22/12) ; article sur le congrès de LO (09/12) ; brève du 24/12 sur l'élection ; page France Inter du 27/12.
+
+### Source retenue (intervention seulement)
+- Éditorial signé « Nathalie Arthaud », 21/12/2026 : https://lutte-ouvriere.org/portail/editoriaux/salaires-emplois-vie-chere-rien-hotte-pere-noel-210850.html (ajouté en D04 dans la sélection, rattaché à aucune proposition). Il critique le budget et appelle à un « programme de lutte » et à affronter la grande bourgeoisie, sans reformuler une mesure précise déjà recensée. Pas de copie d'archive demandée (coordinateur).
+
+### Sources écartées
+- « Une dictature du grand patronat… » (journal du 22/12) : réunions de Quimper, Lanester et Saint-Brieuc des 15 au 17/12, antérieures à la période. L'article rapporte, au style indirect, un appel à un contrôle ouvrier sur les entreprises et à l'examen des comptes des entreprises, banques et grandes fortunes : reprise de economie_fiscalite-001 et 002, non ajoutée.
+- France Inter, portrait du 27/12 (audio de 1 min 50) et vidéo de l'éditorial du 21/12 : aucune transcription, contenu non vérifié.
+- Brèves du portail des 21 au 24/12 : textes du parti sans citation de la candidate.
+- ÉlyséeScope, votons-2027, selectra, vikidia, wikipedia et autres agrégateurs : seconde main.
+- Résultats antérieurs au 21/12 ou d'années précédentes : hors période.
+
+### Thèmes sans nouveauté
+Les treize thèmes.
+
+### Difficultés
+Index du journal en HTTP 403 et une adresse de rubrique du site de campagne en HTTP 404 (accès par d'autres pages du même éditeur) ; contenus audio et vidéo non transcrits.
+
+### Retrait ou ralliement
+Aucun indice ; réunions annoncées en janvier 2027.

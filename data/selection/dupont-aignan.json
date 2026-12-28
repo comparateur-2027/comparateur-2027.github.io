@@ -17,6 +17,11 @@
    "date": "2025-05-30",
    "intervention": "interview Sud Radio, « L'invité politique »",
    "url": "https://www.sudradio.fr/linvite-politique/aide-a-mourir-cest-de-leugenisme-on-liquidera-ceux-qui-coutent-trop-cher-denonce-nicolas-dupont-aignan"
+  },
+  "D05": {
+   "date": "2026-12-21",
+   "intervention": "interview Sud Radio, « L'invité politique »",
+   "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron"
   }
  },
  "themes": {
@@ -121,7 +126,8 @@
     "id": "dupont-aignan-economie_fiscalite-013",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D05"
     ],
     "position": 13
    },
@@ -1001,7 +1007,8 @@
     "id": "dupont-aignan-agriculture-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D05"
     ],
     "position": 1
    },
@@ -1061,7 +1068,8 @@
     "interventions": [
      "D00",
      "D01",
-     "D02"
+     "D02",
+     "D05"
     ],
     "position": 1
    },
@@ -1071,7 +1079,8 @@
     "interventions": [
      "D00",
      "D01",
-     "D02"
+     "D02",
+     "D05"
     ],
     "position": 2
    },
@@ -1079,7 +1088,8 @@
     "id": "dupont-aignan-europe_international_defense-003",
     "base": "annonce",
     "interventions": [
-     "D01"
+     "D01",
+     "D05"
     ],
     "position": 3
    },
@@ -1087,7 +1097,8 @@
     "id": "dupont-aignan-europe_international_defense-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D05"
     ],
     "position": 4
    },
@@ -1095,7 +1106,8 @@
     "id": "dupont-aignan-europe_international_defense-005",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D05"
     ],
     "position": 5
    },
@@ -1111,7 +1123,8 @@
     "id": "dupont-aignan-europe_international_defense-007",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D05"
     ],
     "position": 7
    },

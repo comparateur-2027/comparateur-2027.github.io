@@ -95,3 +95,66 @@ Résultat : 2 propositions mises en avant, avec six au plus par thème. Les 164 
 - un texte sur la sécurité présentait comme fermes des mesures que le livret formule au conditionnel.
 
 Ensuite, deux propositions qui regroupaient chacune deux mesures ont été séparées : le total passe de 164 à 166.
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21/12/2026 au 28/12/2026 inclus. **Aucune déclaration de Florian Philippot ni d'un porte-parole, datée de la période et portant sur une mesure, n'a été trouvée dans les sources admises.** Aucune entrée ajoutée, aucune position modifiée, aucune intervention ajoutée ; les deux fichiers JSON sont inchangés.
+
+### Statut du programme
+Inchangé (programme publié, daté du 30/09/2026). La page https://les-patriotes.fr/projetpourlafrance/ renvoie au même PDF « v2 », sans nouveau volet ni volet à venir ; l'en-tête HTTP du PDF indique une dernière modification au 30/09/2026.
+
+### Requêtes exécutées (WebSearch, mode standard : 32)
+Générales (5) :
+- « Florian Philippot candidature présidentielle 2027 décembre 2026 »
+- « Philippot Les Patriotes programme présidentielle 2027 nouveau volet décembre 2026 »
+- « Florian Philippot discours meeting réunion publique décembre 2026 »
+- « Florian Philippot interview 22 décembre 2026 »
+- « Philippot annonce "Philippot" candidat 2027 retrait ralliement décembre 2026 »
+
+Thématiques (24, 2 par thème) :
+- economie_fiscalite : « Philippot fiscalité impôts proposition décembre 2026 » ; « Philippot euro dette budget 2027 Frexit déclaration décembre 2026 »
+- travail_retraites : « Philippot retraites âge de départ décembre 2026 » ; « Philippot emploi chômage salaires travail décembre 2026 »
+- pouvoir_achat : « Philippot pouvoir d'achat carburant prix électricité décembre 2026 » ; « Philippot SMIC inflation vie chère Noël 2026 »
+- sante : « Philippot santé hôpital urgences grippe décembre 2026 » ; « Philippot vaccin OMS liberté vaccinale décembre 2026 »
+- education : « Philippot école enseignants éducation décembre 2026 » ; « Philippot collège harcèlement écrans laïcité 2026 décembre candidat »
+- securite_justice : « Philippot sécurité police délinquance décembre 2026 » ; « Philippot justice prison peines corruption décembre 2026 »
+- immigration : « Philippot immigration OQTF décembre 2026 » ; « Philippot Schengen Pacte migratoire frontières 2026 décembre interview »
+- ecologie_energie : « Philippot énergie nucléaire éoliennes décembre 2026 » ; « Philippot climat écologie ZFE voiture thermique animaux décembre 2026 »
+- logement : « Philippot logement loyers décembre 2026 » ; « Philippot HLM sans-abri propriétaires taxe foncière proposition 2026 »
+- agriculture : « Philippot agriculteurs colère Mercosur décembre 2026 » ; « Philippot dermatose abattage PAC éleveurs décembre 2026 »
+- europe_international_defense : « Philippot Ukraine Russie guerre décembre 2026 » ; « Philippot Union européenne OTAN Frexit sommet décembre 2026 »
+- institutions_democratie : « Philippot référendum RIC Constitution démocratie décembre 2026 » ; « Philippot liberté d'expression censure parrainages décembre 2026 »
+
+Complémentaires (3) :
+- « Philippot Dupont-Aignan alliance candidature souverainiste décembre 2026 »
+- « Florian Philippot vœux Noël 2026 communiqué Les Patriotes "Florian Philippot a déclaré" »
+- « Florian Philippot invité Sud Radio OR CNews décembre 2026 "Philippot" »
+
+### Pages consultées
+- les-patriotes.fr : accueil ; projetpourlafrance/ ; presidentielle-2027/ (formulaire de promesse de parrainage, aucune mesure) ; actualites/ (erreur 404) ; interface publique wp-json (articles depuis le 20/12 : liste vide ; fichiers depuis le 20/12 : liste vide ; pages par date de modification : seule « les-referents-patriotes » modifiée dans la période, le 23/12 : liste des référents départementaux, sans porte-parole de campagne ni mesure).
+- En-tête HTTP du PDF du programme.
+- Sud Radio, invité politique du 21/12/2026 (Nicolas Dupont-Aignan).
+- Brut, article sur la Coordination rurale (daté du 14/09/2026, hors période).
+
+### Sources retenues
+Aucune.
+
+### Sources écartées
+- ÉlyséeScope, votons-2027.fr, parlons-politique.fr : agrégateurs ou synthèses de seconde main (certains attribuent au candidat des mesures absentes du livret, par exemple la retraite à 60 ans).
+- Veridica.ro (appel à cesser l'aide à l'Ukraine), rtarabic.com (message du 07/12) : presse tierce, sans date établie dans la période ou antérieure au 21/12.
+- Articles Public Sénat, Konbini, DHnet sur d'anciennes prises de position ou le retrait de 2022 : hors période.
+- Sud Radio, « primaire souverainiste, passe d'armes entre Dupont-Aignan et Philippot » : non daté dans les résultats, non ouvert, non retenu.
+- Réunion publique du 13/01/2027 (Hautefort) et rassemblement du 16/01/2027 (Paris) : à venir, sans contenu.
+
+### Reformulations
+Aucune.
+
+### Thèmes sans nouveauté
+Les treize thèmes.
+
+### Retrait ou ralliement
+Aucun indice venant du candidat. À noter : le 21/12/2026 sur Sud Radio, Nicolas Dupont-Aignan, interrogé sur un ralliement de Florian Philippot, répond discuter avec lui. Ce propos d'un tiers ne vaut ni retrait ni ralliement.
+https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+
+### Difficultés
+Les vidéos (YouTube) et les messages sur les réseaux sociaux du candidat n'ont pas été consultés : la page d'accueil renvoie aux chaînes sans titres ni dates, et les outils de recherche n'ont pas remonté leurs contenus. Une prise de parole de la période sur ces supports a pu échapper à la collecte.

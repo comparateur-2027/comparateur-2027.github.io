@@ -93,3 +93,61 @@ Résultat : 35 propositions mises en avant, avec six au plus par thème. Les 113
 - une mesure sur un défilé citait le « 14 juillet », que le site ne mentionne pas : la précision a été retirée.
 
 La date de candidature a été changée : le 23/05/2026 ne reposait que sur un site tiers.
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28 décembre 2026. Résultat : aucune entrée ajoutée ni modifiée, aucune intervention ajoutée. `data/candidats/collovati.json` et `data/selection/collovati.json` sont inchangés.
+
+### Requêtes exécutées (30 recherches web, mode standard)
+Générales (6) :
+- Christian Collovati candidat présidentielle 2027 décembre 2026
+- "Le Peuple français" Collovati programme 2027
+- Christian Collovati discours meeting décembre 2026
+- Christian Collovati interview candidat élection présidentielle
+- Collovati annonce retrait OR ralliement OR soutien parrainages présidentielle 2027
+- Christian Collovati dernières annonces Brest candidat fin décembre 2026
+
+Thématiques (24, 2 par thème) :
+- economie_fiscalite : « Christian Collovati fiscalité impôts dette décembre 2026 » ; « Collovati présidentielle 2027 économie budget annonce »
+- travail_retraites : « Christian Collovati retraites travail décembre 2026 » ; « Collovati candidat 39 heures 172 trimestres capitalisation »
+- pouvoir_achat : « Christian Collovati pouvoir d'achat loyers carburants 2027 » ; « Collovati candidat pouvoir d'achat salaires aides annonce décembre 2026 »
+- sante : « Christian Collovati santé médecins hôpital 2027 » ; « Collovati candidat déserts médicaux ARS AME proposition »
+- education : « Christian Collovati éducation école programme 2027 » ; « Collovati candidat enseignants uniforme téléphone Parcoursup »
+- securite_justice : « Christian Collovati sécurité délinquance état d'urgence couvre-feu » ; « Collovati candidat justice prisons peine de mort référendum 2027 »
+- immigration : « Christian Collovati immigration frontières OQTF 2027 » ; « Collovati candidat droit d'asile regroupement familial nationalité »
+- ecologie_energie : « Christian Collovati écologie énergie nucléaire électricité 2027 » ; « Collovati candidat géothermie dessalement canicule climat »
+- logement : « Christian Collovati logement construction rénovation 2027 » ; « Collovati candidat loi SRU loyers propriétaires »
+- agriculture : « Christian Collovati agriculture souveraineté alimentaire Mercosur » ; « Collovati candidat agriculteurs néonicotinoïdes importations 2027 »
+- europe_international_defense : « Christian Collovati Europe traités défense armée 2027 » ; « Collovati candidat dissuasion nucléaire drones Union européenne »
+- institutions_democratie : « Christian Collovati institutions parlementaires Constitution référendum 2027 » ; « Collovati candidat dissolution Assemblée nombre de députés par département »
+
+Aucune de ces recherches n'a fait apparaître de déclaration, d'interview ou de citation du candidat.
+
+### Sites consultés
+- Site de campagne : page d'accueil (lue en entier), blog (aucun article), plan du site (`wp-sitemap-posts-page-1.xml`). L'interface `wp-json` est désactivée.
+- https://2027presidentielle.fr/christian-collovati : aucune information datée de décembre 2026.
+- LCP, liste des candidats (mise à jour du 14/10/2026) : ne mentionne pas le candidat.
+
+### Sources retenues
+Aucune nouvelle.
+
+### Sources écartées
+- Résultats des recherches thématiques : aucun ne mentionne le candidat (autres candidats, textes parlementaires, contexte général).
+- Résultat des municipales 2026 à Brest mentionnant une autre personne portant le même nom de famille : sans lien établi avec le candidat.
+- 2027presidentielle.fr : plateforme tierce, pas une source de propositions.
+
+### Statut du programme
+Inchangé : programme partiel en ligne (rubriques « Le Handicap » et « OUTRE-MER » toujours vides, enseignement supérieur « en cours de réflexion »).
+
+Le plan du site indique une modification des pages le 24/12/2026 à 09:05 UTC. Aucune copie du texte antérieur n'était disponible localement : la nature de la modification n'a pas pu être établie. Le texte lu le 28/12 a été comparé aux entrées existantes : aucune mesure nouvelle, retirée ou changée n'a été repérée.
+
+### Passage non recensé à examiner
+- Rubrique « Métropole et outre-mer » : « Etat des lieux de tous les secteurs économiques et industriels de chaque région, département, outre-mer » à favoriser. Il n'a pas d'entrée et ne figure pas dans la liste des passages écartés. Date d'apparition non établie : non ajouté.
+
+### Thèmes sans nouveauté
+Les treize thèmes.
+
+### Difficultés
+- WebFetch a résumé la page de campagne au lieu d'en restituer le texte : elle a été téléchargée directement pour la comparaison.
+- Les vidéos du site n'ont pas de version écrite : non utilisées.
+- Aucun indice de retrait de candidature ou de ralliement.

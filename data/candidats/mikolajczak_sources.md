@@ -111,3 +111,46 @@ Résultat : 47 propositions mises en avant, avec six au plus par thème. Les 85 
 
 ## Corrections faites après vérification
 132 propositions confirmées, aucune corrigée, 18 retirées (voir « Neuf notes non signées » dans les sources écartées).
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28 décembre 2026.
+
+### Requêtes exécutées (29 recherches web, aucun refus)
+- Générales (5) : « Antoine Mikolajczak Équinoxe présidentielle 2027 candidature décembre 2026 » ; « Mikolajczak programme présidentiel 2027 Équinoxe nouveau volet publié décembre 2026 » ; « Mikolajczak Équinoxe meeting discours décembre 2026 » ; « Antoine Mikolajczak interview décembre 2026 » ; « Équinoxe Mikolajczak annonce vœux 2027 campagne dernières actualités ».
+- economie_fiscalite : « Mikolajczak Équinoxe fiscalité impôt décembre 2026 » ; « Mikolajczak déficit dette budget 2027 Équinoxe décembre 2026 »
+- travail_retraites : « Mikolajczak retraites « Chaque génération compte » décembre 2026 » ; « Équinoxe Mikolajczak travail emploi salaires chômage décembre 2026 »
+- pouvoir_achat : « Mikolajczak pouvoir d'achat prix électricité décembre 2026 » ; « Mikolajczak carburant taxe carbone revenu carbone ménages 2026 »
+- sante : « Mikolajczak santé hôpital déserts médicaux décembre 2026 » ; « Équinoxe candidat prévention santé mentale alcool alimentation Mikolajczak »
+- education : « Mikolajczak éducation école enseignants décembre 2026 » ; « Équinoxe 2027 lycée formation professionnelle proposition Mikolajczak »
+- securite_justice : « Mikolajczak sécurité police délinquance décembre 2026 » ; « Équinoxe 2027 justice magistrats prisons Mikolajczak »
+- immigration : « Mikolajczak immigration décembre 2026 » ; « Équinoxe parti écologiste 2027 asile frontières étrangers position »
+- ecologie_energie : « Mikolajczak nucléaire énergies renouvelables décembre 2026 » ; « Équinoxe nouvelle écologie climat adaptation Mikolajczak 2026 »
+- logement : « Mikolajczak logement rénovation décembre 2026 » ; « Équinoxe 2027 logement loyers propriétaires proposition »
+- agriculture : « Mikolajczak agriculture agriculteurs décembre 2026 » ; « Équinoxe 2027 élevage pesticides Mercosur Mikolajczak »
+- europe_international_defense : « Mikolajczak Europe Ukraine défense décembre 2026 » ; « Équinoxe 2027 Union européenne libre-échange souveraineté Mikolajczak »
+- institutions_democratie : « Mikolajczak institutions Sénat proportionnelle vote blanc décembre 2026 » ; « Mikolajczak « 350 pays » départements intercommunalités La Croix »
+
+### Sites consultés
+- parti-equinoxe.fr : accueil, page programme, liste des articles et des pages par date de modification (interface publique WordPress), liste des fichiers déposés depuis le 15/12, page événements, article reprenant La Croix (26/12), article sur l'épisode 8 du podcast (23/12), contre-budget (vérification d'un chiffre).
+- la-croix.com : lecture de l'article original refusée par l'outil ; non contourné.
+
+### Statut du programme
+Inchangé : programme partiel (cahiers thématiques, programme complet et chiffrage sur cinq ans toujours annoncés à venir). Aucune page de mesure modifiée depuis le 20/11 ; page programme, contre-budget et retraites modifiés pour la dernière fois le 18/12.
+
+### Source retenue
+- « Équinoxe, le pari d'une démocratie renouvelée », La Croix (adresse datée du 25/12), extraits repris le 26/12 sur https://parti-equinoxe.fr/equinoxe-le-pari-dune-democratie-renouvelee-la-croix/ ; original non lu : https://www.la-croix.com/politique/presidentielle-2027-equinoxe-le-pari-d-une-democratie-renouvelee-20261225. Ajoutée comme intervention D04 à `mikolajczak-institutions_democratie-008` : le candidat y défend les « pays » (« Ces bassins de vie sont connus de tous »), à la suite de la proposition des « 350 pays » exposée par l'article. Pas de nouvelle formulation ni de changement de position.
+
+### Sources écartées
+- Même article : tirage au sort d'une partie du Sénat, vote blanc, proportionnelle, déficit à 3,9 % et simplification des normes sont résumés par le journaliste sans citation du candidat : non comptés. « Les décisions doivent être prises [...] à l'échelon le plus local possible » : principe général, pas la même mesure qu'une entrée existante, aucune entrée créée.
+- Épisode 8 du podcast « Coulisses de campagne » (23/12) : audio sans transcription, consacré à la communication et à la mobilisation.
+- Page événements (réunions des 7 et 9 janvier 2027) : aucune mesure.
+- ÉlyséeScope : agrégateur, contenus contradictoires. Parlons Politique : article antérieur à la période, sans citation. Reporterre : 2024.
+- Autres résultats : sans rapport avec le candidat.
+
+### Thèmes sans nouveauté
+Aucune mesure nouvelle sur les douze thèmes interrogés. Immigration : toujours aucune proposition identifiée.
+
+### À signaler (rien ajouté)
+- Objectif de déficit à 3,9 % du PIB en 2027 : présent dans le contre-budget du 18/11, avec une citation du candidat, mais absent des propositions recensées. Antérieur à la période.
+- Aucun indice de retrait ni de ralliement. La Croix décrit la candidature comme un « trinôme » avec les deux codirecteurs de campagne, Alexia de Montgolfier et Louis Brémaud.

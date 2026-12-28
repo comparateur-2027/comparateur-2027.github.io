@@ -92,6 +92,11 @@
    "date": "2026-11-09",
    "intervention": "Public Sénat - Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table et invite le Sénat à voter une future République écologique",
    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique"
+  },
+  "2026-12-22 https://lalibre.be/dernieres-depeches/2026/12/22/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-ZKUVL2BRKFCDNIO4BH75VIDEGU": {
+   "date": "2026-12-22",
+   "intervention": "La Libre (AFP) - Amine Kessaci (ex-Les Écologistes) annonce son soutien à Raphaël Glucksmann (déplacement à Marseille)",
+   "url": "https://lalibre.be/dernieres-depeches/2026/12/22/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-ZKUVL2BRKFCDNIO4BH75VIDEGU"
   }
  },
  "themes": {
@@ -313,6 +318,14 @@
      "2026-11-09 https://glucks2027.fr/revolution-ecologique/adaptation/"
     ],
     "position": 2
+   },
+   {
+    "id": "glucksmann-securite_justice-003",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-22 https://lalibre.be/dernieres-depeches/2026/12/22/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-ZKUVL2BRKFCDNIO4BH75VIDEGU"
+    ],
+    "position": 3
    }
   ],
   "immigration": [

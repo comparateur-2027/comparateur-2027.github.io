@@ -205,3 +205,64 @@ Candidature maintenue (LCP, 14/12) : la primaire du centre et de la droite n'aur
 
 ### Difficultés
 Moteur de recherche peu efficace sur les contenus récents ; plafond de requêtes de session atteint ; les articles de campagne ne sont pas des propos directs datés ; le PDF du livret n'a pas pu être relu.
+
+## Mise à jour 2026-12-28
+
+Période couverte : 21 au 28 décembre 2026.
+
+### Requêtes WebSearch réellement faites (31, mode standard, aucun refus)
+Générales (5) : Gabriel Attal annonce 27 décembre 2026 ; candidature présidentielle décembre 2026 ; programme nouvelles mesures décembre 2026 ; interview 22 décembre 2026 ; meeting discours Noël 2026.
+
+Thématiques (24, 2 par thème ; « Gabriel Attal » en tête de chaque requête) :
+- economie_fiscalite : impôts déficit dette annonce décembre 2026 ; budget 2027 économies fiscalité « cette semaine » candidat
+- travail_retraites : retraites capitalisation décembre 2026 ; travail 1er mai dimanche chômage décembre 2026
+- pouvoir_achat : droit au brut CSG vidéo fiche de paie décembre 2026 ; carburants prix voiture électrique 10 000 euros décembre 2026
+- sante : santé médecins hôpital annonce décembre 2026 ; infertilité GPA entretien Catherine Ceylac Dos à Dos
+- education : école professeurs annonce décembre 2026 ; réseaux sociaux moins de 15 ans écrans décembre 2026
+- securite_justice : sécurité police justice réaction décembre 2026 ; narcotrafic prison mineurs violences décembre 2026
+- immigration : immigration quotas OQTF décembre 2026 ; immigration frontières Algérie titre de séjour candidat propose
+- ecologie_energie : nucléaire électrification énergie décembre 2026 ; climat eau inondations adaptation décembre 2026
+- logement : logement Banque nationale pour le logement décembre 2026 ; loyers propriétaires HLM construction candidat propose
+- agriculture : agriculteurs Mercosur décembre 2026 ; agriculture élevage revenus PAC candidat propose 2027
+- europe_international_defense : Ukraine frappes russes Noël avoirs gelés ; Europe défense Liban États-Unis Chine décembre 2026
+- institutions_democratie : référendum institutions Premier ministre décembre 2026 ; décentralisation maires proportionnelle candidat propose
+
+Compléments (2) : ralliement retrait Édouard Philippe décembre 2026 ; déplacement Manche « droit au brut » décembre 2026.
+
+### Pages consultées (WebFetch)
+- https://attalpresident.fr/ , /actualites (page 1 : 21 au 27/12) et /programme (deux lectures ; page datée du 26/12, « en construction », environ 220 mesures, 21 thèmes).
+- Articles sous https://attalpresident.fr/actualites/ : banque-nationale-logement-bnl-gabriel-attal ; pharmaciens-courrier-gabriel-attal-rousset-amouyel ; gabriel-attal-video-fiche-de-paie-droit-au-brut ; commercants-courrier-gabriel-attal-sandra-diniz ; retraite-capitalisation-gabriel-attal-explications ; gabriel-attal-voiture-electrique-carburants ; robin-reda-medef-formation-professionnelle ; robin-reda-debat-ecole-enseignement-catholique ; gabriel-attal-dos-a-dos-catherine-ceylac-famille-pouvoir ; retraites-gabriel-attal-systeme-libre-simple-universel ; gabriel-attal-frappes-russes-ukraine-veille-noel ; electrifier-la-france-plan-messmer-gabriel-attal ; anne-genetet-lettre-communaute-educative ; annie-vidal-securite-sociale-aen3s ; soiree-noel-ambassadeurs-gabriel-attal ; hugo-weber-ambassadeur-tech-ia-gabriel-attal.
+- Non lus : hommage photo UNICEF, assistant « Joël », jeu vidéo de Noël, Comparattal.
+- https://lcp.fr/motcle/gabriel-attal-574 (version servie sans article du 21 au 28/12) ; LCP, familles monoparentales (28/08, vérification d'antériorité).
+- RCF (entretien de Céline Géraud sur le logement) : 403, non lu, date inconnue.
+
+### Source retenue (1 intervention, aucune entrée nouvelle)
+- D10, 26/12 : vidéo de G. Attal publiée sur X, rapportée par le site de campagne. Citation : « ce fossé, je veux le combler » ; il efface la ligne CSG d'une fiche de paie. Ajoutée à attal-pouvoir_achat-001. La vidéo elle-même n'a pas été visionnée. Les précisions « 3 000 premiers euros bruts » et « été 2027 » viennent de la rédaction, pas de la vidéo : texte inchangé.
+
+### Sources écartées
+- Articles de synthèse de la rédaction (retraites 24/12 et 26/12, logement 27/12, électrification 23/12, voiture électrique 25/12) : rappels du programme, sans propos daté de la période (citations non datées).
+- Entretien « Dos à Dos » (mis en ligne le 22/12, tournage non daté) : lu seulement via le résumé du site. Aucune proposition existante reformulée ; « pension dès la séparation », infertilité et GPA : voir ci-dessous.
+- Publication X du 23/12 sur l'Ukraine : la partie visible ne porte que sur les frappes ; la mention des avoirs russes gelés vient de la rédaction. Non comptée pour europe-005.
+- Anne Genetet (ambassadrice thématique, 23/12), Hugo Weber (ambassadeur, 21/12) : pas porte-parole.
+- Robin Reda (débats des 5 et 8/12), Annie Vidal (23/11), courriers aux commerçants et aux pharmaciens (datés du 11/12) : antérieurs à la période. Reda et Vidal ne sont pas présentés comme porte-parole.
+- Agrégateurs (ÉlyséeScope, votons-2027, etc.), résultats de la période à Matignon (2024) et antérieurs au 21/12.
+
+### Mesures antérieures au 21/12 absentes du fichier, repérées et non ajoutées
+- Programme (lu sur la page) : verser automatiquement les pensions alimentaires dès la séparation ; mettre l'infertilité au cœur du débat et mobiliser la recherche sur ses causes ; financer la moitié des boîtiers E85 ; étendre le leasing social aux voitures électriques d'occasion ; bonus pour l'achat d'une électrique d'occasion ; voiture électrique française à 10 000 €.
+- Vues dans les articles, présence sur la page programme non vérifiée : travail le 1er mai et le dimanche sur volontariat avec majoration ; loi de paix fiscale et normative ; maisons médicales adossées aux hôpitaux ; sortie de la tarification à l'activité ; remplacement de toutes les absences de professeurs.
+- GPA : « débat sans tabou » (Dos à Dos), position déjà exprimée avant la période ; absente de la page programme.
+
+### Reformulations
+attal-pouvoir_achat-001 (D10). Aucun changement de position identifié.
+
+### Thèmes sans nouveauté
+Les 12 thèmes et autres_sujets : aucune mesure nouvelle datée de la période. Seule intervention ajoutée : pouvoir_achat.
+
+### Programme
+`programme_publie`, `url_programme`, `date_programme` inchangés. Page mise à jour le 26/12, aucun nouveau volet identifié (aucune comparaison ligne à ligne avec la version précédente).
+
+### Candidature
+Aucun indice de retrait ni de ralliement. Maintien confirmé le 14/12 (LCP) ; débat évoqué le 12/01.
+
+### Difficultés
+Moteur peu efficace sur la semaine écoulée ; publications X et vidéo non consultées directement ; dépêches LCP de la période non trouvées.

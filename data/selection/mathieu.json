@@ -12,6 +12,11 @@
    "date": "2026-12-17",
    "intervention": "page « Le candidat » du site de campagne, synthèse en cinq étapes (« Une conviction, pas un programme »)",
    "url": "https://benoitmathieu2027.fr/le-candidat/"
+  },
+  "D02": {
+   "date": "2026-12-22",
+   "intervention": "communiqué de la campagne annonçant l'alliance de cinq candidatures citoyennes (conférence de presse à Paris) : Assemblée constituante tirée au sort, nouvelle Constitution soumise au référendum",
+   "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf"
   }
  },
  "themes": {
@@ -29,7 +34,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D01"
+     "D01",
+     "D02"
     ],
     "position": 2
    },
@@ -79,7 +85,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D01"
+     "D01",
+     "D02"
     ],
     "position": 8
    },

@@ -5518,5 +5518,474 @@
    "note": "Droit de l'Union : compatible remplacé par indéterminé, l'arrêt Vivendi (C-719/18) portant sur une règle de même objet."
   },
   "date_analyse": "2026-12-21"
+ },
+ {
+  "proposition": "melenchon-europe_international_defense-012",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : la mesure maintient la situation en vigueur, un retrait supposant à l'inverse la procédure de l'art. 50 du traité sur l'Union européenne.",
+   "fondement": "TUE, art. 50",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M050",
+   "archive_url": "https://web.archive.org/web/20240705173154/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M050",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 50 lu (publications.europa.eu).",
+    "date": "2026-12-28"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le maintien dans l'Union et dans la zone euro correspond à la situation en vigueur.",
+   "fondement": "TUE, art. 50",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M050",
+   "archive_url": "https://web.archive.org/web/20240705173154/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M050",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 50 lu : le retrait est une faculté, le maintien ne demande aucune démarche.",
+    "date": "2026-12-28"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 88-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 88-1 lu : la République participe à l'Union européenne.",
+    "date": "2026-12-28"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour dupont-aignan-economie_fiscalite-005 et dupont-aignan-europe_international_defense-006 ; les mesures qui maintiennent une règle fixée par la loi sont classées en loi ordinaire (dupont-aignan-travail_retraites-005, lisnard-institutions_democratie-015), alors que l'appartenance à l'Union et à l'euro résulte des traités"
+  },
+  "date_analyse": "2026-12-28"
+ },
+ {
+  "proposition": "melenchon-agriculture-008",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Les mesures de sauvegarde commerciale sont arrêtées par la Commission européenne, à la demande d'un État ou de sa propre initiative, en cas de hausse des importations causant un dommage grave aux producteurs ; un État peut aussi prendre des mesures sanitaires dans des conditions définies par le droit de l'Union.",
+   "fondement": "Règlement (UE) 2015/478, art. 15, 16 et 24 ; règlement (CE) n° 178/2002, art. 54",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32015R0478",
+   "archive_url": "https://web.archive.org/web/20240706080459/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32015R0478",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement 2015/478, considérants et art. 15 et 24, relus par la revue (publications.europa.eu) ; art. 54 du règlement 178/2002 lu par l'analyse.",
+    "date": "2026-12-28"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La France ne décide pas seule d'une sauvegarde de l'Organisation mondiale du commerce, mais le droit de l'Union réserve des mesures nationales fondées sur la santé ; la compatibilité dépend de la voie et des produits visés.",
+   "fondement": "TFUE, art. 207 ; règlement (UE) 2015/478, art. 24, § 2 ; règlement (CE) n° 178/2002, art. 54",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2002/178/oj",
+   "archive_url": "https://web.archive.org/web/20260712211248/https://eur-lex.europa.eu/eli/reg/2002/178/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 54 (mesures conservatoires nationales après information de la Commission) lu.",
+    "date": "2026-12-28"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu : il pose la compétence de la loi ; l'absence de décision contraire n'est pas démontrable par cette seule lecture.",
+    "date": "2026-12-28"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat complété par la condition de fond de la sauvegarde (hausse des importations et dommage grave), distincte de la présence de produits interdits ; valeurs maintenues, comme mikolajczak-agriculture-004. melenchon-agriculture-003 est « incompatible_en_l_etat » car elle prévoit une interdiction nationale immédiate, alors que cette mesure envisage un mécanisme existant"
+  },
+  "date_analyse": "2026-12-28"
+ },
+ {
+  "proposition": "melenchon-europe_international_defense-014",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "La reconnaissance d'un crime en droit international suppose un accord entre États.",
+   "fondement": "Constitution, art. 53",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 53 lu : les traités de cet ordre sont ratifiés en vertu d'une loi.",
+    "date": "2026-12-28"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive sur la protection de l'environnement par le droit pénal évoque des infractions qualifiées pouvant englober un comportement comparable à un écocide.",
+   "fondement": "Directive (UE) 2024/1203, considérant 21",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1203/oj",
+   "archive_url": "https://web.archive.org/web/20250703204433/https://eur-lex.europa.eu/eli/dir/2024/1203/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Considérant 21 lu.",
+    "date": "2026-12-28"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 53 et 54",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 53 et 54 lus ; aucune décision contraire n'a été identifiée.",
+    "date": "2026-12-28"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-28"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-011",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Deux lectures existent : l'art. 53 permet qu'un territoire quitte la République pour former un État indépendant avec le consentement des populations intéressées, et l'art. 77 prévoit une consultation sur la pleine souveraineté ; mais le statut de la Nouvelle-Calédonie est inscrit dans la Constitution (art. 72-3, 76 et 77), qu'il faudrait alors réviser. Le candidat ne précise pas la voie.",
+   "fondement": "Constitution, art. 53, 72-3, 76, 77 et 89 ; décision n° 75-59 DC du 30 décembre 1975, cons. 2",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 53, 72-3, 76 et 77 relus par la revue ; décision 75-59 DC, cons. 1 à 5, lue : l'art. 53, dernier alinéa, s'applique lorsqu'un territoire cesse d'appartenir à la République pour constituer un État indépendant.",
+    "date": "2026-12-28"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le statut de la Nouvelle-Calédonie relève du droit constitutionnel national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a admis en 1975, pour les Comores, une loi tirant les conséquences d'une indépendance sur le fondement de l'art. 53, sans mentionner de révision ; pour la Nouvelle-Calédonie, dont le statut figure au titre XIII, la nécessité d'une révision préalable et l'inclusion de cet objet dans le champ du référendum de l'art. 11 n'ont pas été tranchées par une décision identifiée.",
+   "fondement": "Constitution, art. 11, 53 et titre XIII ; décision n° 75-59 DC du 30 décembre 1975, cons. 1 à 5",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1975/7559DC.htm",
+   "archive_url": "https://web.archive.org/web/20241008100813/https://www.conseil-constitutionnel.fr/decision/1975/7559DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision 75-59 DC, cons. 1 à 5, lue par la revue ; art. 11 et 53 lus.",
+    "date": "2026-12-28"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "véhicule passé de « revision_constitutionnelle » à « indetermine » : la décision 75-59 DC (lue), oubliée, admet une indépendance sur le fondement de l'art. 53, et l'art. 77 prévoit une consultation sur la pleine souveraineté ; la nécessité d'une révision est donc débattue. Champ annonce retiré, la condition lourde n'étant plus établie. Différence avec la suppression des régions (branco, dupont-aignan) : aucun article n'y organise une sortie de ce type"
+  },
+  "date_analyse": "2026-12-28"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-013",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Le régime des états d'urgence sociale et écologique n'est pas défini : une ratification confiée à la seule Assemblée nationale s'écarterait de la procédure législative, qui associe le Sénat.",
+   "fondement": "Constitution, art. 24, 34, 38 et 45",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 24, 34, 38 et 45 lus.",
+    "date": "2026-12-28"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union européenne encadrant directement cette mesure n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La conformité de tels états d'urgence dépend des mesures permises et de la procédure de ratification, qui ne sont pas précisées.",
+   "fondement": "Constitution, art. 34 et 38",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 et 38 lus.",
+    "date": "2026-12-28"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "véhicule « indetermine », et non loi ordinaire comme les états d'urgence de philippe-securite_justice-001, retailleau-securite_justice-003 et dupont-aignan-securite_justice-007 : la mesure porte sur la ratification par la seule Assemblée nationale, dont la procédure n'est pas définie ; obstacle « debattu » dans tous les cas"
+  },
+  "date_analyse": "2026-12-28"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-014",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Une demande de départ n'est pas un acte juridique ; il ne peut être mis fin au mandat du gouverneur avant son terme qu'en cas d'incapacité ou de faute grave, par révocation sur demande motivée du conseil général de la Banque de France.",
+   "fondement": "Code monétaire et financier, art. L. 142-8",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030054327",
+   "archive_url": "https://web.archive.org/web/20240909171042/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030054327",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L. 142-8 lu via OpenLegi.",
+    "date": "2026-12-28"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Les gouvernements s'engagent à ne pas chercher à influencer les banques centrales nationales dans leurs missions, et un gouverneur ne peut être relevé que pour faute grave ou perte des conditions d'exercice, sous le contrôle de la Cour de justice ; la portée d'une simple demande de départ n'a pas été jugée.",
+   "fondement": "TFUE, art. 130 ; statuts du SEBC et de la BCE, art. 14.2",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E/PRO/04",
+   "archive_url": "https://web.archive.org/web/20251223185522/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E/PRO/04",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 14.2 du protocole n° 4 et art. 130 TFUE lus.",
+    "date": "2026-12-28"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 13 et 88-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 13 et 88-1 lus ; aucune décision du Conseil constitutionnel n'a été identifiée.",
+    "date": "2026-12-28"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "mêmes valeurs que polony-europe_international_defense-003 (demande adressée à la Banque de France) ; une demande de départ est distinguée d'une révocation, réservée à l'incapacité ou à la faute grave (art. L. 142-8 relu) ; fondement constitutionnel de l'obstacle rectifié"
+  },
+  "date_analyse": "2026-12-28"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-015",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'ordonnance n° 2021-702 n'avait pas été ratifiée en juillet 2022, selon le Conseil d'État, et aucune loi de ratification n'a été trouvée depuis ; le délai d'habilitation étant expiré, ses dispositions de niveau législatif ne peuvent plus être modifiées que par la loi ; la mise en extinction des corps, prononcée par le décret n° 2021-1550, relève en outre d'un décret.",
+   "fondement": "Constitution, art. 38 ; ordonnance n° 2021-702 ; décret n° 2021-1550 ; CE, 19 juillet 2022, n° 453971",
+   "source_url": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000046075775",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision du Conseil d'État lue (dépôt du projet de ratification le 29 juillet 2021, ordonnance non ratifiée) ; art. 38 lu ; recherche au Journal officiel sans loi de ratification. Revue : notice du décret n° 2021-1550 du 1er décembre 2021 lue (corps placés en extinction) ; nouvelle recherche au Journal officiel sans loi de ratification.",
+    "date": "2026-12-28"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation de la haute fonction publique relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 38",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 38 lu ; aucune décision contraire à l'abrogation n'a été identifiée.",
+    "date": "2026-12-28"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat complété : les corps ont été placés en extinction par le décret n° 2021-1550, qu'il faudrait aussi modifier ; loi ordinaire maintenue. villepin-institutions_democratie-005 est « indetermine » car le statut de l'école à rétablir n'y est pas précisé, alors que l'objet est ici l'ordonnance elle-même"
+  },
+  "date_analyse": "2026-12-28"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-016",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Les garanties fondamentales des fonctionnaires, dont les conditions de retour après un départ dans le secteur privé, relèvent de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 lu.",
+    "date": "2026-12-28"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive anticorruption du 29 avril 2026 demande aux États des outils de prévention, qui peuvent comprendre une réglementation du pantouflage ; elle n'impose ni n'exclut une interdiction de retour.",
+   "fondement": "Directive (UE) 2026/1021, art. 20, § 3",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2026/1021/oj",
+   "archive_url": "https://web.archive.org/web/20260517045906/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L1021",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 20, § 3, lu par la revue (publications.europa.eu).",
+    "date": "2026-12-28"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Les citoyens sont également admissibles aux emplois publics selon leur capacité ; une interdiction générale et définitive de retour n'a pas été jugée.",
+   "fondement": "DDHC, art. 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "archive_url": "https://web.archive.org/web/20261130183337/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 lu.",
+    "date": "2026-12-28"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "droit de l'Union passé de « sans_objet » à « compatible », comme polony-institutions_democratie-002 (pantouflage, directive (UE) 2026/1021, lue) ; obstacle « debattu » maintenu, car une interdiction de retour va au-delà de l'encadrement proposé par cette dernière"
+  },
+  "date_analyse": "2026-12-28"
  }
 ]

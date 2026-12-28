@@ -106,3 +106,38 @@ Résultat : 28 propositions mises en avant, avec six au plus par thème. Les 125
 
 ## Corrections faites après vérification
 Les propositions ont été confirmées, sans retrait. Trois d'entre elles regroupaient deux mesures et ont été séparées (logement, écologie et énergie, pouvoir d'achat) : le total passe de 150 à 153.
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28 décembre 2026. **Aucune intervention ni proposition nouvelle de Juan Branco trouvée** ; `candidats/branco.json` et `selection/branco.json` ne sont pas modifiés.
+
+### Statut du programme
+Inchangé : « La Voie » reste publiée (https://ruches.org/le-projet), « 845 mesures · 24 thèmes » affichés, aucun volet annoncé « à venir » repéré. La page indique que les réponses aux questions citent une « édition en ligne depuis le 16 juillet 2026 » ; `date_programme` (2026-07-13, plus ancienne capture connue) est laissée telle quelle. Le texte n'a pas été comparé ligne à ligne à la version du 21/12.
+
+### Requêtes exécutées (33, WebSearch standard)
+- Générales (7) : « Juan Branco candidature 2027 décembre 2026 » ; « Juan Branco programme présidentiel "La Voie" nouveau décembre 2026 » ; « Juan Branco meeting discours décembre 2026 » ; « Juan Branco interview décembre 2026 candidat présidentielle » ; « Juan Branco annonce parrainages retrait ralliement 2027 » ; « Juan Branco non-lieu décembre 2026 » ; « Branco candidat "Les Ruches" décembre 2026 entretien vidéo ».
+- Thématiques (26) : économie (« … économie impôts taxes annonce décembre 2026 », « … Banque de France dette nationalisation candidat ») ; travail et retraites (« … retraites propositions décembre 2026 », « … SMIC chômage travail candidat 2027 ») ; pouvoir d'achat (« … pouvoir d'achat prix décembre 2026 », « … RSA revenu minimal électricité tarifs proposition ») ; santé (« … santé hôpital décembre 2026 », « … sécurité sociale mutuelles déserts médicaux candidat ») ; éducation (« … école éducation décembre 2026 », « … université Parcoursup recherche proposition ») ; sécurité et justice (« … police sécurité narcotrafic décembre 2026 », « … justice jurés populaires magistrats décembre 2026 ») ; immigration (« … immigration décembre 2026 », « … régularisation asile frontières candidat 2027 ») ; écologie (« … écologie nucléaire énergie décembre 2026 », « … pesticides climat eau proposition candidat ») ; logement (« … logement loyers décembre 2026 », « … HLM APL spéculation immobilière candidat ») ; agriculture (« … agriculteurs décembre 2026 », « … Mercosur PAC agriculture crise candidat ») ; Europe et défense (« … OTAN Ukraine décembre 2026 », « … Union européenne référendum défense candidat 2027 ») ; institutions (« … RIC constitution institutions décembre 2026 », « … assemblée constituante mandat révocable candidat ») ; autres (« … numérique médias culture décembre 2026 », « … handicap protection de l'enfance proposition 2027 »). Chaque requête commence par « Juan Branco ».
+
+### Pages consultées
+ruches.org (accueil, /juan-branco, /le-projet, /le-projet/en-bref, /actualites, /actualites/pasqal-une-souverainete-a-moitie, /agenda, /donnees, sitemap.xml ; /videos répond 404), aurores.org (accueil ; /feed/, début seulement).
+
+### Sources retenues
+Aucune.
+
+### Sources écartées
+- https://ruches.org/actualites/pasqal-une-souverainete-a-moitie (25/12/2026) : analyse avec « six exigences » sur l'entreprise Pasqal, signée « Les Ruches Françaises » ; ni le candidat, ni son programme, ni un porte-parole désigné. À revoir si le candidat la reprend.
+- ruches.org/actualites/juan-branco-innocente-11-decembre-2026 et les deux articles d'Aurores des 12 et 13/12 : antérieurs à la période, sans proposition relevée (non-lieu).
+- votons-2027.fr : agrégateur.
+- Thinkerview (mai 2025, janvier 2026) et Junge Welt (mars 2026) : hors période.
+
+### Reformulations
+Aucune.
+
+### Thèmes sans nouveauté
+Les treize.
+
+### Difficultés et limites
+- La recherche web ne renvoie presque rien de daté de décembre 2026 sur le candidat.
+- Le jeu « Propos datés » (ruches.org/donnees) s'arrête, selon la page, au 7/12 ; il n'a pas été téléchargé.
+- Les comptes du candidat sur les réseaux sociaux et ses vidéos n'ont pas été consultés.
+- L'agenda consulté n'annonce que des réunions locales les 7 et 9 janvier 2027.

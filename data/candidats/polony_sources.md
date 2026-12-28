@@ -109,3 +109,56 @@ Résultat : 75 propositions mises en avant, avec six au plus par thème. Les 77 
 - quatre dates ont été ramenées au 08/12/2026 (pages Forêts et Entretien).
 
 Ensuite, deux propositions qui regroupaient chacune deux mesures ont été séparées : le total passe de 150 à 152.
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28/12/2026. Résultat : aucune proposition ajoutée ou modifiée, aucune intervention ajoutée. `polony.json` et `selection/polony.json` inchangés.
+
+### Requêtes exécutées (31, WebSearch)
+Générales (6) : « Natacha Polony candidature présidentielle 2027 décembre 2026 » ; « Natacha Polony programme présidentiel livre thématique nouveau volet décembre 2026 » ; « Natacha Polony discours meeting fin décembre 2026 » ; « Natacha Polony interview 22 décembre 2026 » ; « "Nous sommes la France" Polony annonce propose 27 décembre 2026 » ; « Natacha Polony retrait ralliement candidature parrainages décembre 2026 ».
+
+Thématiques (24, toutes précédées de « Natacha Polony ») :
+- economie_fiscalite : « impôts niches fiscales héritage décembre 2026 » ; « budget 2027 dette déficit il n'est pas bon »
+- travail_retraites : « retraites âge de départ décembre 2026 » ; « salaires travail syndicats chômage décembre 2026 »
+- pouvoir_achat : « 250 euros net CSG explique comment financer » ; « pouvoir d'achat désobéir à l'Europe prix carburants énergie décembre 2026 »
+- sante : « déserts médicaux hôpital santé décembre 2026 » ; « médecins service obligatoire maisons de santé interview »
+- education : « bac certifications Parcoursup école décembre 2026 » ; « enseignants université étudiants proposition 2027 »
+- securite_justice : « violences sécurité action violente déjouée Grand Oral BFMTV Le Figaro » ; « justice peines planchers imprescriptibilité crimes décembre 2026 »
+- immigration : « immigration visas laissez-passer consulaires décembre 2026 » ; « regroupement familial asile OQTF Schengen interview »
+- ecologie_energie : « nucléaire EDF énergie décembre 2026 » ; « écologie climat eau forêts décembre 2026 »
+- logement : « logement loyers décembre 2026 » ; « HLM construction Airbnb multipropriétaires »
+- agriculture : « agriculture agriculteurs Mercosur décembre 2026 » ; « PAC revenu agricole minimum souveraineté alimentaire »
+- europe_international_defense : « Union européenne rapport de force Ukraine économie de guerre décembre 2026 » ; « défense OTAN outre-mer puissance maritime »
+- institutions_democratie : « référendum d'initiative citoyenne institutions décembre 2026 » ; « proportionnelle Constitution président réforme institutionnelle »
+
+Complémentaire (1) : « Natacha Polony Parisien "ma candidature ne clive pas" 324 parrainages propose ».
+
+### Pages lues (WebFetch)
+- npolony.fr : accueil, /projet, /projet/mesures, /projet/ecole, /actualites, /actualites/pourquoi-nous-devons-agir, /communiques, /presse, /videos (liste et pages des vidéos XTiQCMdC_b0, WvH5Eds_z-Y, gkrzR4uxEmY, x6VeuLGCxVc), /discours (début de page seulement), /agenda, /soutiens (première page).
+- actu.orange.fr : trois pages vidéo (interview BFMTV intégrale et deux extraits du « Grand Oral 2027 » BFMTV – Le Figaro).
+- economiematin.fr (250 euros), mypetition.org (imprescriptibilité des crimes de sang).
+
+### Statut du programme
+Inchangé : programme partiel. Livres disponibles : Outre-mer, Handicap, École (version 5 du 21/12, déjà recensée) ; onze livres « en rédaction » ; programme complet chiffré toujours annoncé pour janvier 2027. Aucun porte-parole désigné sur la page des soutiens ni trouvé ailleurs.
+
+### Sources retenues
+Aucune nouvelle.
+
+### Sources écartées
+- Capital.fr (21/12, financement des 250 euros), Le Parisien (21/12, « Ma candidature ne clive pas »), BFMTV (21/12, parrainages), Gentside (22/12) : lecture refusée par l'outil ; rien n'en est tiré. Les sites n'ont pas été relancés.
+- Orange Actualités (pages des 22 et 23/12) et BFMTV du 20/12 : « Grand Oral 2027 » diffusé, selon la page de l'interview intégrale, le dimanche 20/12, donc avant la période (l'année n'est pas affichée).
+- Shorts de la chaîne de la candidate publiés du 21 au 23/12 (bac, formation des professeurs, déserts médicaux, 250 euros, immigration et salaires, supérieur, certifications, Nièvre) : extraits sans émission ni date d'origine indiquées ; on ne peut pas établir qu'il s'agit d'une prise de parole distincte de celles déjà comptées ou antérieures à la période. Non comptés comme interventions. Vidéos non visionnées (titres et pages seulement).
+- Vidéo « Outre mer - Aux avant-postes de la France » (23/12) : page sans contenu, non visionnée.
+- MyPetition (24/12, listée le 26/12 dans la revue de presse) : pétition de Jacques Pradel et Christian Porte ; la réponse signée des équipes indique ne pas avoir de position à ce stade. La revue de presse du site la présente comme un article signé Natacha Polony, ce que la page lue ne confirme pas.
+- Economiematin (12/12) : antérieur à la période.
+- Sites de synthèse ou de tiers (ÉlyséeScope, stephanelarue.com, parlons-politique, Kohen Avocats) et documents parlementaires : écartés.
+
+### À signaler (rien modifié)
+- Antérieur au 21/12, non ajouté, d'après les titres et résumés des pages Orange sur l'émission du 20/12 : « désobéir » à l'Europe sur le pouvoir d'achat ; réformer Parcoursup sans le supprimer ; continuer d'aider l'Ukraine. Les visas conditionnés aux laissez-passer et le remplacement du bac par des certifications sont déjà recensés.
+- Short du 23/12 : certifications « accessibles tout au long de la vie professionnelle », élément absent de education-003 et 004 ; à vérifier avec la vidéo.
+
+### Thèmes sans nouveauté
+Les treize thèmes.
+
+### Difficultés
+Presse du 21 et 22/12 illisible par l'outil ; vidéos non visionnables ; les recherches ont surtout renvoyé des sites de synthèse et des documents sans lien. Aucun indice de retrait ou de ralliement ; la candidate revendique 324 promesses de parrainage.

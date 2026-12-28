@@ -103,3 +103,57 @@ Résultat : 53 propositions mises en avant, avec six au plus par thème. Les 60 
 
 ## Corrections faites après vérification
 Sur 150 propositions relevées, 83 ont été confirmées, 30 corrigées et 37 retirées. Les retraits viennent de la page « Programme du MEI », dont le texte date de 2021. Parmi les corrections, 24 propositions citent désormais le projet 2027 et suivent sa formulation, souvent plus générale. Le thème immigration n'a plus de proposition.
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28 décembre 2026. Résultat : aucune nouveauté ; aucune proposition ni intervention ajoutée, aucune position modifiée.
+
+### Requêtes exécutées (30, WebSearch standard)
+Générales (6) :
+1. « Erwan Rohou candidat présidentielle 2027 décembre 2026 »
+2. « Erwan Rohou programme présidentiel MEI nouveau volet décembre 2026 »
+3. « Erwan Rohou discours meeting réunion publique décembre 2026 »
+4. « Erwan Rohou interview candidat écologiste indépendant décembre 2026 »
+5. « Mouvement écologiste indépendant Rohou communiqué annonce retrait ralliement parrainages »
+6. « "Rohou" Mouvement écologiste indépendant vidéo YouTube décembre 2026 présidentielle entretien »
+Thématiques (24), toutes précédées de « Erwan Rohou » :
+- economie_fiscalite : 7. « fiscalité dette publique décembre 2026 » ; 8. « économie relocalisation PME artisans candidat 2027 »
+- travail_retraites : 9. « retraites répartition décembre 2026 » ; 10. « emploi travail salaires candidat MEI »
+- pouvoir_achat : 11. « pouvoir d'achat prix carburant décembre 2026 » ; 12. « alimentation prix consommation MEI 2027 »
+- sante : 13. « santé hôpital accès aux soins 2027 » ; 14. « santé environnement pollution prévention décembre 2026 »
+- education : 15. « éducation école enseignants candidat présidentielle » ; 16. « jeunesse université formation décembre 2026 »
+- securite_justice : 17. « sécurité police violences maire décembre 2026 » ; 18. « justice tribunaux prison candidat 2027 »
+- immigration : 19. « immigration asile candidat écologiste 2027 » ; 20. « migrations démographie population décembre 2026 »
+- ecologie_energie : 21. « nucléaire éolien énergie décembre 2026 » ; 22. « biodiversité climat forêt transports ferroviaire 2027 »
+- logement : 23. « logement rénovation artificialisation des sols » ; 24. « urbanisme centres-bourgs ruralité décembre 2026 »
+- agriculture : 25. « agriculteurs pesticides décembre 2026 » ; 26. « terres agricoles souveraineté alimentaire élevage »
+- europe_international_defense : 27. « Europe défense Ukraine OTAN décembre 2026 » ; 28. « politique étrangère paix droit international candidat »
+- institutions_democratie : 29. « proportionnelle référendum institutions démocratie 2027 » ; 30. « décentralisation collectivités démocratie locale décembre 2026 »
+
+### Sites et pages consultés
+- https://les-ecologistes-mei.org/ (accueil), /nos-actualites/, /projet-politique-du-mei-pour-2027/, /erwan-rohou-2027/, /erwan-rohou/, /le-7e-jour/
+- Interface publique du site (wp-json : articles, pages, médias) : aucun élément modifié depuis le 20/12/2026 ; dernier article : 18/12/2026 ; dernière modification du projet 2027 : 11/11/2026.
+- https://www.rcf.fr/articles/actualite/presidentielles-le-mouvement-ecologiste-independant-lance-sa-campagne-a : refus HTTP 403, page non relue.
+
+### Sources retenues
+Aucune.
+
+### Sources écartées
+- RCF Alsace (11/09/2026), Le Petit Journal Aveyron (31/08/2026, entretien d'Antoine Waechter) : hors période (vus dans les résultats de recherche).
+- « Le 7e jour » (15/04/2024, signé Antoine Waechter) : hors période, pas du candidat.
+- Autres résultats des requêtes : sans mention du candidat.
+
+### Statut du programme
+Inchangé : programme partiel en ligne (le projet 2027 annonce de nouvelles propositions au fil de la campagne).
+
+### Reformulations
+Aucune.
+
+### Thèmes sans nouveauté
+Les 13 thèmes.
+
+### Retrait ou ralliement
+Aucun indice trouvé.
+
+### Difficultés
+Le moteur de recherche ne renvoie presque rien sur ce candidat hors RCF Alsace ; la veille repose sur le site de campagne. Les vidéos éventuelles de la campagne ne sont pas consultables en texte.

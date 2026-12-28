@@ -80,3 +80,44 @@ Résultat : 5 propositions mises en avant, avec six au plus par thème. Les 61 a
 Aucune proposition retirée. Deux textes ont été reformulés sans changement de contenu (économie, écologie), et une proposition sur l'éducation est passée de « mesure » à « orientation », car elle n'était pas assez précise.
 
 La date de candidature a été changée : le communiqué d'origine, retrouvé, date du 19 avril 2026 (et non du 20).
+
+## Mise à jour 2026-12-28
+Période couverte : du 21 au 28 décembre 2026. Résultat : aucune proposition ajoutée ni modifiée ; statut du programme inchangé.
+
+### Requêtes exécutées (30 recherches WebSearch, mode standard)
+- Générales (6) : « Clara Egger candidature présidentielle décembre 2026 » ; « Clara Egger programme présidentielle 2027 Solution démocratique nouveau » ; « Clara Egger discours meeting décembre 2026 » ; « Clara Egger interview décembre 2026 » ; « Clara Egger annonce cette semaine référendum RIC candidate retrait ralliement 2027 » ; « "La Constitution confisquée" Clara Egger livre 2026 ».
+- economie_fiscalite : « Clara Egger impôts fiscalité décembre 2026 » ; « Clara Egger budget dette référendum loi de finances 2027 »
+- travail_retraites : « Clara Egger retraites décembre 2026 » ; « Clara Egger travail emploi salaires candidate 2027 »
+- pouvoir_achat : « Clara Egger pouvoir d'achat décembre 2026 » ; « Clara Egger prix carburants énergie inflation déclaration »
+- sante : « Clara Egger santé hôpital décembre 2026 » ; « Clara Egger déserts médicaux soins référendum santé »
+- education : « Clara Egger école enseignants décembre 2026 » ; « Clara Egger université enseignement supérieur éducation proposition »
+- securite_justice : « Clara Egger sécurité police justice décembre 2026 » ; « Clara Egger délinquance indépendance de la justice candidate »
+- immigration : « Clara Egger immigration décembre 2026 » ; « Clara Egger asile frontières référendum migratoire »
+- ecologie_energie : « Clara Egger écologie climat décembre 2026 » ; « Clara Egger nucléaire énergie référendum candidate »
+- logement : « Clara Egger logement décembre 2026 » ; « Clara Egger loyers logement social proposition 2027 »
+- agriculture : « Clara Egger agriculture agriculteurs décembre 2026 » ; « Clara Egger PAC Mercosur référendum ruralité »
+- europe_international_defense : « Clara Egger Union européenne traités décembre 2026 » ; « Clara Egger défense Ukraine guerre politique étrangère candidate »
+- institutions_democratie : « Clara Egger institutions RIC constituant article 11 décembre 2026 » ; « Clara Egger Conseil constitutionnel président arbitre parrainages maires »
+
+### Pages lues
+- solutiondemocratique.fr : accueil, /actualites/, /programme-presidentielle/, /notre-solution/calendrier-president/, page sur les conditions de retrait (datée du 03/07/2026), PDF du programme (28 pages, créé le 03/11/2026 d'après ses métadonnées ; texte intégral non relu à cette occasion).
+- solutiondemocratique.substack.com : page d'archive et billet du 27/12/2026 « La Constitution confisquée : le nouveau livre pour la #presidentielle2027 ».
+
+### Sources retenues
+Aucune nouvelle. Aucune intervention ajoutée dans la sélection.
+
+### Sources écartées et raison
+- Billet Substack du 27/12/2026 (lu en entier) : annonce d'un direct YouTube de Clara Egger et Raul Magni-Berton sur leur livre *La Constitution confisquée* (en librairie le 15 janvier), et collecte pour un courrier aux maires (954 envois financés, objectif 1 500). Aucune mesure. La vidéo du direct (https://www.youtube.com/watch?v=9-XmcFcw5vU) n'a pas été visionnée.
+- Billet Substack du 20/12/2026 : hors période.
+- ÉlyséeScope : pages sans source primaire, qui prêtent à la candidate des mesures absentes de son programme. Non utilisées.
+- Cabinet Kohen Avocats : analyse de tiers. Le Temps : daté d'août d'après les résultats de recherche, hors période.
+- Autres résultats : textes parlementaires ou ministériels et homonymes, sans rapport avec la candidate.
+
+### Reformulations
+Aucune.
+
+### Thèmes sans nouveauté
+Les 13 thèmes.
+
+### Difficultés
+Les recherches ne renvoient presque aucune source primaire datée de la période. La vidéo du 27/12 reste à vérifier.

@@ -323,3 +323,57 @@ Bilan du protocole : 5 requêtes générales et 24 requêtes thématiques exécu
 **Programme** : pas de programme publié (site de campagne en attente) ; le candidat avait annoncé le détail « à partir de janvier ». `programme_publie` reste false, rien modifié.
 
 **Thèmes sans nouveauté** : tous sauf éducation. Difficultés : le quota de recherche web a été épuisé après 10 requêtes puis rétabli ; protocole terminé ensuite. Aucune capture Wayback demandée (consigne).
+
+## Mise à jour 2026-12-28
+
+Période couverte : 21 au 28/12/2026.
+
+**Requêtes exécutées (WebSearch standard) : 51**, plus 4 refusées par l'outil (domaines inaccessibles à son agent : bfmtv/francetvinfo/lefigaro/rtl/nicematin ; 20minutes/varmatin/valeursactuelles ; capital.fr ; tf1info). Aucun refus pour quota.
+- Générales (5) : « David Lisnard candidature présidentielle 2027 décembre 2026 » ; « … programme annonce 22 décembre 2026 » ; « … meeting discours décembre 2026 » ; « … interview 23 décembre 2026 » ; « Lisnard annonce propose 27 décembre 2026 ».
+- Thématiques (24, 2 par thème) : impôts fiscalité ; dépenses publiques dette ; retraites capitalisation ; contrat unique chômage 35 heures ; salaire net carburants ; allocation unique électricité ; santé hôpital médecins ; fin de vie grève médecins ; école enseignants ; université lycée apprentissage ; sécurité justice prison ; narcotrafic mineurs ; titres de séjour ; asile Algérie OQTF ; nucléaire énergie ; écologie ZAN ; logement loyers ; SRU DPE ; agriculteurs ; Mercosur PAC ; Europe défense Ukraine ; OTAN politique étrangère ; référendum Constitution ; décentralisation fonction publique.
+- Complémentaires (22) : provinces (2), porte-parole et retrait (3), entretiens sur le site du mouvement, déclarations des 22, 23, 24 et 26/12, Bayrou (2), Retailleau, carburants et lycées, réunion de Metz, soutien de Patrick Sébastien, direct du 21/12 (2), référendum immigration, retraite à 65 ans, septennat et logement social, HLM, narcotrafic et calendrier.
+
+**Pages consultées** : lisnard2027.fr (toujours la page d'attente) ; unenouvelleenergie.fr (accueil, actualités, « dans les médias », archive 2026/12 : rien après le 18/12 ; notre-programme ; FAQ sur les provinces) ; Le Grand Continent ; franceinfo (page Lisnard, portrait du 26/12, Le Maire du 22/12, système néerlandais du 21/12) ; France 3 (25/12, 03/12) ; LCP (24/12) ; Public Sénat (23 et 26/11) ; CNews ; Yahoo/20 Minutes ; HeadTopics, Entrevue, dlives.fr (pistes seulement) ; Sud Radio (« Soyez libres ») ; page YouTube du direct (titre seul).
+
+**Sources retenues**
+1. Le Grand Continent, entretien publié le 28/12/2026 (interview ; texte lu en entier). La photo est légendée « à Cannes le 21 décembre 2026 » ; la date de l'entretien n'est pas indiquée, date retenue = publication.
+2. 20 Minutes repris par Yahoo Actualités (article mis à jour le 24/12), direct YouTube : retrait du logement social (presse_citation, « Oui, c'est vrai »). L'article situe le direct « mardi » ; le direct de Noël recensé est celui du lundi 21/12, qui comporte un passage sur le logement social : date retenue 2026-12-21, à vérifier.
+
+**Ajouts : 32 entrées** (une du 21/12, 31 de l'entretien). Plusieurs reprennent des annonces anciennes réaffirmées dans la période (provinces, école par ancien canton, initiative populaire).
+
+**Reformulations (intervention ajoutée, texte inchangé ; preuve)**
+- institutions-001 : « Je l'inscrirai plus clairement dans la Constitution » (subsidiarité).
+- institutions-002 : gouverner par ordonnances « dès l'été 2027 ».
+- institutions-004 : élargir l'article 11 à toute disposition législative ordinaire.
+- immigration-002 : la charte de l'immigration « permettra notamment de fixer des quotas ».
+- immigration-005 : « La France demandera la même dérogation » que le Danemark.
+- education-002 : « chèque scolaire » et liberté de choix des familles.
+
+**Classement** : précaution en agriculture (même mesure que retailleau-agriculture-002) ; squat et voile en securite_justice (comme lepen-securite_justice-003 et 006) ; réciprocité des importations en economie_fiscalite (comme polony-economie_fiscalite-021).
+
+**Sources écartées**
+- dlives.fr (résumé chapitré du direct du 21/12), HeadTopics (reprises de Capital des 23 et 27/12), Entrevue, 1001rss, sites de synthèse : agrégateurs.
+- franceinfo, LCP, CNews : paraphrases sans citation directe.
+- Déclarations de Bellamy, Le Maire, Bayrou, Patrick Sébastien, Guillemin (03/12, hors période) : pas le candidat.
+- Réponse de Lisnard à Bayrou (19/12) : hors période, sans mesure.
+- France 3 (25/12), vœux de Lisnard : pas de mesure précise.
+- Non lues (403, 404, protection anti-robot ou 429) : Europe 1, Ouest-France, Sud Radio (article carburants), La Gazette France (article Retailleau). Non contournées.
+- Entretien, éléments non retenus : intelligence artificielle et quantique (ambition générale), censure de la Commission (conditionnelle), transfert de services de Bercy à La Défense (« pourrait »), remise en cause de la loi Climat (formulée au passé), infrastructures rurales et outre-mer (générale).
+
+**Signalements (rien ajouté)**
+- Direct du 21/12 (https://youtu.be/x1zq7Ul3_FA) : source primaire non lisible par l'outil. Selon le résumé d'un tiers : guichet unique de remboursement, retraite à 65 ans avec 43,5 annuités, casier des adultes au contact d'enfants, CCAS, taxe d'habitation avec exonérations, contrat unique pour les nouveaux entrants, fermeture de chaînes publiques. À vérifier à la main.
+- Retraite à 65 ans et 43,5 annuités : absente des données (annonce du 22/11), reprise le 27/12 selon HeadTopics/Capital, sans citation lue.
+- Suppression des quotas HLM (communes de plus de 3 500 habitants) : mentionnée par 20 Minutes sans citation directe.
+- Porte-parole : plusieurs personnes présentées ainsi par la presse (Étienne Blanc, Thomas Elexhauser, Stéphanie Von Euw, Alexandra Borchio Fontimp) ; franceinfo (26/12) indique qu'Alexandra Martin dirige l'équipe des porte-parole. Aucune liste officielle lue.
+- Retrait ou ralliement : aucun retrait de Lisnard. Bellamy (hors campagne Lisnard) évoque une convergence Retailleau-Lisnard.
+- Calendrier électoral : un résumé de recherche attribue à Ouest-France les dates des 11 et 25 avril 2027, différentes de celles de schema.md (18 avril, 2 mai). Article non lu, à vérifier.
+
+**Programme** : pas de nouveau volet ; `programme_publie` reste false.
+
+**Thèmes sans nouveauté** : travail_retraites, pouvoir_achat, sante, ecologie_energie (hors principe de précaution), autres_sujets.
+
+**Difficultés** : aucun article du mouvement après le 18/12 ; vidéo non lisible ; aucune archive demandée (consigne).
+
+### Après vérification (28/12)
+- logement-003 : source remplacée par l'article d'origine de 20 Minutes (lu, archivé). Date maintenue au 21/12 : 20 Minutes écrit « mardi 22 décembre », mais Paris Match Belgique situe le direct le lundi 21/12 et la vidéo « DLIVE de Noël » a été mise en ligne le 22/12.
+- Le moratoire sur les normes passe en economie_fiscalite-009 (même mesure que philippe-economie_fiscalite-007) ; les anciens institutions_democratie-013 à 021 deviennent 012 à 020.

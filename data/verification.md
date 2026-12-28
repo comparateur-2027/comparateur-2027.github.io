@@ -1,3 +1,71 @@
+# Vérification du 2026-12-28
+
+Vérificateur distinct des rédacteurs de la semaine. Périmètre : 49 entrées à `verifie: false` (47 ajouts : 32 Lisnard, 14 Mélenchon, 1 Glucksmann ; et 2 anciennes : glucksmann-europe_international_defense-006, retailleau-europe_international_defense-002), les interventions ajoutées à la sélection, le communiqué commun du 22/12 et le journal de recherche des 19 candidats.
+
+## Méthode
+- Sources lues en entier par téléchargement direct : les deux entretiens du Grand Continent (21 et 28/12), 20 Minutes et sa reprise par Yahoo, La Libre (AFP), Public Sénat, Attal Président, Sud Radio, Lutte Ouvrière, Parti Équinoxe, communiqué PDF du 22/12. Euronews refuse la requête directe (HTTP 406) : lu dans sa copie d'archive.
+- Comparaison de chaque ajout avec les entrées existantes du même candidat, puis, pour le classement, avec les mesures comparables des autres candidats.
+- Essai de `scripts/fusion.py` sur une copie du dépôt : 1 916 propositions fusionnées, aucune alerte affichée. `programmes.json` n'a pas été touché.
+
+| Candidat | Relues | Conformes | Corrigées | Supprimées | Non vérifiées |
+|---|---|---|---|---|---|
+| lisnard | 32 | 20 | 12 | 0 | 0 |
+| melenchon | 14 | 11 | 3 | 0 | 0 |
+| glucksmann | 2 | 1 | 0 | 0 | 1 |
+| retailleau | 1 | 0 | 0 | 0 | 1 |
+| **Total** | **49** | **32** | **15** | **0** | **2** |
+
+Aucun doublon à fusionner. Aucune entrée déjà publiée n'a été modifiée.
+
+## Corrections (identifiants après renumérotation)
+
+| Entrée | Correction | Raison |
+|---|---|---|
+| lisnard-logement-003 | Source remplacée par l'article d'origine de 20 Minutes (24/12), avec archive ; date maintenue au 21/12 | Voir ci-dessous |
+| lisnard-institutions_democratie-009 | Représentativité « démographique et géographique » ; le quorum conditionne la validité du résultat | Condition omise |
+| lisnard-institutions_democratie-010 | Ajout de « citoyen » | Bénéficiaire omis |
+| lisnard-economie_fiscalite-009 (ex institutions_democratie-012) | Changement de thème, institutions en thème secondaire | Même mesure que philippe-economie_fiscalite-007 (aucune nouvelle norme) |
+| lisnard-institutions_democratie-012 à 020 | Ex 013 à 021 | Renumérotation sans trou |
+| lisnard-institutions_democratie-015 (ex 016) | Retrait de « dans la Constitution » | Non dit pour la clause de compétence générale |
+| lisnard-institutions_democratie-016 (ex 017) | Dit le mécanisme : dernier mot au peuple, par un référendum que le Président pourra organiser, après une censure au nom du Préambule | La formule générale ne disait pas la mesure |
+| lisnard-institutions_democratie-017 (ex 018) | « Il revient à la France de décider » au lieu de « primauté des décisions françaises » | Fidélité |
+| lisnard-institutions_democratie-018 (ex 019) | Ajout de la remotivation et de la reprise en main des nominations | Missions omises |
+| lisnard-securite_justice-010 | Ajout de la condition : définition par la loi (abaya) en cas de nouveaux attentats islamistes | Condition omise |
+| lisnard-immigration-008 | Appliquer le règlement « retour », qui permet les centres de retour | « Créer des centres » n'est pas dit en ces termes |
+| lisnard-immigration-010 | Ajout de « dans l'attente d'une révision de la Convention » | Caractère provisoire omis (« d'ici là ») |
+| lisnard-economie_fiscalite-007 | Retrait du thème secondaire agriculture | Le passage ne vise pas l'agriculture |
+| melenchon-agriculture-008 | « Envisager de déclencher… certaines importations » | Il dit « je peux déclencher » : possibilité, non engagement ferme |
+| melenchon-europe_international_defense-013 | `orientation` au lieu de `mesure` | Principe général, sans dispositif |
+| melenchon-securite_justice-012 | « Réorganiser en profondeur la police et rééduquer ses agents » | Il dit « rééduquée », pas « revoir la formation » |
+
+**lisnard-logement-003.** La mesure est confirmée par le candidat (« Oui, c'est vrai ») et justifiée par des citations directes, dans un direct présenté comme portant sur ses propositions. 20 Minutes le date du « mardi 22 décembre » ; Paris Match Belgique situe le direct le lundi 21/12, la vidéo « DLIVE de Noël » a été mise en ligne le 22 à midi (heure de Paris), et le résumé d'un site tiers y place un passage sur le logement social. Le 21/12 est retenu ; la vidéo elle-même n'a pas été visionnée. Le chapeau de 20 Minutes ajoute « dans sa ville » (Cannes) : la portée nationale est à confirmer.
+
+**Découpage Lisnard.** institutions_democratie-007 à 020 sont des mesures distinctes entre elles et des entrées 001 à 006 (009, initiative populaire, est un dispositif différent de 004). securite_justice-009 (voile des mineures) et 010 (tenues) sont deux mesures. L'élargissement de l'article 11 est rattaché à 004.
+
+**Thèmes contrôlés et conservés.** Voile et squat en `securite_justice` (comme Le Pen) ; CEDH et centres de retour en `immigration` ; principe de précaution en `agriculture` (comme Retailleau) ; Syndicat de la magistrature en `securite_justice` (comme philippe-securite_justice-006) ; écocide, ONU, euro en `europe_international_defense` ; Banque de France, grands corps, pantouflage, Kanaky en `institutions_democratie`.
+
+## Sélection
+- Aucune intervention retirée. Ajout : D04 pour Mlekuz (voir ci-dessous).
+- Attal D10, Mathieu D02, Mikolajczak D04, Mélenchon D13 et les deux interventions Lisnard : rattachements conservés. Arthaud D04 n'est rattachée à aucune proposition.
+- Dupont-Aignan D05 : les huit rattachements sont conservés. europe_international_defense-004 est implicite mais nette (interrogé sur l'arrêt de l'argent à l'Ukraine, il le défend) ; economie_fiscalite-013 tient par les fausses cartes Vitale. Plusieurs ne reprennent qu'une partie du texte : agriculture-001 (Mercosur seul), europe_international_defense-002 (sortie sans la contribution), 005 (paix sans le partenariat avec la Russie), 007 (priorité sans le seuil de 50 %). L'éditeur peut vouloir une règle plus stricte, à appliquer alors à tous.
+
+## Communiqué du 22/12 et Manolo Mlekuz
+Manolo Mlekuz est nommé parmi les cinq membres de l'alliance, et « L'alliance s'engage » à une Assemblée constituante tirée au sort puis à un référendum : le texte l'engage. Intervention D04 ajoutée à `selection/mlekuz.json`, rattachée à `-015` et `-026` (équivalents de mathieu `-002` et `-008`), et notée dans `mlekuz_sources.md`. Sur la candidature unique, le communiqué dit : « La candidature qui sera portée par l'alliance sera désignée d'ici la mi-janvier 2027. » Il ne donne ni mode de désignation ni jour précis.
+
+## Équité de la recherche
+- Chaque journal documente au moins 2 requêtes sur les 12 premiers thèmes. Seul Mlekuz déclare des requêtes dédiées à `autres_sujets` (26 requêtes thématiques sur 13 thèmes) ; les autres journaux n'en listent pas.
+- Volume inégal : Lisnard 51, Glucksmann 41, Philippe 40, Le Pen 38, Mélenchon environ 35 ; les autres de 29 (Mikolajczak) à 33.
+- Couverture inégale : plusieurs entretiens n'existent qu'en vidéo (Dupont-Aignan : un seul texte intégral pour la semaine).
+- **Déséquilibre principal, antérieur à la semaine.** La série d'entretiens du Grand Continent avec six candidats a été exploitée très inégalement : Lisnard 31 entrées, Mélenchon 14, Le Pen 6, Glucksmann 5, Retailleau 1, **Philippe 0** (entretien du 11/12, https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/, absent de ses données). Une relecture de ces entretiens avec la même grille (Philippe, Retailleau d'abord) est à prévoir.
+
+## Points non résolus
+- glucksmann-europe_international_defense-006 et retailleau-europe_international_defense-002 : mesure toujours rapportée par le seul journaliste, sans date de déclaration (Retailleau : « début novembre ») ; une recherche pour chacune n'a pas donné de source directe. `verifie: false`.
+- Entrée déjà publiée, non modifiée : attal-pouvoir_achat-001 ne dit pas que la suppression de la CSG porte sur les 3 000 premiers euros bruts, précision donnée par la page du 26/12.
+- Les entretiens du Grand Continent sont datés de leur publication ; la date de l'échange n'est pas indiquée.
+- Calendrier : les journaux Mathieu et Lisnard signalent des tours les 11 et 25 avril 2027, contre les 18 avril et 2 mai dans `schema.md`. Non vérifié ici ; confirmé ensuite par le coordinateur (communiqué de l'Élysée du 23 décembre 2026).
+
+---
+
 # Vérification de la nouvelle sélection (21 décembre 2026)
 
 - **167 propositions ajoutées** (Attal 44, Mélenchon 47, Philippe 39, Villepin 37), toutes relues contre leur source par un vérificateur distinct du rédacteur.

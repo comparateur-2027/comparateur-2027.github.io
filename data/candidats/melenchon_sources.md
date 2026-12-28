@@ -195,3 +195,60 @@ Les 12 thèmes : aucune annonce nouvelle dans la période.
 
 ### Difficultés
 Les résultats de recherche sont très peu datés et mêlent 2022 à 2026 ; aucun contenu indexé au-delà du 17/12/2026. L'analyse d'ÉlyséeScope du 12/12 et d'autres pages ne donnent que des synthèses. Revérifier à la prochaine mise à jour (meetings de janvier, plans thématiques).
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28 décembre 2026 inclus. Outils : WebSearch (mode standard, sauf les requêtes 32 et 34 en mode extended), WebFetch, et un téléchargement HTTP de l'article du Grand Continent pour en lire le texte intégral.
+
+### Requêtes générales (5)
+1. Mélenchon candidature présidentielle 2027 décembre 2026
+2. Mélenchon programme L'Avenir en commun annonce 22 décembre 2026
+3. Mélenchon discours meeting décembre 2026 Antilles retour
+4. Mélenchon interview 23 décembre 2026
+5. Mélenchon dernières annonces Noël 2026
+
+### Requêtes thématiques (24 = 2 par thème)
+- economie_fiscalite : 6. Mélenchon impôts fiscalité annonce fin décembre 2026 ; 7. Mélenchon dette budget 2027 Banque centrale déclaration 22 décembre 2026
+- travail_retraites : 8. Mélenchon retraites à 60 ans déclare décembre 2026 ; 9. Mélenchon travail emploi licenciements usines réaction décembre 2026
+- pouvoir_achat : 10. Mélenchon pouvoir d'achat salaires carburant prix Noël décembre 2026 communiqué ; 11. Mélenchon Smic pauvreté Restos du cœur gel des prix propose 2026 décembre
+- sante : 12. Mélenchon hôpital urgences santé déclaration décembre 2026 épidémie grippe ; 13. Mélenchon 100% Sécu médecins pôle public du médicament propos 2026 décembre 22
+- education : 14. Mélenchon école enseignants suppressions de postes décembre 2026 ; 15. Mélenchon Parcoursup jeunesse université annonce fin 2026
+- securite_justice : 16. Mélenchon police justice violences déclaration 24 décembre 2026 ; 17. Mélenchon narcotrafic sécurité attaque réaction décembre 2026
+- immigration : 18. Mélenchon immigration Mayotte droit du sol déclaration décembre 2026 ; 19. Mélenchon régularisation migrants asile Manche naufrage décembre 2026
+- ecologie_energie : 20. Mélenchon écologie climat tempête inondations déclaration décembre 2026 ; 21. Mélenchon nucléaire électricité prix énergie annonce 2026 décembre fin
+- logement : 22. Mélenchon logement sans-abri froid déclaration décembre 2026 ; 23. Mélenchon loyers logement social expulsions propositions dernières 2026 décembre
+- agriculture : 24. Mélenchon agriculteurs épizootie abattage vaccination déclaration décembre 2026 ; 25. Mélenchon Mercosur agriculture paysans décembre 2026
+- europe_international_defense : 26. Mélenchon Ukraine OTAN Gaza Trump déclaration décembre 2026 ; 27. Mélenchon Europe euro Allemagne défense entretien 21 décembre 2026
+- institutions_democratie : 28. Mélenchon Sixième République Constituante gouvernement hauts-commissaires décembre 2026 ; 29. Mélenchon référendum institutions élection 2027 parrainages déclaration décembre 2026
+
+### Requêtes complémentaires (6)
+30. Grand Continent entretien Jean-Luc Mélenchon décembre 2026 comment gouverner la France ; 31. site melenchon.fr Mélenchon note de blog 22 décembre 2026 ; 32. Mélenchon "22 décembre" OR "23 décembre" 2026 déclare AFP LFI candidat (extended) ; 33. Mélenchon réaction projet d'attentat siège LFI 21 décembre 2026 ; 34. Mélenchon billet de blog décembre 2026 semaine du 26 décembre vœux (extended) ; 35. Mélenchon 27 décembre 2026.
+
+### Sites consultés (WebFetch)
+melenchon2027.fr (accueil, /actualites/, /programme/livre/) ; legrandcontinent.eu (entretien du 21/12) ; ilfoglio.it (22/12) ; lcp.fr (mot-clé Mélenchon ; article du 21/12 sur le projet d'attentat) ; 21news.be (25/12) ; publicsenat.fr (billet « chars de l'Armée rouge ») ; sudradio.fr (16/11) ; lagazettefrance.fr (page bloquée) ; melenchon.fr (HTTP 403, non consulté).
+
+### Source retenue
+- Le Grand Continent, entretien du 21/12/2026 (interview, paroles directes du candidat) : 14 entrées nouvelles et une intervention (D13) ajoutée à institutions_democratie-001, -002 et -008. À archiver.
+- Plusieurs de ces mesures figurent déjà dans le livre du 06/11 (mention de l'écocide et des états d'urgence dans les questions de l'entretien ; Kanaky notée dans la collecte du 18/12 comme écartée par l'ancien plafond). Elles sont datées ici de leur reprise orale du 21/12.
+- securite_justice-012 occupe la ligne « Refonder le service public de la police » déjà repérée dans la sélection.
+
+### Sources écartées
+- Il Foglio (22/12) : reprise traduite du même entretien.
+- 21news.be (25/12) : message du 24/12 sur X (550 000 parrainages revendiqués), sans mesure.
+- Projet d'attentat contre le siège de LFI (LCP, DHnet, La Libre, 20-21/12) : aucune mesure ; l'article LCP ne cite pas le candidat.
+- LCP (18/12), Sud Radio (16/11), Public Sénat (billet de 2017) : hors période.
+- La Gazette France (« pour Noël ») : page bloquée, non lue, non retentée.
+- Dans l'entretien, non retenus : Conseil constitutionnel (« juges non politiquement marqués », sans dispositif) ; droit du sol (principe défendu, sans reprise de la mesure immigration-005) ; critique des 14 EPR (pas la même formulation que ecologie_energie-004) ; fiscalité mondiale et brevets sur les vaccins (constat ou position passée) ; Corse (« répondre par la démocratie », sans mesure distincte) ; trahison des intérêts de la nation (rappel du code pénal).
+- Synthèses de tiers, programmes de 2017 et 2022, questions parlementaires d'autres élus : exclus.
+
+### Reformulations (preuve, citations courtes)
+- europe -012 : « on ne sortira pas de l'euro » ; -013 : « ce que le peuple français décide s'appliquera » ; -014 : « Le crime d'écocide ? » parmi les causes communes ; -015 : « empêcher la destruction de l'ONU » ; -016 : « Non alignement, paix ».
+- agriculture-008 : « déclencher les clauses de sauvegarde de l'OMC ».
+- institutions -011 : « il y aura deux référendums » ; -012 : « principe de non-régression écologique et sociale » ; -013 : « ratifier les décisions prises » ; -014 : « nous lui demanderons de s'en aller » ; -015 : « annulant l'ordonnance » ; -016 : « mais alors revenir, non ».
+- economie_fiscalite-013 : « des fonds prédateurs » ; securite_justice-012 : « réorganisée de la cave au grenier ».
+
+### Statut, thèmes sans nouveauté, difficultés
+- Programme : aucun nouveau volet ni changement repéré ; bloc `candidat` inchangé. Dernière actualité sur le site : 13/12/2026.
+- Aucune nouveauté : travail_retraites, pouvoir_achat, sante, education, immigration, ecologie_energie, logement, autres_sujets.
+- Retrait ou ralliement : aucun indice.
+- Difficultés : résultats de recherche peu datés ; la page sommaire du livre ne s'affiche pas en entier ; melenchon.fr refuse la lecture automatisée.

@@ -87,3 +87,42 @@ Résultat : 5 propositions mises en avant, avec six au plus par thème. Les 12 a
 
 ## Corrections faites après vérification
 16 propositions confirmées, 1 corrigée, aucune retirée. « Faire démissionner le président » était ambigu : la source dit que le candidat, devenu président, démissionne une fois la refonte des institutions accomplie. Le texte a été précisé.
+
+## Mise à jour 2026-12-28
+Période couverte : du 21 au 28 décembre 2026.
+
+### Résultat
+- Aucune proposition nouvelle, aucune position modifiée. `data/candidats/mathieu.json` inchangé.
+- Une intervention ajoutée à la sélection (D02, 22/12) et rattachée à `-002` et `-008`.
+- Programme : page « Le programme » relue, contenu correspondant aux entrées existantes, sans volet « à venir ». Statut, URL et date inchangés.
+
+### Requêtes exécutées (WebSearch standard, 31)
+Générales (5) : « Benoît Mathieu candidat présidentielle 2027 décembre 2026 » ; « … programme 2027 nouvelle Constitution 500 citoyens » ; « … discours meeting rencontre décembre 2026 parrainages » ; « … interview candidat citoyen vélo décembre 2026 » ; « … présidentielle dernières annonces retrait ralliement parrainages ».
+Thématiques (22, 2 sur chacun des 11 thèmes autres que les institutions) : économie (impôts fiscalité ; dette budget) ; travail (retraites ; Missillac salariés industrie emploi) ; pouvoir d'achat (salaires ; vie chère énergie carburant) ; santé (hôpital déserts médicaux ; médecin traitant) ; éducation (école enseignants ; jeunesse université) ; sécurité et justice (police insécurité ; prison peines) ; immigration (immigration ; asile frontières nationalité) ; écologie (climat ; nucléaire renouvelables) ; logement (loyers ; logement rural) ; agriculture (agriculteurs ; ruralité Mercosur) ; Europe et défense (Union européenne ; défense Ukraine).
+Institutions (2) : « … alliance candidatures citoyennes Assemblée constituante 22 décembre 2026 » ; « … calendrier présidentielle 11 avril parrainages candidatures citoyennes tribune Lecornu ».
+Compléments (2) : « "candidatures citoyennes" 500 parrainages alliance Mlekuz Legendre Mathieu Damien » ; « … vélo Missillac Ouest-France Presse Océan 21 décembre 2026 ».
+
+### Pages consultées
+Accueil, programme, le-candidat, médias, espace presse, lettre aux Français, agenda (sur-le-terrain), itinéraire du site benoitmathieu2027.fr ; communiqués PDF du 22/12 et du 25/12, lus en entier.
+
+### Sources retenues
+- Communiqué du 22/12 (« cinq candidatures citoyennes s'allient ») : engagement commun d'une Assemblée constituante tirée au sort puis d'un référendum. Même mesure que `-002` (rédaction par des citoyens tirés au sort, puis vote) et `-008` (référendum sur le texte). Le nombre de 500 n'y figure pas ; il reste dans le programme. Non archivé (le coordinateur s'en charge).
+
+### Sources écartées
+- Communiqué du 22/12, « souveraineté populaire, transparence, contrôle des institutions par les citoyens » : convictions communes, sans mesure.
+- Communiqué du 25/12 et accueil : demande d'audience au Premier ministre sur le calendrier et l'équité entre candidatures. Démarche de campagne, pas une proposition pour le mandat.
+- Tribune collective Mediapart du 25/12 : non lue (WebFetch refuse le domaine) ; connue par le communiqué et le site. Vidéo Instagram liée : non consultée.
+- ÉlyséeScope : agrégateur sans source primaire, attribue des positions absentes des documents de campagne (fiscalité, retraites, santé, etc.). Rien repris.
+- Lettre aux Français, pages programme et le-candidat : reprise des entrées existantes, non datée dans la période.
+- Invitations presse des 16 et 18/12 (événements des 22 et 21/12), autres communiqués antérieurs : PDF non ouverts. Aucun propos trouvé sur la visite de Missillac du 21/12.
+- Sud Radio (mai 2026) : hors période.
+
+### Thèmes sans nouveauté
+Les 13 thèmes : aucune proposition nouvelle. Les 12 thèmes hors institutions restent vides (absence de programme socio-économique assumée).
+
+### Points à signaler
+- Alliance du 22/12 : une seule candidature sera portée par les cinq membres, désignée d'ici la mi-janvier 2027. Benoît Mathieu pourrait donc se retirer au profit d'un autre ; à vérifier à la prochaine mise à jour. Pas de retrait à ce jour.
+- Le communiqué du 25/12 indique des tours les 11 et 25 avril 2027 et une date limite des parrainages au 5 mars, sous réserve de formalisation ; des résultats de recherche (annonce de l'Élysée du 23/12) vont dans le même sens. `data/schema.md` mentionne encore les 18 avril et 2 mai.
+
+### Difficultés
+Mediapart inaccessible à WebFetch. Les recherches thématiques ne renvoient que des agrégateurs ou des résultats sans rapport.

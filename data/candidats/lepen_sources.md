@@ -370,3 +370,77 @@ Aucun programme ni nouveau volet publié depuis le 18/12. Le site n'a pas de rub
 - Les résultats de recherche sont maigres pour le 18-21 décembre : aucune dépêche de la période ne mentionne la candidate. Le mode « extended » n'a pas été utilisé, car le quota de recherches s'est épuisé.
 - La liste /actualites est tronquée (« Voir plus ») ; seule la première page a été lue.
 - Les vidéos du site n'ont pas été visionnées.
+
+## Mise à jour 2026-12-28
+
+Période recherchée : du 21 au 28 décembre 2026 inclus. Résultat : aucune entrée ajoutée ni modifiée dans `lepen.json`, aucune intervention ajoutée dans `data/selection/lepen.json`.
+
+### Requêtes exécutées (WebSearch, mode standard) : 38
+
+Générales (5) :
+1. Marine Le Pen candidature présidentielle 2027 décembre 2026
+2. Marine Le Pen programme présidentiel annonce 2027
+3. Marine Le Pen discours meeting 22 décembre 2026
+4. Marine Le Pen interview 27 décembre 2026
+5. Marine Le Pen annonce propose décembre 2026
+
+Thématiques (24, 2 par thème) :
+- Économie et fiscalité : Marine Le Pen impôts fiscalité déclaration 22 23 décembre 2026 ; Marine Le Pen dette déficit budget 2027 censure décembre 2026
+- Travail et retraites : Marine Le Pen retraites réforme annonce fin décembre 2026 ; Marine Le Pen salaires travail emploi chômage décembre 2026
+- Pouvoir d'achat : Marine Le Pen pouvoir d'achat Noël prix décembre 2026 ; Marine Le Pen carburants énergie factures taxes annonce décembre 2026
+- Santé : Marine Le Pen santé hôpital soignants décembre 2026 ; Marine Le Pen grève médecins urgences déserts médicaux décembre 2026
+- Éducation : Marine Le Pen école enseignants éducation décembre 2026 ; Marine Le Pen université lycée étudiants jeunes annonce décembre 2026
+- Sécurité et justice : Marine Le Pen sécurité violences police décembre 2026 ; Marine Le Pen justice délinquance narcotrafic terrorisme 24 décembre 2026
+- Immigration : Marine Le Pen immigration décembre 2026 déclare ; Marine Le Pen étrangers expulsions asile frontières référendum décembre 2026
+- Écologie et énergie : Marine Le Pen nucléaire électricité éoliennes géothermie décembre 2026 ; Marine Le Pen écologie climat tempête inondations décembre 2026
+- Logement : Marine Le Pen logement HLM loyers décembre 2026 ; Marine Le Pen sans-abri propriétaires construction immobilier décembre 2026
+- Agriculture : Marine Le Pen agriculteurs Mercosur décembre 2026 ; Marine Le Pen éleveurs PAC abattage épizootie pêche décembre 2026
+- Europe, international et défense : Marine Le Pen Ukraine défense OTAN armée décembre 2026 ; Marine Le Pen Union européenne Commission Macron traité décembre 2026
+- Institutions et démocratie : Marine Le Pen Constitution référendum proportionnelle septennat fin décembre 2026 ; Marine Le Pen institutions Parlement 49.3 Conseil constitutionnel Cour de cassation décembre 2026
+
+Complémentaires (9) :
+- Le Pen Ukraine ambassadeur communiqué livraisons d'armes « Marine Le Pen » 21 décembre 2026
+- Marine Le Pen dépêche AFP 2026/12/22 OR 2026/12/23 dhnet lagazettefrance Le Pen (limitée à dhnet, La Gazette France, La Libre, Boursedirect, Sud Radio)
+- Marine Le Pen tweet décembre 2026 « Le Pen » après Noël polémique candidate RN 26 décembre
+- Marine Le Pen Mayotte La Réunion long format octroi de mer vidéo 23 décembre 2026
+- Marine Le Pen gaz TVA janvier 2027 hausse factures communiqué décembre 2026
+- French far-right leader Marine Le Pen says December 27 2026
+- Marine Le Pen Noël 2026 message vœux candidate 24 décembre 2026
+- Marine Le Pen reconnaissance Palestine dénoncer si élue présidente décembre 2026
+- porte-parole de Marine Le Pen Alloncle Lavalette Jacobelli interview 22 décembre 2026 « si Marine Le Pen est élue »
+
+### Pages consultées (WebFetch)
+- Lues : marinelepen.com (accueil, /actualites première page, /medias, /deplacements) ; LCP (article Ukraine du 17/11) ; Moscow Times en russe (21/12) ; echo24.cz (21/12) ; UNITED24 Media (21/12) ; La DH (18/12, pourvoi).
+- Échecs : europe1.fr/node/876440 (403) ; dépêche Boursedirect sur la Palestine (404).
+
+### Sources retenues
+Aucune.
+
+### Sources écartées et raisons
+- Propos sur l'Ukraine (entretien LCP et message sur X du 20/12, relayés le 21/12 par Moscow Times, echo24, UNITED24) : antérieurs à la période ; voir « À signaler ».
+- Message sur les finances publiques (X, 20/12) : antérieur à la période, pas de mesure.
+- Discours de Colmar (18/12) : antérieur à la période, déjà examiné le 21/12.
+- Vidéo « Long format - Marine Le Pen à Mayotte et à La Réunion » (listée au 23/12 sur /medias) : seul contenu de campagne daté de la période repéré ; titre portant sur un déplacement antérieur (12-16/12) ; non visionnée, donc ni entrée ni intervention.
+- Message de Noël sur Europe 1 : date mentionnant un jeudi 25 décembre, donc très probablement 2025 ; page non ouverte (403).
+- eurointegration.com.ua (24/12) : réaction attribuée au parti, pas à la candidate (titre seul, page non ouverte).
+- ÉlyséeScope, votons-2027.fr, résumés de programmes 2017 et 2022, analyses et questions parlementaires : agrégateurs, hors période ou hors règle.
+
+### Reformulations
+Aucune reformulation d'une proposition existante trouvée dans la période.
+
+### Thèmes sans nouveauté
+Les 12 thèmes et « autres sujets ».
+
+### Programme et site
+Aucun programme complet ni nouveau volet repéré ; `programme_publie` reste `false`. Aucune actualité écrite sur marinelepen.com après le 18/12. Meeting annoncé à Vannes le 16 janvier 2027.
+
+### Retrait ou ralliement
+Aucun indice. Au 18/12, la candidate dit ne voir « aucune raison pour l'instant » de retirer son pourvoi (La DH). La Cour de cassation a rejeté ses QPC le 16/12 (presse, résultats de recherche) ; audience annoncée le 4 mars 2027.
+
+### À signaler (antérieur au 21/12, absent du fichier, non ajouté)
+- 20/12, LCP : continuer à livrer des armes à l'Ukraine, fournir une aide humanitaire et former ses soldats (https://united24media.com/latest-news/frances-far-right-leader-le-pen-vows-to-keep-arming-ukraine-if-elected-25408). À rapprocher de europe_international_defense-002 (arrêt de l'aide financière).
+- 03/12 : revenir sur la reconnaissance de l'État de Palestine (https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d ; page non ouverte).
+- 11/12, message sur X repris par un site tiers : annuler une hausse de taxe sur le gaz datant de 2018 (résultat de recherche seulement ; la TVA à 5,5 % est déjà dans pouvoir_achat-001).
+
+### Difficultés
+Période de fêtes : aucune dépêche ou page datée du 22 au 28/12 portant une mesure n'est ressortie. Les vidéos et le compte X de la candidate n'ont pas été consultés.

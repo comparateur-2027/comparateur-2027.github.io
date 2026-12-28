@@ -171,3 +171,73 @@ Résultat : 72 propositions mises en avant, avec six au plus par thème. Les 77 
 - deux propositions tirées de la page Environnement ont été retirées, car leur contenu est antérieur à la candidature.
 
 Ensuite, une proposition qui regroupait deux mesures a été séparée : le total est de 149.
+
+## Mise à jour 2026-12-28
+
+Période couverte : du 21 au 28 décembre 2026.
+
+### Statut du programme
+Inchangé (programme partiel en ligne). La page https://www.debout-la-france.fr/notre-projet/ annonce toujours l'actualisation. L'interface WordPress du site (pages modifiées depuis le 18/12) ne renvoie aucune page, et le plan de site des pages ne montre aucune modification depuis le 19/12. Aucun volet nouveau identifié.
+
+### Requêtes exécutées (WebSearch, 32)
+Générales (5) :
+- Nicolas Dupont-Aignan candidature présidentielle 2027 décembre 2026
+- Dupont-Aignan programme 2027 actualisation Debout la France nouveau livret décembre 2026
+- Dupont-Aignan discours meeting décembre 2026
+- Dupont-Aignan interview 22 décembre 2026 LCI invité
+- Dupont-Aignan annonce communiqué dernières déclarations Noël 2026
+
+Ciblées sur une intervention (3) : Sud Radio 21/12 (titre exact) ; RCF, « 100 milliards d'économies » ; BFM TV ou LCI, 22/12.
+
+Thématiques (23 ci-dessous, plus la requête « économies 100 milliards fraude impôts entreprises » pour economie_fiscalite, soit 24) :
+- economie_fiscalite : « impôts dette budget 2027 déclaration 23 décembre 2026 » et la requête ci-dessus
+- travail_retraites : « retraites âge départ » ; « SMIC salaires travail »
+- pouvoir_achat : « carburant TVA pouvoir d'achat » ; « péages autoroutes suppression »
+- sante : « santé hôpital vaccins ARN moratoire » ; « soignants aide à mourir déserts médicaux »
+- education : « école lycée éducation » ; « enseignants autorité uniforme »
+- securite_justice : « sécurité violences prisons » ; « justice récidive peines référendum »
+- immigration : « immigration droit du sol » ; « frontières OQTF expulsions »
+- ecologie_energie : « énergie nucléaire électricité prix marché européen » ; « écologie ZFE éoliennes »
+- logement : « logement immobilier propriétaires » ; « DPE loyers taxe foncière »
+- agriculture : « agriculture Mercosur agriculteurs » ; « ferme France importations viande PAC »
+- europe_international_defense : « Union européenne sortie référendum » ; « Ukraine défense armée OTAN LCI »
+- institutions_democratie : « RIC référendum institutions » ; « parrainages médias pluralisme service public »
+- autres_sujets : aucune requête dédiée (au-delà des 12 premiers thèmes).
+
+### Sites consultés
+- https://www.dupontaignan.fr/ et /actualite/ (liste, plan de site, interface WordPress avec contenu des articles depuis le 17/12)
+- https://www.debout-la-france.fr/, /notre-projet/, articles depuis le 20/12, plan de site
+- https://www.sudradio.fr/ : entretien du 21/12, lu (texte intégral de la page pour les passages utilisés)
+- Pages YouTube (titre, date, description seulement) des vidéos mises en avant du 20 au 26/12 et de l'émission CNews du 15/12
+
+### Source retenue
+- Sud Radio, « L'invité politique » (B. Gleize), 21/12/2026 : https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron (intervention D05).
+
+### Reprises (aucune entrée nouvelle, aucune position modifiée) : preuve courte
+- europe_international_defense-001 : regrette que Marine Le Pen refuse un « référendum sur l'Union européenne ».
+- europe_international_defense-002 : « Je veux sortir de l'Union européenne » (la suppression de la contribution n'est pas redite en ces termes).
+- europe_international_defense-003 : la France a le poids pour « dissoudre cette organisation et reconstruire des coopérations ».
+- europe_international_defense-004 : interrogé sur l'arrêt de l'argent à l'Ukraine, le défend : « l'argent des Français doit régler les problèmes des Français ». Reprise implicite, à relire par le vérificateur.
+- europe_international_defense-005 : « Je suis pour la paix » ; compromis avec « retrait des troupes russes, neutralité de l'Ukraine » (précision absente du texte de l'entrée, non ajoutée).
+- europe_international_defense-007 : commande publique en priorité aux entreprises françaises, « Je le dis aussi ».
+- agriculture-001 : « il faut rompre l'accord Mercosur ».
+- economie_fiscalite-013 : fausses cartes Vitale, « j'ai toujours proposé de les supprimer » ; « J'ai mis dans mon projet 20 » (milliards).
+
+### Sources écartées
+- Vidéos YouTube « péages » (21/12) et « RIC » (22/12) : extraits de l'émission CNews du 15/12, hors période.
+- CNews 15/12 et BFM TV 18/12 : hors période ; non comptées (à signaler).
+- LCI 22/12 (https://www.dupontaignan.fr/actualite/sondages-budget-ue-ukraine-%c2%b7-lci-22-12-2026/), émission de Sam Zirah (21/12), RCF Notre Dame (21/12) : vidéos sans texte exploitable (sous-titres non récupérables, réponse vide). Contenu non vérifié. Les descriptions rédigées par les diffuseurs ne sont pas des citations. Le titre RCF cite « 100 milliards d'économies possibles » : non recensé (pas une mesure précise).
+- TV Libertés, « Les conversations de Paul-Marie Coûteaux » (20/12) : hors période.
+- Vidéos « 59 % des Français… » (22/12) et « France sans ferme » (21/12) : propos généraux, pas de mesure nouvelle.
+- DLF, communiqué sur la CEDH (20/12) : hors période, signé de référents santé.
+- Agrégateurs et commentaires (Votons-2027, ÉlyséeScope, Parlons-Politique, Kohen Avocats, Liga.net) : écartés. Economie Matin et Selectra : faits de novembre ou antérieurs.
+
+### Points relevés, non ajoutés
+- Sud Radio 21/12 : critique de l'interdiction des réseaux sociaux aux moins de 15 ans, du DSA et de l'euro numérique, sans mesure formulée ; aucune entrée créée. « Moi, j'aurais censuré ce budget » : position sur un vote.
+- Retrait ou ralliement : aucun. Il confirme sa candidature, dit ne pas encore avoir les 500 parrainages, et qu'il pourrait « rejoindre d'autres » si ceux-ci proposaient la sortie de l'UE (hypothèse).
+
+### Thèmes sans nouveauté
+travail_retraites, pouvoir_achat, sante, education, securite_justice, immigration, ecologie_energie, logement, institutions_democratie, autres_sujets.
+
+### Difficultés
+Plusieurs entretiens de la période n'existent qu'en vidéo ; la couverture repose sur un seul texte intégral.

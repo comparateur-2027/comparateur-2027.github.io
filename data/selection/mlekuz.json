@@ -22,6 +22,11 @@
    "date": "2026-05-27",
    "intervention": "entretien accordé à CNews, « Présidentielle 2027 : qui est Manolo Mlekuz, ce candidat âgé de 20 ans parti sillonner la France pour faire campagne ? »",
    "url": "https://www.cnews.fr/france/2026-05-27/presidentielle-2027-qui-est-manolo-mlekuz-ce-candidat-age-de-20-ans-parti"
+  },
+  "D04": {
+   "date": "2026-12-22",
+   "intervention": "communiqué commun du 22/12, signé par le candidat, annonçant l'alliance de cinq candidatures citoyennes : Assemblée constituante tirée au sort, nouvelle Constitution soumise au référendum",
+   "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf"
   }
  },
  "themes": {
@@ -144,7 +149,8 @@
     "interventions": [
      "D00",
      "D01",
-     "D02"
+     "D02",
+     "D04"
     ],
     "position": 15
    },
@@ -234,7 +240,8 @@
     "interventions": [
      "D00",
      "D01",
-     "D03"
+     "D03",
+     "D04"
     ],
     "position": 26
    },
