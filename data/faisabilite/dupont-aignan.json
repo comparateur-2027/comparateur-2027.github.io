@@ -4314,5 +4314,65 @@
       "note": null
     },
     "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "dupont-aignan-economie_fiscalite-013",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "La loi encadre déjà la carte Vitale (art. L. 161-31) et demande chaque année une preuve d'existence aux retraités vivant hors de France (art. L. 161-24), avec des règles modifiées au 1er janvier 2028. La mesure ne dit pas si elle applique ces règles ou en crée de nouvelles : un décret ou une loi selon le cas.",
+      "fondement": "Code de la sécurité sociale, art. L. 161-24, L. 161-24-1 et L. 161-31 ; loi n° 2025-199 du 28 février 2025, art. 88 ; loi n° 2026-534 du 25 juin 2026, art. 5",
+      "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043498566",
+      "archive_url": "http://web.archive.org/web/20240416070950/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043498566/",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Art. L. 161-31 (en vigueur), L. 161-24 (version du 23 juillet 2026, ordonnance n° 2026-648) et L. 161-24-1 relus par OpenLegi. Art. 88 de la loi n° 2025-199 (entrée en vigueur au 1er janvier 2028) et existence de l'art. 5 de la loi n° 2026-534, qui modifie L. 161-24-1, lus par OpenLegi ; contenu de cet art. 5 lu dans le texte adopté publié par le Sénat. Source du candidat relue : aucun moyen indiqué. Valeur maintenue : l'instrument n'est pas précisé (même traitement que attal-agriculture-008 et polony-agriculture-004) ; les mesures de contrôle classées « loi » ou « décret » désignent une règle à modifier (polony-logement-003, rohou-agriculture-020).",
+        "date": "2026-12-29"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "Depuis le 1er novembre 2026, le droit de l'Union prévoit que les organismes de sécurité sociale des États membres comparent leurs données pour repérer des inexactitudes, dans le respect de la protection des données. Aucune règle contraire à l'objet de la mesure n'a été identifiée.",
+      "fondement": "Règlement (CE) n° 883/2004, art. 76 et 77 ; règlement (CE) n° 987/2009, art. 2, § 2 bis et 6, issus du règlement (UE) 2026/2359",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/2359/oj",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Règlement n° 883/2004, art. 76 et 77, lus dans la version consolidée au 1er novembre 2026 (la version de 2019 citée avant la revue n'est plus la dernière) ; règlement (UE) 2026/2359 lu pour l'art. 2, § 2 bis et 6, du règlement n° 987/2009 et pour l'entrée en vigueur (publications.europa.eu). Pas de capture d'archive exploitable. Ces règlements ne couvrent pas les États tiers hors accords.",
+        "date": "2026-12-29"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Le Conseil constitutionnel a rappelé en 2026 que la lutte contre la fraude sociale est un objectif de valeur constitutionnelle ; il a admis la suspension provisoire de prestations, sous réserve de protéger l'accès aux soins essentiels.",
+      "fondement": "Décision n° 2026-904 DC du 18 juin 2026, § 204 à 211",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2026/2026904DC.htm",
+      "archive_url": "http://web.archive.org/web/20261215174328/https://www.conseil-constitutionnel.fr/decision/2026/2026904DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Décision n° 2026-904 DC lue (§ 197 à 211 et dispositif) : suspension conservatoire de prestations admise sous la réserve du § 208 (soins essentiels) ; les articles 10, 12 et 32 censurés portent sur d'autres objets et l'ont été pour une raison de procédure. Aucune censure d'une disposition de même objet trouvée.",
+        "date": "2026-12-29"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure ; le chiffrage des économies est présenté par année.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-29"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "droit de l'Union passé de « indetermine » à « compatible » après lecture des règles applicables depuis le 1er novembre 2026 ; décision n° 2026-904 DC ajoutée ; texte nécessaire maintenu à « indetermine », la mesure ne précisant pas ses moyens"
+    },
+    "date_analyse": "2026-12-29"
   }
 ]

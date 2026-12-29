@@ -2578,5 +2578,72 @@
       "note": "textes oubliés ajoutés : arrêt C-188/24 et décision 2026-911 DC (lus), déjà cités pour attal-autres_sujets-001 et philippe-autres_sujets-006 ; valeurs maintenues, la mesure étant une autorisation parentale et non une interdiction"
     },
     "date_analyse": "2026-12-22"
+  },
+  {
+    "proposition": "mikolajczak-institutions_democratie-008",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "L'art. 72 cite les départements parmi les collectivités territoriales. Il permet à la loi d'en remplacer certains par une autre collectivité ; selon un rapport du Sénat, cette faculté vaut pour une partie du territoire et non pour toute une catégorie. Remplacer tous les départements suppose donc de réviser la Constitution ; la refonte des intercommunalités relève de la loi.",
+      "fondement": "Constitution, art. 72 et 89 ; Conseil constitutionnel, décision n° 91-290 DC du 9 mai 1991, cons. 32 ; Sénat, rapport d'information n° 264 (2008-2009), tome I ; code général des collectivités territoriales, art. L. 5210-1-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Constitution, art. 72 (al. 1) et 89, lus ; décision n° 91-290 DC, cons. 32, lue (l'art. 72 « consacre l'existence » de la catégorie des départements) ; rapport d'information du Sénat n° 264 (2008-2009), tome I, partie E, lu (https://www.senat.fr/rap/r08-264-1/r08-264-18.html) : supprimer l'une des catégories citées demande une révision préalable, et « en lieu et place » vise des remplacements limités à une partie du territoire, selon les travaux préparatoires de 2003. Même lecture dans l'exposé des motifs du projet de loi NOTRe de 2014 (lu) et dans l'analyse signée de B. Faure (Le Club des juristes, 16/12/2026, lue). Aucune source officielle en sens contraire trouvée : pas de valeur « débattu ». CGCT, art. L. 5210-1-1, I, lu (OpenLegi, en vigueur). Même traitement que branco-institutions_democratie-003 et dupont-aignan-institutions_democratie-007 pour les régions.",
+        "date": "2026-12-29"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Compétence nationale ; aucun texte de l'Union directement applicable n'a été identifié.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-29"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Le Conseil constitutionnel a relevé en 1991 que l'art. 72 consacre l'existence des départements ; il n'a pas examiné de loi supprimant cette catégorie, et une révision modifierait ce texte.",
+      "fondement": "Décision n° 91-290 DC du 9 mai 1991, cons. 32 ; Constitution, art. 72",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/1991/91290DC.htm",
+      "archive_url": "http://web.archive.org/web/20251112045901/https://www.conseil-constitutionnel.fr/decision/1991/91290DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Décision n° 91-290 DC, cons. 32 et 33, lue : elle n'a pas été rendue sur la suppression des départements. Décision n° 82-147 DC lue : elle porte sur l'assemblée des départements d'outre-mer, objet différent. Décision n° 2010-618 DC, cons. 21, lue : le conseiller territorial ne portait pas atteinte à l'existence du département. Décision n° 2014-709 DC lue : délimitation des régions. Aucune censure d'une disposition de même objet trouvée : valeur maintenue, comme dupont-aignan-institutions_democratie-007.",
+        "date": "2026-12-29"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le programme annonce trois ans pour dessiner la carte des pays, sans délai pour le remplacement.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-29"
+      }
+    },
+    "annonce": {
+      "valeur": "non",
+      "justification": "Source : « un échelon de proximité qui remplace les départements » et « un projet de loi » ; la page ne mentionne pas de révision de la Constitution.",
+      "source_lue": true,
+      "date": "2026-12-29"
+    },
+    "precision_affichage": "La révision concerne le remplacement des départements ; la refonte des intercommunalités relève de la loi",
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "fondement complété par la décision n° 91-290 DC et un rapport du Sénat de 2009, qui limite le remplacement par la loi à une partie du territoire ; valeurs maintenues, même traitement que la suppression des régions"
+    },
+    "date_analyse": "2026-12-29"
   }
 ]

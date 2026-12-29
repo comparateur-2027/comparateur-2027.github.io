@@ -40,7 +40,8 @@ Les propositions qui sortent restent consultables.
 | Philippe | 2 | 4 | 2 | 1 | 0 |
 | Retailleau | 1 | 2 | 0 | 2 | 4 |
 
+Deux mesures passées à l'affichage le 28 décembre n'avaient pas d'analyse ; elles sont maintenant analysées et relues : dupont-aignan-economie_fiscalite-013 (« Pas assez précis ») et mikolajczak-institutions_democratie-008 (« Constitution ou droit européen en jeu : ce n'est pas annoncé »).
+
 ## Points en attente
-- Deux mesures affichées depuis le 28 décembre n'ont pas encore d'analyse juridique : dupont-aignan-economie_fiscalite-013 et mikolajczak-institutions_democratie-008.
 - Les mesures qui maintiennent l'existant, et celles qui passent par le règlement de l'Assemblée nationale, s'affichent « Pas assez précis » : la grille n'a pas de réponse adaptée. Le constat de chaque fiche dit ce qu'il en est.
 - Quatre textes de Légifrance n'ont pas de copie archivée ; deux copies n'ont pas pu être testées (archive.org ne répondait pas).
