@@ -70,6 +70,15 @@ def main():
     for a in alertes:
         print("ALERTE", a)
     selection.appliquer(DATA)
+    # Mesures affichées sans analyse juridique : à traiter à l'étape 3 bis de /maj-programmes.
+    analysees = set()
+    for f in (DATA / "faisabilite").glob("[a-z]*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        l = d if isinstance(d, list) else next(v for v in d.values() if isinstance(v, list))
+        analysees |= {x["proposition"] for x in l}
+    for p in json.loads((DATA / "programmes.json").read_text(encoding="utf-8"))["propositions"]:
+        if p["selection"] == "retenue" and p["niveau"] == "mesure" and p["id"] not in analysees:
+            print("À ANALYSER", p["id"])
 
 
 if __name__ == "__main__":
