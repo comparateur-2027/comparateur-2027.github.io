@@ -1731,5 +1731,361 @@
    "source_lue": true,
    "date": "2026-12-21"
   }
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-009",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : l'élection du président de la République au suffrage universel direct est prévue par la Constitution en vigueur.",
+   "fondement": "Constitution, art. 6 et 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le mode d'élection du président relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 6 et 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour melenchon-europe_international_defense-012 et les autres mesures qui maintiennent une règle fixée par la Constitution ou les traités"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Le mode de scrutin et la répartition des sièges relèvent de la loi, le nombre de députés d'une loi organique, et le découpage des circonscriptions est soumis à l'avis d'une commission indépendante.",
+   "fondement": "Constitution, art. 25 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 3, 24 et 25",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même véhicule que glucksmann-institutions_democratie-001, lepen-institutions_democratie-001 et melenchon-institutions_democratie-003 (mode de scrutin des députés)"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-011",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "L'art. 11 permet au Président de la République, sur proposition du Gouvernement ou des deux assemblées, de soumettre au référendum un projet de loi portant sur l'organisation des pouvoirs publics.",
+   "fondement": "Constitution, art. 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle au recours à l'art. 11 pour une loi électorale ordinaire n'a été identifiée.",
+   "fondement": "Constitution, art. 11 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La source évoque quelques semaines de concertation et une question réglée à la fin de l'été ; le Gouvernement ne peut proposer un référendum que pendant une session, au besoin extraordinaire, et la date du scrutin n'est pas précisée.",
+   "fondement": "Constitution, art. 11, 29 et 30",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 11, 29 et 30 lus ; entretien relu (« À la fin de l'été, c'est réglé »).",
+    "date": "2026-12-29"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat du délai reformulé ; valeurs maintenues : à la différence des référendums portant sur la Constitution ou la nationalité, une loi électorale touche à l'organisation des pouvoirs publics, mentionnée par l'art. 11"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-012",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Les art. 13 et 56 prévoient que la nomination n'est écartée que si les votes négatifs des commissions atteignent trois cinquièmes (seul avis de la commission de l'assemblée concernée pour ses propres nominations) ; exiger une approbation suppose de réviser ces articles.",
+   "fondement": "Constitution, art. 13, 56 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle (relus le 2026-12-29) ; art. 89 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "annonce « non », comme glucksmann-institutions_democratie-007 ; différence justifiée avec retailleau-institutions_democratie-012 (« partiel »), dont l'entretien annonce expressément une révision de la Constitution"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "non",
+   "justification": "« Il faudrait plutôt exiger l'approbation d'une majorité simple » : le candidat parle de changer le mode de désignation sans dire que la mesure passe par une révision de la Constitution (même traitement que institutions_democratie-007).",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "glucksmann-institutions_democratie-013",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "L'art. 56 ne fixe aucune condition de compétence : le Président peut suivre cette règle pour ses nominations sans texte, et la source ne dit pas si elle serait obligatoire pour les présidents des assemblées, ni par quel texte.",
+   "fondement": "Constitution, art. 56, 57 et 63",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "L'art. 56 ne mentionne aucune condition de compétence ; aucune décision du Conseil constitutionnel sur l'ajout d'une telle condition, par une loi organique ou par une révision, n'a été identifiée.",
+   "fondement": "Constitution, art. 56 et 63",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 56 et 63 lus ; l'absence de décision contraire ne se démontre pas par ces seuls textes.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat de l'obstacle précisé (art. 63 ajouté) ; valeurs maintenues, la portée de la condition et le texte qui la fixerait n'étant pas indiqués"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "glucksmann-europe_international_defense-013",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : la mesure maintient la situation en vigueur, et le traité prévoit que les États membres du Conseil de sécurité y exercent leurs responsabilités au titre de la Charte des Nations unies.",
+   "fondement": "TUE, art. 34, § 2",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M034",
+   "archive_url": "https://web.archive.org/web/20220706031845/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M034",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 TUE lu (publications.europa.eu).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le traité prévoit la concertation des États membres siégeant au Conseil de sécurité, sans transfert de leur siège à l'Union.",
+   "fondement": "TUE, art. 34, § 2",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M034",
+   "archive_url": "https://web.archive.org/web/20220706031845/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M034",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 34 TUE lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 5 et 52",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour melenchon-europe_international_defense-012 et les autres mesures qui maintiennent une règle fixée par la Constitution ou les traités"
+  },
+  "date_analyse": "2026-12-29"
  }
 ]

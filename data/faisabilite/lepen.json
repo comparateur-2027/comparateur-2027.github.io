@@ -3602,5 +3602,542 @@
    "note": null
   },
   "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "lepen-institutions_democratie-011",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Il faudrait une résolution de l'Assemblée nationale modifiant l'art. 91 de son règlement, qui prévoit cette motion pour les séances réservées aux groupes, puis un contrôle du Conseil constitutionnel avant son application ; ni une loi ni un décret ne sont en cause, et la grille n'a pas de valeur pour cet instrument.",
+   "fondement": "Règlement de l'Assemblée nationale, art. 82 et 91 ; Constitution, art. 48, al. 5, et 61",
+   "source_url": "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.html",
+   "archive_url": "https://web.archive.org/web/20261201113645/https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.html",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 82 et 91 du règlement lus : un alinéa de l'art. 91 porte sur la motion de rejet préalable dans les séances de l'art. 48, al. 5, de la Constitution ; art. 61 de la Constitution lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure parlementaire relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel a admis en 2009 la motion de rejet préalable unique en relevant qu'elle préserve la possibilité pour les députés de contester la conformité d'un texte à la Constitution ; il ne s'est pas prononcé sur sa suppression.",
+   "fondement": "Décision n° 2009-581 DC du 25 juin 2009, paragr. 40 et 41",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2009/2009581DC.htm",
+   "archive_url": "https://web.archive.org/web/20251203203334/https://www.conseil-constitutionnel.fr/decision/2009/2009581DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Paragr. 40 et 41 lus : la motion unique « préserve la possibilité effective » de contester la conformité d'un texte à la Constitution.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat précisé sur le texte à modifier (résolution, alinéa propre aux séances réservées aux groupes) et sur la décision de 2009 ; valeurs maintenues, « indetermine » signifiant ici que l'instrument n'a pas de valeur dans la grille et non que la mesure est imprécise"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lepen-institutions_democratie-012",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Il faudrait une résolution de l'Assemblée nationale modifiant l'art. 119 de son règlement, qui écarte le temps programmé pour les projets de loi de finances, puis un contrôle du Conseil constitutionnel avant son application ; ni une loi ni un décret ne sont en cause, et la grille n'a pas de valeur pour cet instrument.",
+   "fondement": "Règlement de l'Assemblée nationale, art. 49, al. 6, 82 et 119 ; Constitution, art. 47 et 61",
+   "source_url": "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.html",
+   "archive_url": "https://web.archive.org/web/20261201113645/https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.html",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 49, 82 et 119 du règlement lus ; art. 47 et 61 de la Constitution lus.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure parlementaire relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel a admis la durée maximale d'examen d'un texte, à condition qu'elle ne prive pas d'effet les exigences de clarté et de sincérité du débat ; il n'a pas statué sur son application au budget.",
+   "fondement": "Décision n° 2009-581 DC du 25 juin 2009, paragr. 25 et 26 ; loi organique n° 2009-403, art. 17",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2009/2009581DC.htm",
+   "archive_url": "https://web.archive.org/web/20251203203334/https://www.conseil-constitutionnel.fr/decision/2009/2009581DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Paragr. 25 et 26 lus ; art. 17 de la loi organique n° 2009-403 lu via OpenLegi.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat précisé sur le texte à modifier (résolution, art. 119 du règlement) ; valeurs maintenues, « indetermine » signifiant ici que l'instrument n'a pas de valeur dans la grille et non que la mesure est imprécise"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lepen-institutions_democratie-013",
+  "vehicule": {
+   "valeur": "loi_organique",
+   "constat": "Une demande à la Cour des comptes relève de la loi et non du règlement, et l'évaluation des finances publiques est réservée par la loi organique aux commissions des finances : un droit des groupes à un chiffrage budgétaire touche à ce cadre.",
+   "fondement": "Constitution, art. 47-2 ; loi organique n° 2001-692, art. 57 et 58 ; code des juridictions financières, art. L. 132-6 ; décision n° 2009-581 DC, paragr. 59 et 60",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2009/2009581DC.htm",
+   "archive_url": "https://web.archive.org/web/20251203203334/https://www.conseil-constitutionnel.fr/decision/2009/2009581DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Paragr. 59 et 60 lus ; art. 58 de la loi organique n° 2001-692 et art. L. 132-6 lus via OpenLegi (art. 57 cité d'après la décision).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le contrôle parlementaire relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel a jugé qu'il appartient à la loi, et non au règlement d'une assemblée, de fixer comment un organe du Parlement saisit la Cour des comptes ; aucune décision n'exclut qu'une loi l'ouvre aux groupes.",
+   "fondement": "Décision n° 2009-581 DC du 25 juin 2009, paragr. 60",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2009/2009581DC.htm",
+   "archive_url": "https://web.archive.org/web/20251203203334/https://www.conseil-constitutionnel.fr/decision/2009/2009581DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Paragr. 60 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "loi organique confirmée : l'art. L. 132-6 du code des juridictions financières exclut les questions de finances publiques des demandes ouvertes par la loi ordinaire, et les art. 57 et 58 de la loi organique n° 2001-692 les confient aux commissions des finances"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lepen-institutions_democratie-017",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : la limite porte sur plus de deux mandats consécutifs, de sorte qu'une candidature en 2032 après une interruption n'est pas interdite par le texte en vigueur.",
+   "fondement": "Constitution, art. 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'élection présidentielle relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour melenchon-europe_international_defense-012 et les autres mesures qui maintiennent une règle fixée par la Constitution ou les traités"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lepen-europe_international_defense-007",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Inscrire la supériorité de la Constitution sur les traités et la jurisprudence européens relève d'une révision.",
+   "fondement": "Constitution, art. 55, 88-1 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "Selon la Cour de justice, le droit de l'Union ne peut se voir opposer des règles nationales, même constitutionnelles.",
+   "fondement": "CJUE, 15 juillet 1964, Costa, 6/64 ; CJUE, 17 décembre 1970, Internationale Handelsgesellschaft, 11/70",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:61970CJ0011",
+   "archive_url": "https://web.archive.org/web/20230616084947/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:61970CJ0011",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Arrêt 11/70 lu (sommaire 1) ; arrêt Costa 6/64 relu.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a admis que la transposition des directives s'impose, sauf contrariété à l'identité constitutionnelle de la France ; une primauté générale sur la jurisprudence et les règlements européens n'a pas été jugée.",
+   "fondement": "Constitution, art. 88-1 ; décision n° 2006-540 DC du 27 juillet 2006, cons. 17 à 20",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2006/2006540DC.htm",
+   "archive_url": "https://web.archive.org/web/20260328184209/https://www.conseil-constitutionnel.fr/decision/2006/2006540DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 16 à 20 relus le 2026-12-29.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "mêmes valeurs que retailleau-institutions_democratie-004 et lisnard-institutions_democratie-017 (primauté d'une règle nationale) ; la voie de l'art. 11, retenue par la candidate, est qualifiée dans lepen-institutions_democratie-003"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "« La Constitution est supérieure aux traités et aux jurisprudences européennes » puis « D'où l'intérêt de cette révision constitutionnelle » : la révision est annoncée, la candidate excluant une renégociation des traités.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "lepen-immigration-007",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Inscrire le droit des étrangers dans la Constitution relève d'une révision.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "L'asile et l'immigration relèvent en partie de politiques de l'Union, et le contenu à inscrire n'est pas précisé.",
+   "fondement": "TFUE, art. 78 et 79",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E079",
+   "archive_url": "https://web.archive.org/web/20240411155212/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E079",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 78 et 79 TFUE lus (publications.europa.eu).",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle (relus le 2026-12-29) ; art. 89 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "obstacle « aucun_identifie », comme lepen-institutions_democratie-005 et -006, la voie de l'art. 11 étant qualifiée dans lepen-institutions_democratie-003 ; différence avec lepen-immigration-001, dont le contenu est précisé"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "« Un projet de loi constitutionnelle inscrivant le droit des étrangers dans la Constitution » : la révision est annoncée.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "lepen-autres_sujets-001",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'aide sociale à l'enfance est un service du département en vertu de la loi ; la confier aux préfets suppose une loi, avec l'attribution des ressources correspondantes.",
+   "fondement": "Code de l'action sociale et des familles, art. L. 221-1 ; Constitution, art. 34, 72 et 72-2",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045136891",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L. 221-1 lu via OpenLegi ; art. 72 et 72-2 lus.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation de la protection de l'enfance relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Les compétences et la libre administration des départements s'exercent dans les conditions prévues par la loi ; aucune décision faisant obstacle à ce transfert n'a été identifiée.",
+   "fondement": "Constitution, art. 72 et 72-2",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "droit de l'Union « sans_objet », à la différence de lepen-immigration-006, qui vise les mineurs non accompagnés et touche aux règles d'accueil des demandeurs d'asile"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lepen-europe_international_defense-008",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "L'adhésion passe par un accord conclu par le Conseil à l'unanimité, après approbation du Parlement européen, puis approuvé par tous les États membres.",
+   "fondement": "TUE, art. 6, § 2 ; TFUE, art. 218, § 6 et 8",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E218",
+   "archive_url": "https://web.archive.org/web/20260222083435/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E218",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 218 TFUE lu (publications.europa.eu).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Le traité prévoit que l'Union adhère à la Convention ; la Cour de justice a jugé en 2014 que le projet d'accord d'alors n'était pas compatible avec les traités, et elle a été saisie en novembre 2025 d'une demande d'avis sur le projet révisé.",
+   "fondement": "TUE, art. 6, § 2 ; CJUE, avis 2/13 du 18 décembre 2014 ; demande d'avis 1/25",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62013CV0002",
+   "archive_url": "https://web.archive.org/web/20250523221819/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62013CV0002",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Dispositif de l'avis 2/13 et art. 6 TUE lus. Demande d'avis 1/25 (« Adhésion de l'Union à la CEDH – II ») : mention lue sur curia.europa.eu, date de saisine lue sur fra.europa.eu ; aucun avis rendu trouvé au 2026-12-29.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 53 et 54",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat du droit de l'Union complété par la nouvelle demande d'avis à la Cour de justice (1/25) sur le projet d'accord révisé ; valeurs maintenues"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lepen-institutions_democratie-022",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : aucune révocation n'est prévue, le Conseil constitutionnel constatant seulement la démission d'office d'un membre en cas d'incompatibilité, de perte des droits civils et politiques ou d'incapacité physique permanente.",
+   "fondement": "Constitution, art. 56 ; ordonnance n° 58-1067 du 7 novembre 1958, art. 10 et 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 56 de la Constitution lu ; art. 10 et 11 de l'ordonnance n° 58-1067 lus via OpenLegi.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Ordonnance n° 58-1067 du 7 novembre 1958, art. 10 ; Constitution, art. 56",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006529966",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 10 de l'ordonnance lu via OpenLegi ; art. 56 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "cas d'incapacité physique permanente ajouté (ordonnance n° 58-1067, art. 11, lu) ; valeurs maintenues, « indetermine » signifiant ici qu'aucun texte n'est à adopter"
+  },
+  "date_analyse": "2026-12-29"
  }
 ]

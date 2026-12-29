@@ -465,6 +465,78 @@
      "G-PROG"
     ],
     "position": 7
+   },
+   {
+    "id": "glucksmann-europe_international_defense-009",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 8
+   },
+   {
+    "id": "glucksmann-europe_international_defense-010",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 9
+   },
+   {
+    "id": "glucksmann-europe_international_defense-011",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 10
+   },
+   {
+    "id": "glucksmann-europe_international_defense-012",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 11
+   },
+   {
+    "id": "glucksmann-europe_international_defense-013",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 13
+   },
+   {
+    "id": "glucksmann-europe_international_defense-014",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 14
+   },
+   {
+    "id": "glucksmann-europe_international_defense-015",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 15
+   },
+   {
+    "id": "glucksmann-europe_international_defense-016",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 16
+   },
+   {
+    "id": "glucksmann-europe_international_defense-017",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 17
    }
   ],
   "institutions_democratie": [
@@ -527,8 +599,89 @@
      "G-MEETING"
     ],
     "position": 7
+   },
+   {
+    "id": "glucksmann-institutions_democratie-008",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 8
+   },
+   {
+    "id": "glucksmann-institutions_democratie-009",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 9
+   },
+   {
+    "id": "glucksmann-institutions_democratie-010",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 10
+   },
+   {
+    "id": "glucksmann-institutions_democratie-011",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 11
+   },
+   {
+    "id": "glucksmann-institutions_democratie-012",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 12
+   },
+   {
+    "id": "glucksmann-institutions_democratie-013",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 13
+   },
+   {
+    "id": "glucksmann-institutions_democratie-014",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 14
+   },
+   {
+    "id": "glucksmann-institutions_democratie-015",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 15
+   },
+   {
+    "id": "glucksmann-institutions_democratie-016",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 17
    }
   ],
-  "autres_sujets": []
+  "autres_sujets": [
+   {
+    "id": "glucksmann-autres_sujets-001",
+    "base": "annonce",
+    "interventions": [
+     "G-LGC"
+    ],
+    "position": 1
+   }
+  ]
  }
 }

@@ -303,3 +303,56 @@ Période couverte : du 21 au 28/12/2026. Aucune nouvelle entrée, aucune modific
 7. Statut du programme : inchangé (`programme_publie = false` ; Justice, Sécurité, Culture, Santé, Tourisme, Écologie toujours « À venir »). Thèmes sans nouveauté : les 12.
 8. Retrait ou ralliement : aucune annonce trouvée sur la période. Les éléments repérés (ralliement évoqué à David Lisnard, pression de Laurent Wauquiez, propos d'Annie Genevard du 15/12, vus seulement en extrait de recherche) sont antérieurs au 21/12.
 9. Difficultés : le moteur ne filtre pas par date ; les résultats sont en grande majorité antérieurs au 21/12.
+
+## Relecture du Grand Continent, 2026-12-29
+
+Entretien du 14/12/2026 relu question par question (texte local, aucune recherche web). URL : https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+Nouvelles entrées vérifiées le 29/12.
+
+### Ajouts
+- retailleau-institutions_democratie-007 (mesure) : Exclure expressément les lois constitutionnelles du référendum de l'article 11, la Constitution ne pouvant alors être révisée que par la procédure de l'article 89.
+- retailleau-institutions_democratie-008 (mesure) : Inscrire dans la Constitution que le Conseil constitutionnel ne contrôle que la régularité formelle du décret convoquant un référendum, sans contrôle sur le fond.
+- retailleau-institutions_democratie-009 (mesure) : Dissoudre l'Assemblée nationale le 15 mai 2027, après avoir nommé un Premier ministre, pour tenir les élections législatives les 6 et 13 juin.
+- retailleau-institutions_democratie-010 (mesure) : Inscrire dans la Constitution que la France est un pays de tradition judéo-chrétienne et une république laïque.
+- retailleau-institutions_democratie-011 (mesure) : Ajouter au bloc de constitutionnalité une charte de l'ordre républicain réaffirmant le droit à la sécurité, y compris en matière d'immigration et de nationalité.
+- retailleau-institutions_democratie-012 (mesure) : Ne plus faire siéger les anciens présidents de la République au Conseil constitutionnel.
+- retailleau-institutions_democratie-013 (orientation) : Ne pas fusionner la Cour de cassation, le Conseil d'État et le Conseil constitutionnel en une Cour suprême.
+- retailleau-institutions_democratie-014 (orientation) : Exercer une présidence qui préside, sans hyperprésidence, avec un Premier ministre et un gouvernement qui gouvernent.
+- retailleau-institutions_democratie-015 (orientation) : Réserver le référendum aux questions touchant à l'essentiel, sans en convoquer à intervalles rapprochés.
+- retailleau-institutions_democratie-016 (orientation) : Recourir à tous les outils que la Constitution met à la disposition de l'exécutif, dont les ordonnances et les collectifs budgétaires, pourvu qu'ils servent le redressement du pays.
+- retailleau-economie_fiscalite-007 (orientation) : Prendre très rapidement une série d'ordonnances pour supprimer les normes les plus absurdes.
+- retailleau-economie_fiscalite-008 (orientation) : Mettre fin au démembrement de l'État organisé avec les autorités administratives indépendantes.
+- retailleau-economie_fiscalite-009 (mesure) : Supprimer l'Arcep et assurer la régulation des télécommunications par le droit commun, par voie réglementaire.
+- retailleau-immigration-010 (orientation) : Envisager d'appeler, avec d'autres pays, à une refondation du cadre de la Convention européenne des droits de l'homme face aux réactions que susciterait son mécanisme de dérogation, sans privilégier la sortie de la Convention.
+- retailleau-institutions_democratie-017 (mesure) : Conserver le bicamérisme, avec un Sénat représentant les territoires.
+- retailleau-institutions_democratie-018 (mesure) : Conserver le mode de nomination actuel des membres du Conseil constitutionnel par le président de la République et les présidents des deux assemblées.
+- retailleau-europe_international_defense-006 (orientation) : Défendre le droit international et le multilatéralisme sans naïveté, la défense des intérêts nationaux guidant la politique étrangère.
+
+### Reprises rattachées
+
+- `retailleau-institutions_democratie-001` : référendum ouvert aux lois ordinaires, loi référendaire non contrôlée.
+- `retailleau-institutions_democratie-002` : référendum d'arbitrage ou Congrès (il précise : réservé à des décisions très importantes).
+- `retailleau-institutions_democratie-004` : réforme de l'article 55 par loi organique écartant des dispositions précises d'un traité ou d'une jurisprudence.
+- `retailleau-institutions_democratie-005` : nul ne peut invoquer ses croyances pour s'affranchir des règles communes.
+- `retailleau-institutions_democratie-006` : dépôt au Sénat le 25 mai, référendum le 3 octobre (déjà rattachée).
+- `retailleau-securite_justice-001` : droit à la sécurité réaffirmé dans la Constitution.
+- `retailleau-economie_fiscalite-002` : règle d'or reprenant le texte de 2011.
+- `retailleau-europe_international_defense-001` : droit européen sous la Constitution et limité aux compétences de l'Union, pas de « Frexit juridique ».
+
+### Passages écartés
+
+- Refus de réviser par l'article 11 en début de mandat et critique de Marine Le Pen : couvert par l'exclusion des lois constitutionnelles.
+- Rassembler sans exclusive, fin du « en même temps » : posture politique, pas une mesure.
+- Demande à Emmanuel Macron de soumettre la règle d'or au Congrès : ne porte pas sur sa présidence.
+- Domaine réservé (diplomatie, défense, crise économique) : conception de la fonction, sans engagement distinct.
+- Confiscation des biens, justice des mineurs, fraternité, loi immigration censurée : critiques ou exemples.
+- Lutte contre la bureaucratie et « reprise en main » de l'État : principe rattaché à l'ajout sur les ordonnances, pas d'entrée séparée.
+- Alignement des majorités européennes, crédibilité par les comptes : analyses et principes généraux.
+- Racines, Notre-Dame, crèches, vacances de Noël : justification de l'inscription constitutionnelle.
+- 200 jours de textes préparés : préparation, sans contenu de mesure.
+
+### Vérification du 29/12 (les identifiants ci-dessus sont les définitifs ; ceux ci-dessous, pour les suppressions, sont les anciens)
+- Aucune suppression.
+- Ajoutée (oubli) : retailleau-institutions_democratie-017.
+- Ajoutée (oubli) : retailleau-institutions_democratie-018.
+- Ajoutée (oubli) : retailleau-europe_international_defense-006.

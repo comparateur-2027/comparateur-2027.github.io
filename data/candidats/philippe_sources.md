@@ -205,3 +205,75 @@ Aucune identifiée avec une source lue.
 ### Difficultés
 - Contenu de l'entretien du 23 déc. et de la vidéo logement-famille non consultable ; des reprises de mesures existantes peuvent y figurer.
 - Aucun compte rendu trouvé sur une réunion à Haguenau.
+
+## Relecture du Grand Continent, 2026-12-29
+
+Entretien publié le 11 décembre 2026, lu en entier : https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+Archivage à faire. Entrées nouvelles vérifiées le 29/12.
+
+### Ajouts
+- philippe-institutions_democratie-005 (orientation) : Recentrer le président de la République sur ses tâches propres (nominations, politique internationale pour au moins la moitié de son temps, chef des armées, unité de la Nation) et laisser le gouvernement gouverner.
+- philippe-institutions_democratie-006 (orientation) : Revenir à l'esprit du texte de 1958 sur la distinction entre le domaine de la loi et celui du règlement.
+- philippe-institutions_democratie-007 (orientation) : Utiliser l'article 49.3, lorsque c'est nécessaire, avec responsabilité et parcimonie.
+- philippe-institutions_democratie-008 (mesure) : Limiter le droit d'amendement individuel des parlementaires et l'organiser en fonction des groupes, sans supprimer la possibilité d'amender.
+- philippe-institutions_democratie-009 (orientation) : Donner au Parlement davantage de moyens d'expertise.
+- philippe-institutions_democratie-010 (orientation) : Mieux encadrer les niches parlementaires, pour que moins de textes soient examinés.
+- philippe-institutions_democratie-011 (mesure) : Rendre obligatoire la consultation du Conseil d'État sur les propositions de loi avant leur examen.
+- philippe-institutions_democratie-012 (orientation) : Envisager d'organiser, sans modifier les textes, des référendums sur des lois-cadres au titre de l'article 11 de la Constitution, que le Parlement devrait ensuite compléter.
+- philippe-institutions_democratie-013 (mesure) : Ne pas utiliser l'article 11 pour réviser la Constitution, toute révision devant passer par l'article 89.
+- philippe-institutions_democratie-014 (mesure) : Faire voter à intervalles réguliers une loi « omnibus » supprimant les règles obsolètes.
+- philippe-institutions_democratie-015 (mesure) : Garantir aux collectivités territoriales, sur des périodes de trois ans, la stabilité des dotations versées par l'État.
+- philippe-institutions_democratie-016 (orientation) : Donner la priorité, outre-mer, à l'exercice des compétences publiques (sécurité, infrastructures, développement) plutôt qu'aux discussions sur les statuts.
+- philippe-economie_fiscalite-010 (mesure) : Supprimer la totalité du code de la commande publique français, les règles européennes s'appliquant au-dessus de leurs seuils.
+- philippe-economie_fiscalite-011 (orientation) : Investir davantage dans les infrastructures des outre-mer dans les prochaines années.
+- philippe-economie_fiscalite-012 (orientation) : Favoriser le développement économique des outre-mer par la concurrence.
+- philippe-immigration-011 (orientation) : Envisager de créer des titres de séjour exigeant l'engagement de ne pas demander le regroupement familial pendant un certain nombre d'années.
+- philippe-immigration-012 (mesure) : Négocier, avec d'autres pays européens, un protocole additionnel à la Convention européenne des droits de l'homme précisant comment son article 8 s'applique en droit des étrangers.
+- philippe-immigration-013 (orientation) : Maintenir la France dans la Convention européenne des droits de l'homme.
+- philippe-immigration-014 (orientation) : Réformer l'espace Schengen.
+- philippe-ecologie_energie-011 (orientation) : Maintenir la France dans le marché européen de l'électricité.
+- philippe-ecologie_energie-012 (orientation) : Développer les interconnexions électriques entre États européens pour réduire les goulets d'étranglement.
+- philippe-europe_international_defense-011 (orientation) : Respecter les traités européens sans désobéissance, à l'exception des dispositions qui entraveraient la capacité de la France à se défendre.
+- philippe-europe_international_defense-012 (orientation) : Privilégier des coopérations renforcées, avec des pays variables selon les sujets, plutôt qu'un changement des traités européens.
+- philippe-europe_international_defense-013 (mesure) : Finaliser le « 28e régime », statut juridique européen facultatif donnant aux entreprises, notamment technologiques, un accès rapide au marché unique sans remplacer les régimes existants.
+- philippe-europe_international_defense-014 (orientation) : Défendre le droit international et le multilatéralisme, la souveraineté de la nation restant l'intérêt supérieur.
+- philippe-europe_international_defense-015 (orientation) : Développer des relations et des initiatives politiques avec les États qui refusent d'être pris entre les États-Unis et la Chine.
+- philippe-europe_international_defense-016 (orientation) : Défendre la souveraineté européenne, avec de nouvelles avancées en matière de défense.
+- philippe-europe_international_defense-017 (orientation) : Renforcer l'intégration régionale des outre-mer.
+- philippe-autres_sujets-008 (orientation) : Promouvoir une régulation internationale de l'intelligence artificielle.
+- philippe-institutions_democratie-017 (mesure) : S'opposer à ce que les questions relatives à l'état civil ou à la nationalité puissent être soumises au référendum.
+- philippe-ecologie_energie-013 (orientation) : Ne pas revenir sur la Charte de l'environnement, pourvu qu'elle ne soit pas utilisée contre l'aménagement du territoire et l'agriculture.
+
+### Reprises rattachées (intervention D27)
+- institutions_democratie-001 : votations consultatives ; l'entretien parle d'un « titre supplémentaire » (et non d'un article 11 bis), dans le champ de l'article 11 ou un peu élargi, assez favorable à une journée annuelle.
+- securite_justice-002 : peines planchers, avec dérogation possible du juge par décision spécialement motivée (précision absente de l'entrée).
+- immigration-002 : moratoire de cinq ans sur le regroupement familial, par « des discussions et des procédures » à engager.
+- economie_fiscalite-002 : défense de la règle d'or ; il dit avoir proposé un référendum au président, sans redire ici le calendrier.
+- economie_fiscalite-007 : moratoire sur les normes pendant la législature.
+- agriculture-003 : pas de surtransposition, en matière agricole notamment.
+- europe_international_defense-006 : union de l'épargne et de l'investissement, tenue pour la même mesure que l'union des marchés de capitaux.
+- europe_international_defense-007 : marché unique sans spécifications nationales.
+
+### Passages écartés
+- Diagnostic sur la tripartition, la IVe République, la coalition manquée de 2022 : analyses.
+- Rassemblement de la droite et du centre pour obtenir une majorité : stratégie politique, pas une mesure (cas limite).
+- Bilan sur le 49.3, le Covid et l'article 16, portraits des présidents, quinquennat : récits et jugements.
+- Ordonnances budgétaires : défense de la possibilité offerte par la Constitution, sans intention annoncée (cas limite).
+- Réforme de la composition du Sénat : « ce n'est pas dans mon projet ».
+- Bicamérisme « indispensable » (non débattu dans son entretien) : maintien de l'existant, pas un engagement nouveau (cas limite).
+- Élargissement de l'article 11 (école, nombre de titres de séjour) et refus d'y inclure état civil et nationalité : « pourquoi pas », sans proposition (cas limite).
+- Lois de programmation pluriannuelles : réserves, pas de mesure.
+- Composition du Conseil constitutionnel (diversité des profils), « débrancher » ses décisions (très réservé), recours à l'article 89 pour les surmonter : pas de changement proposé.
+- Ne modifier la Constitution que « d'une main tremblante », défense de l'État de droit : principes généraux (cas limite).
+- Remplacer la règle par la responsabilité individuelle, supprimer des pans de réglementation : principe, couvert par economie_fiscalite-007 et la commande publique.
+- Rétablir les comptes et traiter les retraites pour peser en Europe : couvert par le programme, sans mesure précise ici.
+- Régulation internationale dans le spatial : mention incidente.
+
+### Vérification du 29/12 (les identifiants ci-dessus sont les définitifs ; ceux ci-dessous, pour les suppressions, sont les anciens)
+- Supprimée, ex philippe-institutions_democratie-008 : Conserver l'article 16 « avec une extrême parcimonie » : généralité, aucun changement débattu (même sort que Le Pen) ; contenait un mot interdit.
+- Supprimée, ex philippe-institutions_democratie-014 : loi d'habilitation référendaire : il « pose la question », sans s'approprier la mesure.
+- Supprimée, ex philippe-economie_fiscalite-012 : autoroute en Guyane : opinion (« devrait être »), pas un engagement.
+- Supprimée, ex philippe-securite_justice-012 : « traiter la sécurité » outre-mer : généralité.
+- Supprimée, ex philippe-europe_international_defense-011 : peser plus tôt sur les normes européennes : généralité ; le refus de surtransposer est déjà repris.
+- Ajoutée (oubli) : philippe-institutions_democratie-017.
+- Ajoutée (oubli) : philippe-ecologie_energie-013.

@@ -444,3 +444,67 @@ Aucun indice. Au 18/12, la candidate dit ne voir « aucune raison pour l'instant
 
 ### Difficultés
 Période de fêtes : aucune dépêche ou page datée du 22 au 28/12 portant une mesure n'est ressortie. Les vidéos et le compte X de la candidate n'ont pas été consultés.
+
+## Relecture du Grand Continent, 2026-12-29
+
+Entretien du 9 décembre 2026 relu en entier. Entrées nouvelles vérifiées le 29/12.
+
+### Ajouts
+- lepen-economie_fiscalite-008 (orientation) : Modifier, dès l'arrivée au pouvoir, le budget adopté pour 2027.
+- lepen-economie_fiscalite-009 (orientation) : Conserver l'annualité du budget, avec des financements pluriannuels pour certaines politiques.
+- lepen-institutions_democratie-008 (orientation) : Recourir de manière relativement régulière au référendum, qui doit pouvoir porter sur tous les sujets.
+- lepen-institutions_democratie-009 (orientation) : Soumettre au référendum les lois dites sociétales, comme celle sur la fin de vie.
+- lepen-institutions_democratie-010 (orientation) : Ne pas recourir à des conventions citoyennes tirées au sort.
+- lepen-institutions_democratie-011 (mesure) : Supprimer la possibilité de déposer une motion de rejet lors des niches parlementaires.
+- lepen-institutions_democratie-012 (mesure) : Appliquer le temps législatif programmé à la discussion du budget.
+- lepen-institutions_democratie-013 (mesure) : Envisager d'accorder aux groupes politiques un droit de tirage pour demander une fois par an à la Cour des comptes le chiffrage budgétaire d'une réforme.
+- lepen-institutions_democratie-014 (orientation) : Informer l'opposition, dans un cadre restreint et de confiance, des menaces pesant sur la sécurité du pays.
+- lepen-institutions_democratie-015 (orientation) : S'il manquait quelques sièges pour une majorité, charger le Premier ministre de les réunir dans un gouvernement d'union nationale, dans la limite de la cohérence du projet.
+- lepen-institutions_democratie-016 (orientation) : Ne pas s'interdire le recours à l'article 49.3 et aux ordonnances, à utiliser à bon escient et à titre exceptionnel.
+- lepen-institutions_democratie-017 (mesure) : Ne pas interdire rétroactivement à Emmanuel Macron de se représenter à l'élection présidentielle de 2032.
+- lepen-institutions_democratie-018 (orientation) : Envisager de permettre au peuple, peut-être par référendum d'initiative populaire, d'interpréter la loi lorsqu'une décision du Conseil constitutionnel le trouble.
+- lepen-institutions_democratie-019 (orientation) : Remplacer les titulaires de certains postes de la République qui ne rempliraient pas loyalement leur charge.
+- lepen-institutions_democratie-020 (orientation) : Rétablir des compétences strictes pour les collectivités autres que les communes, afin de supprimer les doublons et de rationaliser le millefeuille territorial.
+- lepen-institutions_democratie-021 (orientation) : Rendre aux communes des libertés et des compétences absorbées par les communautés d'agglomération.
+- lepen-europe_international_defense-007 (mesure) : Inscrire dans la Constitution sa supériorité sur les traités et la jurisprudence européens.
+- lepen-immigration-007 (mesure) : Inscrire le droit des étrangers dans la Constitution.
+- lepen-autres_sujets-001 (mesure) : Redonner à l'État, c'est-à-dire aux préfets, la compétence de la protection de l'enfance exercée par les départements.
+- lepen-education-007 (orientation) : Revoir la répartition entre départements et régions de la gestion des collèges et des lycées.
+- lepen-europe_international_defense-008 (mesure) : Obtenir l'adhésion de l'Union européenne à la Convention européenne des droits de l'homme, prévue par le traité de Lisbonne.
+- lepen-europe_international_defense-009 (orientation) : Envisager des retraits ciblés (opt-out) de politiques européennes si l'intérêt supérieur du pays l'exige.
+- lepen-europe_international_defense-010 (orientation) : Rester dans l'Union européenne pour la faire évoluer en impulsant des réorientations.
+- lepen-europe_international_defense-011 (orientation) : Reconstituer une diplomatie française capable de parler avec tous les États.
+- lepen-europe_international_defense-012 (orientation) : Dissocier la diplomatie française de celle de l'Union européenne.
+- lepen-europe_international_defense-013 (orientation) : Chercher par la diplomatie à faire respecter le droit international.
+- lepen-europe_international_defense-014 (orientation) : Tenir la France à équidistance des puissances que sont notamment les États-Unis et la Russie, sans dépendre d'aucune.
+- lepen-europe_international_defense-015 (orientation) : Rééquilibrer la relation avec l'Allemagne en défendant les intérêts nationaux français.
+- lepen-europe_international_defense-016 (orientation) : Envisager de porter à l'ONU une déclaration des droits des peuples et des nations.
+- lepen-institutions_democratie-022 (mesure) : Ne pas instaurer de procédure de révocation des membres du Conseil constitutionnel.
+
+### Reprises rattachées
+- lepen-ecologie_energie-005 : rattachement à L-I10 retiré à la vérification (prix cité dans un exemple hypothétique).
+- Déjà rattachées à l'entretien, inchangées : lepen-institutions_democratie-001 à 005 et 007, lepen-immigration-001, lepen-europe_international_defense-006, lepen-economie_fiscalite-002.
+
+### Passages écartés
+- Restaurer la Ve, collectivités et Conseil constitutionnel : principes généraux et critiques.
+- Révision constitutionnelle réservée au président : condition du référendum d'initiative populaire (institutions-002) et de l'article 11 (institutions-003).
+- Proportionnelle intégrale comme « démocratie idéale » : idéal, sans engagement.
+- Suites à donner aux commissions d'enquête : « un point auquel il faut réfléchir », aucune mesure.
+- Durée du mandat des sénateurs : pas d'avis arrêté.
+- Septennat : même position que institutions-005.
+- Proposition de loi constitutionnelle rendue publique pendant la campagne : acte de campagne.
+- Protection de la langue, du patrimoine, des îles Éparses et saisine du Conseil constitutionnel : contenu du rôle de garant (europe-006).
+- Pas de limite d'âge rétroactive pour les membres du Conseil constitutionnel : rejet d'une hypothèse, en réponse à une relance (cas douteux).
+- Nominations au Conseil constitutionnel, « État profond », Richard Ferrand : critiques et constats.
+- Comportement envers les régions et départements, projet de réforme territoriale à venir : contenu non annoncé au-delà des entrées créées.
+- « L'État doit probablement récupérer » des compétences décentralisées : formule d'ensemble, seule la protection de l'enfance est précisée.
+- Budget européen, emprunts communs, Hongrie, Italie, Union jugée « allemande » : analyses et critiques.
+- Voter le budget 2027 par 49.3 plutôt que loi spéciale : position sur le gouvernement actuel.
+
+### Vérification du 29/12 (les identifiants ci-dessus sont les définitifs ; ceux ci-dessous, pour les suppressions, sont les anciens)
+- Supprimée, ex lepen-institutions_democratie-015 : respect de l'opposition : généralité (la mesure précise, motion de rejet, est conservée).
+- Supprimée, ex lepen-institutions_democratie-017 : article 16 en dernier recours : généralité (même sort que Philippe).
+- Supprimée, ex lepen-institutions_democratie-024 : coopérations entre départements : généralité.
+- Supprimée, ex lepen-europe_international_defense-009 : renégocier « certains traités » : « il peut être utile », objet non désigné.
+- Supprimée, ex lepen-europe_international_defense-016 : conférences mondiales : « nous pourrions », sujets non désignés ; contenait un mot interdit.
+- Ajoutée (oubli) : lepen-institutions_democratie-022.

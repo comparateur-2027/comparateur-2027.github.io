@@ -238,7 +238,8 @@
     "id": "retailleau-economie_fiscalite-002",
     "base": "annonce",
     "interventions": [
-     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011"
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011",
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 2
    },
@@ -273,6 +274,30 @@
      "2026-09-11 https://www.avecretailleau.fr/projet/mesure/supprimer-100-regles-qui-penalisent-le-plus-les-entreprises"
     ],
     "position": 6
+   },
+   {
+    "id": "retailleau-economie_fiscalite-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 7
+   },
+   {
+    "id": "retailleau-economie_fiscalite-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 8
+   },
+   {
+    "id": "retailleau-economie_fiscalite-009",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 9
    }
   ],
   "travail_retraites": [
@@ -508,7 +533,8 @@
     "id": "retailleau-securite_justice-001",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 6
    },
@@ -595,6 +621,14 @@
      "R-PROG"
     ],
     "position": 9
+   },
+   {
+    "id": "retailleau-immigration-010",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 10
    }
   ],
   "ecologie_energie": [
@@ -783,7 +817,8 @@
     "id": "retailleau-europe_international_defense-001",
     "base": "annonce",
     "interventions": [
-     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du"
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du",
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 1
    },
@@ -818,6 +853,14 @@
      "2026-09-24 https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la"
     ],
     "position": 5
+   },
+   {
+    "id": "retailleau-europe_international_defense-006",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 6
    }
   ],
   "institutions_democratie": [
@@ -825,7 +868,8 @@
     "id": "retailleau-institutions_democratie-001",
     "base": "annonce",
     "interventions": [
-     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et"
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et",
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 1
    },
@@ -833,7 +877,8 @@
     "id": "retailleau-institutions_democratie-002",
     "base": "annonce",
     "interventions": [
-     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi"
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi",
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 2
    },
@@ -849,7 +894,8 @@
     "id": "retailleau-institutions_democratie-004",
     "base": "annonce",
     "interventions": [
-     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/introduire-dans-la-constitution-une-clause-de-sauvegarde"
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/introduire-dans-la-constitution-une-clause-de-sauvegarde",
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 4
    },
@@ -857,7 +903,8 @@
     "id": "retailleau-institutions_democratie-005",
     "base": "annonce",
     "interventions": [
-     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution"
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution",
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 5
    },
@@ -868,6 +915,103 @@
      "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 6
+   },
+   {
+    "id": "retailleau-institutions_democratie-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 7
+   },
+   {
+    "id": "retailleau-institutions_democratie-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 8
+   },
+   {
+    "id": "retailleau-institutions_democratie-009",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 9
+   },
+   {
+    "id": "retailleau-institutions_democratie-010",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution",
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 10
+   },
+   {
+    "id": "retailleau-institutions_democratie-011",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 11
+   },
+   {
+    "id": "retailleau-institutions_democratie-012",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 12
+   },
+   {
+    "id": "retailleau-institutions_democratie-013",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 13
+   },
+   {
+    "id": "retailleau-institutions_democratie-014",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 14
+   },
+   {
+    "id": "retailleau-institutions_democratie-015",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 15
+   },
+   {
+    "id": "retailleau-institutions_democratie-016",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 16
+   },
+   {
+    "id": "retailleau-institutions_democratie-017",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 17
+   },
+   {
+    "id": "retailleau-institutions_democratie-018",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+    ],
+    "position": 18
    }
   ],
   "autres_sujets": []

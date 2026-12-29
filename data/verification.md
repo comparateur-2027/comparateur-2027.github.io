@@ -1,3 +1,86 @@
+# Vérification du 2026-12-29
+
+Vérificateur distinct des relecteurs. Périmètre : les 103 entrées ajoutées depuis les entretiens du Grand Continent de Philippe (11/12), Retailleau (14/12), Glucksmann (18/12) et Le Pen (09/12), et les rattachements de ces entretiens à des entrées existantes.
+
+## Méthode
+- Les quatre entretiens lus en entier dans leur copie texte locale.
+- Même barre pour les quatre : engagement du candidat pour sa présidence ; statu quo gardé seulement contre un changement débattu dans l'entretien ; hypothèse gardée si l'objet est désigné et assumé ; généralités écartées.
+- Comparaison avec les entrées existantes, avec les entrées tirées de leur entretien chez Mélenchon et Lisnard (étalon) et, pour les thèmes, avec les autres candidats.
+- Une page de campagne de Retailleau (22/09, laïcité et racines) lue en ligne pour contrôler un rattachement. Aucune autre recherche web ; les adresses d'archive n'ont pas été testées.
+- Contrôles par script : JSON lisibles, identifiants uniques, sans trou et inscrits dans la sélection, entrées antérieures inchangées, aucun mot interdit dans les ajouts.
+
+| Candidat | Relues | Conformes | Corrigées | Supprimées | Ajoutées | Gardées (`verifie: true`) |
+|---|---|---|---|---|---|---|
+| philippe | 34 | 27 | 2 | 5 | 2 | 31 |
+| retailleau | 14 | 12 | 2 | 0 | 3 | 17 |
+| glucksmann | 21 | 14 | 5 | 2 | 0 | 19 |
+| lepen | 34 | 23 | 6 | 5 | 1 | 30 |
+| **Total** | **103** | **76** | **15** | **12** | **6** | **97** |
+
+## Corrections (identifiants après renumérotation)
+
+| Entrée | Correction |
+|---|---|
+| philippe-institutions_democratie-008 | retrait de la clause sur le dépôt des amendements : une seule proposition |
+| philippe-institutions_democratie-013 | niveau `mesure`, comme les autres positions sur l'article 11 |
+| retailleau-institutions_democratie-012 | retrait du commentaire « dont il juge… » ; niveau `mesure` |
+| retailleau-immigration-010 | objet et condition de la refondation précisés |
+| glucksmann-institutions_democratie-008 | phrase ambiguë : les trois négations sont explicitées |
+| glucksmann-institutions_democratie-012 | formulation du seuil hésitant clarifiée |
+| glucksmann-institutions_democratie-013 | gabarit resserré |
+| glucksmann-institutions_democratie-015 | retrait du commentaire « désignée comme le bon échelon » |
+| glucksmann-institutions_democratie-016 | retrait de la clause sur services publics et bureaucratie |
+| lepen-institutions_democratie-008 | ajout : le référendum doit pouvoir porter sur tous les sujets (oubli) |
+| lepen-institutions_democratie-016 | gabarit à l'infinitif, négation d'abord |
+| lepen-institutions_democratie-017 | retrait du commentaire « ce qui laisserait… » |
+| lepen-institutions_democratie-018 | ajout de la condition « peut-être » sur le référendum d'initiative populaire |
+| lepen-europe_international_defense-010 | resserrée |
+| lepen-europe_international_defense-007 | ex institutions_democratie-025 : thème `europe_international_defense`, comme retailleau-europe_international_defense-001 (supériorité de la Constitution) |
+
+## Suppressions (anciens identifiants)
+
+| Entrée | Raison |
+|---|---|
+| philippe-institutions_democratie-008 | Conserver l'article 16 « avec une extrême parcimonie » : généralité, aucun changement débattu (même sort que Le Pen) ; contenait un mot interdit |
+| philippe-institutions_democratie-014 | loi d'habilitation référendaire : il « pose la question », sans s'approprier la mesure |
+| philippe-economie_fiscalite-012 | autoroute en Guyane : opinion (« devrait être »), pas un engagement |
+| philippe-securite_justice-012 | « traiter la sécurité » outre-mer : généralité |
+| philippe-europe_international_defense-011 | peser plus tôt sur les normes européennes : généralité ; le refus de surtransposer est déjà repris |
+| glucksmann-institutions_democratie-016 | « responsabilisation des acteurs sociaux » : formule sans objet précis |
+| glucksmann-europe_international_defense-013 | politiques commerciales : « il devrait y avoir », dit à propos de l'Allemagne, pas un engagement |
+| lepen-institutions_democratie-015 | respect de l'opposition : généralité (la mesure précise, motion de rejet, est conservée) |
+| lepen-institutions_democratie-017 | article 16 en dernier recours : généralité (même sort que Philippe) |
+| lepen-institutions_democratie-024 | coopérations entre départements : généralité |
+| lepen-europe_international_defense-009 | renégocier « certains traités » : « il peut être utile », objet non désigné |
+| lepen-europe_international_defense-016 | conférences mondiales : « nous pourrions », sujets non désignés ; contenait un mot interdit |
+
+## Oublis ajoutés
+
+| Entrée | Texte |
+|---|---|
+| philippe-institutions_democratie-017 | S'opposer à ce que les questions relatives à l'état civil ou à la nationalité puissent être soumises au référendum. |
+| philippe-ecologie_energie-013 | Ne pas revenir sur la Charte de l'environnement, pourvu qu'elle ne soit pas utilisée contre l'aménagement du territoire et l'agriculture. |
+| retailleau-institutions_democratie-017 | Conserver le bicamérisme, avec un Sénat représentant les territoires. |
+| retailleau-institutions_democratie-018 | Conserver le mode de nomination actuel des membres du Conseil constitutionnel par le président de la République et les présidents des deux assemblées. |
+| retailleau-europe_international_defense-006 | Défendre le droit international et le multilatéralisme sans naïveté, la défense des intérêts nationaux guidant la politique étrangère. |
+| lepen-institutions_democratie-022 | Ne pas instaurer de procédure de révocation des membres du Conseil constitutionnel. |
+
+## Rattachements et sélection
+- Retiré : lepen-ecologie_energie-005 (prix français de l'électricité cité dans un exemple hypothétique).
+- Conservés : les autres rattachements nouveaux de Philippe et Retailleau, dont les trois signalés chez Philippe et retailleau-institutions_democratie-010 (la page du 22/09 demande bien d'inscrire les racines judéo-chrétiennes dans la Constitution).
+- selection/lepen.json : les deux clés de l'entretien fusionnées en `L-I10`.
+- Aucun doublon à fusionner ; aucune contradiction appelant un `historique` ; aucune entrée antérieure modifiée.
+
+## Points non résolus
+- `data/programmes.json` n'a pas été touché : à reconstruire, il ne reflète pas ces suppressions ni la renumérotation.
+- retailleau-economie_fiscalite-002 : référendum sur la règle d'or « dans les cent premiers jours » ; l'entretien annonce une révision intégrant la règle d'or et un référendum constitutionnel le 3 octobre, sans dire s'il s'agit du même scrutin.
+- lepen-economie_fiscalite-002 : rattachement antérieur à `L-I10` douteux (dans l'entretien, seul l'intervieweur parle de la règle d'or). Non retiré.
+- Nuances absentes d'entrées publiées : philippe-institutions_democratie-001 (« titre supplémentaire » et non article 11 bis) ; philippe-securite_justice-002 (dérogation du juge par décision motivée) ; retailleau-institutions_democratie-002 (décisions très importantes seulement) ; glucksmann-europe_international_defense-005 (mécanisme à prévoir avec la Belgique).
+- Cas limites à trancher : les maintiens ajoutés (bicamérisme et nominations chez Retailleau, révocation chez Le Pen, Charte de l'environnement chez Philippe) ; le bicamérisme chez Philippe, non ajouté faute de débat dans son entretien ; retailleau-institutions_democratie-011 (charte) recoupe en partie retailleau-securite_justice-001.
+- Suite donnée par le coordinateur : le rattachement de `lepen-economie_fiscalite-002` à cet entretien est retiré, car seul l'intervieweur y parle de la règle d'or.
+
+---
+
 # Vérification du 2026-12-28
 
 Vérificateur distinct des rédacteurs de la semaine. Périmètre : 49 entrées à `verifie: false` (47 ajouts : 32 Lisnard, 14 Mélenchon, 1 Glucksmann ; et 2 anciennes : glucksmann-europe_international_defense-006, retailleau-europe_international_defense-002), les interventions ajoutées à la sélection, le communiqué commun du 22/12 et le journal de recherche des 19 candidats.

@@ -83,11 +83,6 @@
    "intervention": "La Gazette France (AFP) – Lycée : Le Pen veut supprimer Parcoursup, le contrôle continu et avancer le bac en mai",
    "url": "https://www.lagazettefrance.fr/article/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai"
   },
-  "2026-12-09 https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/": {
-   "date": "2026-12-09",
-   "intervention": "Le Grand Continent – Comment Marine Le Pen veut présider la France, entretien exclusif",
-   "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
-  },
   "2026-10-25 https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans": {
    "date": "2026-10-25",
    "intervention": "Discours de Marine Le Pen à Orléans (site de campagne)",
@@ -137,8 +132,7 @@
     "interventions": [
      "L-I3",
      "L-I4",
-     "L-I6",
-     "L-I10"
+     "L-I6"
     ],
     "position": 1
    },
@@ -190,6 +184,22 @@
      "L-I4"
     ],
     "position": 7
+   },
+   {
+    "id": "lepen-economie_fiscalite-008",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 8
+   },
+   {
+    "id": "lepen-economie_fiscalite-009",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 9
    }
   ],
   "travail_retraites": [
@@ -402,6 +412,14 @@
      "2026-11-15 https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
     ],
     "position": 6
+   },
+   {
+    "id": "lepen-education-007",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 7
    }
   ],
   "securite_justice": [
@@ -468,7 +486,7 @@
     "id": "lepen-immigration-001",
     "base": "annonce",
     "interventions": [
-     "2026-12-09 https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+     "L-I10"
     ],
     "position": 1
    },
@@ -511,6 +529,14 @@
      "2026-10-12 https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale"
     ],
     "position": 6
+   },
+   {
+    "id": "lepen-immigration-007",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 7
    }
   ],
   "ecologie_energie": [
@@ -708,9 +734,89 @@
     "id": "lepen-europe_international_defense-006",
     "base": "annonce",
     "interventions": [
-     "2026-12-09 https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+     "L-I10"
     ],
     "position": 6
+   },
+   {
+    "id": "lepen-europe_international_defense-008",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 7
+   },
+   {
+    "id": "lepen-europe_international_defense-009",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 8
+   },
+   {
+    "id": "lepen-europe_international_defense-010",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 10
+   },
+   {
+    "id": "lepen-europe_international_defense-011",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 11
+   },
+   {
+    "id": "lepen-europe_international_defense-012",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 12
+   },
+   {
+    "id": "lepen-europe_international_defense-013",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 13
+   },
+   {
+    "id": "lepen-europe_international_defense-014",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 14
+   },
+   {
+    "id": "lepen-europe_international_defense-015",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 15
+   },
+   {
+    "id": "lepen-europe_international_defense-016",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 17
+   },
+   {
+    "id": "lepen-europe_international_defense-007",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 18
    }
   ],
   "institutions_democratie": [
@@ -772,8 +878,137 @@
      "L-I6"
     ],
     "position": 7
+   },
+   {
+    "id": "lepen-institutions_democratie-008",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 8
+   },
+   {
+    "id": "lepen-institutions_democratie-009",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 9
+   },
+   {
+    "id": "lepen-institutions_democratie-010",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 10
+   },
+   {
+    "id": "lepen-institutions_democratie-011",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 11
+   },
+   {
+    "id": "lepen-institutions_democratie-012",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 12
+   },
+   {
+    "id": "lepen-institutions_democratie-013",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 13
+   },
+   {
+    "id": "lepen-institutions_democratie-014",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 14
+   },
+   {
+    "id": "lepen-institutions_democratie-015",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 16
+   },
+   {
+    "id": "lepen-institutions_democratie-016",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 18
+   },
+   {
+    "id": "lepen-institutions_democratie-017",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 19
+   },
+   {
+    "id": "lepen-institutions_democratie-018",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 20
+   },
+   {
+    "id": "lepen-institutions_democratie-019",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 21
+   },
+   {
+    "id": "lepen-institutions_democratie-020",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 22
+   },
+   {
+    "id": "lepen-institutions_democratie-021",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 23
+   },
+   {
+    "id": "lepen-institutions_democratie-022",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 24
    }
   ],
-  "autres_sujets": []
+  "autres_sujets": [
+   {
+    "id": "lepen-autres_sujets-001",
+    "base": "annonce",
+    "interventions": [
+     "L-I10"
+    ],
+    "position": 1
+   }
+  ]
  }
 }

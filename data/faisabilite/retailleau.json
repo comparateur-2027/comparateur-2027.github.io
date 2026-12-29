@@ -4224,5 +4224,566 @@
    "note": null
   },
   "date_analyse": "2026-12-19"
+ },
+ {
+  "proposition": "retailleau-institutions_democratie-007",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Exclure les lois constitutionnelles de l'art. 11 suppose de réviser cet article selon la procédure de l'art. 89.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure de révision relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle (relus le 2026-12-29) ; art. 89 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le candidat dit que son « projet de révision » précise l'art. 11 et exclut toute loi constitutionnelle.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "retailleau-institutions_democratie-008",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Le Conseil constitutionnel a admis en 2000, sur le fondement de l'art. 60, de statuer avant le scrutin sur des décrets organisant un référendum ; limiter par principe ce contrôle à la forme relève d'une révision.",
+   "fondement": "Constitution, art. 11, 60 et 89 ; décision n° 2000-21 REF du 25 juillet 2000, cons. 5 et 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 11, 60 et 89 lus ; décision n° 2000-21 REF, cons. 5 et 6, lue.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le contrôle du référendum relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle (relus le 2026-12-29) ; art. 89 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "décision n° 2000-21 REF (Hauchemaille), lue, ajoutée au véhicule ; valeurs maintenues, une révision pouvant modifier la portée de l'art. 60"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "« Ce que j'ai prévu dans le projet de révision, c'est justement » ce contrôle limité à la forme : la révision est annoncée.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "retailleau-institutions_democratie-009",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "La dissolution est prononcée par décret du Président de la République après consultation du Premier ministre et des présidents des assemblées.",
+   "fondement": "Constitution, art. 12",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel a jugé en 2024 que le premier tour peut se tenir dès le vingtième jour suivant la dissolution, que ce délai prévaut sur la date limite d'inscription électorale du code électoral, et que les dates de dépôt des candidatures fixées par le décret étaient conformes.",
+   "fondement": "Constitution, art. 12 ; décision n° 2024-32 ELEC et autres du 20 juin 2024, paragr. 8, 13 et 20",
+   "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000049905268",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision relue via OpenLegi : le paragr. 20 porte sur la date limite d'inscription sur les listes électorales (art. L. 17), le paragr. 13 sur les dates de dépôt des candidatures.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "oui",
+   "constat": "Le mandat présidentiel en cours expire au plus tard le 13 mai 2027 à minuit ; une dissolution le 15 mai place le premier tour au vingt-deuxième jour, dans le délai de vingt à quarante jours ; la date limite de dépôt des candidatures du code électoral (14 mai) serait déjà passée et devrait être fixée autrement par le décret de convocation, comme en 2024.",
+   "fondement": "Constitution, art. 7 et 12 ; décision n° 2022-197 PDR du 27 avril 2022 ; code électoral, art. L. 157 ; décision n° 2024-32 ELEC, paragr. 13",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353369",
+   "archive_url": "https://web.archive.org/web/20240927233042/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353369",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. L. 157 lu via OpenLegi ; art. 7 et 12, décisions n° 2024-32 ELEC et n° 2022-197 PDR lues.",
+    "date": "2026-12-29"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "portée de la décision n° 2024-32 ELEC précisée et fin du mandat en cours ajoutée (décision n° 2022-197 PDR), comme pour egger-institutions_democratie-019 ; valeurs maintenues"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "retailleau-institutions_democratie-010",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Inscrire cette formule dans la Constitution relève d'une révision.",
+   "fondement": "Constitution, art. 1er et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les principes constitutionnels nationaux relèvent du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle (relus le 2026-12-29) ; art. 89 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "« Vouloir inscrire dans la Constitution » : la mesure figure dans la charte de la révision annoncée par le candidat.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "retailleau-institutions_democratie-011",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Ajouter une charte aux textes de valeur constitutionnelle relève d'une révision.",
+   "fondement": "Constitution, art. 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La charte porte notamment sur l'immigration, qui relève en partie de politiques de l'Union, et la rédaction de ses articles n'est pas précisée.",
+   "fondement": "TFUE, art. 78 et 79",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E079",
+   "archive_url": "https://web.archive.org/web/20240411155212/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E079",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 78 et 79 TFUE lus (publications.europa.eu).",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle (relus le 2026-12-29) ; art. 89 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même véhicule que retailleau-securite_justice-001 ; droit de l'Union « indetermine » et non « sans_objet », car la charte porte aussi sur l'immigration, politique en partie commune"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "« Ma révision constitutionnelle » comprend la charte, que le candidat veut « adosser » au bloc de constitutionnalité.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "retailleau-institutions_democratie-012",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "L'art. 56 prévoit que les anciens présidents de la République font de droit partie à vie du Conseil constitutionnel ; y mettre fin suppose de réviser cet article.",
+   "fondement": "Constitution, art. 56 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle (relus le 2026-12-29) ; art. 89 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "annonce « partiel », comme philippe-institutions_democratie-011 : l'entretien annonce une révision de la Constitution sans y rattacher cette mesure"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "partiel",
+   "justification": "Le candidat annonce une révision de la Constitution et cite l'art. 13, mais dit seulement qu'« il n'est pas opportun » de faire siéger les anciens présidents, sans rattacher ce point à la révision.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "retailleau-economie_fiscalite-009",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'Arcep est instituée par la loi comme autorité administrative indépendante ; la supprimer suppose une loi, et non seulement un texte réglementaire.",
+   "fondement": "Code des postes et des communications électroniques, art. L. 130 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571430",
+   "archive_url": "https://web.archive.org/web/20240801210624/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571430",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L. 130 lu via OpenLegi.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "Le code européen des communications électroniques impose des autorités de régulation nationales juridiquement distinctes des opérateurs, indépendantes et ne recevant d'instruction d'aucun autre organe, ce qu'une régulation exercée par voie réglementaire sans autorité séparée ne remplit pas.",
+   "fondement": "Directive (UE) 2018/1972, art. 6 et 8",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2018/1972/oj",
+   "archive_url": "https://web.archive.org/web/20251127055334/https://eur-lex.europa.eu/eli/dir/2018/1972/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6, 7 et 8 de la directive lus (version publiée au JO) ; des modifications ultérieures n'ont pas été recherchées.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "la proposition de règlement sur les réseaux numériques, qui remplacerait la directive (UE) 2018/1972, est encore en première lecture (procédure 2026/0013(COD), lue le 2026-12-29) : le constat porte sur le droit en vigueur"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le candidat veut supprimer l'Arcep et passer à une « régulation de droit commun » sans évoquer de règle européenne à modifier.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "retailleau-institutions_democratie-017",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : le Parlement comprend déjà l'Assemblée nationale et le Sénat, qui représente les collectivités territoriales.",
+   "fondement": "Constitution, art. 24",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation du Parlement relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 24",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour melenchon-europe_international_defense-012 et les autres mesures qui maintiennent une règle fixée par la Constitution ou les traités"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "retailleau-institutions_democratie-018",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : la mesure maintient les nominations par le Président de la République et les présidents des deux assemblées, prévues par la Constitution en vigueur.",
+   "fondement": "Constitution, art. 13 et 56",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 13 et 56 lus.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 56",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat reformulé ; valeurs maintenues, « indetermine » signifiant ici qu'aucun texte n'est à adopter"
+  },
+  "date_analyse": "2026-12-29"
  }
 ]

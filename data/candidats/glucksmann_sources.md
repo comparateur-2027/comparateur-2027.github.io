@@ -244,3 +244,46 @@ Deux autres requêtes ont été refusées par l'outil à cause d'un filtre de do
 **Candidature** : aucun indice de retrait. Ralliement d'Amine Kessaci (22/12). François Hollande, non déclaré, doit se décider fin janvier selon franceinfo.
 
 **Difficultés** : peu de contenu daté de la période (fêtes) ; résultats de recherche souvent antérieurs ou sans rapport.
+
+## Relecture du Grand Continent, 2026-12-29
+
+Entretien du 18/12 relu en entier, question par question, à partir du texte local ; aucune recherche web. Nouvelles entrées vérifiées le 29/12.
+
+### Ajouts
+- institutions_democratie-008 (orientation) : Exercer la présidence en limitant le pouvoir présidentiel, sans être chef de la majorité, sans traiter le Premier ministre en collaborateur et sans diriger les ministres.
+- institutions_democratie-009 (mesure) : Maintenir l'élection du président de la République au suffrage universel.
+- institutions_democratie-010 (mesure) : Proposer d'organiser à l'échelle régionale le scrutin proportionnel des législatives, avec des circonscriptions infrarégionales à définir pour garantir la représentation des territoires.
+- institutions_democratie-011 (mesure) : Soumettre la proportionnelle à référendum si les parlementaires ne s'accordent pas sur son adoption après une concertation de quelques semaines, l'article 11 pouvant être utilisé.
+- institutions_democratie-012 (mesure) : Soumettre les nominations au Conseil constitutionnel à l'approbation des commissions des lois, à la majorité simple, voire aux trois cinquièmes des voix.
+- institutions_democratie-013 (mesure) : Nommer au Conseil constitutionnel des juristes, les responsables politiques éventuellement nommés devant avoir une expérience juridique.
+- institutions_democratie-014 (orientation) : Défendre le Conseil constitutionnel et sa jurisprudence.
+- institutions_democratie-015 (orientation) : Décentraliser les prises de décision, en faisant de la région un échelon d'exercice des responsabilités.
+- institutions_democratie-016 (orientation) : Déconcentrer et simplifier l'action publique.
+- europe_international_defense-009 (orientation) : Réduire les dépendances énergétiques, industrielles, militaires et technologiques de la France.
+- europe_international_defense-010 (orientation) : Construire une puissance politique européenne capable de hiérarchiser les menaces et de défendre ses intérêts vitaux, sans dépendre des États-Unis.
+- europe_international_defense-011 (orientation) : Faire émerger dans l'Union européenne une instance politique de décision fédérale, sans créer un super État-nation.
+- europe_international_defense-012 (orientation) : Donner à la Commission européenne un mandat et une légitimité politiques plus forts.
+- europe_international_defense-013 (mesure) : Conserver le siège français au Conseil de sécurité des Nations unies, sans le remplacer par un siège de l'Union européenne, qui pourrait seulement s'y ajouter.
+- europe_international_defense-014 (orientation) : Réformer le Conseil de sécurité des Nations unies.
+- europe_international_defense-015 (orientation) : Rendre l'ONU plus efficace en lui assignant une mission plus humble, pour limiter les conflits et coopérer notamment face au climat et aux pandémies.
+- europe_international_defense-016 (orientation) : Soutenir le droit international et la Cour pénale internationale, l'Europe devant en rester le principal soutien.
+- europe_international_defense-017 (orientation) : Défendre la primauté du droit européen, en admettant la limite tirée de l'identité constitutionnelle de la France.
+- autres_sujets-001 (orientation) : Appliquer avec fermeté la réglementation européenne, dont le Digital Services Act, aux grandes plateformes numériques, en assumant le rapport de force.
+
+### Reprises rattachées (G-LGC, déjà inscrites)
+- institutions_democratie-001 à 004 et 007 : proportionnelle avant dissolution, vote de confiance, censure constructive, 49.3, président du Conseil constitutionnel.
+- europe_international_defense-004, 005, 007 et 008 : aide à l'Ukraine, avoirs russes, droit de veto, dissuasion. Nuance non reprise dans 005 : mécanisme de coordination et de sécurité à prévoir avec la Belgique.
+
+### Passages écartés
+- « Nouveau contrat patriotique / d'indépendance nationale » : intitulé sans mesure propre (contenu repris en europe-009).
+- Prérogatives élargies de l'Assemblée : détaillées par les trois réformes déjà recensées (002 à 004).
+- Cour, courtisans, « ne pas tout prendre en charge », moins de champs de décision : attitude, couverte par institutions-008.
+- « Refondation démocratique » : formule générale.
+- Parrêsia, démocratie libérale et illibérale, Fukuyama, modèle allemand, droit d'ingérence : analyses.
+- Dissolution de 2024, présidences passées, colonies de vacances, TikTok en Roumanie : constats.
+- Sentiment d'appartenance européenne à cultiver : souhait sans engagement.
+- Critiques de Marine Le Pen et de David Lisnard : critiques.
+
+### Vérification du 29/12 (les identifiants ci-dessus sont les définitifs ; ceux ci-dessous, pour les suppressions, sont les anciens)
+- Supprimée, ex glucksmann-institutions_democratie-016 : « responsabilisation des acteurs sociaux » : formule sans objet précis.
+- Supprimée, ex glucksmann-europe_international_defense-013 : politiques commerciales : « il devrait y avoir », dit à propos de l'Allemagne, pas un engagement.

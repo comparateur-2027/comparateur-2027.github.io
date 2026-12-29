@@ -5219,5 +5219,537 @@
    "note": null
   },
   "date_analyse": "2026-12-21"
+ },
+ {
+  "proposition": "philippe-institutions_democratie-008",
+  "vehicule": {
+   "valeur": "loi_organique",
+   "constat": "Le droit d'amendement s'exerce selon les règlements des assemblées, dans un cadre fixé par une loi organique ; l'art. 44 le reconnaissant aux membres du Parlement, une limitation qui le retirerait à des parlementaires pris individuellement toucherait cet article lui-même, et l'ampleur de la mesure n'est pas précisée.",
+   "fondement": "Constitution, art. 44",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 44 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure parlementaire relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "D'un côté, le Conseil constitutionnel a admis que des amendements soient mis aux voix sans discussion lorsque des délais sont fixés ; de l'autre, il demande que le droit d'amendement soit encadré dans le respect des droits dont disposent les membres du Parlement ; il n'a pas jugé une limitation organisée par groupe.",
+   "fondement": "Constitution, art. 44 ; décision n° 2009-579 DC du 9 avril 2009, paragr. 32 et 40 à 42",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2009/2009579DC.htm",
+   "archive_url": "https://web.archive.org/web/20250313021503/https://www.conseil-constitutionnel.fr/decision/2009/2009579DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Paragr. 32 et 40 à 42 relus.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constats précisés : le rôle de l'art. 44 lui-même et les deux lectures de la décision n° 2009-579 DC sont indiqués ; valeurs maintenues"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "philippe-institutions_democratie-011",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Le président d'une assemblée peut soumettre une proposition de loi au Conseil d'État, sauf opposition de son auteur ; rendre cette consultation obligatoire suppose de réviser l'art. 39.",
+   "fondement": "Constitution, art. 39 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure parlementaire relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle (relus le 2026-12-29) ; art. 89 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "annonce « partiel », comme retailleau-institutions_democratie-012 et lisnard-institutions_democratie-009 : la révision est évoquée sans être rattachée à cette mesure"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "partiel",
+   "justification": "Le candidat range « la fabrique de la loi » parmi les sujets de révision constitutionnelle, mais dit qu'elle dépend au moins autant des règlements des assemblées et ne rattache pas cette mesure à une révision.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "philippe-institutions_democratie-013",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : la mesure est un engagement de ne recourir qu'à l'art. 89 pour réviser la Constitution.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure de révision relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter ; différence avec retailleau-institutions_democratie-007, qui veut inscrire cette règle dans la Constitution"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "philippe-institutions_democratie-014",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Une loi peut abroger des règles de rang législatif ; les règles relevant du règlement sont abrogées par décret.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La suppression de règles nationales obsolètes reste soumise à l'obligation de maintenir la transposition des directives.",
+   "fondement": "TFUE, art. 288",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E288",
+   "archive_url": "https://web.archive.org/web/20251218013629/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E288",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 288 TFUE lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même véhicule que lisnard-institutions_democratie-011 ; droit de l'Union « compatible » et non « sans_objet », car la suppression de règles, à la différence d'une recodification, peut toucher des textes de transposition"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "philippe-institutions_democratie-015",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Le montant de la dotation globale de fonctionnement est fixé chaque année par la loi de finances ; un engagement sur trois ans oriente les lois de finances suivantes sans les lier.",
+   "fondement": "Code général des collectivités territoriales, art. L. 1613-1 ; Constitution, art. 34 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053547226",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L. 1613-1 lu via OpenLegi ; art. 34 (lois de programmation) et 47 lus.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les dotations de l'État aux collectivités relèvent du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle à un engagement pluriannuel n'a été identifiée.",
+   "fondement": "Constitution, art. 34, 47 et 72-2",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "loi de finances maintenue : le candidat évoque un contrat ou un engagement, mais le montant des dotations reste fixé chaque année par la loi de finances"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "philippe-economie_fiscalite-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Abroger tout le code suppose une loi pour ses dispositions législatives et des décrets pour ses dispositions réglementaires, avec les textes de remplacement nécessaires à la transposition des directives.",
+   "fondement": "Constitution, art. 34 et 37 ; directive 2014/24/UE, art. 90",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2014/24/oj",
+   "archive_url": "https://web.archive.org/web/20220622042111/https://eur-lex.europa.eu/eli/dir/2014/24/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 90 de la directive 2014/24/UE lu ; art. 34 et 37 lus.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Au-dessus de leurs seuils, les directives sur les marchés publics et les concessions exigent des dispositions nationales de transposition : sans texte de remplacement, cette obligation ne serait pas remplie ; le candidat dit que les règles européennes s'appliqueraient, sans préciser le texte qui les reprendrait.",
+   "fondement": "TFUE, art. 288 ; directives 2014/24/UE, art. 4 et 90, 2014/23/UE, art. 51, et 2014/25/UE, art. 106",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2014/24/oj",
+   "archive_url": "https://web.archive.org/web/20220622042111/https://eur-lex.europa.eu/eli/dir/2014/24/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 4 et 90 de la directive 2014/24/UE, art. 51 de la directive 2014/23/UE, art. 106 de la directive 2014/25/UE et art. 288 TFUE lus.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel juge que la commande publique doit respecter les principes découlant des art. 6 et 14 de la Déclaration de 1789 et qu'une généralisation des dérogations à son droit commun serait susceptible de priver ces exigences de garanties légales ; il n'a pas jugé l'abrogation du code sous les seuils européens.",
+   "fondement": "DDHC, art. 6 et 14 ; décision n° 2003-473 DC du 26 juin 2003, paragr. 10 et 18",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003473DC.htm",
+   "archive_url": "https://web.archive.org/web/20261022214836/https://www.conseil-constitutionnel.fr/decision/2003/2003473DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Paragr. 10 et 18 relus.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "directives 2014/23/UE et 2014/25/UE ajoutées et effet d'une suppression sans texte de remplacement précisé ; « indetermine » maintenu, à la différence de dupont-aignan-europe_international_defense-007, car le candidat annonce le respect des règles européennes au-dessus des seuils"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "philippe-immigration-012",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "Un protocole additionnel doit être négocié avec les autres États parties à la Convention puis ratifié, en vertu d'une loi lorsqu'il relève de l'art. 53.",
+   "fondement": "Constitution, art. 52 et 53",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La Convention relève du Conseil de l'Europe et non du droit de l'Union, mais les droits qu'elle garantit font aussi partie du droit de l'Union en tant que principes généraux : l'effet dépend du contenu du protocole.",
+   "fondement": "TUE, art. 6, § 3",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M006",
+   "archive_url": "https://web.archive.org/web/20241108081258/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M006",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 6 TUE lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 53 et 54",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "droit de l'Union « indetermine », comme lisnard-immigration-010 (Convention européenne des droits de l'homme, distincte des traités de l'Union)"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "philippe-europe_international_defense-013",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "Un statut juridique européen facultatif s'adopte au niveau de l'Union : la proposition de règlement présentée par la Commission en mars 2026 doit être adoptée par le Parlement européen et le Conseil, où siègent les autres États membres ; un texte français seul ne suffit pas.",
+   "fondement": "TFUE, art. 114 ; proposition de règlement COM(2026) 321, procédure 2026/0074(COD)",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E114",
+   "archive_url": "https://web.archive.org/web/20250616235048/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E114",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 114 TFUE lu ; proposition COM(2026) 321 (document du Conseil ST 7498/26) et fiche de procédure 2026/0074(COD) lues le 2026-12-29 : première lecture, base art. 114.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La mesure consiste à créer du droit de l'Union, qui s'ajouterait aux régimes nationaux existants.",
+   "fondement": "TFUE, art. 114 et 288",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E288",
+   "archive_url": "https://web.archive.org/web/20251218013629/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E288",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 114 et 288 TFUE lus.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 88-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "proposition de règlement COM(2026) 321, en cours d'examen, ajoutée ; même valeur qu'attal-europe_international_defense-008 (législation de l'Union à adopter avec les autres États membres)"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "philippe-institutions_democratie-017",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte n'est à adopter : la mesure refuse que le référendum porte sur l'état civil ou la nationalité, matières que l'art. 11 ne mentionne pas, dont l'inclusion dans son champ est discutée et que l'art. 34 range dans le domaine de la loi.",
+   "fondement": "Constitution, art. 11 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 11 et 34 lus.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le champ du référendum relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 11 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. cités lus ; l'absence de décision contraire ne se démontre pas par ce seul texte.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat aligné sur lepen-immigration-002 : l'inclusion de la nationalité dans le champ de l'art. 11 est discutée ; « indetermine » signifie ici qu'aucun texte n'est à adopter"
+  },
+  "date_analyse": "2026-12-29"
  }
 ]

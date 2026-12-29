@@ -77,6 +77,11 @@
    "date": "2026-08-24",
    "intervention": "LCP, 24 août 2026 : « Présidentielle : salaires des enseignants, sanctions pour les parents… Ce que propose Édouard Philippe pour l'école » (entretien au Figaro du 24 août 2026)",
    "url": "https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose"
+  },
+  "D27": {
+   "date": "2026-12-11",
+   "intervention": "entretien au Grand Continent publié le 11/12/2026",
+   "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/"
   }
  },
  "themes": {
@@ -104,7 +109,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D10"
+     "D10",
+     "D27"
     ],
     "position": 3
    },
@@ -137,7 +143,8 @@
     "id": "philippe-economie_fiscalite-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D27"
     ],
     "position": 7
    },
@@ -166,6 +173,30 @@
     "position": 10,
     "texte": "Lancer le plan Horizon 2050 pour succéder à France 2030 : un euro public pour un euro privé.",
     "source_url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle"
+   },
+   {
+    "id": "philippe-economie_fiscalite-010",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 11
+   },
+   {
+    "id": "philippe-economie_fiscalite-011",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 12
+   },
+   {
+    "id": "philippe-economie_fiscalite-012",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 14
    }
   ],
   "travail_retraites": [
@@ -629,7 +660,8 @@
     "id": "philippe-securite_justice-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D27"
     ],
     "position": 9
    },
@@ -683,7 +715,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D02"
+     "D02",
+     "D27"
     ],
     "position": 2
    },
@@ -754,6 +787,38 @@
      "D00"
     ],
     "position": 10
+   },
+   {
+    "id": "philippe-immigration-011",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 11
+   },
+   {
+    "id": "philippe-immigration-012",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 12
+   },
+   {
+    "id": "philippe-immigration-013",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 13
+   },
+   {
+    "id": "philippe-immigration-014",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 14
    }
   ],
   "ecologie_energie": [
@@ -848,6 +913,30 @@
      "D00"
     ],
     "position": 110
+   },
+   {
+    "id": "philippe-ecologie_energie-011",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 111
+   },
+   {
+    "id": "philippe-ecologie_energie-012",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 112
+   },
+   {
+    "id": "philippe-ecologie_energie-013",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 113
    }
   ],
   "logement": [
@@ -967,7 +1056,8 @@
     "id": "philippe-agriculture-003",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D27"
     ],
     "position": 3
    },
@@ -1088,7 +1178,8 @@
     "id": "philippe-europe_international_defense-007",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D27"
     ],
     "position": 10
    },
@@ -1096,9 +1187,66 @@
     "id": "philippe-europe_international_defense-006",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D27"
     ],
     "position": 110
+   },
+   {
+    "id": "philippe-europe_international_defense-011",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 112
+   },
+   {
+    "id": "philippe-europe_international_defense-012",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 113
+   },
+   {
+    "id": "philippe-europe_international_defense-013",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 114
+   },
+   {
+    "id": "philippe-europe_international_defense-014",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 115
+   },
+   {
+    "id": "philippe-europe_international_defense-015",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 116
+   },
+   {
+    "id": "philippe-europe_international_defense-016",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 117
+   },
+   {
+    "id": "philippe-europe_international_defense-017",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 118
    }
   ],
   "institutions_democratie": [
@@ -1150,9 +1298,114 @@
     "id": "philippe-institutions_democratie-001",
     "base": "annonce",
     "interventions": [
-     "D26"
+     "D26",
+     "D27"
     ],
     "position": 6
+   },
+   {
+    "id": "philippe-institutions_democratie-005",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 7
+   },
+   {
+    "id": "philippe-institutions_democratie-006",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 8
+   },
+   {
+    "id": "philippe-institutions_democratie-007",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 9
+   },
+   {
+    "id": "philippe-institutions_democratie-008",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 11
+   },
+   {
+    "id": "philippe-institutions_democratie-009",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 12
+   },
+   {
+    "id": "philippe-institutions_democratie-010",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 13
+   },
+   {
+    "id": "philippe-institutions_democratie-011",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 14
+   },
+   {
+    "id": "philippe-institutions_democratie-012",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 15
+   },
+   {
+    "id": "philippe-institutions_democratie-013",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 17
+   },
+   {
+    "id": "philippe-institutions_democratie-014",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 18
+   },
+   {
+    "id": "philippe-institutions_democratie-015",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 19
+   },
+   {
+    "id": "philippe-institutions_democratie-016",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 20
+   },
+   {
+    "id": "philippe-institutions_democratie-017",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 21
    }
   ],
   "autres_sujets": [
@@ -1233,6 +1486,14 @@
     "position": 10,
     "texte": "Permettre le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi.",
     "source_url": "https://www.edouardphilippe.fr/programme/handicap"
+   },
+   {
+    "id": "philippe-autres_sujets-008",
+    "base": "annonce",
+    "interventions": [
+     "D27"
+    ],
+    "position": 11
    }
   ]
  }
