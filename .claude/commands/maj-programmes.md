@@ -40,7 +40,7 @@ Exécute `python3 scripts/fusion.py --maj AUJ` (il applique aussi la sélection)
 - « à classer » : inscrire la proposition dans `data/selection/<id>.json` ;
 - « à rédiger, entre dans la sélection » : rédiger l'entrée d'après sa source, puis remplacer `id: null` par son identifiant ;
 - « mode à revoir » : le statut du programme a changé (voir 2 bis).
-Ne modifie jamais l'ordre pour faire entrer ou sortir une proposition : seules les interventions, les dates et les priorités désignées par la campagne le changent.
+Ne modifie jamais l'ordre pour faire entrer ou sortir une proposition : seuls les interventions, le niveau (mesure ou orientation, en sélection provisoire), les dates et les priorités désignées par la campagne le changent. Ne change jamais un niveau pour modifier l'affichage.
 
 ## 2 bis. Programme publié ou complété cette semaine
 Si un candidat publie son programme, ou une nouvelle partie : ne refais pas sa sélection pendant la mise à jour hebdomadaire. Ajoute ses nouvelles annonces comme d'habitude et place en tête du compte rendu : « Sélection à refaire pour X ». Ce travail (relevé des priorités, comptage, rédaction, vérification, analyse juridique) demande l'accord de l'éditeur.

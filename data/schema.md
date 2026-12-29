@@ -145,7 +145,7 @@ Principe : **c'est le candidat qui choisit, on ne complète pas.** Même règle 
 3. S'il en reste moins de 6 : celles que le candidat a annoncées lui-même (discours, interview, citation directe, tribune signée), par nombre d'interventions puis première date.
 4. On ne complète jamais avec l'ordre des pages : un thème peut compter moins de 6 propositions.
 5. Les propositions non retenues sont gardées en réserve et restent consultables.
-6. Programme pas encore publié : « sélection provisoire », même plafond. Au-delà de 6 : nombre d'interventions, puis formulation la plus récente, puis ordre de la source. Un programme publié en partie, avec des priorités désignées, suit la règle des programmes (`programme_partiel: true`).
+6. Programme pas encore publié : « sélection provisoire », même plafond. Au-delà de 6 : nombre d'interventions, puis mesures avant orientations (départage ajouté le 29 décembre 2026), puis formulation la plus récente, puis ordre de la source. Un programme publié en partie, avec des priorités désignées, suit la règle des programmes (`programme_partiel: true`).
 
 **Compter une intervention.** Une prise de parole compte une fois, quel que soit le nombre d'articles qui la rapportent. Le programme et sa présentation comptent ensemble pour une. Une mention compte si elle formule la même mesure, pas seulement le même sujet.
 

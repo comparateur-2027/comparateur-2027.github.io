@@ -18,11 +18,15 @@ Ces totaux ne comptent pas les mesures déjà connues que le candidat a simpleme
 ## Vérification
 Un vérificateur distinct a relu les 103 ajouts proposés, avec la même barre pour les quatre candidats : 12 supprimés (généralités, hypothèses sans objet précis), 15 corrigés, 6 oublis ajoutés. Détail dans [`verification.md`](../verification.md).
 
-## Sélection affichée
-- **Glucksmann** : 4 nouvelles propositions affichées ; sortent europe_international_defense-001 et 006, institutions_democratie-005.
-- **Le Pen** : 10 affichées ; sortent economie_fiscalite-004 et 005, education-005, immigration-006, europe_international_defense-001 à 005.
-- **Philippe** : 2 affichées ; entrent aussi economie_fiscalite-002, securite_justice-002 et europe_international_defense-007 (reprises dans l'entretien) ; sortent economie_fiscalite-009, securite_justice-011 et europe_international_defense-001.
-- **Retailleau** : 5 affichées ; sortent economie_fiscalite-004, 005 et 006, institutions_democratie-003.
+## Règle de sélection provisoire
+Quand le programme d'un candidat n'est pas publié, un départage est ajouté : à nombre d'interventions égal, les mesures précises passent avant les orientations générales, puis la formulation la plus récente. Auparavant, une intention générale récente pouvait remplacer une mesure précise plus ancienne. La règle vaut pour tous les candidats en sélection provisoire (Glucksmann, Le Pen, Lisnard, Retailleau). Elle ne change rien pour les autres.
+
+## Sélection affichée, par rapport au 28 décembre
+- **Glucksmann** : entrent autres_sujets-001, europe_international_defense-009, europe_international_defense-013, institutions_democratie-009 ; sortent europe_international_defense-001, europe_international_defense-006, institutions_democratie-005.
+- **Le Pen** : entrent autres_sujets-001, education-007, europe_international_defense-007, europe_international_defense-008, immigration-007 ; sortent education-004, europe_international_defense-003, europe_international_defense-004, immigration-006.
+- **Lisnard** : entrent economie_fiscalite-003, education-004, immigration-001, institutions_democratie-010, securite_justice-001, securite_justice-005 ; sortent economie_fiscalite-008, education-005, immigration-009, institutions_democratie-008, securite_justice-003, securite_justice-011.
+- **Philippe** : entrent economie_fiscalite-002, europe_international_defense-007, institutions_democratie-005, institutions_democratie-006, securite_justice-002 ; sortent economie_fiscalite-009, europe_international_defense-001, securite_justice-011.
+- **Retailleau** : entrent economie_fiscalite-009, europe_international_defense-006, institutions_democratie-010 ; sortent economie_fiscalite-006, institutions_democratie-003.
 
 Les propositions qui sortent restent consultables.
 
@@ -37,5 +41,6 @@ Les propositions qui sortent restent consultables.
 | Retailleau | 1 | 2 | 0 | 2 | 4 |
 
 ## Points en attente
+- Deux mesures affichées depuis le 28 décembre n'ont pas encore d'analyse juridique : dupont-aignan-economie_fiscalite-013 et mikolajczak-institutions_democratie-008.
 - Les mesures qui maintiennent l'existant, et celles qui passent par le règlement de l'Assemblée nationale, s'affichent « Pas assez précis » : la grille n'a pas de réponse adaptée. Le constat de chaque fiche dit ce qu'il en est.
 - Quatre textes de Légifrance n'ont pas de copie archivée ; deux copies n'ont pas pu être testées (archive.org ne répondait pas).

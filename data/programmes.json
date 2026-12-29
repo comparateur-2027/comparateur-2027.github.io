@@ -14852,8 +14852,8 @@
       "date": "2026-12-18",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "glucksmann-institutions_democratie-009",
@@ -14872,8 +14872,8 @@
       "date": "2026-12-18",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "glucksmann-institutions_democratie-010",
@@ -15055,8 +15055,8 @@
       "date": "2026-12-18",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "glucksmann-europe_international_defense-011",
@@ -15119,8 +15119,8 @@
       "date": "2026-12-18",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "glucksmann-europe_international_defense-014",
@@ -15308,8 +15308,8 @@
       "date": "2026-10-06",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lepen-economie_fiscalite-005",
@@ -15328,8 +15328,8 @@
       "date": "2026-10-06",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lepen-economie_fiscalite-006",
@@ -15823,8 +15823,8 @@
       "date": "2026-11-16",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lepen-education-005",
@@ -15845,8 +15845,8 @@
       "date": "2026-10-06",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lepen-education-006",
@@ -16549,8 +16549,8 @@
       "date": "2026-10-14",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lepen-europe_international_defense-002",
@@ -16569,8 +16569,8 @@
       "date": "2026-10-14",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lepen-europe_international_defense-003",
@@ -16633,8 +16633,8 @@
       "date": "2026-10-14",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lepen-europe_international_defense-006",
@@ -16840,8 +16840,8 @@
       "date": "2026-12-09",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lepen-economie_fiscalite-009",
@@ -16862,8 +16862,8 @@
       "date": "2026-12-09",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lepen-institutions_democratie-008",
@@ -17168,8 +17168,8 @@
       "date": "2026-12-09",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lepen-immigration-007",
@@ -17274,8 +17274,8 @@
       "date": "2026-12-09",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lepen-europe_international_defense-010",
@@ -17294,8 +17294,8 @@
       "date": "2026-12-09",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lepen-europe_international_defense-011",
@@ -17314,8 +17314,8 @@
       "date": "2026-12-09",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lepen-europe_international_defense-012",
@@ -17334,8 +17334,8 @@
       "date": "2026-12-09",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lepen-europe_international_defense-013",
@@ -17494,8 +17494,8 @@
       "date": "2026-12-02",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lisnard-economie_fiscalite-004",
@@ -17977,8 +17977,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lisnard-education-005",
@@ -17997,8 +17997,8 @@
       "date": "2026-12-13",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lisnard-securite_justice-001",
@@ -18017,8 +18017,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lisnard-securite_justice-002",
@@ -18057,8 +18057,8 @@
       "date": "2026-12-13",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lisnard-securite_justice-004",
@@ -18097,8 +18097,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lisnard-securite_justice-006",
@@ -18137,8 +18137,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lisnard-immigration-002",
@@ -18845,8 +18845,8 @@
       "date": "2026-12-28",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lisnard-institutions_democratie-009",
@@ -18885,8 +18885,8 @@
       "date": "2026-12-28",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "lisnard-institutions_democratie-011",
@@ -19192,8 +19192,8 @@
       "date": "2026-12-28",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lisnard-immigration-007",
@@ -19258,8 +19258,8 @@
       "date": "2026-12-28",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lisnard-immigration-010",
@@ -19386,8 +19386,8 @@
       "date": "2026-12-28",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "lisnard-economie_fiscalite-009",
@@ -35436,8 +35436,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-economie_fiscalite-005",
@@ -35456,8 +35456,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-economie_fiscalite-006",
@@ -37167,8 +37167,8 @@
       "date": "2026-12-14",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-economie_fiscalite-008",
@@ -37189,8 +37189,8 @@
       "date": "2026-12-14",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-economie_fiscalite-009",

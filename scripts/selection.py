@@ -7,7 +7,8 @@ Règle : au plus 6 propositions retenues par thème et par candidat.
 - mode "programme" : d'abord les mesures désignées comme prioritaires par la campagne (base "priorite"),
   par nombre d'interventions puis ordre du programme ; ensuite celles annoncées par le candidat lui-même
   (base "annonce"), par nombre d'interventions puis première date. On ne complète pas avec le reste (base "aucune").
-- mode "provisoire" (programme pas encore publié) : nombre d'interventions, puis date la plus récente, puis ordre de la source.
+- mode "provisoire" (programme pas encore publié) : nombre d'interventions, puis mesures avant
+  orientations (depuis le 29 décembre 2026), puis date la plus récente, puis ordre de la source.
 Les autres propositions restent en réserve, consultables sur le site.
 """
 import json, sys, pathlib
@@ -16,7 +17,7 @@ MAX = 6
 MOTIFS = {"priorite": "priorite_campagne", "annonce": "annonce_campagne"}
 
 
-def ordre(sel, lignes):
+def ordre(sel, lignes, niveaux):
     """Rend les lignes d'un thème dans l'ordre de la règle ; les lignes de base "aucune" sont écartées en mode programme."""
     dates = {k: v["date"] or "" for k, v in sel["interventions"].items()}
     nb = lambda x: len(set(x["interventions"]))
@@ -25,6 +26,7 @@ def ordre(sel, lignes):
     if sel["mode"] == "provisoire":
         l = sorted(lignes, key=lambda x: x["position"])
         l.sort(key=der, reverse=True)
+        l.sort(key=lambda x: niveaux.get(x["id"]) == "orientation")
         l.sort(key=nb, reverse=True)
         return l
     pr = sorted((x for x in lignes if x["base"] == "priorite"), key=lambda x: (-nb(x), x["position"]))
@@ -36,6 +38,7 @@ def appliquer(data):
     prog = json.loads((data / "programmes.json").read_text(encoding="utf-8"))
     props = {p["id"]: p for p in prog["propositions"]}
     alertes, vus = [], set()
+    niveaux = {i: p["niveau"] for i, p in props.items()}
     for p in props.values():
         p["selection"], p["motif_selection"] = "reserve", "hors_selection"
     for c in prog["candidats"]:
@@ -59,7 +62,7 @@ def appliquer(data):
                         alertes.append(f"{x['id']} : dans la sélection mais absente des propositions")
                     elif props[x["id"]]["theme_principal"] != theme:
                         alertes.append(f"{x['id']} : thème différent dans la sélection ({theme})")
-            for x in ordre(sel, lignes)[:MAX]:
+            for x in ordre(sel, lignes, niveaux)[:MAX]:
                 if not x["id"]:
                     alertes.append(f"{c['id']} / {theme} : à rédiger, entre dans la sélection : {x['texte']}")
                 elif x["id"] in props:
