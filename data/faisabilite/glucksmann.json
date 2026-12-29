@@ -1735,7 +1735,7 @@
  {
   "proposition": "glucksmann-institutions_democratie-009",
   "vehicule": {
-   "valeur": "indetermine",
+   "valeur": "aucun_texte",
    "constat": "Aucun texte n'est à adopter : l'élection du président de la République au suffrage universel direct est prévue par la Constitution en vigueur.",
    "fondement": "Constitution, art. 6 et 7",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
@@ -1786,7 +1786,7 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour melenchon-europe_international_defense-012 et les autres mesures qui maintiennent une règle fixée par la Constitution ou les traités"
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : la Constitution prévoit déjà cette élection"
   },
   "date_analyse": "2026-12-29"
  },
@@ -2032,15 +2032,15 @@
  {
   "proposition": "glucksmann-europe_international_defense-013",
   "vehicule": {
-   "valeur": "indetermine",
-   "constat": "Aucun texte n'est à adopter : la mesure maintient la situation en vigueur, et le traité prévoit que les États membres du Conseil de sécurité y exercent leurs responsabilités au titre de la Charte des Nations unies.",
-   "fondement": "TUE, art. 34, § 2",
+   "valeur": "aucun_texte",
+   "constat": "Aucun texte n'est à adopter : la Charte des Nations unies désigne la France comme membre permanent du Conseil de sécurité, et le traité sur l'Union européenne prévoit que les États membres y exercent leurs responsabilités au titre de la Charte. Ajouter un siège de l'Union, simple possibilité évoquée, supposerait de modifier la Charte.",
+   "fondement": "Charte des Nations unies, art. 23 et 108 ; TUE, art. 34, § 2",
    "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M034",
    "archive_url": "https://web.archive.org/web/20220706031845/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M034",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 34 TUE lu (publications.europa.eu).",
+    "verdict": "corrige_revue",
+    "note": "Art. 34 TUE lu ; Charte des Nations unies, art. 23 et 108 lus (un.org) : la France est membre permanent ; un amendement de la Charte suppose l'accord des deux tiers des États membres et de tous les membres permanents.",
     "date": "2026-12-29"
    }
   },
@@ -2083,8 +2083,8 @@
    }
   },
   "revue_contradictoire": {
-   "accord": true,
-   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour melenchon-europe_international_defense-012 et les autres mesures qui maintiennent une règle fixée par la Constitution ou les traités"
+   "accord": false,
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : la Charte des Nations unies prévoit déjà ce siège ; constat complété par ses art. 23 et 108"
   },
   "date_analyse": "2026-12-29"
  }

@@ -1372,6 +1372,22 @@
      "D13"
     ],
     "position": 119
+   },
+   {
+    "id": "melenchon-europe_international_defense-017",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 120
+   },
+   {
+    "id": "melenchon-europe_international_defense-018",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 121
    }
   ],
   "institutions_democratie": [
@@ -1528,6 +1544,62 @@
      "D13"
     ],
     "position": 117
+   },
+   {
+    "id": "melenchon-institutions_democratie-017",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 118
+   },
+   {
+    "id": "melenchon-institutions_democratie-018",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 119
+   },
+   {
+    "id": "melenchon-institutions_democratie-019",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 120
+   },
+   {
+    "id": "melenchon-institutions_democratie-020",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 121
+   },
+   {
+    "id": "melenchon-institutions_democratie-021",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 122
+   },
+   {
+    "id": "melenchon-institutions_democratie-022",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 123
+   },
+   {
+    "id": "melenchon-institutions_democratie-023",
+    "base": "annonce",
+    "interventions": [
+     "D13"
+    ],
+    "position": 124
    }
   ],
   "autres_sujets": [

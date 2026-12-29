@@ -12,7 +12,7 @@ Couche distincte des propositions : elle ne modifie jamais `programmes.json`. Le
 ## 2. Critères (constats factuels, aucune note)
 | Critère | Valeurs possibles |
 |---|---|
-| `vehicule` | reglementaire (décret/arrêté), loi_ordinaire, loi_organique, loi_finances, revision_constitutionnelle, referendum_art11, accord_international, indetermine |
+| `vehicule` | aucun_texte, resolution_assemblee, reglementaire (décret/arrêté), loi_ordinaire, loi_organique, loi_finances, revision_constitutionnelle, referendum_art11, accord_international, indetermine |
 | `droit_ue` | compatible, renegociation_necessaire, derogation_necessaire, incompatible_en_l_etat, sans_objet, indetermine |
 | `obstacle_constitutionnel` | aucun_identifie, jurisprudence_contraire (citer la décision), debattu |
 | `delai_annonce_compatible` | oui, non, pas_de_delai_annonce, indetermine |
@@ -52,10 +52,15 @@ Page « Faisabilité juridique » (faisabilite.html), sous-titre « Quels textes
 - `precision_affichage` (facultatif) : une phrase affichée avec le classement quand la condition lourde ne porte que sur une partie de la mesure.
 - Chaque critère porte aussi `source_consultee` (vrai seulement après lecture du texte) et `confirmation` `{verdict, note, date}`.
 
-### Classement affiché (5 catégories, aucune note)
+### Valeurs de `vehicule` ajoutées le 2026-12-29
+- `aucun_texte` : la mesure maintient une règle ou une situation en vigueur, qui suffit à l'appliquer telle qu'elle est formulée. Quel que soit le rang de cette règle (Constitution, traité, loi, décret). Ne convient pas si le droit en vigueur prévoit déjà un changement que la mesure devrait empêcher, si la mesure accompagne une réforme qui modifie la règle, ou si elle suppose un acte pour être tenue. Un engagement de ne pas faire relève de `aucun_texte` seulement si l'abstention suffit : aucun texte en vigueur n'oblige à adopter l'acte exclu, ne programme l'évolution à éviter, et aucun engagement déjà pris n'est à défaire.
+- `resolution_assemblee` : modification du règlement de l'Assemblée nationale ou du Sénat, par résolution soumise au Conseil constitutionnel (Constitution, art. 61). Les règlements des assemblées sont une source admise.
+
+### Classement affiché (6 catégories, aucune note)
 1. **Constitution ou droit européen en jeu : ce n'est pas annoncé** (code `obstacle`, condition lourde non évoquée) : révision de la Constitution (y compris par l'article 11), renégociation, dérogation ou incompatibilité avec le droit de l'Union, ou décision contraire du Conseil constitutionnel, source vérifiée, et `annonce` différent de « oui ».
 2. **Constitution ou droit européen en jeu : c'est annoncé** (code `annonce`) : mêmes conditions, `annonce` = « oui ».
 3. **Débattu ou à confirmer** (code `debat`) : `obstacle_constitutionnel` = débattu, ou condition lourde dont la source n'a pas été relue.
 4. **Pas assez précis, ou accord avec d'autres États** (code `imprecis` ; chaque mesure indique lequel des deux cas la concerne) : véhicule ou droit de l'Union indéterminé, ou accord international.
-5. **Un décret ou une loi** (code `simple`, référendum prévu par la Constitution compris) : tout le reste.
+5. **Un décret ou une loi** (code `simple`, référendum prévu par la Constitution compris) : tout le reste. `resolution_assemblee` y est rangée, avec sa propre étiquette.
+6. **Aucun texte à changer** (code `maintien`) : `aucun_texte`, sans condition lourde ni débat.
 Le délai annoncé est affiché mais n'entre pas dans le classement. Le code de référence est `assets/commun.js` (fonction `classer`). Libellés simplifiés le 2026-12-24, sans changement de classement.

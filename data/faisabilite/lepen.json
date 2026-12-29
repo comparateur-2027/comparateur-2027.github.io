@@ -658,15 +658,15 @@
   "proposition": "lepen-travail_retraites-006",
   "vehicule": {
    "valeur": "loi_finances",
-   "constat": "Relève des lois de financement de la sécurité sociale annuelles, qui fixent chaque année la revalorisation des pensions.",
-   "fondement": "Constitution, art. 47-1 ; code de la sécurité sociale",
-   "source_url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189",
-   "archive_url": "https://web.archive.org/web/20250304085410/https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189",
+   "constat": "Le code de la sécurité sociale prévoit déjà la revalorisation annuelle des pensions de base selon les prix ; la mesure vise toutes les pensions et accompagne une réforme des retraites, dont le cadre relève des lois de financement de la sécurité sociale.",
+   "fondement": "Constitution, art. 47-1 ; code de la sécurité sociale, art. L. 161-23-1 et L. 161-25",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051289722",
+   "archive_url": null,
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Constitution art. 47-1 lu (LFSS annuelles). Code de la sécurité sociale non relu en entier.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Code de la sécurité sociale, art. L. 161-23-1 et L. 161-25 lus (OpenLegi) ; source relue : « la réforme garantit l'indexation de toutes les pensions ». Loi de financement pour 2027 non lue.",
+    "date": "2026-12-29"
    }
   },
   "droit_ue": {
@@ -708,10 +708,10 @@
    }
   },
   "revue_contradictoire": {
-   "accord": true,
-   "note": null
+   "accord": false,
+   "note": "loi de financement maintenue, constat rectifié : l'indexation des pensions de base est déjà prévue par le code ; la mesure n'est pas un simple maintien, car elle vise toutes les pensions et accompagne une réforme"
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-29"
  },
  {
   "proposition": "lepen-pouvoir_achat-001",
@@ -3606,8 +3606,8 @@
  {
   "proposition": "lepen-institutions_democratie-011",
   "vehicule": {
-   "valeur": "indetermine",
-   "constat": "Il faudrait une résolution de l'Assemblée nationale modifiant l'art. 91 de son règlement, qui prévoit cette motion pour les séances réservées aux groupes, puis un contrôle du Conseil constitutionnel avant son application ; ni une loi ni un décret ne sont en cause, et la grille n'a pas de valeur pour cet instrument.",
+   "valeur": "resolution_assemblee",
+   "constat": "Il faudrait une résolution de l'Assemblée nationale modifiant l'art. 91 de son règlement, qui prévoit cette motion pour les séances réservées aux groupes, puis un contrôle du Conseil constitutionnel avant son application ; ni une loi ni un décret ne sont en cause.",
    "fondement": "Règlement de l'Assemblée nationale, art. 82 et 91 ; Constitution, art. 48, al. 5, et 61",
    "source_url": "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.html",
    "archive_url": "https://web.archive.org/web/20261201113645/https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.html",
@@ -3656,16 +3656,16 @@
    }
   },
   "revue_contradictoire": {
-   "accord": false,
-   "note": "constat précisé sur le texte à modifier (résolution, alinéa propre aux séances réservées aux groupes) et sur la décision de 2009 ; valeurs maintenues, « indetermine » signifiant ici que l'instrument n'a pas de valeur dans la grille et non que la mesure est imprécise"
+   "accord": true,
+   "note": "réponse passée de « On ne peut pas le dire » à « Une modification du règlement de l'assemblée concernée » : seul le règlement de l'Assemblée nationale est à modifier, réponse ajoutée le 29 décembre 2026"
   },
   "date_analyse": "2026-12-29"
  },
  {
   "proposition": "lepen-institutions_democratie-012",
   "vehicule": {
-   "valeur": "indetermine",
-   "constat": "Il faudrait une résolution de l'Assemblée nationale modifiant l'art. 119 de son règlement, qui écarte le temps programmé pour les projets de loi de finances, puis un contrôle du Conseil constitutionnel avant son application ; ni une loi ni un décret ne sont en cause, et la grille n'a pas de valeur pour cet instrument.",
+   "valeur": "resolution_assemblee",
+   "constat": "Il faudrait une résolution de l'Assemblée nationale modifiant l'art. 119 de son règlement, qui écarte le temps programmé pour les projets de loi de finances, puis un contrôle du Conseil constitutionnel avant son application ; ni une loi ni un décret ne sont en cause.",
    "fondement": "Règlement de l'Assemblée nationale, art. 49, al. 6, 82 et 119 ; Constitution, art. 47 et 61",
    "source_url": "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.html",
    "archive_url": "https://web.archive.org/web/20261201113645/https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.html",
@@ -3714,8 +3714,8 @@
    }
   },
   "revue_contradictoire": {
-   "accord": false,
-   "note": "constat précisé sur le texte à modifier (résolution, art. 119 du règlement) ; valeurs maintenues, « indetermine » signifiant ici que l'instrument n'a pas de valeur dans la grille et non que la mesure est imprécise"
+   "accord": true,
+   "note": "réponse passée de « On ne peut pas le dire » à « Une modification du règlement de l'assemblée concernée » : seul le règlement de l'Assemblée nationale est à modifier, réponse ajoutée le 29 décembre 2026"
   },
   "date_analyse": "2026-12-29"
  },
@@ -3780,15 +3780,15 @@
  {
   "proposition": "lepen-institutions_democratie-017",
   "vehicule": {
-   "valeur": "indetermine",
-   "constat": "Aucun texte n'est à adopter : la limite porte sur plus de deux mandats consécutifs, de sorte qu'une candidature en 2032 après une interruption n'est pas interdite par le texte en vigueur.",
+   "valeur": "aucun_texte",
+   "constat": "Aucun texte n'est à adopter : la limite porte sur plus de deux mandats consécutifs, de sorte qu'une candidature en 2032 après une interruption n'est pas interdite par le texte en vigueur. Si la candidate retenait le septennat unique qu'elle dit encore en débat, le sort des mandats antérieurs serait à régler dans cette révision.",
    "fondement": "Constitution, art. 6",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
    "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. cités lus sur le texte en vigueur (conseil-constitutionnel.fr).",
+    "verdict": "corrige_revue",
+    "note": "Art. 6 lu ; entretien relu : la candidate juge le septennat unique ou renouvelable encore en débat et écarte toute interdiction rétroactive.",
     "date": "2026-12-29"
    }
   },
@@ -3830,8 +3830,8 @@
    }
   },
   "revue_contradictoire": {
-   "accord": true,
-   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour melenchon-europe_international_defense-012 et les autres mesures qui maintiennent une règle fixée par la Constitution ou les traités"
+   "accord": false,
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : la Constitution en vigueur n'interdit pas cette candidature ; constat complété, car un septennat unique, encore en débat (lepen-institutions_democratie-005), modifierait cet article"
   },
   "date_analyse": "2026-12-29"
  },
@@ -4085,7 +4085,7 @@
  {
   "proposition": "lepen-institutions_democratie-022",
   "vehicule": {
-   "valeur": "indetermine",
+   "valeur": "aucun_texte",
    "constat": "Aucun texte n'est à adopter : aucune révocation n'est prévue, le Conseil constitutionnel constatant seulement la démission d'office d'un membre en cas d'incompatibilité, de perte des droits civils et politiques ou d'incapacité physique permanente.",
    "fondement": "Constitution, art. 56 ; ordonnance n° 58-1067 du 7 novembre 1958, art. 10 et 11",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
@@ -4135,8 +4135,8 @@
    }
   },
   "revue_contradictoire": {
-   "accord": false,
-   "note": "cas d'incapacité physique permanente ajouté (ordonnance n° 58-1067, art. 11, lu) ; valeurs maintenues, « indetermine » signifiant ici qu'aucun texte n'est à adopter"
+   "accord": true,
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : aucune procédure de révocation n'existe et la mesure consiste à ne pas en créer"
   },
   "date_analyse": "2026-12-29"
  }

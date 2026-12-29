@@ -252,3 +252,33 @@ melenchon2027.fr (accueil, /actualites/, /programme/livre/) ; legrandcontinent.e
 - Aucune nouveauté : travail_retraites, pouvoir_achat, sante, education, immigration, ecologie_energie, logement, autres_sujets.
 - Retrait ou ralliement : aucun indice.
 - Difficultés : résultats de recherche peu datés ; la page sommaire du livre ne s'affiche pas en entier ; melenchon.fr refuse la lecture automatisée.
+
+## Seconde lecture du Grand Continent, 2026-12-29
+
+Entretien du 21/12/2026 relu en entier avec la consigne commune. Aucune recherche web. Nouvelles entrées à vérifier (`verifie: false`), même archive que les 14 entrées du 28/12.
+
+### Ajouts (2 mesures, 8 orientations)
+- institutions_democratie-017 : exercice des pouvoirs prévus par la Constitution en cours jusqu'aux nouvelles institutions (orientation).
+- institutions_democratie-018 : projet de texte proposé à la Constituante, hypothèse (« Peut-être proposerons-nous ») (orientation).
+- institutions_democratie-019 : états d'urgence sociale et écologique (mesure).
+- institutions_democratie-020 : maintien d'un contrôle de conformité, juges non politiquement marqués (orientation ; écarté le 28/12, repris avec la barre commune).
+- institutions_democratie-021 : préfets sortant de leur rôle (mesure).
+- institutions_democratie-022 : nouveaux principes fédératifs (orientation).
+- institutions_democratie-023 : Corse, réponse démocratique à la demande d'autonomie (orientation ; écartée le 28/12, à confirmer).
+- institutions_democratie-024 : pas d'envoi de la troupe en Kanaky-Nouvelle-Calédonie (orientation ; à confirmer).
+- europe_international_defense-017 : stratégie des causes communes (orientation).
+- europe_international_defense-018 : stricte égalité entre Français et Allemands (orientation ; à confirmer).
+
+### Reprises rattachées
+- Aucune nouvelle : les reprises relevées (institutions_democratie-001, -002, -008) étaient déjà rattachées sous D13.
+
+### Passages écartés
+- « Nous respectons la loi », s'incliner devant un vote contraire : généralités.
+- Échec du référendum sur la Constituante (« je verrai bien ») : pas d'engagement.
+- 14 EPR : critique, sans reprise de la formulation de ecologie_energie-004.
+- Droit du sol : principe défendu, sans reprise de la mesure immigration-005 (« droit du sol intégral »).
+- Barrages : fait passé. Coopérations renforcées : constat sur ce qu'elles « peuvent permettre ».
+- Écarter les hauts responsables n'appliquant pas la loi : généralité (cas précis retenus : institutions_democratie-014 et -021).
+- Code pénal et trahison des intérêts de la nation : rappel du droit existant.
+- Fiscalité mondiale : exemple de cause commune, sans engagement distinct ; brevets sur les vaccins : position passée.
+- « Capitalisme profond », ennemis de l'État, « ce qui est bon pour tout le monde est bon pour nous » : généralités.

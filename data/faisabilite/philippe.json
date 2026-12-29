@@ -187,16 +187,16 @@
  {
   "proposition": "philippe-economie_fiscalite-004",
   "vehicule": {
-   "valeur": "loi_finances",
-   "constat": "Relève des lois de finances ; le Parlement conserve l'initiative d'amendements dans les limites de l'art. 40.",
-   "fondement": "Constitution, art. 34, 40 et 47",
-   "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
-   "archive_url": "https://web.archive.org/web/20250905214539/https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356/",
+   "valeur": "aucun_texte",
+   "constat": "Aucun texte n'est à adopter : un impôt n'existe que si la loi l'institue, et la mesure consiste à ne pas en créer ; aucune obligation en vigueur d'en créer un n'a été identifiée. Le Parlement reste libre d'en voter.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Constitution art. 34, 40, 47 lu(s), cohérent avec le constat.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 34 lu. L'absence d'obligation de créer un impôt ne se démontre pas par ce seul texte ; recherche non exhaustive.",
+    "date": "2026-12-29"
    }
   },
   "droit_ue": {
@@ -238,10 +238,10 @@
    }
   },
   "revue_contradictoire": {
-   "accord": true,
-   "note": null
+   "accord": false,
+   "note": "réponse passée de « Une loi de finances » à « Aucun : la règle existe déjà » : ne pas créer d'impôt ne demande aucun texte ; attal-economie_fiscalite-004 reste en loi de finances, car des impôts existants évoluent sans vote ou par leur barème"
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-29"
  },
  {
   "proposition": "philippe-economie_fiscalite-005",
@@ -4274,9 +4274,9 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": null
+   "note": "véhicule « indetermine » maintenu : la transposition des directives oblige à créer des normes, et la mesure prévoit aussi d'en supprimer ; à la différence de philippe-economie_fiscalite-004, l'abstention ne suffit pas"
   },
-  "date_analyse": "2026-12-21"
+  "date_analyse": "2026-12-29"
  },
  {
   "proposition": "philippe-economie_fiscalite-008",
@@ -5345,7 +5345,7 @@
  {
   "proposition": "philippe-institutions_democratie-013",
   "vehicule": {
-   "valeur": "indetermine",
+   "valeur": "aucun_texte",
    "constat": "Aucun texte n'est à adopter : la mesure est un engagement de ne recourir qu'à l'art. 89 pour réviser la Constitution.",
    "fondement": "Constitution, art. 11 et 89",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
@@ -5396,7 +5396,7 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter ; différence avec retailleau-institutions_democratie-007, qui veut inscrire cette règle dans la Constitution"
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : l'art. 89 est déjà la voie de révision prévue par la Constitution, et la mesure consiste à ne pas en utiliser une autre"
   },
   "date_analyse": "2026-12-29"
  },
@@ -5697,7 +5697,7 @@
  {
   "proposition": "philippe-institutions_democratie-017",
   "vehicule": {
-   "valeur": "indetermine",
+   "valeur": "aucun_texte",
    "constat": "Aucun texte n'est à adopter : la mesure refuse que le référendum porte sur l'état civil ou la nationalité, matières que l'art. 11 ne mentionne pas, dont l'inclusion dans son champ est discutée et que l'art. 34 range dans le domaine de la loi.",
    "fondement": "Constitution, art. 11 et 34",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
@@ -5747,8 +5747,8 @@
    }
   },
   "revue_contradictoire": {
-   "accord": false,
-   "note": "constat aligné sur lepen-immigration-002 : l'inclusion de la nationalité dans le champ de l'art. 11 est discutée ; « indetermine » signifie ici qu'aucun texte n'est à adopter"
+   "accord": true,
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : l'art. 11 ne mentionne pas ces matières et la mesure consiste à ne pas les y ajouter"
   },
   "date_analyse": "2026-12-29"
  }

@@ -4673,7 +4673,7 @@
  {
   "proposition": "retailleau-institutions_democratie-017",
   "vehicule": {
-   "valeur": "indetermine",
+   "valeur": "aucun_texte",
    "constat": "Aucun texte n'est à adopter : le Parlement comprend déjà l'Assemblée nationale et le Sénat, qui représente les collectivités territoriales.",
    "fondement": "Constitution, art. 24",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
@@ -4724,14 +4724,14 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour melenchon-europe_international_defense-012 et les autres mesures qui maintiennent une règle fixée par la Constitution ou les traités"
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : la Constitution prévoit déjà les deux assemblées"
   },
   "date_analyse": "2026-12-29"
  },
  {
   "proposition": "retailleau-institutions_democratie-018",
   "vehicule": {
-   "valeur": "indetermine",
+   "valeur": "aucun_texte",
    "constat": "Aucun texte n'est à adopter : la mesure maintient les nominations par le Président de la République et les présidents des deux assemblées, prévues par la Constitution en vigueur.",
    "fondement": "Constitution, art. 13 et 56",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
@@ -4781,8 +4781,8 @@
    }
   },
   "revue_contradictoire": {
-   "accord": false,
-   "note": "constat reformulé ; valeurs maintenues, « indetermine » signifiant ici qu'aucun texte n'est à adopter"
+   "accord": true,
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : la Constitution prévoit déjà ces nominations ; la fin de la présence des anciens présidents est une mesure distincte (retailleau-institutions_democratie-012)"
   },
   "date_analyse": "2026-12-29"
  }

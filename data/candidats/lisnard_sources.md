@@ -377,3 +377,31 @@ Période couverte : 21 au 28/12/2026.
 ### Après vérification (28/12)
 - logement-003 : source remplacée par l'article d'origine de 20 Minutes (lu, archivé). Date maintenue au 21/12 : 20 Minutes écrit « mardi 22 décembre », mais Paris Match Belgique situe le direct le lundi 21/12 et la vidéo « DLIVE de Noël » a été mise en ligne le 22/12.
 - Le moratoire sur les normes passe en economie_fiscalite-009 (même mesure que philippe-economie_fiscalite-007) ; les anciens institutions_democratie-013 à 021 deviennent 012 à 020.
+
+## Seconde lecture du Grand Continent, 2026-12-29
+
+Relecture intégrale de l'entretien publié le 28/12 (texte local), pour trouver les engagements oubliés et les reprises non rattachées. Textes existants non modifiés ; `archive_url` reprise des entrées de cet entretien ; `verifie: false`.
+
+**Ajouts : 19 entrées**
+- institutions-021 à 032 : rôle du Président ; recentrage sur le régalien ; référendum si le Parlement bloque les grandes réformes ; révision par l'article 89 puis 11 ; « Ve République bis » (envisagée) ; Préambule de 1946 (envisagé) ; fin de la domination de Bercy ; services de Bercy à La Défense (envisagé) ; lois limitées aux principes ; refus de la différenciation ; pas de statuts particuliers ; intercommunalité.
+- securite_justice-012 et 013 : pas d'interdiction du voile traditionnel ; maintien du droit syndical des magistrats (contre l'interdiction proposée par ailleurs, cf. philippe-securite_justice-006).
+- immigration-011 : article 55. economie_fiscalite-010 : réciprocité commerciale (distincte de 007, interdiction d'importer).
+- europe-009 à 011 : subsidiarité ascendante ; rôle de la Commission ; départ d'Ursula von der Leyen (hypothèse).
+- Le 28/12, le transfert de services à La Défense et la censure de la Commission avaient été écartés (conditionnels) : retenus ici en « Envisager de », leur objet étant identifiable.
+
+**Reprise rattachée**
+- europe-001 : « Le droit européen doit devenir plus opérationnel et moins technocratique ».
+
+**Passages écartés**
+- 49.3 et autres outils de la Constitution (« Je ne m'interdis aucun d'entre eux ») : aucun changement précis en débat dans l'entretien.
+- « J'en tirerais toutes les conséquences » en cas de majorité contraire : conséquences non précisées.
+- Référendum sur la loi Climat et résilience : conditionnel passé, sur les quinquennats précédents.
+- Ordonnances de l'été 2027 sur les comptes publics et la production : couvert par institutions-002.
+- « Réduire de façon draconienne » les entrées d'étrangers : sans seuil, pas la même formulation que immigration-001 (moins de 100 000) ; non rattaché.
+- Carte d'identité numérique pour consulter les citoyens : « peuvent servir », pas un engagement.
+- Exécution provisoire, présomption d'innocence, greffiers et procureurs : critiques et constats.
+- Outre-mer et Nouvelle-Calédonie (appartenance qui « ne se négocie plus ») : pas de changement débattu dans l'entretien.
+- Infrastructures rurales et outre-mer, intelligence artificielle et quantique, protection des femmes, des enfants et des plus pauvres, autorité de l'État : généralités.
+
+**Écarts de fidélité signalés (textes non modifiés)**
+- institutions-004 (« Élargir le recours au référendum, notamment sur l'immigration et l'organisation territoriale ») : l'entretien est plus précis (élargir l'article 11 à toute disposition législative ordinaire).

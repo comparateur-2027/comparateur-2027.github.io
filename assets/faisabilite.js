@@ -1,4 +1,4 @@
-/* Page juridique : cinq chiffres qui servent de filtres, puis une ligne par mesure avec sa réponse. */
+/* Page juridique : six chiffres qui servent de filtres, puis une ligne par mesure avec sa réponse. */
 (function () {
   "use strict";
   var M = window.Mesures, esc = M.esc, CANDS = Commun.CANDS, CATS = Commun.CATS, PAS = 25;

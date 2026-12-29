@@ -3439,15 +3439,15 @@
   "proposition": "melenchon-europe_international_defense-002",
   "vehicule": {
    "valeur": "loi_finances",
-   "constat": "Le niveau des dépenses de défense est fixé en loi de finances et en loi de programmation militaire.",
-   "fondement": "Constitution, art. 34 et 47 ; LOLF",
+   "constat": "L'objectif de 5 % du PIB en 2035 est un engagement pris par les Alliés à La Haye en juin 2025, qui prévoit des plans annuels ; le refuser suppose de revenir sur cet engagement politique, les dépenses étant fixées en loi de finances et en loi de programmation militaire.",
+   "fondement": "Constitution, art. 34 et 47 ; déclaration du sommet de l'OTAN de La Haye, 25 juin 2025, paragr. 2 et 3",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
    "archive_url": "https://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 34 lu (impositions, lois de programmation, équilibre de la sécurité sociale) et art. 47 / 47-1 (vote des lois de finances et de financement) ; la LOLF et les codes cités n'ont pas été lus.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 34 et 47 lus ; déclaration du sommet de l'OTAN de La Haye (25 juin 2025), paragr. 2 et 3 lus (nato.int).",
+    "date": "2026-12-29"
    }
   },
   "droit_ue": {
@@ -3487,10 +3487,10 @@
    }
   },
   "revue_contradictoire": {
-   "accord": true,
-   "note": null
+   "accord": false,
+   "note": "loi de finances maintenue, constat complété : la mesure revient sur un engagement pris à l'OTAN en 2025, elle ne maintient donc pas la situation en vigueur"
   },
-  "date_analyse": "2026-12-18"
+  "date_analyse": "2026-12-29"
  },
  {
   "proposition": "melenchon-europe_international_defense-003",
@@ -5522,7 +5522,7 @@
  {
   "proposition": "melenchon-europe_international_defense-012",
   "vehicule": {
-   "valeur": "indetermine",
+   "valeur": "aucun_texte",
    "constat": "Aucun texte n'est à adopter : la mesure maintient la situation en vigueur, un retrait supposant à l'inverse la procédure de l'art. 50 du traité sur l'Union européenne.",
    "fondement": "TUE, art. 50",
    "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M050",
@@ -5574,9 +5574,9 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": "« indetermine » signifie ici qu'aucun texte n'est à adopter, comme pour dupont-aignan-economie_fiscalite-005 et dupont-aignan-europe_international_defense-006 ; les mesures qui maintiennent une règle fixée par la loi sont classées en loi ordinaire (dupont-aignan-travail_retraites-005, lisnard-institutions_democratie-015), alors que l'appartenance à l'Union et à l'euro résulte des traités"
+   "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : la mesure maintient la situation en vigueur"
   },
-  "date_analyse": "2026-12-28"
+  "date_analyse": "2026-12-29"
  },
  {
   "proposition": "melenchon-agriculture-008",
@@ -5987,5 +5987,121 @@
    "note": "droit de l'Union passé de « sans_objet » à « compatible », comme polony-institutions_democratie-002 (pantouflage, directive (UE) 2026/1021, lue) ; obstacle « debattu » maintenu, car une interdiction de retour va au-delà de l'encadrement proposé par cette dernière"
   },
   "date_analyse": "2026-12-28"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-019",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Un régime de pouvoirs exceptionnels touchant aux libertés suppose une loi ; la Constitution vise l'état de siège (art. 36) sans exclure que le législateur prévoie un régime d'état d'urgence.",
+   "fondement": "Constitution, art. 34 et 36 ; décision n° 85-187 DC du 25 janvier 1985, cons. 4",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1985/85187DC.htm",
+   "archive_url": "https://web.archive.org/web/20260421194911/https://www.conseil-constitutionnel.fr/decision/1985/85187DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union européenne encadrant directement cette mesure n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel a admis qu'une loi établisse un état d'urgence conciliant libertés et ordre public ; il n'a pas examiné un état d'urgence social ou écologique, dont les mesures ne sont pas précisées.",
+   "fondement": "Décision n° 85-187 DC du 25 janvier 1985, cons. 4",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1985/85187DC.htm",
+   "archive_url": "https://web.archive.org/web/20260421194911/https://www.conseil-constitutionnel.fr/decision/1985/85187DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même véhicule et même obstacle que philippe-securite_justice-001 et retailleau-securite_justice-003 ; melenchon-institutions_democratie-013 reste « indetermine », car elle porte sur la seule procédure de ratification"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-021",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Une demande de départ n'est pas un acte juridique ; les préfets occupent des emplois à la décision du Gouvernement, dont les nominations sont essentiellement révocables, et sont nommés par décret en conseil des ministres.",
+   "fondement": "Code général de la fonction publique, art. L. 341-1 et R.* 341-1 ; Constitution, art. 13",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044426578",
+   "archive_url": "https://web.archive.org/web/20240715221827/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044426578",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. L. 341-1 et R.* 341-1 lus (OpenLegi) : le second range les préfets parmi les emplois à la décision du Gouvernement, pour la nomination comme pour la cessation de fonctions ; art. 13 lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation de l'administration de l'État relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "fondement complété (art. R.* 341-1, qui cite les préfets) ; valeurs maintenues ; différence avec melenchon-institutions_democratie-014 : le gouverneur de la Banque de France a un mandat protégé, les préfets non"
+  },
+  "date_analyse": "2026-12-29"
  }
 ]

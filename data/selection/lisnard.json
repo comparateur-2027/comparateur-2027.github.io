@@ -152,6 +152,22 @@
      "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 9
+   },
+   {
+    "id": "lisnard-economie_fiscalite-010",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 10
+   },
+   {
+    "id": "lisnard-economie_fiscalite-011",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 11
    }
   ],
   "travail_retraites": [
@@ -443,6 +459,22 @@
      "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 11
+   },
+   {
+    "id": "lisnard-securite_justice-012",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 12
+   },
+   {
+    "id": "lisnard-securite_justice-013",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 13
    }
   ],
   "immigration": [
@@ -527,6 +559,14 @@
      "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 10
+   },
+   {
+    "id": "lisnard-immigration-011",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 11
    }
   ],
   "ecologie_energie": [
@@ -660,7 +700,8 @@
     "id": "lisnard-europe_international_defense-001",
     "base": "annonce",
     "interventions": [
-     "2026-06-17 https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/"
+     "2026-06-17 https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/",
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 1
    },
@@ -719,6 +760,38 @@
      "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 8
+   },
+   {
+    "id": "lisnard-europe_international_defense-009",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 9
+   },
+   {
+    "id": "lisnard-europe_international_defense-010",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 10
+   },
+   {
+    "id": "lisnard-europe_international_defense-011",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 11
+   },
+   {
+    "id": "lisnard-europe_international_defense-012",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 12
    }
   ],
   "institutions_democratie": [
@@ -884,6 +957,110 @@
      "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
     ],
     "position": 20
+   },
+   {
+    "id": "lisnard-institutions_democratie-021",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 21
+   },
+   {
+    "id": "lisnard-institutions_democratie-022",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 22
+   },
+   {
+    "id": "lisnard-institutions_democratie-023",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 23
+   },
+   {
+    "id": "lisnard-institutions_democratie-024",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 24
+   },
+   {
+    "id": "lisnard-institutions_democratie-025",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 25
+   },
+   {
+    "id": "lisnard-institutions_democratie-026",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 26
+   },
+   {
+    "id": "lisnard-institutions_democratie-027",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 27
+   },
+   {
+    "id": "lisnard-institutions_democratie-028",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 28
+   },
+   {
+    "id": "lisnard-institutions_democratie-029",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 29
+   },
+   {
+    "id": "lisnard-institutions_democratie-030",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 30
+   },
+   {
+    "id": "lisnard-institutions_democratie-031",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 31
+   },
+   {
+    "id": "lisnard-institutions_democratie-032",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 32
+   },
+   {
+    "id": "lisnard-institutions_democratie-033",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-28 https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+    ],
+    "position": 33
    }
   ],
   "autres_sujets": []

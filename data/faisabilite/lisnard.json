@@ -297,16 +297,16 @@
  {
   "proposition": "lisnard-economie_fiscalite-006",
   "vehicule": {
-   "valeur": "indetermine",
-   "constat": "Le moyen juridique de garantir la stabilité fiscale n'est pas précisé ; chaque loi de finances peut modifier les impositions.",
+   "valeur": "loi_finances",
+   "constat": "Les règles fiscales sont fixées par la loi et peuvent changer à chaque loi de finances ; un engagement de stabilité oriente les lois de finances suivantes sans les lier.",
    "fondement": "Constitution, art. 34 et 47",
    "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
    "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. 34 et 37 lus (partage loi/règlement) ; l'indétermination du véhicule est cohérente avec le texte.",
-    "date": "2026-12-19"
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 34 et 47 lus ; source relue : la stabilité fiscale est citée parmi des baisses d'impôts. Valeur : indetermine → loi_finances.",
+    "date": "2026-12-29"
    }
   },
   "droit_ue": {
@@ -335,22 +335,23 @@
    }
   },
   "delai_annonce_compatible": {
-   "valeur": "pas_de_delai_annonce",
-   "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
-   "fondement": "Sans objet (aucun délai annoncé)",
-   "source_url": null,
-   "archive_url": null,
-   "source_consultee": null,
+   "valeur": "indetermine",
+   "constat": "Engagement de cinq ans : le respecter dépend du vote de chaque loi de finances par le Parlement.",
+   "fondement": "Constitution, art. 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
    "confirmation": {
-    "verdict": "sans_source",
-    "note": null
+    "verdict": "corrige_revue",
+    "note": "Constitution, art. 47 lu. Même traitement que philippe-economie_fiscalite-004 et attal-economie_fiscalite-004.",
+    "date": "2026-12-29"
    }
   },
   "revue_contradictoire": {
    "accord": false,
-   "note": "correction (harmonisation avec attal-economie_fiscalite-004, mesure de même nature) : le législateur peut toujours modifier les lois antérieures ; un engagement de stabilité fiscale ne lie pas les lois de finances ultérieures, ce qui n'est pas débattu. Valeur passée de « debattu » à « aucun_identifie »."
+   "note": "réponse passée de « On ne peut pas le dire » à « Une loi de finances », et délai indiqué comme indéterminé : même traitement que attal-economie_fiscalite-004 (ne pas augmenter les impôts pendant cinq ans) et philippe-institutions_democratie-015 (stabilité des dotations)"
   },
-  "date_analyse": "2026-12-19"
+  "date_analyse": "2026-12-29"
  },
  {
   "proposition": "lisnard-travail_retraites-001",
@@ -2367,16 +2368,16 @@
  {
   "proposition": "lisnard-institutions_democratie-015",
   "vehicule": {
-   "valeur": "loi_ordinaire",
-   "constat": "La loi en vigueur prévoit déjà que le conseil municipal règle les affaires de la commune : le maintien de cette clause n'exige aucun nouveau texte, et sa modification relèverait de la loi.",
+   "valeur": "aucun_texte",
+   "constat": "La loi en vigueur prévoit déjà que le conseil municipal règle les affaires de la commune : le maintien de cette clause n'exige aucun nouveau texte, et sa modification relèverait de la loi. Le candidat la cite à la suite de la révision de l'art. 72, qui fait l'objet d'une mesure distincte.",
    "fondement": "Code général des collectivités territoriales, art. L. 2121-29",
    "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006389895",
    "archive_url": "https://web.archive.org/web/20250207235115/https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006389895",
    "source_consultee": true,
    "confirmation": {
-    "verdict": "confirme",
-    "note": "Art. L. 2121-29 lu via OpenLegi.",
-    "date": "2026-12-28"
+    "verdict": "corrige_revue",
+    "note": "Art. L. 2121-29 lu via OpenLegi ; entretien relu : la garantie est citée à la suite de la révision de l'art. 72.",
+    "date": "2026-12-29"
    }
   },
   "droit_ue": {
@@ -2417,10 +2418,10 @@
    }
   },
   "revue_contradictoire": {
-   "accord": true,
-   "note": "loi ordinaire maintenue, comme pour les autres mesures qui conservent une règle fixée par la loi (dupont-aignan-autres_sujets-001, dupont-aignan-travail_retraites-005) ; décision 2010-618 DC, lue, ajoutée ; la source ne dit pas que la clause serait inscrite dans la Constitution"
+   "accord": false,
+   "note": "réponse passée de « Une loi » à « Aucun : la règle existe déjà » : la loi prévoit déjà cette clause ; constat complété, le candidat la rattachant à la révision de l'art. 72 (lisnard-institutions_democratie-014)"
   },
-  "date_analyse": "2026-12-28"
+  "date_analyse": "2026-12-29"
  },
  {
   "proposition": "lisnard-institutions_democratie-016",
@@ -3276,8 +3277,557 @@
   },
   "revue_contradictoire": {
    "accord": true,
-   "note": "mêmes valeurs que philippe-economie_fiscalite-007 et philippe-logement-004 (moratoires sur les normes)"
+   "note": "mêmes valeurs que philippe-economie_fiscalite-007 et philippe-logement-004 : instaurer un moratoire suppose un acte, et la transposition des directives oblige à créer des normes"
   },
-  "date_analyse": "2026-12-28"
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lisnard-institutions_democratie-023",
+  "vehicule": {
+   "valeur": "referendum_art11",
+   "constat": "L'art. 11 permet au Président, sur proposition du Gouvernement ou des deux assemblées, de soumettre au référendum un projet de loi sur l'organisation des pouvoirs publics, des réformes de politique économique, sociale ou environnementale ou la ratification de certains traités ; une réforme hors de ces matières n'entre pas dans ce champ, que le candidat annonce par ailleurs vouloir élargir.",
+   "fondement": "Constitution, art. 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Art. 11 lu ; entretien relu : les réformes citées dans ce passage sont économiques, et l'élargissement de l'art. 11 est annoncé dans la réponse suivante.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure du référendum relève du droit national ; le contenu des réformes visées n'est pas précisé.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 11",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat complété (élargissement de l'art. 11 annoncé par ailleurs) ; valeurs maintenues : même traitement que glucksmann-institutions_democratie-011 et villepin-travail_retraites-001 ; attal-institutions_democratie-001 est « debattu » car une journée annuelle obligatoire suppose une révision"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lisnard-institutions_democratie-024",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "La mesure porte sur la révision de la Constitution : l'art. 89 prévoit un vote des deux assemblées en termes identiques puis un référendum ; le candidat envisage l'art. 11 si cette voie ne pouvait aboutir.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La procédure de révision relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "L'art. 89 fixe la procédure de révision ; le recours à l'art. 11 pour réviser la Constitution est débattu, et le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum.",
+   "fondement": "Constitution, art. 11 et 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm",
+   "archive_url": "https://web.archive.org/web/20261207201836/https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "révision par l'art. 89 en premier, art. 11 à titre subsidiaire : véhicule « révision », et obstacle « debattu » comme lepen-institutions_democratie-003, melenchon-institutions_democratie-001 et egger-institutions_democratie-001 ; dupont-aignan-institutions_democratie-002 ne recourt pas à l'art. 11 ; la précision affichée signale le recours à l'art. 11"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "La mesure a pour objet la révision de la Constitution, que le candidat annonce par référendum.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  },
+  "precision_affichage": "Le recours à l'article 11, envisagé seulement si la voie de l'article 89 ne pouvait aboutir, est débattu"
+ },
+ {
+  "proposition": "lisnard-institutions_democratie-025",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Établir une nouvelle constitution modifie la Constitution en vigueur, qui ne prévoit de procédure de révision qu'à l'art. 89 ; le dépôt d'un texte constituant en dehors des art. 89 et 11 n'y est pas prévu.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le choix d'une procédure constituante relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "La Constitution ne prévoit pas le dépôt d'un texte constituant ; le candidat s'appuie sur la proposition d'un juriste, et le Conseil constitutionnel, incompétent pour contrôler une loi adoptée par référendum, n'a pas examiné cette voie.",
+   "fondement": "Constitution, art. 89 ; décision n° 62-20 DC du 6 novembre 1962",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm",
+   "archive_url": "https://web.archive.org/web/20261207201836/https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même traitement que mlekuz-institutions_democratie-001, qui envisage aussi une voie hors des art. 89 et 11 : véhicule « révision », obstacle « debattu », annonce « oui »"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le candidat présente ce texte comme une nouvelle Constitution.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "lisnard-institutions_democratie-026",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "Le Préambule de 1958 renvoie à celui de 1946, auquel le Conseil constitutionnel se réfère ; le retirer des normes de référence ou interdire au Conseil de s'y référer suppose une révision.",
+   "fondement": "Constitution, Préambule et art. 89 ; décision n° 71-44 DC du 16 juillet 1971",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La définition des normes de référence du contrôle de constitutionnalité relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 2",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "justification de l'annonce précisée ; valeurs maintenues : même véhicule et même obstacle que retailleau-institutions_democratie-011 (bloc de constitutionnalité) ; annonce « oui », et non « partiel » comme lisnard-institutions_democratie-016, car la mesure porte sur le Préambule lui-même"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "Le candidat présente ces deux options comme d'autres voies que l'inscription d'une charte dans le Préambule, en réponse à une question sur la réforme de ce texte, dans un entretien où il annonce réviser la Constitution.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "lisnard-institutions_democratie-028",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "L'implantation de services d'un ministère relève de l'organisation du Gouvernement, avec les crédits immobiliers correspondants en loi de finances.",
+   "fondement": "Constitution, art. 21 et 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'implantation des administrations relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 21",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même véhicule que lisnard-institutions_democratie-020 (réunion du Gouvernement en un même lieu)"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lisnard-securite_justice-012",
+  "vehicule": {
+   "valeur": "aucun_texte",
+   "constat": "La loi en vigueur interdit dans l'espace public les tenues destinées à dissimuler le visage ; elle n'interdit pas un voile laissant le visage découvert. Aucun texte n'est à adopter pour les femmes visées par la mesure.",
+   "fondement": "Loi n° 2010-1192 du 11 octobre 2010, art. 1er",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000022912213",
+   "archive_url": "https://web.archive.org/web/20250113192909/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000022912213",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La mesure maintient une règle de droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, Préambule ; loi n° 2010-1192, art. 1er",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000022912213",
+   "archive_url": "https://web.archive.org/web/20250113192909/https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000022912213",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "la mesure écarte une interdiction que la loi ne prévoit pas ; l'interdiction proposée pour les mineures (lisnard-securite_justice-009) ne change pas la règle applicable aux femmes majeures"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lisnard-securite_justice-013",
+  "vehicule": {
+   "valeur": "aucun_texte",
+   "constat": "La loi organique en vigueur garantit le droit syndical aux magistrats : aucun texte n'est à adopter.",
+   "fondement": "Ordonnance n° 58-1270 du 22 décembre 1958, art. 10-1",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048438982",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le statut des magistrats relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Préambule de 1946, al. 6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946",
+   "archive_url": "https://web.archive.org/web/20261006141708/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "le droit syndical des magistrats est déjà garanti ; l'interdiction d'un syndicat désigné (lisnard-securite_justice-007) ne modifie pas cette règle ; philippe-securite_justice-006, qui la supprime, reste en loi organique"
+  },
+  "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lisnard-immigration-011",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "La mesure porte sur l'art. 55, qui donne aux traités une autorité supérieure à celle des lois : la modifier suppose une révision.",
+   "fondement": "Constitution, art. 55 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "incompatible_en_l_etat",
+   "constat": "L'asile et l'immigration relèvent en partie de politiques de l'Union, et selon la Cour de justice le droit né du traité ne peut se voir opposer un texte interne.",
+   "fondement": "CJUE, 15 juillet 1964, Costa/ENEL, 6/64 ; TFUE, art. 78 et 79",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:61964CJ0006",
+   "archive_url": "https://web.archive.org/web/20261023002007/https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:61964CJ0006",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "debattu",
+   "constat": "Le Conseil constitutionnel se déclare incompétent pour statuer sur une révision ; il a aussi jugé que la transposition d'une directive ne saurait aller à l'encontre de l'identité constitutionnelle de la France, et l'effet d'une clause de primauté sur les traités n'a pas été jugé.",
+   "fondement": "Constitution, art. 88-1 et 89 ; décision n° 2006-540 DC du 27 juillet 2006, cons. 19",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2006/2006540DC.htm",
+   "archive_url": "https://web.archive.org/web/20260328184209/https://www.conseil-constitutionnel.fr/decision/2006/2006540DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "mêmes valeurs que lisnard-immigration-007, retailleau-institutions_democratie-004 et lepen-europe_international_defense-007 (primauté d'une règle nationale sur les traités)"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "La mesure a pour objet l'article 55 de la Constitution.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "proposition": "lisnard-europe_international_defense-011",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Aucun texte national n'est en cause : la censure est un vote du Parlement européen, à la majorité des deux tiers des suffrages exprimés et à la majorité de ses membres.",
+   "fondement": "TFUE, art. 234",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E234",
+   "archive_url": "https://web.archive.org/web/20240521205238/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex:12016E234",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Les traités prévoient la censure de la Commission en tant que collège : si elle est adoptée, tous ses membres démissionnent, et non la seule présidente.",
+   "fondement": "TUE, art. 17, § 8 ; TFUE, art. 234",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E234",
+   "archive_url": "https://web.archive.org/web/20240521205238/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex:12016E234",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 88-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Texte cité lu.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "véhicule « indetermine » faute de valeur pour un vote du Parlement européen ; l'étiquette « Pas assez précis » ne décrit pas exactement ce cas, le texte applicable étant identifié"
+  },
+  "date_analyse": "2026-12-29"
  }
 ]

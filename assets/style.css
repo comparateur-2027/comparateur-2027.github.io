@@ -179,6 +179,7 @@ footer p + .liens-legaux { margin-top: .8rem; }
 
 /* Réponse juridique : un signe et des mots, jamais la couleur seule */
 .signe { display: inline-flex; align-items: center; justify-content: center; width: 1.65rem; height: 1.65rem; border-radius: 50%; font: 700 .95rem/1 system-ui, sans-serif; flex: none; }
+.s-maintien { background: #e3ead9; color: #2f4a2a; }
 .s-simple { background: #fffdf8; color: #33475b; box-shadow: inset 0 0 0 1.5px #7d8a96; }
 .s-imprecis { background: #dcd6c8; color: #3d3a33; }
 .s-debat { background: #bcd0e6; color: #1b2a4a; }
@@ -341,7 +342,7 @@ span.src-titre { display: block; }
   .avec-rep .ligne { flex-wrap: wrap; position: relative; gap: .5rem 1rem; padding-right: 2rem; }
   .avec-rep .ph { flex: 1 0 100%; }
   .avec-rep .croix { position: absolute; right: 0; top: .8rem; }
-  .rep { width: auto; }
+  .rep { width: auto; flex: 0 1 auto; max-width: 100%; }
   .tuiles a { font-size: 1.12rem; padding: .7rem 0; }
   .appel-comparer .bouton { width: 100%; text-align: center; }
 }

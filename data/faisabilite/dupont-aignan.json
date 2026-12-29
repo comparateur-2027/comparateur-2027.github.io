@@ -183,28 +183,28 @@
     "proposition": "dupont-aignan-economie_fiscalite-005",
     "vehicule": {
       "valeur": "indetermine",
-      "constat": "Engagement de ne pas adopter de nouveaux prélèvements ni de nouvelles normes pour une catégorie d'entreprises ; aucun texte à adopter n'est identifié.",
-      "fondement": "Sans objet",
-      "source_url": null,
-      "archive_url": null,
-      "source_consultee": null,
+      "constat": "Ne pas créer de taxe ne demande aucun texte, mais l'engagement vise aussi toute norme, qui peut venir de la loi, du règlement ou de la transposition de directives : le texte en cause dépend des normes visées.",
+      "fondement": "Constitution, art. 34, 37 et 88-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "https://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
       "confirmation": {
-        "verdict": "sans_source",
-        "note": null,
-        "date": "2026-12-22"
+        "verdict": "corrige_revue",
+        "note": "Constitution, art. 34, 37 et 88-1 lus.",
+        "date": "2026-12-29"
       }
     },
     "droit_ue": {
-      "valeur": "sans_objet",
-      "constat": "Engagement de ne pas légiférer ; aucun texte de l'Union directement applicable n'a été identifié.",
-      "fondement": "Sans objet",
-      "source_url": null,
-      "archive_url": null,
-      "source_consultee": null,
+      "valeur": "indetermine",
+      "constat": "Le Conseil constitutionnel voit dans la transposition des directives une exigence constitutionnelle ; ne créer aucune norme supplémentaire suppose de réserver les textes issus du droit de l'Union, ce que la source ne précise pas.",
+      "fondement": "Constitution, art. 88-1 ; décision n° 2004-496 DC, cons. 7",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2004/2004496DC.htm",
+      "archive_url": "https://web.archive.org/web/20250827120034/https://www.conseil-constitutionnel.fr/decision/2004/2004496DC.htm",
+      "source_consultee": true,
       "confirmation": {
-        "verdict": "sans_source",
-        "note": null,
-        "date": "2026-12-22"
+        "verdict": "corrige_revue",
+        "note": "Décision n° 2004-496 DC, cons. 7 lu. Même traitement que philippe-economie_fiscalite-007. Valeur : sans_objet → indetermine.",
+        "date": "2026-12-29"
       }
     },
     "obstacle_constitutionnel": {
@@ -234,10 +234,10 @@
       }
     },
     "revue_contradictoire": {
-      "accord": true,
-      "note": null
+      "accord": false,
+      "note": "droit européen passé de « Pas concerné » à « Cela dépend de détails non précisés » : même réponse que philippe-economie_fiscalite-007 et lisnard-economie_fiscalite-009, l'engagement portant sur toute norme ; véhicule maintenu, constat précisé"
     },
-    "date_analyse": "2026-12-22"
+    "date_analyse": "2026-12-29"
   },
   {
     "proposition": "dupont-aignan-economie_fiscalite-006",
@@ -557,15 +557,15 @@
     "proposition": "dupont-aignan-travail_retraites-005",
     "vehicule": {
       "valeur": "loi_ordinaire",
-      "constat": "L'âge légal de départ à la retraite est fixé par la loi (sécurité sociale), y compris par une loi de financement de la sécurité sociale.",
-      "fondement": "Constitution, art. 34 et 47-1",
-      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
-      "archive_url": "http://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "constat": "La loi fixe l'âge de 62 ans et 9 mois pour les assurés nés entre le 1er janvier 1963 et le 31 mars 1965, puis le relève par étapes jusqu'à 64 ans pour ceux nés à compter de 1969 ; le maintenir pour tous suppose de modifier la loi, y compris par une loi de financement de la sécurité sociale.",
+      "fondement": "Code de la sécurité sociale, art. L. 161-17-2 ; Constitution, art. 34 et 47-1",
+      "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280889",
+      "archive_url": null,
       "source_consultee": true,
       "confirmation": {
-        "verdict": "confirme",
-        "note": "Texte lu : Constitution, art. 34 (domaine de la loi), art. 47-1 (lois de financement de la sécurité sociale). Cohérent avec le constat.",
-        "date": "2026-12-22"
+        "verdict": "corrige_revue",
+        "note": "Code de la sécurité sociale, art. L. 161-17-2 lu (OpenLegi), rédaction en vigueur depuis le 31 décembre 2025.",
+        "date": "2026-12-29"
       }
     },
     "droit_ue": {
@@ -608,10 +608,10 @@
       }
     },
     "revue_contradictoire": {
-      "accord": true,
-      "note": null
+      "accord": false,
+      "note": "loi maintenue, constat complété : le droit en vigueur prévoit un relèvement ultérieur jusqu'à 64 ans, que la mesure devrait empêcher"
     },
-    "date_analyse": "2026-12-22"
+    "date_analyse": "2026-12-29"
   },
   {
     "proposition": "dupont-aignan-travail_retraites-006",
@@ -4078,16 +4078,16 @@
   {
     "proposition": "dupont-aignan-autres_sujets-001",
     "vehicule": {
-      "valeur": "loi_ordinaire",
+      "valeur": "aucun_texte",
       "constat": "La loi déclare déjà nulle toute convention portant sur la gestation pour le compte d'autrui ; la mesure maintient cette règle, dont la modification relèverait de la loi.",
       "fondement": "Code civil, art. 16-7 ; Constitution, art. 34",
-      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
-      "archive_url": "http://web.archive.org/web/20261215054730/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419302",
+      "archive_url": null,
       "source_consultee": true,
       "confirmation": {
         "verdict": "corrige_revue",
-        "note": "Code civil, art. 16-7 lu (OpenLegi) : l'état du droit n'était pas indiqué. Valeur « loi_ordinaire » maintenue.",
-        "date": "2026-12-23"
+        "note": "Code civil, art. 16-7 lu (OpenLegi) : toute convention portant sur la gestation pour le compte d'autrui est nulle. Valeur : loi_ordinaire → aucun_texte.",
+        "date": "2026-12-29"
       }
     },
     "droit_ue": {
@@ -4130,10 +4130,10 @@
       }
     },
     "revue_contradictoire": {
-      "accord": false,
-      "note": "état du droit ajouté (code civil, art. 16-7, lu) ; droit de l'Union passé de sans_objet à compatible, la directive 2024/1712 (considérant 6, lu) réservant les règles nationales"
+      "accord": true,
+      "note": "réponse passée de « Une loi » à « Aucun : la règle existe déjà » : le code civil prévoit déjà la nullité de ces conventions"
     },
-    "date_analyse": "2026-12-22"
+    "date_analyse": "2026-12-29"
   },
   {
     "proposition": "dupont-aignan-autres_sujets-002",

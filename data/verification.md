@@ -79,6 +79,34 @@ Vérificateur distinct des relecteurs. Périmètre : les 103 entrées ajoutées 
 - Cas limites à trancher : les maintiens ajoutés (bicamérisme et nominations chez Retailleau, révocation chez Le Pen, Charte de l'environnement chez Philippe) ; le bicamérisme chez Philippe, non ajouté faute de débat dans son entretien ; retailleau-institutions_democratie-011 (charte) recoupe en partie retailleau-securite_justice-001.
 - Suite donnée par le coordinateur : le rattachement de `lepen-economie_fiscalite-002` à cet entretien est retiré, car seul l'intervieweur y parle de la règle d'or.
 
+## Seconde lecture : Mélenchon et Lisnard
+
+Périmètre : les 10 et 19 entrées ajoutées à la seconde lecture des entretiens des 21/12 et 28/12, les deux entretiens relus en entier, même barre que ci-dessus. Les 14 et 31 entrées du 28/12 ont été regardées sans être modifiées. Aucune recherche web.
+
+| Candidat | Relues | Conformes | Corrigées | Supprimées | Ajoutées | Gardées (`verifie: true`) |
+|---|---|---|---|---|---|---|
+| melenchon | 10 | 9 | 0 | 1 | 0 | 9 |
+| lisnard | 19 | 16 | 3 | 0 | 3 | 22 |
+| **Total** | **29** | **25** | **3** | **1** | **3** | **31** |
+
+| Entrée | Décision et raison |
+|---|---|
+| melenchon-institutions_democratie-024 | Supprimée : « envoyer la troupe » est un argument à l'appui de institutions_democratie-011 (déjà rattachée à cet entretien), aucun envoi de troupe n'étant débattu |
+| lisnard-institutions_democratie-029 | Corrigée : une seule proposition (le contenu de la loi ; « voter moins de lois » en est la conséquence) |
+| lisnard-institutions_democratie-031 | Corrigée : retrait de la clause générale sur la « liberté d'action locale » |
+| lisnard-securite_justice-012 | Corrigée : la réponse porte sur la rue (question posée), précision ajoutée |
+| lisnard-institutions_democratie-033 | Ajoutée : outils de la Constitution, dont le 49.3 (même sort que Le Pen et Retailleau ; écartée à tort à la seconde lecture) |
+| lisnard-economie_fiscalite-011 | Ajoutée : infrastructures pour la ruralité et les outre-mer (même sort que Philippe) |
+| lisnard-europe_international_defense-012 | Ajoutée : droit international et intérêts nationaux (même sort que Philippe et Retailleau) |
+
+Entrées publiées signalées, non modifiées :
+- lisnard-agriculture-006 : principe de précaution dans la Charte de l'environnement classé en `agriculture` ; la Charte est en `ecologie_energie` chez Philippe. Thème à aligner.
+- lisnard-immigration-008 : la clause « qui permet les centres de retour » est un commentaire ; texte proposé : « Appliquer pleinement le nouveau règlement européen « retour ». »
+- lisnard-institutions_democratie-004 : compatible avec l'entretien mais nettement moins précise que lui (sa source est le meeting du 13/12). Texte proposé : « Élargir le champ de l'article 11 de la Constitution pour que toute disposition législative ordinaire puisse être soumise au référendum. » (source à remplacer alors par l'entretien).
+- Mélenchon : aucune entrée du 28/12 à supprimer ni à reformuler.
+
+`data/programmes.json` non touché : à reconstruire.
+
 ---
 
 # Vérification du 2026-12-28
