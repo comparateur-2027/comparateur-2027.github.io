@@ -3829,5 +3829,69 @@
    "note": "véhicule « indetermine » faute de valeur pour un vote du Parlement européen ; l'étiquette « Pas assez précis » ne décrit pas exactement ce cas, le texte applicable étant identifié"
   },
   "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lisnard-institutions_democratie-004",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "La mesure a pour objet même de modifier l'art. 11 de la Constitution, dont la rédaction actuelle ne permet pas de soumettre au référendum toute disposition législative ordinaire.",
+   "fondement": "Constitution, art. 11 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "https://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 11 et 89 lus sur le texte en vigueur.",
+    "date": "2026-12-29"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Le champ du référendum relève du droit national.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune limite autre que celles de l'art. 89 n'a été identifiée ; le Conseil constitutionnel se déclare incompétent pour statuer sur une révision de la Constitution.",
+   "fondement": "Constitution, art. 89 ; décision n° 2003-469 DC du 26 mars 2003, cons. 1 à 3",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "archive_url": "https://web.archive.org/web/20261017124204/https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 1 à 3 lus : le Conseil n'a pas compétence pour statuer sur une révision constitutionnelle.",
+    "date": "2026-12-29"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même qualification que retailleau-institutions_democratie-001 ; la voie de l'art. 11 pour réviser, envisagée à titre subsidiaire dans l'entretien, est analysée dans lisnard-institutions_democratie-024"
+  },
+  "date_analyse": "2026-12-29",
+  "annonce": {
+   "valeur": "oui",
+   "justification": "La mesure a pour objet un article de la Constitution : « J'élargirai le champ de l'article 11 » ; interrogé sur le changement de la Constitution que cela implique, le candidat répond qu'il la révisera par référendum.",
+   "source_lue": true,
+   "date": "2026-12-29"
+  }
  }
 ]

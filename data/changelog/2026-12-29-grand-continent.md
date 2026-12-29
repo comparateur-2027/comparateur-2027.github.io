@@ -2,7 +2,7 @@
 
 La revue Le Grand Continent a publié un long entretien avec six candidats. Ils avaient été exploités inégalement. Les six ont été relus en entier, avec la même consigne : quatre d'abord, puis ceux de Jean-Luc Mélenchon et de David Lisnard, déjà lus le 28 décembre avec une autre consigne.
 
-2 044 propositions (1 916 auparavant) : 128 ajoutées, aucune retirée, aucun texte déjà publié modifié. 893 sont affichées et 1 151 en réserve.
+2 044 propositions (1 916 auparavant) : 128 ajoutées, aucune retirée, deux textes déjà publiés corrigés. 893 sont affichées et 1 151 en réserve.
 
 | Candidat | Déjà recensées | Ajoutées le 29 décembre | Total tiré de l'entretien |
 |---|---|---|---|
@@ -18,6 +18,13 @@ Ces totaux ne comptent pas les mesures déjà connues que le candidat a simpleme
 ## Vérification
 Un vérificateur distinct a relu les 103 ajouts proposés, avec la même barre pour les quatre candidats : 12 supprimés (généralités, hypothèses sans objet précis), 15 corrigés, 6 oublis ajoutés. Pour la seconde lecture de Mélenchon et de Lisnard : 29 ajouts proposés, 1 supprimé, 3 corrigés, 3 oublis ajoutés. Détail dans [`verification.md`](../verification.md).
 
+## Corrections de textes déjà publiés
+- lisnard-institutions_democratie-004 : la mesure exacte (élargir l'article 11 à toute disposition législative ordinaire) remplace l'idée générale rapportée par la presse. Elle passe d'orientation à mesure et reçoit son analyse juridique (« Constitution ou droit européen en jeu : c'est annoncé »).
+- lisnard-immigration-008 : la fin de phrase dit ce que le candidat veut appliquer, au lieu de décrire le règlement.
+- lisnard-agriculture-006 : thème vérifié et conservé, car la même mesure de Bruno Retailleau est classée en Agriculture.
+
+Voir [`corrections.md`](../corrections.md).
+
 ## Règle de sélection provisoire
 Quand le programme d'un candidat n'est pas publié, un départage est ajouté : à nombre d'interventions égal, les mesures précises passent avant les orientations générales, puis la formulation la plus récente. Auparavant, une intention générale récente pouvait remplacer une mesure précise plus ancienne. La règle vaut pour tous les candidats en sélection provisoire (Glucksmann, Le Pen, Lisnard, Retailleau). Elle ne change rien pour les autres.
 
@@ -32,7 +39,7 @@ Quand le programme d'un candidat n'est pas publié, un départage est ajouté : 
 Les propositions qui sortent restent consultables.
 
 ## Analyse juridique
-44 nouvelles mesures analysées, puis relues de façon contradictoire.
+45 mesures nouvelles ou précisées analysées, puis relues de façon contradictoire.
 
 Deux mesures passées à l'affichage le 28 décembre n'avaient pas d'analyse ; elles sont maintenant analysées et relues : dupont-aignan-economie_fiscalite-013 (« Pas assez précis ») et mikolajczak-institutions_democratie-008 (« Constitution ou droit européen en jeu : ce n'est pas annoncé »).
 
@@ -49,6 +56,5 @@ Mesures déjà analysées dont la réponse change :
 Sur téléphone, la page Faisabilité juridique ne déborde plus en largeur.
 
 ## Points en attente
-- Trois textes déjà publiés de David Lisnard pourraient être améliorés : institutions_democratie-004 (moins précis que l'entretien), agriculture-006 (thème à comparer avec Philippe et Retailleau), immigration-008 (commentaire à retirer).
 - Quelques textes de Légifrance n'ont pas de copie archivée.
 - L'avis demandé à la Cour de justice sur l'adhésion de l'Union à la Convention européenne des droits de l'homme (avis 1/25) n'est pas rendu ; il pourra changer l'analyse de lepen-europe_international_defense-008.
