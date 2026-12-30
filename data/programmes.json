@@ -39487,8 +39487,8 @@
       "date": "2026-11-12",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-economie_fiscalite-004",
@@ -39507,8 +39507,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-economie_fiscalite-005",
@@ -39527,8 +39527,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-economie_fiscalite-006",
@@ -39549,8 +39549,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-travail_retraites-001",
@@ -39569,8 +39569,8 @@
       "date": "2026-10-15",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-travail_retraites-002",
@@ -39596,8 +39596,8 @@
         }
       ],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-travail_retraites-003",
@@ -39618,8 +39618,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-travail_retraites-004",
@@ -39638,8 +39638,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-travail_retraites-005",
@@ -39658,8 +39658,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-travail_retraites-006",
@@ -39680,8 +39680,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-pouvoir_achat-001",
@@ -40240,8 +40240,8 @@
       "date": "2026-11-30",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-ecologie_energie-001",
@@ -40345,8 +40345,8 @@
       "date": "2026-09-22",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-ecologie_energie-006",
@@ -40385,8 +40385,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-logement-002",
@@ -40447,8 +40447,8 @@
       "date": "2026-09-12",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-logement-005",
@@ -40469,8 +40469,8 @@
       "date": "2026-09-24",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-logement-006",
@@ -40491,8 +40491,8 @@
       "date": "2026-09-12",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-logement-007",
@@ -40511,8 +40511,8 @@
       "date": "2026-09-12",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-logement-008",
@@ -40638,8 +40638,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-agriculture-006",
@@ -40660,8 +40660,8 @@
       "date": "2026-09-12",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-europe_international_defense-001",
@@ -40829,8 +40829,8 @@
       "date": "2026-09-22",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-institutions_democratie-004",
@@ -40891,8 +40891,8 @@
       "date": "2026-12-14",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-education-007",
@@ -40931,8 +40931,8 @@
       "date": "2026-12-15",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-immigration-007",
@@ -40993,8 +40993,8 @@
       "date": "2026-11-30",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-ecologie_energie-007",
@@ -41327,8 +41327,8 @@
       "date": "2026-12-14",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-economie_fiscalite-010",
@@ -41452,8 +41452,8 @@
       "date": "2026-09-24",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-education-008",
@@ -41576,8 +41576,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-economie_fiscalite-011",
@@ -41596,8 +41596,8 @@
       "date": "2026-09-24",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-economie_fiscalite-012",
@@ -41618,8 +41618,8 @@
       "date": "2026-09-24",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-education-013",
@@ -41705,8 +41705,8 @@
       "date": "2026-09-24",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-education-016",
@@ -41749,8 +41749,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-economie_fiscalite-013",
@@ -42005,8 +42005,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-logement-010",
@@ -42025,8 +42025,8 @@
       "date": "2026-09-11",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-logement-011",
@@ -42047,8 +42047,8 @@
       "date": "2026-09-12",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-economie_fiscalite-019",
@@ -42114,8 +42114,8 @@
       "date": "2026-09-12",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-logement-013",
@@ -42380,8 +42380,8 @@
       "archive_note": "archive.org ne répondait pas le 30 décembre 2026 ; nouvel essai prévu",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-economie_fiscalite-020",
@@ -42536,8 +42536,8 @@
       "archive_note": "archive.org ne répondait pas le 30 décembre 2026 ; nouvel essai prévu",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-economie_fiscalite-024",
@@ -42559,8 +42559,8 @@
       "archive_note": "archive.org ne répondait pas le 30 décembre 2026 ; nouvel essai prévu",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-autres_sujets-004",
@@ -42654,8 +42654,8 @@
         }
       ],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-travail_retraites-012",
@@ -42681,8 +42681,8 @@
         }
       ],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-travail_retraites-013",
@@ -42743,8 +42743,8 @@
       "archive_note": "archive.org ne répondait pas le 30 décembre 2026 ; nouvel essai prévu",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-economie_fiscalite-026",
@@ -42765,8 +42765,8 @@
       "archive_note": "archive.org ne répondait pas le 30 décembre 2026 ; nouvel essai prévu",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "selection_provisoire"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "retailleau-economie_fiscalite-027",
@@ -42806,9 +42806,9 @@
       "archive_url": null,
       "archive_note": "archive.org ne répondait pas le 30 décembre 2026 ; nouvel essai prévu",
       "historique": [],
-      "verifie": false,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "verifie": true,
+      "selection": "retenue",
+      "motif_selection": "selection_provisoire"
     },
     {
       "id": "retailleau-immigration-013",
