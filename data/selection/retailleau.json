@@ -23,11 +23,6 @@
    "intervention": "Déplacement à Nanterre : plan « état d'urgence anti-trafics », 23/04/2026",
    "url": "https://www.lagazettefrance.fr/article/presidentielle-retailleau-lr-veut-boucler-les-quartiers-du-narcotrafic"
   },
-  "R-PLAN": {
-   "date": "2026-10-12",
-   "intervention": "Présentation du plan de redressement des finances publiques, 12/10/2026",
-   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu"
-  },
   "R-FIGARO": {
    "date": "2026-09-03",
    "intervention": "Entretien au Figaro rapporté le 03/09/2026 (réforme constitutionnelle)",
@@ -63,15 +58,55 @@
    "intervention": "La Gazette France (dépêche AFP) – « Aide à mourir : le Sénat s'oppose à nouveau, Retailleau veut un référendum »",
    "url": "https://www.lagazettefrance.fr/article/aide-a-mourir-le-senat-s-oppose-a-nouveau-retailleau-veut-un-referendum"
   },
-  "2026-11-16 https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle": {
-   "date": "2026-11-16",
-   "intervention": "Public Sénat – « Aide à l'Ukraine : que proposent les candidats à la présidentielle ? » (propos tenus sur BFMTV)",
-   "url": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
-  },
   "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/": {
    "date": "2026-12-14",
    "intervention": "Le Grand Continent – entretien avec Bruno Retailleau (série « Doctrines françaises »)",
    "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+  },
+  "R-SUDRADIO": {
+   "date": "2026-05-13",
+   "intervention": "Entretien Sud Radio du 13/05/2026",
+   "url": "https://www.sudradio.fr/linvite-politique/brunoretailleau-avec-lalgerie-rien-nest-regle"
+  },
+  "R-MEDEF": {
+   "date": "2026-08-27",
+   "intervention": "Débat devant le Medef (université d'été), 27/08/2026",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670"
+  },
+  "R-ECOLE": {
+   "date": "2026-08-31",
+   "intervention": "Présentation du projet pour l'école, Boulogne-Billancourt, 31/08/2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux"
+  },
+  "R-RTL": {
+   "date": "2026-09-02",
+   "intervention": "Interview RTL sur les internats disciplinaires (rapportée par Sud Radio le 02/09/2026)",
+   "url": "https://www.sudradio.fr/politique/cest-quoi-ces-internats-disciplinaires-que-propose-retailleau-pour-les-eleves-violents-et-harceleurs"
+  },
+  "R-LCI-RETRAITES": {
+   "date": "2026-09-22",
+   "intervention": "Interview LCI sur les retraites, 22/09/2026",
+   "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
+  },
+  "R-RADIOFRANCE": {
+   "date": "2026-11-12",
+   "intervention": "Journée Radio France sur les services publics, 12/11/2026",
+   "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+  },
+  "R-LCI-DEBAT": {
+   "date": "2026-11-16",
+   "intervention": "Débat à cinq sur LCI, 16/11/2026",
+   "url": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci"
+  },
+  "R-APP": {
+   "date": "2026-12-07",
+   "intervention": "Grand oral de l'Association de la presse présidentielle, 07/12/2026",
+   "url": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee"
+  },
+  "R-ACTEURS": {
+   "date": "2026-12-16",
+   "intervention": "Entretien à Acteurs publics, publié le 16/12/2026",
+   "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/"
   }
  },
  "themes": {
@@ -97,7 +132,9 @@
     "id": "retailleau-economie_fiscalite-003",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-RADIOFRANCE",
+     "R-ACTEURS"
     ],
     "position": 117
    },
@@ -129,7 +166,8 @@
     "id": "retailleau-economie_fiscalite-007",
     "base": "annonce",
     "interventions": [
-     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+     "R-MEDEF"
     ],
     "position": 7
    },
@@ -169,7 +207,8 @@
     "id": "retailleau-economie_fiscalite-012",
     "base": "aucune",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-JA"
     ],
     "position": 32
    },
@@ -265,7 +304,9 @@
     "id": "retailleau-economie_fiscalite-024",
     "base": "aucune",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-RADIOFRANCE",
+     "R-ACTEURS"
     ],
     "position": 101
    },
@@ -299,7 +340,8 @@
     "id": "retailleau-travail_retraites-001",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-LCI-RETRAITES"
     ],
     "position": 107
    },
@@ -307,7 +349,9 @@
     "id": "retailleau-travail_retraites-002",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-LCI-RETRAITES",
+     "R-LCI-DEBAT"
     ],
     "position": 112
    },
@@ -315,7 +359,9 @@
     "id": "retailleau-travail_retraites-003",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-MEETING",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
     ],
     "position": 27
    },
@@ -339,7 +385,9 @@
     "id": "retailleau-travail_retraites-006",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants",
+     "R-ACTEURS"
     ],
     "position": 24
    },
@@ -379,7 +427,8 @@
     "id": "retailleau-travail_retraites-011",
     "base": "aucune",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-LCI-RETRAITES"
     ],
     "position": 109
    },
@@ -413,7 +462,8 @@
     "id": "retailleau-pouvoir_achat-001",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
     ],
     "position": 23
    },
@@ -487,7 +537,8 @@
     "id": "retailleau-sante-004",
     "base": "annonce",
     "interventions": [
-     "2026-05-12 https://www.lagazettefrance.fr/article/aide-a-mourir-le-senat-s-oppose-a-nouveau-retailleau-veut-un-referendum"
+     "2026-05-12 https://www.lagazettefrance.fr/article/aide-a-mourir-le-senat-s-oppose-a-nouveau-retailleau-veut-un-referendum",
+     "R-SUDRADIO"
     ],
     "position": 4
    }
@@ -498,7 +549,9 @@
     "base": "annonce",
     "interventions": [
      "R-PROG",
-     "R-BFM"
+     "R-BFM",
+     "R-ECOLE",
+     "R-RADIOFRANCE"
     ],
     "position": 17
    },
@@ -532,7 +585,8 @@
     "id": "retailleau-education-002",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-ECOLE"
     ],
     "position": 14
    },
@@ -540,7 +594,8 @@
     "id": "retailleau-education-003",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-ECOLE"
     ],
     "position": 15
    },
@@ -548,7 +603,8 @@
     "id": "retailleau-education-006",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-RTL"
     ],
     "position": 20
    },
@@ -776,7 +832,8 @@
     "id": "retailleau-securite_justice-003",
     "base": "annonce",
     "interventions": [
-     "R-NANTERRE"
+     "R-NANTERRE",
+     "R-SUDRADIO"
     ],
     "position": 7
    },
@@ -826,8 +883,7 @@
     "id": "retailleau-immigration-003",
     "base": "annonce",
     "interventions": [
-     "R-PROG",
-     "R-PLAN"
+     "R-PROG"
     ],
     "position": 10
    },
@@ -1014,7 +1070,8 @@
     "id": "retailleau-ecologie_energie-003",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
     ],
     "position": 85
    },
@@ -1022,7 +1079,8 @@
     "id": "retailleau-ecologie_energie-007",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
     ],
     "position": 85
    },
@@ -1136,7 +1194,8 @@
     "id": "retailleau-logement-005",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
     ],
     "position": 73
    },
@@ -1144,7 +1203,8 @@
     "id": "retailleau-logement-006",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
     ],
     "position": 64
    },
@@ -1176,7 +1236,8 @@
     "id": "retailleau-logement-010",
     "base": "aucune",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
     ],
     "position": 61
    },
@@ -1184,7 +1245,8 @@
     "id": "retailleau-logement-011",
     "base": "aucune",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "2026-09-15 https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants"
     ],
     "position": 62
    },
@@ -1208,7 +1270,8 @@
     "id": "retailleau-logement-014",
     "base": "aucune",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-LCI-DEBAT"
     ],
     "position": 71
    },
@@ -1332,7 +1395,7 @@
     "id": "retailleau-europe_international_defense-002",
     "base": "annonce",
     "interventions": [
-     "2026-11-16 https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+     "R-BFM"
     ],
     "position": 2
    },
@@ -1375,7 +1438,11 @@
     "base": "annonce",
     "interventions": [
      "R-PROG",
-     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+     "R-SUDRADIO",
+     "R-MEETING",
+     "R-FIGARO",
+     "R-ACTEURS"
     ],
     "position": 1
    },
@@ -1384,7 +1451,8 @@
     "base": "annonce",
     "interventions": [
      "R-PROG",
-     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+     "R-FIGARO"
     ],
     "position": 2
    },
@@ -1392,7 +1460,8 @@
     "id": "retailleau-institutions_democratie-003",
     "base": "annonce",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-FIGARO"
     ],
     "position": 12
    },
@@ -1401,7 +1470,8 @@
     "base": "annonce",
     "interventions": [
      "R-PROG",
-     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+     "R-FIGARO"
     ],
     "position": 3
    },
@@ -1410,7 +1480,8 @@
     "base": "annonce",
     "interventions": [
      "R-PROG",
-     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+     "R-ACTEURS"
     ],
     "position": 6
    },
@@ -1418,7 +1489,8 @@
     "id": "retailleau-institutions_democratie-006",
     "base": "annonce",
     "interventions": [
-     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+     "R-FIGARO"
     ],
     "position": 6
    },
@@ -1442,7 +1514,8 @@
     "id": "retailleau-institutions_democratie-009",
     "base": "annonce",
     "interventions": [
-     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+     "R-APP"
     ],
     "position": 9
    },
@@ -1459,7 +1532,8 @@
     "id": "retailleau-institutions_democratie-011",
     "base": "annonce",
     "interventions": [
-     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+     "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+     "R-FIGARO"
     ],
     "position": 11
    },
@@ -1523,7 +1597,9 @@
     "id": "retailleau-institutions_democratie-019",
     "base": "aucune",
     "interventions": [
-     "R-PROG"
+     "R-PROG",
+     "R-JA",
+     "R-SPACE"
     ],
     "position": 50
    },

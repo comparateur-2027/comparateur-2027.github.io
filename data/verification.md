@@ -141,6 +141,17 @@ Contrôles par script : JSON lisibles, identifiants uniques, inscrits dans la s�
 4. immigration-003 : dix ans maintenus pour le minimum vieillesse (n°121).
 - Sans effet notable sur le sens : immigration-001, travail_retraites-001, economie_fiscalite-001 et 003, logement-005, europe_international_defense-005.
 
+## Prises de parole de Bruno Retailleau
+
+Contrôle indépendant des 58 rattachements ajoutés le 30/12, sources relues.
+
+- Confirmés : 42.
+- Retirés (16) : 15 issus du livret agricole du 24/02 (document du parti, non signé de lui ; seul agriculture-003, antérieur, reste sur ses propos rapportés) ; travail_retraites-002 au 27/08 (synthèse collective du journaliste, pas ses paroles).
+- Autres corrections : R-PLAN (12/10), compris dans R-PROG, retiré d'immigration-003 ; la clé du 16/11 et R-BFM, même passage BFMTV, sont réunies sous R-BFM (03/11).
+- Sondage (15/09, 03/09, 22/09) : aucun oubli évident, aucun ajout.
+- Total : 21 prises de parole, 244 rattachements.
+- À noter : institutions_democratie-001 au 13/05 est une formulation plus étroite (référendum sur l'immigration et le pénal par l'article 11), conservée ; travail_retraites-011 au 22/09, borne d'exonération différente selon LCP (65 ans contre 63), conservé.
+
 ---
 # Vérification du 2026-12-29
 

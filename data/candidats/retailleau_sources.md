@@ -482,3 +482,120 @@ Règle de granularité (la même que pour les autres candidats, environ une entr
 - retailleau-logement-005 (n°50) : les bâtiments agricoles et leurs extensions sortiront définitivement du ZAN.
 - retailleau-logement-006 (n°77) : réduction d'impôt plafonnée à 400 euros, plus 400 euros par enfant mineur ; terrain, logement ou travaux ; résidence principale.
 - retailleau-europe_international_defense-005 (n°57) : clauses de réciprocité et contrôles appliqués en priorité aux produits agricoles.
+
+## Prises de parole, 2026-12-30
+
+### Liste dressée avant lecture des mesures
+Période : 12/02 au 30/12/2026. 24 requêtes WebSearch (par mois puis par type ; l'une refusée par le moteur), site avecretailleau.fr (presse, communiqués, direct, agenda) et articles déjà au journal.
+
+- 12/02 : déclaration de candidature (site, communiqué).
+- 12/02 : 20h de TF1 (Public Sénat).
+- 18/02 : tribune « cordon sanitaire » autour de LFI (site).
+- 19/02 : conférence de presse contre le bureaucratisme (site).
+- 24/02 : conférence de presse au Salon de l'agriculture (site ; R-SALON).
+- 01/03 : tribune sur la dissuasion nucléaire (site).
+- 21/04 : propos sur l'Espagne (LCP).
+- 23/04 : Nanterre (R-NANTERRE).
+- 12/05 : aide à mourir (dépêche AFP).
+- 13/05 : entretien Sud Radio.
+- 04/06 : Jeunes agriculteurs (R-JA).
+- 20/06 : meeting du Parc floral (R-MEETING).
+- 27/08 : débat devant le Medef (Public Sénat, LCP).
+- 28/08 : Foire de Châlons et primaire (La Gazette, LCP).
+- 31/08 : présentation du projet école à Boulogne-Billancourt (Public Sénat).
+- 02/09 : RTL, internats disciplinaires (Sud Radio).
+- 03/09 : entretien au Figaro (R-FIGARO).
+- 15/09 : conférence de presse pouvoir d'achat (Public Sénat).
+- 16/09 : interview franceinfo sur le budget (Public Sénat).
+- 17/09 : SPACE (R-SPACE).
+- 22/09 : LCI, retraites (LCP).
+- 12/10 : plan sur les finances publiques (R-PLAN).
+- 15/10 : proposition de débat à Édouard Philippe (LCP, La Gazette).
+- 03/11 : BFMTV (R-BFM).
+- 04/11 : article sur la relance de la primaire (La Gazette ; même passage BFMTV du 03/11).
+- 12/11 : journée Radio France sur les services publics (Public Sénat).
+- 16/11 : débat à cinq sur LCI (LCP).
+- 01/12 : déclarations après le dîner avec Philippe, Lisnard et Attal (Public Sénat).
+- 07/12 : grand oral de la presse présidentielle (Public Sénat, LCP).
+- 14/12 : entretien au Grand Continent.
+- 16/12 : entretien à Acteurs publics.
+- Déjà au journal : 17/10 FAQ du site (volet du programme), 16/11 article Public Sénat sur l'Ukraine (propos tenus sur BFMTV).
+
+### Comment a été compté
+- Même mesure, pas seulement même sujet. Une formulation moins détaillée du même acte compte ; un chiffre ou un nom différent ne compte pas (signalé).
+- « livret » : mots du livret « Réarmer notre agriculture », lu en entier (36 pages), que le compte rendu du site dit présenté à la conférence du 24/02. Livret LR, sans signature de Bruno Retailleau, rédigé avant la candidature ; rattachements à retirer si on ne retient que ses paroles rapportées.
+
+### Rattachements (mesure : mots qui le prouvent)
+**24/02, R-SALON** (livret) : agriculture-001 « inscrirons la notion d'intérêts fondamentaux de la Nation » ; -002 « révision constitutionnelle soumise au référendum » ; -004 « réautoriserons l'usage de certains néonicotinoïdes, dont l'acétamipride » ; -005 « le silence de l'administration vaudra acceptation » ; -006 « porter le forfait “petit agriculteur” de 1 250 € à 3 000 € » ; -007 « seuil de dégressivité de 52 à 100 hectares » ; -008 « réorienterons les financements publics (...) vers l'investissement productif » ; -009 « supprimerons toute subvention publique (...) l'agribashing » ; -010 « marchés alimentaires seront plus systématiquement allotis » ; -011 « date butoir au 31 décembre » ; economie_fiscalite-011 « 1 € de coût (...) compensé par 1 € de normes supprimées » (énoncé pour l'agriculture, « à l'instar » de toutes les normes) ; -012 « différé d'imposition automatique lors de la transmission des exploitations » ; institutions_democratie-019 « loi organique l'interdiction ferme de toute surtransposition » ; logement-005 « (ZAN) (...) sera supprimé » ; europe-005 « clauses de réciprocité dans tous les accords commerciaux ».
+
+**13/05, R-SUDRADIO** : sante-004 « Vous appelez à un référendum sur la fin de vie. “Oui” » ; securite_justice-003 « On bouclera un quartier » ; institutions_democratie-001 « dans l'article 11 (...) une politique migratoire et une politique pénale ».
+
+**04/06, R-JA** : economie_fiscalite-012 « l'impôt ne sera prélevé que lors de la cession ou liquidation » ; institutions_democratie-019 « à “inscrire dans une loi organique comme les Italiens” ».
+
+**20/06, R-MEETING** : travail_retraites-003 « plafonnement du total des prestations sociales à hauteur de 70 % » ; institutions_democratie-001 « étendant le champ du référendum par une réforme constitutionnelle de l'article 11 ».
+
+**27/08, R-MEDEF** : travail_retraites-002 « veulent introduire une dose de capitalisation » (attribution collective, nommée) ; economie_fiscalite-007 « sur ordonnance, une centaine de normes, les plus stupides ».
+
+**31/08, R-ECOLE** : education-002 « création de 1 000 établissements publics “libres” » ; -003 « revaloriser significativement les salaires des enseignants » ; -004 « examen d'entrée en sixième (...) les groupes de niveau ».
+
+**02/09, R-RTL** : education-006 « je crée des internats disciplinaires ».
+
+**03/09, R-FIGARO** : institutions_democratie-001 « référendum législatif puisse porter sur l'ensemble du domaine de la loi » ; -002 « permettre au peuple de “censurer la censure” » ; -003 « ramené à environ 2,5 millions » ; -004 « instaurer un “bouclier constitutionnel” » ; -006 « par référendum à la rentrée 2027 » ; -011 « une “Charte de l'ordre républicain” ».
+
+**15/09 (clé Public Sénat)** : pouvoir_achat-001 « baisse massive des charges chiffrée à 30 milliards » ; travail_retraites-003 « allocation sociale unique plafonnée à 70 % du SMIC » ; -006 « À partir de la 36e heure travaillée, le brut serait égal au net » ; logement-005 « suppression du ZAN » ; -006 « 50 % de déduction d'intérêt d'emprunt » ; -010 « transformation des bureaux vacants en logement » ; -011 « relancer le prêt à taux zéro pour les primo-accédants » ; ecologie_energie-003 « abroger la troisième loi de programmation pluriannuelle de l'énergie » ; -007 « fin des subventions publiques (...) l'éolien ou le photovoltaïque ».
+
+**17/09, R-SPACE** : institutions_democratie-019 « interdire par une loi organique toute surtransposition ».
+
+**22/09, R-LCI-RETRAITES** : travail_retraites-001 « L'âge minimal de départ, c'est 63 ans » ; -002 « cotisation de 1 % du salaire brut » ; -011 « taux plein à 63 ans (...) exonération de certaines cotisations ».
+
+**12/11, R-RADIOFRANCE** : economie_fiscalite-003 « ne pas remplacer 400 000 fonctionnaires » ; -024 « 300 000 postes (...) grâce à l'intelligence artificielle » ; education-004 « examen d'entrée en sixième et des groupes de niveau ».
+
+**16/11, R-LCI-DEBAT** : travail_retraites-002 « Lui aussi croit à un “pilier de capitalisation” » ; logement-014 « “Priorité au travail”, également pour Bruno Retailleau » (logement social).
+
+**07/12, R-APP** : institutions_democratie-009 « dissoudrai (...) législatives dès les 6 et 13 juin 2027 ».
+
+**16/12, R-ACTEURS** : economie_fiscalite-003 « supprimer 400 000 postes (...) sans aucun licenciement » ; -024 « 150 000 ne seront pas remplacés (...) 150 000 seront rendus » ; travail_retraites-006 « Au-delà des 1 623 heures, j'annulerai les cotisations sociales » ; institutions_democratie-001 « élargir le champ du référendum prévu à l'article 11 » ; -005 « nul ne peut se prévaloir de ses origines ou de ses croyances ».
+
+### Déjà rattachées, inchangées
+R-NANTERRE (23/04), aide à mourir (12/05), R-BFM (03/11 ; la Gazette et LCP du 04/11 rapportent le même passage), Grand Continent (14/12), FAQ, R-PROG.
+
+### Lues, aucune mesure existante reformulée
+12/02 déclaration de candidature ; 18/02 tribune LFI ; 19/02 conférence (texte du site seul) ; 01/03 tribune dissuasion ; 21/04 Espagne ; 28/08 Châlons et France 2 ; 16/09 franceinfo ; 15/10 débat proposé à Édouard Philippe et RTL ; 01/12 après le dîner.
+
+### « Comprise dans R-PROG » et prises de parole distinctes
+- **12/10, plan sur les finances publiques** : présentation d'un volet du programme (comptes publics), comptée avec R-PROG ; aucun rattachement ajouté. Les pages du site affichent « Mis à jour le 15/10 » ; la mise en ligne le 12/10 n'a pas pu être vérifiée (Wayback : 429). Le rattachement R-PLAN à immigration-003, antérieur, est laissé : il contredit cette règle. Si le 12/10 est jugé distinct, l'article de Public Sénat reformule entre autres economie_fiscalite-001, -002, -003 et travail_retraites-003.
+- Distinctes : 19/02 et 24/02 (site de mesures daté de septembre et après) ; 31/08 (pages école du 22 et du 24/09) ; 15/09 (rappel de mesures, pages datées des 11 et 12/09 ou après) ; 22/09 (interview ; pages retraites du 15/10) ; 12/11 (journée de radio, malgré des pages datées du même jour) ; les autres interviews et débats.
+
+### Non lues ou partielles
+- 12/02, 20h de TF1 : pas de compte rendu trouvé de ses propos.
+- 19/02, livret « Produire plus » : plus de 10 Mo, refusé par l'outil de lecture ; non téléchargé. Ses mesures ne sont donc pas rattachées, contrairement à celles du livret agricole.
+- Europe 1 (six pages, dont la « fiche de route »), lepetitjournal (Albi, 28/04) : 403.
+- 16/12, Acteurs publics : fin de l'entretien réservée aux abonnés.
+- 14/12 : non relu (déjà rattaché).
+
+### Signalements (rien modifié)
+Positions ou formulations différentes du texte publié :
+- agriculture-001 : publié « intérêts supérieurs » ; livret « intérêts fondamentaux ».
+- travail_retraites-001 : 16/11, « âge légal à 65 ans » (LCP) ; publié 63 ans, taux plein à 65.
+- education-002 : 12/11, « une centaine d'écoles publiques autonomes » (Public Sénat) ; publié 1 000.
+- economie_fiscalite-003 : 27/08, « 250 à 300 000 fonctionnaires » (avant le plan du 12/10, 400 000).
+- logement-012 : 15/09, suppression « de la DPE » (journaliste) ; publié : le diagnostic reste obligatoire.
+- Règles à supprimer : 19/02 « 50 règles » ; page du site « 100 règles » ; Medef « une centaine ».
+- education-006 : 31/08, « établissements de réinsertion scolaire » pour moins de 16 ans, non rattaché.
+- europe-002 : la clé du 16/11 et R-BFM désignent le même passage BFMTV ; une seule est rattachée, à fusionner un jour.
+Annoncé, absent des données :
+- lier l'âge du taux plein à l'espérance de vie (27/08, 22/09) ;
+- supprimer le juge d'application des peines (20/06, 12/11) ; cour disciplinaire des magistrats (20/06) ;
+- référendum sur les grandes orientations pénales (12/11) ;
+- santé : médecins retraités défrayés, étudiants de dernière année mieux payés (12/11) ;
+- contrat d'engagement de droit public pour les agents hors fonctions à statut (16/12, 27/08) ;
+- contrat d'engagement des parents (31/08) ;
+- « mettre au ban » l'Espagne et y rétablir les contrôles aux frontières (21/04) ;
+- dissuasion nucléaire non partagée (01/03).
+
+### Contrôle indépendant du 30/12 (remplace les points contraires ci-dessus)
+- 24/02 : le livret, document du parti non signé de lui, ne compte pas. Ses propos rapportés ne contiennent qu'une mesure rattachée (suppression de l'OFB, agriculture-003, antérieure) ; les 15 rattachements tirés du livret sont retirés. « Aligner les normes françaises sur les européennes » (Terre-net) ne formule pas la loi organique d'institutions_democratie-019 : non rattaché.
+- 27/08 : travail_retraites-002 retiré (synthèse collective du journaliste, sans propos de lui sur la mesure) ; economie_fiscalite-007 conservé.
+- 12/10 : compris dans R-PROG ; rattachement R-PLAN à immigration-003 retiré. Lu, sans rattachement propre.
+- 03/11 et clé du 16/11 : même passage BFMTV (« début novembre »), réunis sous R-BFM.
+- 22/09, signalement : LCP prolonge l'exonération jusqu'à 65 ans, le site (15/10) jusqu'à 63 ; travail_retraites-011 conservé (même dispositif).

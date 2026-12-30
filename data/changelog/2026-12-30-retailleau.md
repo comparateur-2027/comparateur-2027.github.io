@@ -24,9 +24,13 @@ Réponses finales : un décret ou une loi 44 ; pas assez précis ou accord avec 
 - Les nouvelles pages n'ont pas encore de copie archivée : archive.org limite nos demandes.
 
 ## Sélection affichée
-La règle dit que le programme et ses pages comptent pour une seule prise de parole. Le site de Bruno Retailleau était compté page par page, avec la date de mise à jour de chacune, comme autant de déclarations : une page modifiée en décembre passait avant une autre plus importante. C'est corrigé. Ses mesures sont maintenant classées par nombre de prises de parole, puis dans l'ordre de numérotation choisi par le candidat. La règle elle-même ne change pas.
+Deux corrections de comptage, sans changement de règle :
+- **Le programme compte pour une seule prise de parole.** Le site était compté page par page, avec la date de mise à jour de chacune, comme autant de déclarations.
+- **Ses prises de parole ont été recensées.** Leur liste a été dressée d'abord, puis toutes les mesures reformulées ont été relevées dans chacune : 21 au total, contre 14 auparavant. Un vérificateur a relu les 58 rattachements proposés : 42 confirmés, 16 retirés, dont 15 tirés d'un livret du parti que le candidat n'a pas signé.
 
-- Entrent : agriculture-005, autres_sujets-001, autres_sujets-002, autres_sujets-003, autres_sujets-004, autres_sujets-005, ecologie_energie-009, economie_fiscalite-006, economie_fiscalite-011, economie_fiscalite-012, immigration-011, immigration-012, institutions_democratie-003, logement-001, logement-009, logement-010, logement-011, pouvoir_achat-006, securite_justice-008, travail_retraites-007, travail_retraites-008.
-- Sortent : agriculture-006, ecologie_energie-005, economie_fiscalite-001, economie_fiscalite-003, economie_fiscalite-009, immigration-006, immigration-009, institutions_democratie-006, logement-004, logement-005, logement-006, logement-007, securite_justice-007, travail_retraites-001, travail_retraites-002.
+- Entrent : agriculture-005, autres_sujets-001, autres_sujets-002, autres_sujets-003, autres_sujets-004, autres_sujets-005, ecologie_energie-009, economie_fiscalite-006, economie_fiscalite-007, economie_fiscalite-012, economie_fiscalite-024, education-006, immigration-011, immigration-012, institutions_democratie-019, logement-009, logement-010, logement-011, logement-014, pouvoir_achat-006, securite_justice-003, securite_justice-008, travail_retraites-011.
+- Sortent : agriculture-006, ecologie_energie-005, economie_fiscalite-001, economie_fiscalite-004, economie_fiscalite-005, economie_fiscalite-009, education-001, immigration-006, immigration-009, institutions_democratie-006, logement-002, logement-003, logement-004, logement-007, securite_justice-006, securite_justice-007, travail_retraites-005.
 
 Les propositions qui sortent restent consultables. Aucun changement pour les autres candidats.
+
+Écarts relevés entre ses propos et nos textes, à suivre : « âge légal à 65 ans » (16 novembre) et retraite à 63 ou 65 ans dans le programme ; 250 000 à 300 000 fonctionnaires (27 août) et 400 000 dans le programme ; « une centaine » d'écoles autonomes (12 novembre) et 1 000 d'ici 2032.
