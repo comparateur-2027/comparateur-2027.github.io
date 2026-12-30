@@ -113,6 +113,33 @@ Contrôles par script : JSON lisibles, identifiants uniques, inscrits dans la s�
 - attal-travail_retraites-012 : l'exemple des parents seuls (p. 52) et le nom « contrat rythme de vie » (p. 54) sont dans deux passages distincts.
 - Propositions vues dans les mêmes passages, sans ligne de repérage ni entrée : remboursement des psychologues (Attal, p. 48) ; responsabilité d'éditeur des plateformes (Villepin, proposition 29).
 
+## Revue complète du site de Bruno Retailleau
+
+87 entrées relues une à une sur le texte intégral de leur page, avec les 9 pages laissées sans entrée. **86 gardées** : 85 en `verifie: true`, 1 réécrite par le vérificateur et laissée en `verifie: false`.
+
+**Corrections**
+- Supprimée : l'ex-travail_retraites-007 (n°26, 11/09). Les pages n°109 et n°110 (15/10) reprennent le même engagement en le modifiant (surcote maintenue après 65 ans, cumul limité à 24 heures). La version du 11/09 passe dans l'`historique` de travail_retraites-011 et 012. Les nouveaux identifiants 008 à 015 deviennent 007 à 014.
+- immigration-012 (n°121), **réécrite, à relire** : « Supprimer l'aide médicale d'État (AME). », au lieu d'un texte regroupant l'AME et la résidence de neuf mois.
+- travail_retraites-012 : ajout de la condition oubliée, pension réduite de 30 % du salaire pendant le cumul.
+- immigration-020 : « diviser par deux les arrivées » mêlait le flux (n°126) et l'effectif (n°138). Devient « revenir à 200 000 étudiants étrangers ».
+- ecologie_energie-009 : « fournisseurs alternatifs volontaires ». ecologie_energie-011 : la baisse de 5 à 10 % est annoncée combinée à l'arrêt des subventions aux renouvelables. autres_sujets-001 : « fonctions sensibles » des opérateurs d'importance vitale.
+
+**Points tranchés**
+- n°121 : la page annonce un ensemble (« réduire les aides sociales accessibles aux étrangers ») fait de plusieurs mesures. Sa première, la carence de cinq ans, est déjà couverte par immigration-003. L'entrée retient l'AME, mesure recensée chez d'autres candidats, au même thème (`immigration`). Ce choix s'écarte de la stricte règle « titre ou accroche » : à confirmer par l'éditeur.
+- n°45 et n°112 : la page du 11/09 (compte volontaire, « aucune cotisation nouvelle ») et celle du 15/10 (cotisation de 1 %) sont incompatibles sur le même compte. La plus récente est la version déjà publiée. L'ancienne est ajoutée dans l'`historique` de travail_retraites-002, comme le demande le schéma (versions datées en cas de changement). Seule entrée antérieure modifiée. Réserve : la page n°45 est toujours en ligne ; rien n'indique si le candidat présente cela comme un changement.
+- n°50 : `institutions_democratie` confirmé, comme l'interdiction générale de sur-transposition de Lisnard. Les versions limitées à l'agriculture (Attal, Philippe) sont en `agriculture`, gardé ici en thème secondaire.
+- Les 9 pages sans entrée (n°05, 11, 53, 76, 77, 81, 108, 116, 126) : engagement principal bien couvert.
+
+**Limites signalées, sans modification**
+- Entrées à plusieurs volets d'un même engagement : education-016 (modulation et référentiel de coûts ; les 2 à 3 Md€ portent sur le second), immigration-019, logement-014.
+- Recoupement partiel entre agriculture-009 (n°54) et economie_fiscalite-027 (n°119) sur les subventions aux associations, avec des périmètres différents.
+
+**Précisions à proposer à l'éditeur (textes publiés non modifiés), par ordre d'effet pour le lecteur**
+1. logement-006 : réduction d'impôt plafonnée à 400 € plus 400 € par enfant mineur (n°77). Le texte actuel laisse croire à une déduction sans plafond.
+2. travail_retraites-005 : la page n°93 prévoit la suspension des indemnités au refus d'« une offre » correspondant aux qualifications ; le texte publié dit la troisième offre raisonnable. Divergence possible, à vérifier avant tout changement.
+3. agriculture-002 : le principe de précaution serait remplacé par un « principe de responsabilité et d'innovation », pas seulement supprimé (n°11).
+4. immigration-003 : dix ans maintenus pour le minimum vieillesse (n°121).
+- Sans effet notable sur le sens : immigration-001, travail_retraites-001, economie_fiscalite-001 et 003, logement-005, europe_international_defense-005.
 
 ---
 # Vérification du 2026-12-29

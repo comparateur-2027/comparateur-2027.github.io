@@ -232,6 +232,416 @@
    "date": "2026-09-11",
    "intervention": "Site de campagne avecretailleau.fr – mesure « Assurer la rentabilité de l’investissement locatif pour relancer l’offre »",
    "url": "https://www.avecretailleau.fr/projet/mesure/alleger-l-impot-sur-les-loyers"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/rendre-a-la-france-la-maitrise-de-son-immigration": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Rendre à la France la maîtrise de son immigration »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rendre-a-la-france-la-maitrise-de-son-immigration"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/refaire-un-lycee-de-l-excellence": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Refaire un lycée de l'excellence »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/refaire-un-lycee-de-l-excellence"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/liberer-les-etablissements-et-rendre-aux-familles-la": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Transmettre : le savoir, rien que le savoir »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/liberer-les-etablissements-et-rendre-aux-familles-la"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Protéger les professeurs et faire respecter la laïcité, sans rien céder »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/creer-une-reserve-nationale-des-sciences": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Créer une Réserve nationale des sciences »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/creer-une-reserve-nationale-des-sciences"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/augmenter-le-salaire-net-des-seniors-ayant-tous-leurs": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Ne plus pénaliser les retraités qui veulent continuer à travailler »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/augmenter-le-salaire-net-des-seniors-ayant-tous-leurs"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/refonder-le-code-du-travail-sur-50-principes-rendre-le": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Refonder le code du travail sur 50 principes, rendre le reste à la négociation collective »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/refonder-le-code-du-travail-sur-50-principes-rendre-le"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/limiter-le-cout-des-nouvelles-regles-pour-les-entreprises": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Limiter le coût des nouvelles règles pour les entreprises »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/limiter-le-cout-des-nouvelles-regles-pour-les-entreprises"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/liberer-et-faciliter-la-transmission-des-entreprises": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Libérer et faciliter la transmission des entreprises »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/liberer-et-faciliter-la-transmission-des-entreprises"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/confier-la-voie-professionnelle-aux-regions-et-aux-branches": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Confier la voie professionnelle aux régions et aux branches »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/confier-la-voie-professionnelle-aux-regions-et-aux-branches"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/donner-priorite-a-l-apprentissage-jusqu-a-bac-2-et-a-l": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Recentrer l'apprentissage sur les secteurs et les niveaux qui en ont le plus besoin »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/donner-priorite-a-l-apprentissage-jusqu-a-bac-2-et-a-l"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Restaurer le pré-apprentissage, ne laisser aucun jeune hors radar »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/financer-l-apprentissage-sur-ses-resultats": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Financer l'apprentissage sur ses résultats »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/financer-l-apprentissage-sur-ses-resultats"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/stabiliser-et-reduire-le-prix-de-l-electricite-pour-l": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Stabiliser et réduire le prix de l'électricité pour l'industrie »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-et-reduire-le-prix-de-l-electricite-pour-l"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/passer-d-un-etat-de-mefiance-a-un-etat-de-confiance": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Passer d'un État de méfiance à un État de confiance »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/passer-d-un-etat-de-mefiance-a-un-etat-de-confiance"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/concentrer-la-recherche-sur-sept-priorites-industrielles": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Concentrer la recherche sur 7 priorités industrielles »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/concentrer-la-recherche-sur-sept-priorites-industrielles"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/ne-plus-financer-une-recherche-sans-debouche-industriel": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Ne plus financer la recherche sans débouché industriel »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/ne-plus-financer-une-recherche-sans-debouche-industriel"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/creer-un-fonds-france-production-pour-moderniser-nos-usines": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Créer un Fonds France Production pour moderniser nos usines »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/creer-un-fonds-france-production-pour-moderniser-nos-usines"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/reconquerir-les-friches-industrielles": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Reconquérir les friches industrielles »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reconquerir-les-friches-industrielles"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/financer-les-entreprises-avec-l-epargne-et-preparer-la": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Financer nos entreprises avec l'épargne »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/financer-les-entreprises-avec-l-epargne-et-preparer-la"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/aligner-les-regles-agricoles-sur-l-europe": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Aligner les règles agricoles sur l’Europe »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/aligner-les-regles-agricoles-sur-l-europe"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Financer la modernisation des fermes »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/raccourcir-les-recours-et-renforcer-l-etiquetage-agricole": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Interdire les subventions aux associations qui pratiquent l'agribashing »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/raccourcir-les-recours-et-renforcer-l-etiquetage-agricole"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/ouvrir-les-marches-publics-aux-producteurs-agricoles": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Ouvrir les marchés publics aux producteurs agricoles »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/ouvrir-les-marches-publics-aux-producteurs-agricoles"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Rééquilibrer les négociations commerciales »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/construire-plus-vite-avec-les-maires": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Construire plus vite, avec les maires »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/construire-plus-vite-avec-les-maires"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/transformer-les-batiments-vacants-en-logements": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Transformer les bureaux vides en logements »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/transformer-les-batiments-vacants-en-logements"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/faciliter-l-achat-de-son-logement": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Faciliter l'achat de son logement »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faciliter-l-achat-de-son-logement"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/debloquer-la-transmission-entre-generations": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Débloquer la transmission entre générations »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/debloquer-la-transmission-entre-generations"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/lever-les-interdictions-de-louer-liees-au-dpe": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Lever les interdictions de louer liées au DPE »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/lever-les-interdictions-de-louer-liees-au-dpe"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/accelerer-les-expulsions-pour-squat-ou-impayes": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Faire exécuter les expulsions pour squat et impayés »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/accelerer-les-expulsions-pour-squat-ou-impayes"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/logement-social-priorite-aux-actifs-et-aux-familles": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Donner la priorité du logement social aux familles »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/logement-social-priorite-aux-actifs-et-aux-familles"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/financer-les-bailleurs-qui-construisent-et-renovent": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Financer les bailleurs qui construisent et qui rénovent »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/financer-les-bailleurs-qui-construisent-et-renovent"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/creer-plus-de-places-de-garde": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Ouvrir plus de places de crèche »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/creer-plus-de-places-de-garde"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/faire-de-l-entreprise-un-acteur-de-la-garde-d-enfants": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Faire de l'entreprise un acteur de la garde d'enfants »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-de-l-entreprise-un-acteur-de-la-garde-d-enfants"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/eviter-les-arrets-nucleaires-dus-a-la-surproduction": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Ne plus arrêter un réacteur faute de débouché »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/eviter-les-arrets-nucleaires-dus-a-la-surproduction"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Stabiliser le prix de l’électricité »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite"
+  },
+  "2026-09-22 https://www.avecretailleau.fr/projet/mesure/decider-en-france-de-notre-production-d-electricite": {
+   "date": "2026-09-22",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Décider en France de notre production d’électricité »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/decider-en-france-de-notre-production-d-electricite"
+  },
+  "2026-09-24 https://www.avecretailleau.fr/projet/mesure/securiser-l-uranium-les-batteries-et-le-reseau-electrique": {
+   "date": "2026-09-24",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Sécuriser l’uranium, les batteries et le réseau électrique »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/securiser-l-uranium-les-batteries-et-le-reseau-electrique"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/proteger-les-donnees-sensibles-sous-juridiction-europeenne": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Protéger les données sensibles sous juridiction européenne »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/proteger-les-donnees-sensibles-sous-juridiction-europeenne"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/former-des-millions-d-actifs-a-l-ia-en-deux-ans": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Former des millions d’actifs à l’IA en deux ans »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/former-des-millions-d-actifs-a-l-ia-en-deux-ans"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/faire-revenir-les-talents-francais-et-attirer-les-experts": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Faire revenir les talents français et attirer les experts de l’IA »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-revenir-les-talents-francais-et-attirer-les-experts"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/supprimer-la-taxe-qui-penalise-l-actionnariat-salarie": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Supprimer la taxe qui pénalise l'actionnariat salarié »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-la-taxe-qui-penalise-l-actionnariat-salarie"
+  },
+  "2026-11-23 https://www.avecretailleau.fr/projet/mesure/lever-les-freins-reglementaires-a-l-innovation-en-ia": {
+   "date": "2026-11-23",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Lever les freins réglementaires à l’innovation en IA »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/lever-les-freins-reglementaires-a-l-innovation-en-ia"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/financer-la-croissance-des-entreprises-d-ia": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Financer la croissance des entreprises d’IA »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/financer-la-croissance-des-entreprises-d-ia"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/construire-nos-data-centers-souverains": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Construire nos data centers souverains »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/construire-nos-data-centers-souverains"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/equiper-les-entreprises-francaises-en-intelligence": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Équiper les entreprises françaises en intelligence artificielle »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/equiper-les-entreprises-francaises-en-intelligence"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/permettre-aux-cadres-de-devenir-independants-au-dela-de-100": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Ouvrir un statut d'indépendant aux cadres les plus qualifiés »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/permettre-aux-cadres-de-devenir-independants-au-dela-de-100"
+  },
+  "2026-11-23 https://www.avecretailleau.fr/projet/mesure/simplifier-les-demarches-et-reduire-les-taches": {
+   "date": "2026-11-23",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Simplifier les démarches et réduire les tâches administratives grâce à l’IA »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/simplifier-les-demarches-et-reduire-les-taches"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/creer-marianne-l-assistant-administratif-de-chaque-francais": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Créer Marianne, l'assistant administratif de chaque Français »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/creer-marianne-l-assistant-administratif-de-chaque-francais"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/proteger-les-services-publics-et-les-entreprises-contre-les": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Protéger les services publics et les entreprises contre les cyberattaques »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/proteger-les-services-publics-et-les-entreprises-contre-les"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Répondre à la guerre informationnelle »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Rendre le travail toujours gagnant pour ceux qui ont commencé tôt »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-apres-65-ans": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Rendre le travail toujours gagnant après 65 ans »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-apres-65-ans"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/traiter-la-penibilite-metier-par-metier": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Traiter la pénibilité métier par métier »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/traiter-la-penibilite-metier-par-metier"
+  },
+  "2026-10-15 https://www.avecretailleau.fr/projet/mesure/preserver-et-renforcer-l-epargne-retraite-volontaire": {
+   "date": "2026-10-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Préserver et renforcer l'épargne retraite volontaire »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/preserver-et-renforcer-l-epargne-retraite-volontaire"
+  },
+  "2026-11-12 https://www.avecretailleau.fr/projet/mesure/faire-moins-perimetre-revu-politiques-au-tamis-dispositifs": {
+   "date": "2026-11-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Faire moins : périmètre revu, politiques au tamis, dispositifs supprimés – 32 Md€ »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-moins-perimetre-revu-politiques-au-tamis-dispositifs"
+  },
+  "2026-11-12 https://www.avecretailleau.fr/projet/mesure/etre-juste-fraude-fiscale-et-aux-aides-publiques-abus-des": {
+   "date": "2026-11-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Être juste : fraude fiscale et aux aides publiques, abus des associations – 8 Md€ »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/etre-juste-fraude-fiscale-et-aux-aides-publiques-abus-des"
+  },
+  "2026-11-30 https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers": {
+   "date": "2026-11-30",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Réduire les aides sociales accessibles aux étrangers »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers"
+  },
+  "2026-11-30 https://www.avecretailleau.fr/projet/mesure/reprendre-le-controle-de-nos-frontieres-de-chez-nous-jusqu": {
+   "date": "2026-11-30",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Reprendre le contrôle de nos frontières »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reprendre-le-controle-de-nos-frontieres-de-chez-nous-jusqu"
+  },
+  "2026-11-30 https://www.avecretailleau.fr/projet/mesure/combattre-les-filieres-de-passeurs": {
+   "date": "2026-11-30",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Combattre les filières de passeurs »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/combattre-les-filieres-de-passeurs"
+  },
+  "2026-11-30 https://www.avecretailleau.fr/projet/mesure/limiter-strictement-l-immigration-de-travail-a-nos-besoins": {
+   "date": "2026-11-30",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Limiter strictement l'immigration de travail »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/limiter-strictement-l-immigration-de-travail-a-nos-besoins"
+  },
+  "2026-11-30 https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les": {
+   "date": "2026-11-30",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Mettre fin au dévoiement du droit d'asile »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les"
+  },
+  "2026-11-30 https://www.avecretailleau.fr/projet/mesure/conditionner-visas-aides-et-accords-aux-reconduites": {
+   "date": "2026-11-30",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Engager un rapport de force avec les pays d'émigration »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/conditionner-visas-aides-et-accords-aux-reconduites"
+  },
+  "2026-11-30 https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques": {
+   "date": "2026-11-30",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Interdire les régularisations automatiques »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques"
+  },
+  "2026-11-30 https://www.avecretailleau.fr/projet/mesure/faire-payer-aux-etrangers-les-couts-de-la-politique-d": {
+   "date": "2026-11-30",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Faire payer aux étrangers le coût de leur venue »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-payer-aux-etrangers-les-couts-de-la-politique-d"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/orienter-chaque-jeune-vers-la-reussite": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Orienter chaque jeune vers la réussite »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/orienter-chaque-jeune-vers-la-reussite"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/reequilibrer-l-offre-de-formation-de-l-universite-vers-les": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Des formations qui correspondent aux besoins de la France »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reequilibrer-l-offre-de-formation-de-l-universite-vers-les"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/recompenser-l-etudiant-qui-s-investit-et-lui-donner-les": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Donner aux étudiants les moyens de réussir »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/recompenser-l-etudiant-qui-s-investit-et-lui-donner-les"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/garantir-a-chaque-etudiant-ses-cours-ses-examens-et-la": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Garantir le droit d'étudier face aux blocages »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/garantir-a-chaque-etudiant-ses-cours-ses-examens-et-la"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/ancrer-la-republique-dans-les-amphitheatres-assurer-le": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Garantir le respect de la laïcité »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/ancrer-la-republique-dans-les-amphitheatres-assurer-le"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/cesser-d-organiser-et-de-financer-des-filieres-d": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Réduire et mieux sélectionner les étudiants étrangers »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/cesser-d-organiser-et-de-financer-des-filieres-d"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/supprimer-les-inspe-former-des-maitres-qui-maitrisent-leur": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Supprimer les INSPE »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-les-inspe-former-des-maitres-qui-maitrisent-leur"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/donner-a-l-universite-les-moyens-de-son-ambition": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Augmenter les frais d'inscription »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/donner-a-l-universite-les-moyens-de-son-ambition"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/rebatir-une-recherche-puissante-et-la-mettre-au-service-de": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Supprimer l'institut des sciences humaines du CNRS au profit des universités »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rebatir-une-recherche-puissante-et-la-mettre-au-service-de"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/sanctionner-les-marchands-de-diplomes-soutenir-ceux-qui": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Encadrer et soutenir les universités privées »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/sanctionner-les-marchands-de-diplomes-soutenir-ceux-qui"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/gouverner-l-universite-un-president-responsable-et-seul": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Un président chef de son université »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/gouverner-l-universite-un-president-responsable-et-seul"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/les-allocations-familiales-et-l-autorite-parentale-suivent": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Les allocations familiales et l'autorité parentale suivent automatiquement le mineur »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/les-allocations-familiales-et-l-autorite-parentale-suivent"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/prevenir-le-passage-a-l-acte-pedocriminel": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Prévenir le passage à l'acte pédocriminel »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/prevenir-le-passage-a-l-acte-pedocriminel"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/la-fin-de-la-loi-du-silence": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Former les professionnels »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/la-fin-de-la-loi-du-silence"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/arracher-les-mineurs-places-a-la-prostitution": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Arracher les mineurs placés à la prostitution »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/arracher-les-mineurs-places-a-la-prostitution"
+  },
+  "2026-12-15 https://www.avecretailleau.fr/projet/mesure/une-maison-des-enfants-par-tribunal-judiciaire-entendu-une": {
+   "date": "2026-12-15",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Une Maison des enfants par tribunal judiciaire : entendu une fois, soigné tout de suite »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/une-maison-des-enfants-par-tribunal-judiciaire-entendu-une"
   }
  },
  "themes": {
@@ -316,6 +726,142 @@
      "2026-10-17 https://www.avecretailleau.fr/projet/faq"
     ],
     "position": 10
+   },
+   {
+    "id": "retailleau-economie_fiscalite-011",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/limiter-le-cout-des-nouvelles-regles-pour-les-entreprises"
+    ],
+    "position": 11
+   },
+   {
+    "id": "retailleau-economie_fiscalite-012",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/liberer-et-faciliter-la-transmission-des-entreprises"
+    ],
+    "position": 12
+   },
+   {
+    "id": "retailleau-economie_fiscalite-013",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/passer-d-un-etat-de-mefiance-a-un-etat-de-confiance"
+    ],
+    "position": 13
+   },
+   {
+    "id": "retailleau-economie_fiscalite-014",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/concentrer-la-recherche-sur-sept-priorites-industrielles"
+    ],
+    "position": 14
+   },
+   {
+    "id": "retailleau-economie_fiscalite-015",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/ne-plus-financer-une-recherche-sans-debouche-industriel"
+    ],
+    "position": 15
+   },
+   {
+    "id": "retailleau-economie_fiscalite-016",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/creer-un-fonds-france-production-pour-moderniser-nos-usines"
+    ],
+    "position": 16
+   },
+   {
+    "id": "retailleau-economie_fiscalite-017",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/reconquerir-les-friches-industrielles"
+    ],
+    "position": 17
+   },
+   {
+    "id": "retailleau-economie_fiscalite-018",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/financer-les-entreprises-avec-l-epargne-et-preparer-la"
+    ],
+    "position": 18
+   },
+   {
+    "id": "retailleau-economie_fiscalite-019",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/debloquer-la-transmission-entre-generations"
+    ],
+    "position": 19
+   },
+   {
+    "id": "retailleau-economie_fiscalite-020",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/faire-revenir-les-talents-francais-et-attirer-les-experts"
+    ],
+    "position": 20
+   },
+   {
+    "id": "retailleau-economie_fiscalite-021",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/supprimer-la-taxe-qui-penalise-l-actionnariat-salarie"
+    ],
+    "position": 21
+   },
+   {
+    "id": "retailleau-economie_fiscalite-022",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/financer-la-croissance-des-entreprises-d-ia"
+    ],
+    "position": 22
+   },
+   {
+    "id": "retailleau-economie_fiscalite-023",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/equiper-les-entreprises-francaises-en-intelligence"
+    ],
+    "position": 23
+   },
+   {
+    "id": "retailleau-economie_fiscalite-024",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-23 https://www.avecretailleau.fr/projet/mesure/simplifier-les-demarches-et-reduire-les-taches"
+    ],
+    "position": 24
+   },
+   {
+    "id": "retailleau-economie_fiscalite-025",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-12 https://www.avecretailleau.fr/projet/mesure/faire-moins-perimetre-revu-politiques-au-tamis-dispositifs"
+    ],
+    "position": 25
+   },
+   {
+    "id": "retailleau-economie_fiscalite-026",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-12 https://www.avecretailleau.fr/projet/mesure/etre-juste-fraude-fiscale-et-aux-aides-publiques-abus-des"
+    ],
+    "position": 26
+   },
+   {
+    "id": "retailleau-economie_fiscalite-027",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-12 https://www.avecretailleau.fr/projet/mesure/etre-juste-fraude-fiscale-et-aux-aides-publiques-abus-des"
+    ],
+    "position": 27
    }
   ],
   "travail_retraites": [
@@ -366,6 +912,70 @@
      "2026-09-11 https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation"
     ],
     "position": 6
+   },
+   {
+    "id": "retailleau-travail_retraites-007",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/refonder-le-code-du-travail-sur-50-principes-rendre-le"
+    ],
+    "position": 8
+   },
+   {
+    "id": "retailleau-travail_retraites-008",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar"
+    ],
+    "position": 9
+   },
+   {
+    "id": "retailleau-travail_retraites-009",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/former-des-millions-d-actifs-a-l-ia-en-deux-ans"
+    ],
+    "position": 10
+   },
+   {
+    "id": "retailleau-travail_retraites-010",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/permettre-aux-cadres-de-devenir-independants-au-dela-de-100"
+    ],
+    "position": 11
+   },
+   {
+    "id": "retailleau-travail_retraites-011",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont"
+    ],
+    "position": 12
+   },
+   {
+    "id": "retailleau-travail_retraites-012",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-apres-65-ans"
+    ],
+    "position": 13
+   },
+   {
+    "id": "retailleau-travail_retraites-013",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/traiter-la-penibilite-metier-par-metier"
+    ],
+    "position": 14
+   },
+   {
+    "id": "retailleau-travail_retraites-014",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/preserver-et-renforcer-l-epargne-retraite-volontaire"
+    ],
+    "position": 15
    }
   ],
   "pouvoir_achat": [
@@ -408,6 +1018,14 @@
      "2026-09-12 https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant"
     ],
     "position": 5
+   },
+   {
+    "id": "retailleau-pouvoir_achat-006",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/les-allocations-familiales-et-l-autorite-parentale-suivent"
+    ],
+    "position": 6
    }
   ],
   "sante": [
@@ -503,6 +1121,174 @@
      "R-PROG"
     ],
     "position": 7
+   },
+   {
+    "id": "retailleau-education-008",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/refaire-un-lycee-de-l-excellence"
+    ],
+    "position": 8
+   },
+   {
+    "id": "retailleau-education-009",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/liberer-les-etablissements-et-rendre-aux-familles-la"
+    ],
+    "position": 9
+   },
+   {
+    "id": "retailleau-education-010",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion"
+    ],
+    "position": 10
+   },
+   {
+    "id": "retailleau-education-011",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion"
+    ],
+    "position": 11
+   },
+   {
+    "id": "retailleau-education-012",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/creer-une-reserve-nationale-des-sciences"
+    ],
+    "position": 12
+   },
+   {
+    "id": "retailleau-education-013",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/confier-la-voie-professionnelle-aux-regions-et-aux-branches"
+    ],
+    "position": 13
+   },
+   {
+    "id": "retailleau-education-014",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/donner-priorite-a-l-apprentissage-jusqu-a-bac-2-et-a-l"
+    ],
+    "position": 14
+   },
+   {
+    "id": "retailleau-education-015",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar"
+    ],
+    "position": 15
+   },
+   {
+    "id": "retailleau-education-016",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/financer-l-apprentissage-sur-ses-resultats"
+    ],
+    "position": 16
+   },
+   {
+    "id": "retailleau-education-017",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/creer-plus-de-places-de-garde"
+    ],
+    "position": 17
+   },
+   {
+    "id": "retailleau-education-018",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/faire-de-l-entreprise-un-acteur-de-la-garde-d-enfants"
+    ],
+    "position": 18
+   },
+   {
+    "id": "retailleau-education-019",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/orienter-chaque-jeune-vers-la-reussite"
+    ],
+    "position": 19
+   },
+   {
+    "id": "retailleau-education-020",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/reequilibrer-l-offre-de-formation-de-l-universite-vers-les"
+    ],
+    "position": 20
+   },
+   {
+    "id": "retailleau-education-021",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/recompenser-l-etudiant-qui-s-investit-et-lui-donner-les"
+    ],
+    "position": 21
+   },
+   {
+    "id": "retailleau-education-022",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/garantir-a-chaque-etudiant-ses-cours-ses-examens-et-la"
+    ],
+    "position": 22
+   },
+   {
+    "id": "retailleau-education-023",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/ancrer-la-republique-dans-les-amphitheatres-assurer-le"
+    ],
+    "position": 23
+   },
+   {
+    "id": "retailleau-education-024",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/supprimer-les-inspe-former-des-maitres-qui-maitrisent-leur"
+    ],
+    "position": 24
+   },
+   {
+    "id": "retailleau-education-025",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/donner-a-l-universite-les-moyens-de-son-ambition"
+    ],
+    "position": 25
+   },
+   {
+    "id": "retailleau-education-026",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/rebatir-une-recherche-puissante-et-la-mettre-au-service-de"
+    ],
+    "position": 26
+   },
+   {
+    "id": "retailleau-education-027",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/sanctionner-les-marchands-de-diplomes-soutenir-ceux-qui"
+    ],
+    "position": 27
+   },
+   {
+    "id": "retailleau-education-028",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/gouverner-l-universite-un-president-responsable-et-seul"
+    ],
+    "position": 28
    }
   ],
   "securite_justice": [
@@ -563,6 +1349,46 @@
      "R-NANTERRE"
     ],
     "position": 7
+   },
+   {
+    "id": "retailleau-securite_justice-008",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/accelerer-les-expulsions-pour-squat-ou-impayes"
+    ],
+    "position": 8
+   },
+   {
+    "id": "retailleau-securite_justice-009",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/prevenir-le-passage-a-l-acte-pedocriminel"
+    ],
+    "position": 9
+   },
+   {
+    "id": "retailleau-securite_justice-010",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/la-fin-de-la-loi-du-silence"
+    ],
+    "position": 10
+   },
+   {
+    "id": "retailleau-securite_justice-011",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/arracher-les-mineurs-places-a-la-prostitution"
+    ],
+    "position": 11
+   },
+   {
+    "id": "retailleau-securite_justice-012",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/une-maison-des-enfants-par-tribunal-judiciaire-entendu-une"
+    ],
+    "position": 12
    }
   ],
   "immigration": [
@@ -647,6 +1473,86 @@
      "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 10
+   },
+   {
+    "id": "retailleau-immigration-011",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/rendre-a-la-france-la-maitrise-de-son-immigration"
+    ],
+    "position": 11
+   },
+   {
+    "id": "retailleau-immigration-012",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-30 https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers"
+    ],
+    "position": 12
+   },
+   {
+    "id": "retailleau-immigration-013",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-30 https://www.avecretailleau.fr/projet/mesure/reprendre-le-controle-de-nos-frontieres-de-chez-nous-jusqu"
+    ],
+    "position": 13
+   },
+   {
+    "id": "retailleau-immigration-014",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-30 https://www.avecretailleau.fr/projet/mesure/combattre-les-filieres-de-passeurs"
+    ],
+    "position": 14
+   },
+   {
+    "id": "retailleau-immigration-015",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-30 https://www.avecretailleau.fr/projet/mesure/limiter-strictement-l-immigration-de-travail-a-nos-besoins"
+    ],
+    "position": 15
+   },
+   {
+    "id": "retailleau-immigration-016",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-30 https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les"
+    ],
+    "position": 16
+   },
+   {
+    "id": "retailleau-immigration-017",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-30 https://www.avecretailleau.fr/projet/mesure/conditionner-visas-aides-et-accords-aux-reconduites"
+    ],
+    "position": 17
+   },
+   {
+    "id": "retailleau-immigration-018",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-30 https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques"
+    ],
+    "position": 18
+   },
+   {
+    "id": "retailleau-immigration-019",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-30 https://www.avecretailleau.fr/projet/mesure/faire-payer-aux-etrangers-les-couts-de-la-politique-d"
+    ],
+    "position": 19
+   },
+   {
+    "id": "retailleau-immigration-020",
+    "base": "aucune",
+    "interventions": [
+     "2026-12-15 https://www.avecretailleau.fr/projet/mesure/cesser-d-organiser-et-de-financer-des-filieres-d"
+    ],
+    "position": 20
    }
   ],
   "ecologie_energie": [
@@ -713,6 +1619,54 @@
      "R-PROG"
     ],
     "position": 8
+   },
+   {
+    "id": "retailleau-ecologie_energie-009",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/stabiliser-et-reduire-le-prix-de-l-electricite-pour-l"
+    ],
+    "position": 9
+   },
+   {
+    "id": "retailleau-ecologie_energie-010",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/eviter-les-arrets-nucleaires-dus-a-la-surproduction"
+    ],
+    "position": 10
+   },
+   {
+    "id": "retailleau-ecologie_energie-011",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite"
+    ],
+    "position": 11
+   },
+   {
+    "id": "retailleau-ecologie_energie-012",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-22 https://www.avecretailleau.fr/projet/mesure/decider-en-france-de-notre-production-d-electricite"
+    ],
+    "position": 12
+   },
+   {
+    "id": "retailleau-ecologie_energie-013",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/securiser-l-uranium-les-batteries-et-le-reseau-electrique"
+    ],
+    "position": 13
+   },
+   {
+    "id": "retailleau-ecologie_energie-014",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-24 https://www.avecretailleau.fr/projet/mesure/securiser-l-uranium-les-batteries-et-le-reseau-electrique"
+    ],
+    "position": 14
    }
   ],
   "logement": [
@@ -779,6 +1733,62 @@
      "2026-09-11 https://www.avecretailleau.fr/projet/mesure/alleger-l-impot-sur-les-loyers"
     ],
     "position": 8
+   },
+   {
+    "id": "retailleau-logement-009",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/construire-plus-vite-avec-les-maires"
+    ],
+    "position": 9
+   },
+   {
+    "id": "retailleau-logement-010",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/transformer-les-batiments-vacants-en-logements"
+    ],
+    "position": 10
+   },
+   {
+    "id": "retailleau-logement-011",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/faciliter-l-achat-de-son-logement"
+    ],
+    "position": 11
+   },
+   {
+    "id": "retailleau-logement-012",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/lever-les-interdictions-de-louer-liees-au-dpe"
+    ],
+    "position": 12
+   },
+   {
+    "id": "retailleau-logement-013",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/accelerer-les-expulsions-pour-squat-ou-impayes"
+    ],
+    "position": 13
+   },
+   {
+    "id": "retailleau-logement-014",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/logement-social-priorite-aux-actifs-et-aux-familles"
+    ],
+    "position": 14
+   },
+   {
+    "id": "retailleau-logement-015",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/financer-les-bailleurs-qui-construisent-et-renovent"
+    ],
+    "position": 15
    }
   ],
   "agriculture": [
@@ -844,6 +1854,38 @@
      "R-PROG"
     ],
     "position": 7
+   },
+   {
+    "id": "retailleau-agriculture-008",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes"
+    ],
+    "position": 8
+   },
+   {
+    "id": "retailleau-agriculture-009",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/raccourcir-les-recours-et-renforcer-l-etiquetage-agricole"
+    ],
+    "position": 9
+   },
+   {
+    "id": "retailleau-agriculture-010",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/ouvrir-les-marches-publics-aux-producteurs-agricoles"
+    ],
+    "position": 10
+   },
+   {
+    "id": "retailleau-agriculture-011",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations"
+    ],
+    "position": 11
    }
   ],
   "europe_international_defense": [
@@ -1046,8 +2088,65 @@
      "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 18
+   },
+   {
+    "id": "retailleau-institutions_democratie-019",
+    "base": "aucune",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/aligner-les-regles-agricoles-sur-l-europe"
+    ],
+    "position": 19
+   },
+   {
+    "id": "retailleau-institutions_democratie-020",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle"
+    ],
+    "position": 20
    }
   ],
-  "autres_sujets": []
+  "autres_sujets": [
+   {
+    "id": "retailleau-autres_sujets-001",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/proteger-les-donnees-sensibles-sous-juridiction-europeenne"
+    ],
+    "position": 1
+   },
+   {
+    "id": "retailleau-autres_sujets-002",
+    "base": "aucune",
+    "interventions": [
+     "2026-11-23 https://www.avecretailleau.fr/projet/mesure/lever-les-freins-reglementaires-a-l-innovation-en-ia"
+    ],
+    "position": 2
+   },
+   {
+    "id": "retailleau-autres_sujets-003",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/construire-nos-data-centers-souverains"
+    ],
+    "position": 3
+   },
+   {
+    "id": "retailleau-autres_sujets-004",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/creer-marianne-l-assistant-administratif-de-chaque-francais"
+    ],
+    "position": 4
+   },
+   {
+    "id": "retailleau-autres_sujets-005",
+    "base": "aucune",
+    "interventions": [
+     "2026-10-15 https://www.avecretailleau.fr/projet/mesure/proteger-les-services-publics-et-les-entreprises-contre-les"
+    ],
+    "position": 5
+   }
+  ]
  }
 }

@@ -370,3 +370,115 @@ Repéré en lisant, non ajouté (hors des annonces signalées) :
 - Mesure n° 65 « Débloquer la transmission entre générations » : pendant trois ans, dons exonérés jusqu'à 150 000 € par donateur pour un bénéficiaire de moins de 30 ans, 100 000 € avant 40 ans. Aucune entrée dans le fichier.
 - Même page que la mesure n° 70 : plus d'aides publiques ni d'avantages fiscaux pour de nouvelles opérations dans les territoires dépassant 30 % de logements sociaux.
 - **Couverture du site** : sur 150 adresses de mesure du plan du site, 93 n'apparaissent ni dans les données, ni dans la sélection, ni dans ce journal (dont des doublons possibles, et des mesures pouvant être couvertes par une autre source). Une revue complète est à prévoir.
+
+## Revue complète du site, 2026-12-30
+
+Périmètre : les 91 pages de mesures du site qui n'étaient citées nulle part dans nos données, lues en entier. 87 entrées ajoutées, 86 gardées après vérification ; base « aucune » ; date = « Mis à jour le » de chaque page ; archives à demander.
+
+Règle de granularité (la même que pour les autres candidats, environ une entrée par mesure de programme) : une entrée par page, pour l'engagement que la page annonce (titre, citation d'accroche, première phrase de « L'engagement »), avec ses modalités principales. Deux entrées seulement si le titre ou l'accroche annoncent deux engagements de même rang et d'objets différents ; jamais plus de deux. Aucune entrée si l'engagement principal est déjà couvert par une entrée existante ou par une autre page. Les volets secondaires ne donnent pas d'entrée, quel que soit leur intérêt.
+
+- n°05 (charte-republicaine) : aucune entrée : déjà couverte par retailleau-immigration-001. Non recensé : assimilation vérifiée, référendum.
+- n°08 (rendre-a-la-france-la-maitrise-de-son-immigration) : ajoutée : retailleau-immigration-011. Non recensé : mariage subordonné à la régularité du séjour.
+- n°11 (suppression-du-principe-de-precaution-inscrit-dans-la) : aucune entrée : déjà couverte par retailleau-agriculture-002. Non recensé : principe de responsabilité et d'innovation.
+- n°16 (refaire-un-lycee-de-l-excellence) : ajoutée : retailleau-education-008. Non recensé : économie en seconde, classes préparatoires et internats, apprentissage dès la quatrième, voie professionnelle (voir n°34).
+- n°18 (liberer-les-etablissements-et-rendre-aux-familles-la) : ajoutée : retailleau-education-009. Non recensé : suppression des « éducations à », méthodes prouvées, quinze minutes de lecture, vacances ramenées à quatorze semaines.
+- n°21 (refonder-l-education-prioritaire-et-passer-de-l-inclusion) : ajoutée : retailleau-education-010, retailleau-education-011. Non recensé : protection juridique par rectorat, dernier mot en conseil de classe, uniforme, contrat avec les familles.
+- n°22 (creer-une-reserve-nationale-des-sciences) : ajoutée : retailleau-education-012. Non recensé : ouverture à d'autres disciplines.
+- n°26 (augmenter-le-salaire-net-des-seniors-ayant-tous-leurs) : aucune entrée après vérification : engagement repris et modifié le 15/10 par les pages n°109 et n°110 (retailleau-travail_retraites-011 et 012 après renumérotation) ; la version du 11/09 est portée dans leur `historique`. Non recensé : fin du minimum de 24 heures à temps partiel, chiffrage de près de 3 400 euros nets par an.
+- n°30 (refonder-le-code-du-travail-sur-50-principes-rendre-le) : ajoutée : retailleau-travail_retraites-007. Non recensé : extension des accords de branche, rôle du juge, modes de conclusion des accords.
+- n°31 (limiter-le-cout-des-nouvelles-regles-pour-les-entreprises) : ajoutée : retailleau-economie_fiscalite-011. Non recensé : autorité indépendante avec veto, cellule à Bruxelles, loi recentrée sur les principes, adaptations locales, non-sur-transposition (voir n°50).
+- n°32 (liberer-et-faciliter-la-transmission-des-entreprises) : ajoutée : retailleau-economie_fiscalite-012. Non recensé : conditions d'éligibilité des holdings.
+- n°34 (confier-la-voie-professionnelle-aux-regions-et-aux-branches) : ajoutée : retailleau-education-013. Non recensé : contenus adaptables à 25 %, Campus Métiers d'ici 2032, suramortissement pour les équipements.
+- n°35 (donner-priorite-a-l-apprentissage-jusqu-a-bac-2-et-a-l) : ajoutée : retailleau-education-014. Non recensé : revalorisation de 10 à 15 % jusqu'à Bac+2, aide à l'embauche portée à 6 000 euros.
+- n°36 (ne-laisser-aucun-jeune-hors-radar) : ajoutée : retailleau-education-015, retailleau-travail_retraites-008. Non recensé : dossier numérique unique, missions locales confiées aux régions, priorité aux jeunes avant tout visa de travail, prime à l'embauche.
+- n°37 (financer-l-apprentissage-sur-ses-resultats) : ajoutée : retailleau-education-016. Non recensé : carte régionale des formations, débat annuel au Parlement, publication des coûts.
+- n°38 (stabiliser-et-reduire-le-prix-de-l-electricite-pour-l) : ajoutée : retailleau-ecologie_energie-009. Non recensé : production nucléaire vers 400 TWh, tarif d'acheminement, fin des soutiens au solaire et à l'éolien.
+- n°39 (passer-d-un-etat-de-mefiance-a-un-etat-de-confiance) : ajoutée : retailleau-economie_fiscalite-013. Non recensé : charge de la preuve, responsabilité des dirigeants, formation des contrôleurs.
+- n°41 (concentrer-la-recherche-sur-sept-priorites-industrielles) : ajoutée : retailleau-economie_fiscalite-014. Non recensé : liste détaillée des sept secteurs.
+- n°42 (ne-plus-financer-une-recherche-sans-debouche-industriel) : ajoutée : retailleau-economie_fiscalite-015. Non recensé : crédit d'impôt recherche, redéploiement de 2 000 chercheurs, mobilité des chercheurs.
+- n°43 (creer-un-fonds-france-production-pour-moderniser-nos-usines) : ajoutée : retailleau-economie_fiscalite-016. Non recensé : foncier industriel et registre des friches (voir n°44), évaluation annuelle.
+- n°44 (reconquerir-les-friches-industrielles) : ajoutée : retailleau-economie_fiscalite-017. Non recensé : malus fiscal, crédit d'impôt de dépollution, préfet unique, sociétés foncières publiques.
+- n°45 (financer-les-entreprises-avec-l-epargne-et-preparer-la) : ajoutée : retailleau-economie_fiscalite-018. Non recensé : compte d'épargne retraite (retailleau-travail_retraites-002).
+- n°50 (aligner-les-regles-agricoles-sur-l-europe) : ajoutée : retailleau-institutions_democratie-019. Non recensé : seuils ICPE, ZAN pour les bâtiments agricoles, PAC, paquet Omnibus.
+- n°52 (financer-la-modernisation-des-fermes) : ajoutée : retailleau-agriculture-008. Non recensé : drones, biocarburants, données des agroéquipements, gaspillage alimentaire.
+- n°53 (faciliter-la-reprise-des-exploitations-agricoles) : aucune entrée : engagement principal (différé des droits sur les exploitations) couvert par la page n°32. Non recensé : dissociation foncier-exploitation, formation de vétérinaires et d'agronomes, enseignement agricole.
+- n°54 (raccourcir-les-recours-et-renforcer-l-etiquetage-agricole) : ajoutée : retailleau-agriculture-009. Non recensé : agrément des associations, délais de recours, origine des financements, réponse de l'État.
+- n°55 (ouvrir-les-marches-publics-aux-producteurs-agricoles) : ajoutée : retailleau-agriculture-010. Non recensé : délit de favoritisme (loi Sapin 2), formation des acheteurs.
+- n°57 (encadrer-les-negociations-et-controler-les-importations) : ajoutée : retailleau-agriculture-011. Non recensé : part des matières premières et contrats, contrôles de la DGCCRF, Ukraine, marché pertinent.
+- n°58 (construire-plus-vite-avec-les-maires) : ajoutée : retailleau-logement-009. Non recensé : contrôle après construction, PLU allégé, recours abusifs.
+- n°61 (transformer-les-batiments-vacants-en-logements) : ajoutée : retailleau-logement-010. Non recensé : friches d'intérêt public majeur, densification en zones détendues.
+- n°62 (faciliter-l-achat-de-son-logement) : ajoutée : retailleau-logement-011. Non recensé : bail réel solidaire, prêt social location-accession.
+- n°65 (debloquer-la-transmission-entre-generations) : ajoutée : retailleau-economie_fiscalite-019. Non recensé : aucun.
+- n°66 (lever-les-interdictions-de-louer-liees-au-dpe) : ajoutée : retailleau-logement-012. Non recensé : coefficient du DPE (voir retailleau-ecologie_energie-008).
+- n°69 (accelerer-les-expulsions-pour-squat-ou-impayes) : ajoutée : retailleau-securite_justice-008, retailleau-logement-013. Non recensé : coupure de l'eau et de l'électricité, exécution sous trente jours et indemnisation.
+- n°71 (logement-social-priorite-aux-actifs-et-aux-familles) : ajoutée : retailleau-logement-014. Non recensé : réexamen tous les cinq ans, loyer au m² maintenu, réforme du DALO.
+- n°72 (financer-les-bailleurs-qui-construisent-et-renovent) : ajoutée : retailleau-logement-015. Non recensé : vente à perte en opérations mixtes, fin du renouvellement urbain après 2030, aides au logement recentrées.
+- n°76 (logement-social-priorite-aux-actifs-et-a-leurs-familles) : aucune entrée : même engagement que la page n°71. Non recensé : aucun (contingent Action Logement et loyer au m² traités avec la n°71).
+- n°77 (baisser-le-cout-du-credit-immobilier-des-familles) : aucune entrée : déjà couverte par retailleau-logement-006. Non recensé : transférabilité des prêts immobiliers, plafond de la réduction.
+- n°79 (creer-plus-de-places-de-garde) : ajoutée : retailleau-education-017. Non recensé : logement social prioritaire et revalorisation des professionnels de la petite enfance.
+- n°80 (faire-de-l-entreprise-un-acteur-de-la-garde-d-enfants) : ajoutée : retailleau-education-018. Non recensé : aucun.
+- n°81 (aider-les-grands-parents-a-aider-leurs-petits-enfants) : aucune entrée : même engagement que la page n°65. Non recensé : donations et successions immobilières.
+- n°86 (eviter-les-arrets-nucleaires-dus-a-la-surproduction) : ajoutée : retailleau-ecologie_energie-010. Non recensé : heures creuses, obligations d'achat transférées aux réseaux, interconnexions.
+- n°87 (stabiliser-le-prix-de-l-electricite) : ajoutée : retailleau-ecologie_energie-011. Non recensé : contrats des grands industriels (voir n°38).
+- n°90 (decider-en-france-de-notre-production-d-electricite) : ajoutée : retailleau-ecologie_energie-012. Non recensé : accords bilatéraux avec les voisins.
+- n°91 (securiser-l-uranium-les-batteries-et-le-reseau-electrique) : ajoutée : retailleau-ecologie_energie-013, retailleau-ecologie_energie-014. Non recensé : programme européen sur les batteries.
+- n°92 (proteger-les-donnees-sensibles-sous-juridiction-europeenne) : ajoutée : retailleau-autres_sujets-001. Non recensé : espaces de données EuroDatas.
+- n°93 (former-des-millions-d-actifs-a-l-ia-en-deux-ans) : ajoutée : retailleau-travail_retraites-009. Non recensé : socle IA dans le supérieur, doublement des ingénieurs, suspension des indemnités.
+- n°94 (faire-revenir-les-talents-francais-et-attirer-les-experts) : ajoutée : retailleau-economie_fiscalite-020. Non recensé : missions, capital d'amorçage, chaires, actionnariat salarié (voir n°95).
+- n°95 (supprimer-la-taxe-qui-penalise-l-actionnariat-salarie) : ajoutée : retailleau-economie_fiscalite-021. Non recensé : imposition du gain en plus-value, rescrit.
+- n°96 (lever-les-freins-reglementaires-a-l-innovation-en-ia) : ajoutée : retailleau-autres_sujets-002. Non recensé : non-sur-transposition (voir n°50), recentrage de la CNIL.
+- n°97 (financer-la-croissance-des-entreprises-d-ia) : ajoutée : retailleau-economie_fiscalite-022. Non recensé : exceptions au droit de la concurrence, centres de données (voir n°98).
+- n°98 (construire-nos-data-centers-souverains) : ajoutée : retailleau-autres_sujets-003. Non recensé : délai de raccordement de dix-huit mois.
+- n°99 (equiper-les-entreprises-francaises-en-intelligence) : ajoutée : retailleau-economie_fiscalite-023. Non recensé : suramortissement (voir n°43).
+- n°100 (permettre-aux-cadres-de-devenir-independants-au-dela-de-100) : ajoutée : retailleau-travail_retraites-010. Non recensé : assurance chômage portable détaillée.
+- n°101 (simplifier-les-demarches-et-reduire-les-taches) : ajoutée : retailleau-economie_fiscalite-024. Non recensé : délégué interministériel, chef scientifique, publication des gains détaillée.
+- n°102 (creer-marianne-l-assistant-administratif-de-chaque-francais) : ajoutée : retailleau-autres_sujets-004. Non recensé : aucun.
+- n°105 (proteger-les-services-publics-et-les-entreprises-contre-les) : ajoutée : retailleau-autres_sujets-005. Non recensé : inspection générale du numérique, coupure des réseaux compromis.
+- n°106 (repondre-a-la-guerre-informationnelle) : ajoutée : retailleau-institutions_democratie-020. Non recensé : vision par ordinateur et reconnaissance faciale.
+- n°108 (supprimer-le-couperet-des-67-ans) : aucune entrée : déjà couverte par retailleau-travail_retraites-001. Non recensé : annulation de la décote ramenée de 67 à 65 ans (précision).
+- n°109 (rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont) : ajoutée : retailleau-travail_retraites-011. Non recensé : aucun.
+- n°110 (rendre-le-travail-toujours-gagnant-apres-65-ans) : ajoutée : retailleau-travail_retraites-012. Non recensé : aucun (la réduction de pension de 30 % du salaire pendant le cumul a été ajoutée au texte à la vérification).
+- n°111 (traiter-la-penibilite-metier-par-metier) : ajoutée : retailleau-travail_retraites-013. Non recensé : départs maintenus pour inaptitude et handicap.
+- n°113 (preserver-et-renforcer-l-epargne-retraite-volontaire) : ajoutée : retailleau-travail_retraites-014. Non recensé : participation et intéressement par défaut, rente défiscalisée à 25 %.
+- n°116 (reduire-le-deficit-pour-retrouver-notre-souverainete-146-md) : aucune entrée : déjà couverte par retailleau-economie_fiscalite-001. Non recensé : jalons 2030-2032.
+- n°118 (faire-moins-perimetre-revu-politiques-au-tamis-dispositifs) : ajoutée : retailleau-economie_fiscalite-025. Non recensé : aucun.
+- n°119 (etre-juste-fraude-fiscale-et-aux-aides-publiques-abus-des) : ajoutée : retailleau-economie_fiscalite-026, retailleau-economie_fiscalite-027. Non recensé : détail des outils contre la fraude.
+- n°121 (reduire-les-aides-sociales-accessibles-aux-etrangers) : ajoutée : retailleau-immigration-012 (réécrite par le vérificateur : suppression de l'AME seule). Non recensé : condition de résidence effective de neuf mois, carence de cinq ans (retailleau-immigration-003), minimum vieillesse, assurance maladie et PUMa, retraités à l'étranger, carte Vitale, hébergement d'urgence, titre « étranger malade ».
+- n°122 (reprendre-le-controle-de-nos-frontieres-de-chez-nous-jusqu) : ajoutée : retailleau-immigration-013. Non recensé : drones et scanners, armées, demandeurs d'asile retenus, jour franc, repêchage en mer, Schengen.
+- n°123 (combattre-les-filieres-de-passeurs) : ajoutée : retailleau-immigration-014. Non recensé : annonces en ligne, campements, subventions aux associations, employeurs.
+- n°125 (limiter-strictement-l-immigration-de-travail-a-nos-besoins) : ajoutée : retailleau-immigration-015. Non recensé : système à points, titre « salarié » en cas de chômage, régularisations, accords bilatéraux.
+- n°126 (n-accueillir-que-les-etudiants-dont-la-france-a-besoin) : aucune entrée : même engagement que la page n°138 (diviser par deux l'immigration étudiante). Non recensé : visa étudiant quasi automatique, caution, Crous et aides, titre retiré au redoublement, directive.
+- n°127 (mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les) : ajoutée : retailleau-immigration-016. Non recensé : réexamens payants, hébergement imposé, protections réexaminées, visa asile.
+- n°129 (conditionner-visas-aides-et-accords-aux-reconduites) : ajoutée : retailleau-immigration-017. Non recensé : accord franco-algérien de 1968, transferts d'argent.
+- n°130 (interdire-les-regularisations-automatiques) : ajoutée : retailleau-immigration-018. Non recensé : aucun.
+- n°131 (faire-payer-aux-etrangers-les-couts-de-la-politique-d) : ajoutée : retailleau-immigration-019. Non recensé : aucun.
+- n°133 (orienter-chaque-jeune-vers-la-reussite) : ajoutée : retailleau-education-019. Non recensé : indicateurs d'insertion, évaluation des étudiants.
+- n°134 (reequilibrer-l-offre-de-formation-de-l-universite-vers-les) : ajoutée : retailleau-education-020. Non recensé : 40 000 ingénieurs en IA, redéploiement depuis les sciences humaines, carte universitaire.
+- n°135 (recompenser-l-etudiant-qui-s-investit-et-lui-donner-les) : ajoutée : retailleau-education-021. Non recensé : aides au logement et logements Crous.
+- n°136 (garantir-a-chaque-etudiant-ses-cours-ses-examens-et-la) : ajoutée : retailleau-education-022. Non recensé : aucun.
+- n°137 (ancrer-la-republique-dans-les-amphitheatres-assurer-le) : ajoutée : retailleau-education-023. Non recensé : aucun.
+- n°138 (cesser-d-organiser-et-de-financer-des-filieres-d) : ajoutée : retailleau-immigration-020. Non recensé : contingent de bourses voté au Parlement.
+- n°139 (supprimer-les-inspe-former-des-maitres-qui-maitrisent-leur) : ajoutée : retailleau-education-024. Non recensé : aucun.
+- n°140 (donner-a-l-universite-les-moyens-de-son-ambition) : ajoutée : retailleau-education-025. Non recensé : propriété des locaux, dons.
+- n°141 (rebatir-une-recherche-puissante-et-la-mettre-au-service-de) : ajoutée : retailleau-education-026. Non recensé : chaires industrielles et instituts Carnot, CNESER, Conseil national des universités.
+- n°142 (sanctionner-les-marchands-de-diplomes-soutenir-ceux-qui) : ajoutée : retailleau-education-027. Non recensé : aucun.
+- n°143 (gouverner-l-universite-un-president-responsable-et-seul) : ajoutée : retailleau-education-028. Non recensé : vote obligatoire, contrat unique, diplômes propres.
+- n°146 (les-allocations-familiales-et-l-autorite-parentale-suivent) : ajoutée : retailleau-pouvoir_achat-006. Non recensé : aucun.
+- n°147 (prevenir-le-passage-a-l-acte-pedocriminel) : ajoutée : retailleau-securite_justice-009. Non recensé : aucun.
+- n°148 (la-fin-de-la-loi-du-silence) : ajoutée : retailleau-securite_justice-010. Non recensé : statut des animateurs, application unique d'alerte.
+- n°149 (arracher-les-mineurs-places-a-la-prostitution) : ajoutée : retailleau-securite_justice-011. Non recensé : soins et éloignement, poursuite des clients, blocage des annonces.
+- n°150 (une-maison-des-enfants-par-tribunal-judiciaire-entendu-une) : ajoutée : retailleau-securite_justice-012. Non recensé : aucun.
+
+### Précisions lues sur le site et absentes de nos textes publiés (textes non modifiés)
+
+- retailleau-immigration-001 (n°05) : droit du sol « simple » ; nationalité par filiation ou assimilation vérifiée ; inscription dans la charte de l'ordre républicain, par référendum.
+- retailleau-agriculture-002 (n°11) : remplacement par un « principe de responsabilité et d'innovation ».
+- retailleau-travail_retraites-001 (n°108) : âge d'annulation de la décote ramené de 67 à 65 ans.
+- retailleau-travail_retraites-002 (n°45) : tranché par le vérificateur, version du 11/09 (sans cotisation nouvelle) portée dans `historique`.
+- retailleau-travail_retraites-005 (n°93) : suspension des indemnités au refus d'une offre correspondant aux qualifications acquises.
+- retailleau-economie_fiscalite-001 (n°116) : déficit à 2,8 % en 2031, excédent hors intérêts dès 2030, pic de la dette en 2030.
+- retailleau-economie_fiscalite-003 (n°101) : recoupement possible des 150 000 départs non remplacés grâce à l'IA avec les 400 000 ; la page ne le précise pas.
+- retailleau-immigration-003 (n°121) : carence de cinq ans pour les prestations non contributives ; dix ans maintenus pour le minimum vieillesse.
+- retailleau-logement-005 (n°50) : les bâtiments agricoles et leurs extensions sortiront définitivement du ZAN.
+- retailleau-logement-006 (n°77) : réduction d'impôt plafonnée à 400 euros, plus 400 euros par enfant mineur ; terrain, logement ou travaux ; résidence principale.
+- retailleau-europe_international_defense-005 (n°57) : clauses de réciprocité et contrôles appliqués en priorité aux produits agricoles.
