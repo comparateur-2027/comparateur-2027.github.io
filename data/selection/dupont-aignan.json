@@ -27,6 +27,91 @@
    "date": "2026-12-15",
    "intervention": "CNews – Europe 1, « Objectif Élysée 2027 » du 15/12/2026",
    "url": "https://www.dailymotion.com/video/xc5pkau"
+  },
+  "D08": {
+   "date": "2025-03-08",
+   "intervention": "discours de candidature, Yerres (texte sur le site de Debout la France)",
+   "url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/"
+  },
+  "D09": {
+   "date": "2025-07-09",
+   "intervention": "CNews, « Face à l'info » (description écrite de la chaîne sur Dailymotion)",
+   "url": "https://www.dailymotion.com/video/x9mm3ik"
+  },
+  "D10": {
+   "date": "2025-09-20",
+   "intervention": "discours de rentrée, congrès de Debout la France, Yerres",
+   "url": "https://www.debout-la-france.fr/actualite/la-revolution-du-bon-sens-pour-sauver-la-france/"
+  },
+  "D11": {
+   "date": "2026-01-14",
+   "intervention": "vœux à la presse, Paris (discours)",
+   "url": "https://www.debout-la-france.fr/actualite/voeux-a-la-presse-de-nicolas-dupont-aignan-%c2%b7-mercredi-14-janvier-2026/"
+  },
+  "D12": {
+   "date": "2026-01-15",
+   "intervention": "CNews – Europe 1, « La Grande interview » (description écrite d'Europe 1 sur Dailymotion)",
+   "url": "https://www.dailymotion.com/video/x9xt8cy"
+  },
+  "D14": {
+   "date": "2026-03-28",
+   "intervention": "Conseil national extraordinaire de Debout la France (compte rendu)",
+   "url": "https://www.debout-la-france.fr/actualite/la-revolution-du-bon-sens-pour-redonner-son-independance-a-la-france/"
+  },
+  "D16": {
+   "date": "2026-06-10",
+   "intervention": "CNews – Europe 1, « La Grande interview » (description écrite de CNews sur Dailymotion)",
+   "url": "https://www.dailymotion.com/video/xaeafyu"
+  },
+  "D17": {
+   "date": "2026-06-11",
+   "intervention": "tribune-pétition signée, « Pour un référendum sur la peine de mort pour les meurtriers d'enfants »",
+   "url": "https://www.dupontaignan.fr/actualite/pour-un-referendum-sur-la-peine-de-mort-pour-les-meurtriers-d-enfants/"
+  },
+  "D18": {
+   "date": "2026-07-03",
+   "intervention": "CNews – Europe 1, « La Grande interview » (description écrite de CNews sur Dailymotion)",
+   "url": "https://www.dailymotion.com/video/xaksoz2"
+  },
+  "D19": {
+   "date": "2026-09-16",
+   "intervention": "CNews – Europe 1, « La Grande interview » (titre-citation et description de CNews sur Dailymotion)",
+   "url": "https://www.dailymotion.com/video/xb8a5sm"
+  },
+  "D20": {
+   "date": "2026-09-19",
+   "intervention": "discours de rentrée, Fête de la Liberté, Yerres",
+   "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/"
+  },
+  "D21": {
+   "date": "2026-09-20",
+   "intervention": "interview Sud Radio (J.-F. Achilli)",
+   "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible"
+  },
+  "D22": {
+   "date": "2026-10-11",
+   "intervention": "CNews – Europe 1, « Le Grand Rendez-vous » (descriptions écrites des deux chaînes sur Dailymotion)",
+   "url": "https://www.dailymotion.com/video/xblfv2e"
+  },
+  "D23": {
+   "date": "2026-10-14",
+   "intervention": "visite au Mondial de l'automobile (compte rendu du site de campagne)",
+   "url": "https://www.dupontaignan.fr/actualite/nicolas-dupont-aignan-au-mondial-de-lautomobile-%c2%b7-14-10-2026/"
+  },
+  "D24": {
+   "date": "2026-10-20",
+   "intervention": "déplacement à Limoges, 20 mesures présentées devant l'hôtel de ville (site de campagne)",
+   "url": "https://www.dupontaignan.fr/actualite/20-mesures-pour-retablir-lordre-et-defendre-la-justice-sociale/"
+  },
+  "D25": {
+   "date": "2026-11-19",
+   "intervention": "communiqué signé, plan de sauvetage pour l'agriculture",
+   "url": "https://www.debout-la-france.fr/actualite/communique-plan-de-sauvetage-pour-notre-agriculture/"
+  },
+  "D26": {
+   "date": "2026-11-22",
+   "intervention": "interview franceinfo (compte rendu d'Économie Matin)",
+   "url": "https://www.economiematin.fr/?p=243809"
   }
  },
  "themes": {
@@ -35,7 +120,8 @@
     "id": "dupont-aignan-economie_fiscalite-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D20"
     ],
     "position": 1
    },
@@ -43,7 +129,8 @@
     "id": "dupont-aignan-economie_fiscalite-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D20"
     ],
     "position": 2
    },
@@ -51,7 +138,10 @@
     "id": "dupont-aignan-economie_fiscalite-003",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10",
+     "D20"
     ],
     "position": 3
    },
@@ -59,7 +149,8 @@
     "id": "dupont-aignan-economie_fiscalite-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08"
     ],
     "position": 4
    },
@@ -75,7 +166,8 @@
     "id": "dupont-aignan-economie_fiscalite-006",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D20"
     ],
     "position": 6
    },
@@ -83,7 +175,12 @@
     "id": "dupont-aignan-economie_fiscalite-007",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10",
+     "D20",
+     "D21",
+     "D23"
     ],
     "position": 7
    },
@@ -99,7 +196,8 @@
     "id": "dupont-aignan-economie_fiscalite-009",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D20"
     ],
     "position": 9
    },
@@ -132,7 +230,9 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D05"
+     "D05",
+     "D08",
+     "D10"
     ],
     "position": 13
    },
@@ -140,7 +240,8 @@
     "id": "dupont-aignan-economie_fiscalite-014",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08"
     ],
     "position": 14
    },
@@ -188,7 +289,8 @@
     "id": "dupont-aignan-economie_fiscalite-020",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D20"
     ],
     "position": 20
    },
@@ -214,7 +316,8 @@
     "id": "dupont-aignan-travail_retraites-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D26"
     ],
     "position": 1
    },
@@ -222,7 +325,8 @@
     "id": "dupont-aignan-travail_retraites-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D20"
     ],
     "position": 2
    },
@@ -254,7 +358,8 @@
     "id": "dupont-aignan-travail_retraites-006",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D20"
     ],
     "position": 6
    },
@@ -271,7 +376,10 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D06"
+     "D06",
+     "D19",
+     "D20",
+     "D24"
     ],
     "position": 8
    },
@@ -313,7 +421,13 @@
     "id": "dupont-aignan-pouvoir_achat-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10",
+     "D20",
+     "D21",
+     "D24",
+     "D25"
     ],
     "position": 1
    },
@@ -322,7 +436,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D01"
+     "D01",
+     "D24"
     ],
     "position": 2
    },
@@ -338,7 +453,8 @@
     "id": "dupont-aignan-pouvoir_achat-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D24"
     ],
     "position": 4
    },
@@ -486,7 +602,8 @@
     "base": "annonce",
     "interventions": [
      "D00",
-     "D02"
+     "D02",
+     "D18"
     ],
     "position": 12
    },
@@ -520,7 +637,8 @@
     "id": "dupont-aignan-education-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D10"
     ],
     "position": 1
    },
@@ -619,7 +737,10 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D02"
+     "D02",
+     "D08",
+     "D09",
+     "D10"
     ],
     "position": 2
    },
@@ -669,7 +790,10 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D01"
+     "D01",
+     "D08",
+     "D10",
+     "D24"
     ],
     "position": 8
    },
@@ -733,7 +857,9 @@
     "id": "dupont-aignan-securite_justice-016",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D16",
+     "D17"
     ],
     "position": 16
    },
@@ -741,7 +867,8 @@
     "id": "dupont-aignan-securite_justice-017",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D24"
     ],
     "position": 17
    },
@@ -757,7 +884,8 @@
     "id": "dupont-aignan-securite_justice-021",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D24"
     ],
     "position": 19
    },
@@ -784,7 +912,13 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D01"
+     "D01",
+     "D08",
+     "D11",
+     "D20",
+     "D22",
+     "D24",
+     "D02"
     ],
     "position": 1
    },
@@ -792,7 +926,10 @@
     "id": "dupont-aignan-immigration-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10",
+     "D22"
     ],
     "position": 2
    },
@@ -800,7 +937,9 @@
     "id": "dupont-aignan-immigration-003",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10"
     ],
     "position": 3
    },
@@ -808,7 +947,9 @@
     "id": "dupont-aignan-immigration-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10"
     ],
     "position": 4
    },
@@ -848,7 +989,8 @@
     "id": "dupont-aignan-immigration-009",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D24"
     ],
     "position": 9
    },
@@ -856,7 +998,11 @@
     "id": "dupont-aignan-immigration-010",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10",
+     "D24",
+     "D01"
     ],
     "position": 10
    },
@@ -864,7 +1010,10 @@
     "id": "dupont-aignan-immigration-011",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D10",
+     "D22",
+     "D24"
     ],
     "position": 11
    }
@@ -898,7 +1047,8 @@
     "id": "dupont-aignan-ecologie_energie-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08"
     ],
     "position": 4
    },
@@ -914,7 +1064,8 @@
     "id": "dupont-aignan-ecologie_energie-006",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08"
     ],
     "position": 6
    }
@@ -964,7 +1115,8 @@
     "id": "dupont-aignan-logement-006",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08"
     ],
     "position": 6
    },
@@ -1015,7 +1167,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D05"
+     "D05",
+     "D08"
     ],
     "position": 1
    },
@@ -1023,7 +1176,8 @@
     "id": "dupont-aignan-agriculture-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08"
     ],
     "position": 2
    },
@@ -1076,7 +1230,9 @@
      "D00",
      "D01",
      "D02",
-     "D05"
+     "D05",
+     "D08",
+     "D10"
     ],
     "position": 1
    },
@@ -1088,7 +1244,15 @@
      "D01",
      "D02",
      "D05",
-     "D06"
+     "D06",
+     "D08",
+     "D10",
+     "D11",
+     "D12",
+     "D20",
+     "D21",
+     "D22",
+     "D25"
     ],
     "position": 2
    },
@@ -1097,7 +1261,11 @@
     "base": "annonce",
     "interventions": [
      "D01",
-     "D05"
+     "D05",
+     "D08",
+     "D10",
+     "D11",
+     "D14"
     ],
     "position": 3
    },
@@ -1106,7 +1274,12 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D05"
+     "D05",
+     "D08",
+     "D10",
+     "D20",
+     "D21",
+     "D22"
     ],
     "position": 4
    },
@@ -1115,7 +1288,9 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D05"
+     "D05",
+     "D20",
+     "D21"
     ],
     "position": 5
    },
@@ -1123,7 +1298,10 @@
     "id": "dupont-aignan-europe_international_defense-006",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10",
+     "D20"
     ],
     "position": 6
    },
@@ -1166,7 +1344,11 @@
     "id": "dupont-aignan-institutions_democratie-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10",
+     "D11",
+     "D20"
     ],
     "position": 1
    },
@@ -1174,7 +1356,8 @@
     "id": "dupont-aignan-institutions_democratie-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D10"
     ],
     "position": 2
    },
@@ -1191,7 +1374,11 @@
     "base": "annonce",
     "interventions": [
      "D00",
-     "D02"
+     "D02",
+     "D08",
+     "D17",
+     "D20",
+     "D24"
     ],
     "position": 4
    },
@@ -1199,7 +1386,8 @@
     "id": "dupont-aignan-institutions_democratie-005",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08"
     ],
     "position": 5
    },
@@ -1215,7 +1403,10 @@
     "id": "dupont-aignan-institutions_democratie-007",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D08",
+     "D10",
+     "D20"
     ],
     "position": 7
    },

@@ -22,6 +22,46 @@
    "date": "2026-12-01",
    "intervention": "LCP, « Présidentielle 2027 : pour Dominique de Villepin, David Lisnard n'a \"aucune chance d'arriver au pouvoir\" » (propos tenus dans l'émission « Conversation française »)",
    "url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
+  },
+  "D09": {
+   "date": "2026-11-23",
+   "intervention": "invité du 20 heures de France 2 puis de franceinfo, 23/11/2026",
+   "url": "https://www.politiquematin.fr/dominique-de-villepin-france-2-franceinfo-dissolution-23-novembre-2026"
+  },
+  "D10": {
+   "date": "2026-11-25",
+   "intervention": "interview sur BFMTV, 25/11/2026",
+   "url": "https://www.politiquematin.fr/dominique-de-villepin-bfmtv-csg-retraites-electricite-25-novembre-2026"
+  },
+  "D11": {
+   "date": "2026-12-02",
+   "intervention": "conférence à Sciences Po Bordeaux, 02/12/2026",
+   "url": "https://www.france24.com/fr/info-en-continu/20261203-pour-%C3%A9merger-villepin-vise-la-jeunesse"
+  },
+  "D12": {
+   "date": "2026-12-04",
+   "intervention": "interview sur ICI Isère, 04/12/2026",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html"
+  },
+  "D13": {
+   "date": "2026-12-10",
+   "intervention": "entretien écrit publié par La Semaine des Pyrénées, 10/12/2026",
+   "url": "https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/"
+  },
+  "D14": {
+   "date": "2026-12-13",
+   "intervention": "interview sur franceinfo, 13/12/2026",
+   "url": "https://www.politiquematin.fr/dominique-de-villepin-franceinfo-outre-mer-elysee-13-decembre-2026"
+  },
+  "D15": {
+   "date": "2026-12-14",
+   "intervention": "interview sur LCI (Amélie Carrouër), 14/12/2026",
+   "url": "https://www.politiquematin.fr/david-amiel-franceinfo-hausse-peages-vinci-13-decembre-2026"
+  },
+  "D16": {
+   "date": "2026-12-18",
+   "intervention": "déplacement en Martinique, 18 et 19/12/2026",
+   "url": "https://la1ere.franceinfo.fr/martinique/dominique-de-villepin-en-martinique-evolution-institutionnelle-sargasses-prefet-maritime-le-candidat-presente-ses-premieres-orientations-ultramarines-1768757.html"
   }
  },
  "themes": {
@@ -31,7 +71,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D08"
+     "D08",
+     "D13"
     ],
     "position": 1
    },
@@ -40,7 +81,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D08"
+     "D08",
+     "D15"
     ],
     "position": 2
    },
@@ -48,7 +90,9 @@
     "id": "villepin-economie_fiscalite-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D09",
+     "D13"
     ],
     "position": 3
    },
@@ -56,7 +100,8 @@
     "id": "villepin-economie_fiscalite-005",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D09"
     ],
     "position": 4
    },
@@ -64,7 +109,8 @@
     "id": "villepin-economie_fiscalite-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D09"
     ],
     "position": 5
    },
@@ -72,7 +118,8 @@
     "id": "villepin-economie_fiscalite-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D11"
     ],
     "position": 6
    },
@@ -131,7 +178,8 @@
     "id": "villepin-travail_retraites-006",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 2
    },
@@ -155,7 +203,8 @@
     "id": "villepin-travail_retraites-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 5
    },
@@ -211,7 +260,8 @@
     "id": "villepin-travail_retraites-002",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D09"
     ],
     "position": 111
    }
@@ -221,7 +271,8 @@
     "id": "villepin-pouvoir_achat-002",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 1
    },
@@ -229,7 +280,8 @@
     "id": "villepin-pouvoir_achat-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D10"
     ],
     "position": 2
    },
@@ -253,7 +305,8 @@
     "id": "villepin-pouvoir_achat-003",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D10"
     ],
     "position": 5
    },
@@ -393,7 +446,8 @@
     "id": "villepin-education-008",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 1
    },
@@ -418,7 +472,8 @@
     "base": "annonce",
     "interventions": [
      "D00",
-     "D08"
+     "D08",
+     "D13"
     ],
     "position": 5
    },
@@ -434,7 +489,8 @@
     "id": "villepin-education-013",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D12"
     ],
     "position": 7
    },
@@ -442,7 +498,8 @@
     "id": "villepin-education-001",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D12"
     ],
     "position": 8
    },
@@ -508,7 +565,8 @@
     "id": "villepin-securite_justice-008",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 2
    },
@@ -786,7 +844,8 @@
     "id": "villepin-logement-007",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 3
    },
@@ -1043,7 +1102,10 @@
     "id": "villepin-institutions_democratie-007",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13",
+     "D14",
+     "D16"
     ],
     "position": 2
    },
@@ -1051,7 +1113,8 @@
     "id": "villepin-institutions_democratie-008",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 3
    },
@@ -1075,7 +1138,8 @@
     "id": "villepin-institutions_democratie-010",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D09"
     ],
     "position": 6
    },
@@ -1083,7 +1147,8 @@
     "id": "villepin-institutions_democratie-011",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D09"
     ],
     "position": 7
    },
@@ -1116,7 +1181,9 @@
     "base": "aucune",
     "interventions": [
      "D00",
-     "D08"
+     "D08",
+     "D12",
+     "D13"
     ],
     "position": 110
    },
@@ -1124,7 +1191,9 @@
     "id": "villepin-institutions_democratie-003",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D12",
+     "D13"
     ],
     "position": 111
    },
@@ -1174,7 +1243,8 @@
     "id": "villepin-autres_sujets-003",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D16"
     ],
     "position": 3
    },
@@ -1182,7 +1252,9 @@
     "id": "villepin-autres_sujets-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D14",
+     "D16"
     ],
     "position": 4
    },

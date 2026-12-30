@@ -251,3 +251,193 @@ Plusieurs entretiens de la période n'existent qu'en vidéo ; la couverture repo
 
 ### Vérification du 2026-12-30
 D07 retirée de securite_justice-019 : « doublement » du budget n'est pas la mesure écrite (10,1 à 15 milliards). D06 rattachée aussi à europe_international_defense-002 (séquence xc5pije, sortie de l'UE).
+
+## Prises de parole, 2026-12-30
+
+Période : du 8 mars 2025 au 30 décembre 2026. Sources : site de campagne et site de Debout la France (texte intégral des articles), recherche web (26 requêtes lancées, dont 3 rejetées par l'outil), Sud Radio, descriptions écrites des chaînes sur Dailymotion. Aucune proposition ni aucun texte modifié. Un titre de vidéo seul n'est pas compté, sauf citation reprise dans la description de la chaîne (D19).
+
+### Liste des prises de parole retenues
+
+- D02 (déjà comptée), 2025-05-30 : interview Sud Radio, « L'invité politique »
+- D01 (déjà comptée), 2026-05-18 : interview Sud Radio, « L'invité politique »
+- D06 (déjà comptée), 2026-12-15 : CNews – Europe 1, « Objectif Élysée 2027 » du 15/12/2026
+- D05 (déjà comptée), 2026-12-21 : interview Sud Radio, « L'invité politique »
+- D08, 2025-03-08 : discours de candidature, Yerres (texte sur le site de Debout la France) – https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/
+- D09, 2025-07-09 : CNews, « Face à l'info » (description écrite de la chaîne sur Dailymotion) – https://www.dailymotion.com/video/x9mm3ik
+- D10, 2025-09-20 : discours de rentrée, congrès de Debout la France, Yerres – https://www.debout-la-france.fr/actualite/la-revolution-du-bon-sens-pour-sauver-la-france/
+- D11, 2026-01-14 : vœux à la presse, Paris (discours) – https://www.debout-la-france.fr/actualite/voeux-a-la-presse-de-nicolas-dupont-aignan-%c2%b7-mercredi-14-janvier-2026/
+- D12, 2026-01-15 : CNews – Europe 1, « La Grande interview » (description écrite d'Europe 1 sur Dailymotion) – https://www.dailymotion.com/video/x9xt8cy
+- D14, 2026-03-28 : Conseil national extraordinaire de Debout la France (compte rendu) – https://www.debout-la-france.fr/actualite/la-revolution-du-bon-sens-pour-redonner-son-independance-a-la-france/
+- D16, 2026-06-10 : CNews – Europe 1, « La Grande interview » (description écrite de CNews sur Dailymotion) – https://www.dailymotion.com/video/xaeafyu
+- D17, 2026-06-11 : tribune-pétition signée, « Pour un référendum sur la peine de mort pour les meurtriers d'enfants » – https://www.dupontaignan.fr/actualite/pour-un-referendum-sur-la-peine-de-mort-pour-les-meurtriers-d-enfants/
+- D18, 2026-07-03 : CNews – Europe 1, « La Grande interview » (description écrite de CNews sur Dailymotion) – https://www.dailymotion.com/video/xaksoz2
+- D19, 2026-09-16 : CNews – Europe 1, « La Grande interview » (titre-citation et description de CNews sur Dailymotion) – https://www.dailymotion.com/video/xb8a5sm
+- D20, 2026-09-19 : discours de rentrée, Fête de la Liberté, Yerres – https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/
+- D21, 2026-09-20 : interview Sud Radio (J.-F. Achilli) – https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+- D22, 2026-10-11 : CNews – Europe 1, « Le Grand Rendez-vous » (descriptions écrites des deux chaînes sur Dailymotion) – https://www.dailymotion.com/video/xblfv2e
+- D23, 2026-10-14 : visite au Mondial de l'automobile (compte rendu du site de campagne) – https://www.dupontaignan.fr/actualite/nicolas-dupont-aignan-au-mondial-de-lautomobile-%c2%b7-14-10-2026/
+- D24, 2026-10-20 : déplacement à Limoges, 20 mesures présentées devant l'hôtel de ville (site de campagne) – https://www.dupontaignan.fr/actualite/20-mesures-pour-retablir-lordre-et-defendre-la-justice-sociale/
+- D25, 2026-11-19 : communiqué signé, plan de sauvetage pour l'agriculture – https://www.debout-la-france.fr/actualite/communique-plan-de-sauvetage-pour-notre-agriculture/
+- D26, 2026-11-22 : interview franceinfo (compte rendu d'Économie Matin) – https://www.economiematin.fr/?p=243809
+
+### Mesures rattachées et mots qui le prouvent
+
+**D08 (2025-03-08)**
+- economie_fiscalite-003 : « baisses d'impôts et de charges uniquement sur les entreprises qui investissent »
+- economie_fiscalite-004 : « les normes européennes et françaises et la moitié sera supprimée »
+- economie_fiscalite-007 : « la France rétablira des droits de douane nationaux »
+- economie_fiscalite-013 : « Les fausses cartes vitales » parmi les gaspillages à supprimer
+- economie_fiscalite-014 : « je replacerai les agences de l'État au sein des administrations »
+- immigration-001 : « En rétablissant ses frontières » ; « profitent du système Schengen »
+- immigration-002 : « rétablir le délit de séjour irrégulier »
+- immigration-003 : aides aux pays refusant leurs ressortissants « seront supprimées »
+- immigration-004 : « L'accord de 1968 avec l'Algérie sera dénoncé » (partie Algériens)
+- immigration-010 : « Tous les délinquants étrangers seront expulsés au terme de leur peine »
+- securite_justice-002 : « Je placerai l'armée à nos frontières »
+- securite_justice-008 : « Construire les places de prison qui manquent » (sans chiffre)
+- pouvoir_achat-001 : « Sortie du marché européen de l'électricité pour réduire les factures »
+- ecologie_energie-004 : supprimer « les ZFE »
+- ecologie_energie-006 : « Je supprimerai la folle interdiction du moteur thermique en 2035 »
+- logement-006 : mesures « comme les ZFE […] ou les DPE » à supprimer
+- agriculture-001 : « Je dénoncerai […] les accords déloyaux de libre-échange, comme le Mercosur »
+- agriculture-002 : « Une politique agricole nationale remplacera la fameuse PAC »
+- europe_international_defense-001 : référendum sur « Fin de l'UE et nouvelle Europe des nations »
+- europe_international_defense-002 : « Je cesserai de verser […] dix milliards » (partie contribution)
+- europe_international_defense-003 : remplacer l'Union « par une structure légère de nations volontaires »
+- europe_international_defense-004 : « subventions délirantes à l'Union européenne ou à l'Ukraine » à supprimer
+- europe_international_defense-006 : « Sortie du commandement intégré de l'OTAN »
+- institutions_democratie-001 : « Le RIC […] à partir d'un million de signatures »
+- institutions_democratie-004 : « le droit national redeviendra supérieur au droit européen »
+- institutions_democratie-005 : « La réduction du nombre de parlementaires »
+- institutions_democratie-007 : « en supprimant les conseils régionaux » ; « commune-département »
+
+**D09 (2025-07-09)**
+- securite_justice-002 : « Il faut mettre l'armée aux frontières »
+
+**D10 (2025-09-20)**
+- economie_fiscalite-003 : « récompenser par des bonus fiscaux les sociétés qui relocalisent, investissent »
+- economie_fiscalite-007 : « imposer des droits de douane sur certaines importations »
+- economie_fiscalite-013 : cotisations « qui financent les 20 milliards gaspillés en fausses cartes »
+- education-001 : « Imposer l'uniforme »
+- securite_justice-008 : sécurité impossible sans « les 40 000 places de prisons qui manquent »
+- securite_justice-002 : « l'armée à nos frontières »
+- immigration-002 : « le rétablissement du délit de séjour irrégulier »
+- immigration-003 : suppression des transferts « vers les pays qui refusent de reprendre »
+- immigration-004 : fin « du regroupement familial élargi »
+- immigration-010 : imiter les pays « qui expulsent systématiquement leurs délinquants étrangers »
+- immigration-011 : « la fin du droit du sol »
+- pouvoir_achat-001 : « Je sortirai unilatéralement du marché européen de l'électricité » (sans chiffre)
+- europe_international_defense-001 : le départ « feront l'objet d'un référendum »
+- europe_international_defense-002 : « Je cesserai tout versement financier à l'Union » (partie contribution)
+- europe_international_defense-003 : « DISSOUDRE L'UNION EUROPÉENNE » et organisation « légère »
+- europe_international_defense-004 : « supprimons tout versement financier à l'Union européenne ou à l'Ukraine »
+- europe_international_defense-006 : « sortir du commandement militaire intégré de l'OTAN »
+- institutions_democratie-001 : « Le RIC simple […] à partir d'un seuil d'1 million de signatures »
+- institutions_democratie-002 : « aucun transfert de souveraineté ne pourra […] être adopté sans référendum »
+- institutions_democratie-007 : « La suppression des régions et le retour au couple commune/département »
+
+**D11 (2026-01-14)**
+- immigration-001 : « l'urgence de rétablir nos frontières »
+- europe_international_defense-002 : « Retrouver notre INDÉPENDANCE en SORTANT de l'Union européenne »
+- europe_international_defense-003 : « la dissolution, de l'UE » puis « structure souple de coopérations »
+- institutions_democratie-001 : « Le RIC constituant débloquera notre pays »
+
+**D12 (2026-01-15)**
+- europe_international_defense-002 : « plaide pour une sortie organisée de l'Union »
+
+**D14 (2026-03-28)**
+- europe_international_defense-003 : « la dissolution de l'Union européenne et la reconstruction » expliquées par lui
+
+**D16 (2026-06-10)**
+- securite_justice-016 : « Il faut un référendum sur le rétablissement de la peine de mort »
+
+**D17 (2026-06-11)**
+- securite_justice-016 : « référendum […] sur le rétablissement de la peine de mort »
+- institutions_democratie-004 : « la primauté du droit Français sur le droit européen »
+
+**D18 (2026-07-03)**
+- sante-012 : souhaite un référendum sur l'aide à mourir : « une loi de mort »
+
+**D19 (2026-09-16)**
+- travail_retraites-008 : « Je verserai 10.000 euros d'assurance-retraite à chaque nouveau-né »
+
+**D20 (2026-09-19)**
+- economie_fiscalite-001 : « Baisse du prix de l'énergie et des impôts de production »
+- economie_fiscalite-002 : « Fond d'aide à la relocalisation »
+- economie_fiscalite-003 : baisser « la fiscalité des entreprises qui réinvestissent leur bénéfice »
+- economie_fiscalite-006 : « Une étiquette détaillant la part du made in France »
+- economie_fiscalite-007 : « Des droits de douanes à la carte »
+- economie_fiscalite-009 : « Supprimer tout droit de successions sur la résidence principale »
+- economie_fiscalite-020 : « Emprunter à zéro pour cent auprès de la banque de France »
+- travail_retraites-002 : « Défiscaliser les heures supplémentaires »
+- travail_retraites-006 : « en maintenant l'indexation de leur pension sur l'inflation »
+- travail_retraites-008 : « à chaque naissance, d'un capital de 10 000 euros »
+- pouvoir_achat-001 : « sortie du marché européen de l'électricité […] diviser par deux »
+- immigration-001 : « Le rétablissement de nos frontières limitera l'immigration »
+- europe_international_defense-002 : « Sortir de l'Union européenne pour rendre à la France son indépendance »
+- europe_international_defense-004 : « stop à cette folie financière » (40 milliards pour l'Ukraine)
+- europe_international_defense-005 : « plan de paix » ; « La réconciliation avec la Russie »
+- europe_international_defense-006 : « le retrait du commandement intégré de l'OTAN »
+- institutions_democratie-001 : « Le RIC à partir d'un million de signatures »
+- institutions_democratie-004 : « La supériorité du droit national »
+- institutions_democratie-007 : « La fin du millefeuille local avec la suppression des régions »
+
+**D21 (2026-09-20)**
+- economie_fiscalite-007 : « Je veux mettre en place un protectionnisme intelligent »
+- pouvoir_achat-001 : « offrir aux Français une électricité de moitié » en se libérant
+- europe_international_defense-002 : « Je veux sortir de l'Union européenne »
+- europe_international_defense-004 : ceux qui dépensent les milliards « alimentent une tuerie » (implicite)
+- europe_international_defense-005 : « Je veux faire la paix en Ukraine »
+
+**D22 (2026-10-11)**
+- immigration-001 : « rétablissement des frontières »
+- immigration-002 : rétablissement « du délit de clandestinité »
+- immigration-011 : « suppression du droit du sol »
+- europe_international_defense-002 : a « plaidé […] pour une sortie de la France de l'Union européenne » (xblg1ey)
+- europe_international_defense-004 : « Je mettrai fin à l'aide à l'Ukraine » (xblfyve)
+
+**D23 (2026-10-14)**
+- economie_fiscalite-007 : propose de « renforcer les droits de douane face aux importations »
+
+**D24 (2026-10-20)**
+- securite_justice-008 : « Construction de 40 000 places de prison »
+- securite_justice-017 : « Peine plancher de prison pour agression de policiers » (policiers seuls)
+- securite_justice-021 : « Baisse de la majorité pénale à 16 ans »
+- immigration-001 : « Rétablissement des frontières nationales »
+- immigration-009 : « Suppression des aides sociales non contributives aux étrangers »
+- immigration-010 : « Expulsion des délinquants étrangers »
+- immigration-011 : « Fin du droit du sol »
+- travail_retraites-008 : « livret d'épargne-retraite de 10 000 euros »
+- pouvoir_achat-001 : « Réduction de 50 % du prix de l'électricité »
+- pouvoir_achat-002 : « Baisse de 40 centimes du prix du litre de carburant »
+- pouvoir_achat-004 : « TVA à 0 % pour les produits de première nécessité »
+- institutions_democratie-004 : « Primauté du droit français sur le droit européen »
+
+**D25 (2026-11-19)**
+- pouvoir_achat-001 : la sortie du marché « permet de diviser par deux le prix »
+- europe_international_defense-002 : mesures « en attendant la sortie de l'UE »
+
+**D26 (2026-11-22)**
+- travail_retraites-001 : 1 600 euros nets, par baisse des cotisations salariales (rapporté)
+
+**Ajouts à des prises de parole déjà comptées**
+- D01 : immigration-010 : « expulser les délinquants étrangers »
+- D02 : immigration-001 : « on rétablit nos frontières nationales »
+
+### Lues sans rattachement
+- Valeurs Actuelles (13/03/25, entretien repris par le parti) ; CNews/Europe 1 du 27/03/25, 17/09/25, 12/10/25, 02/12/25 ; CNews du 16/04/25, 08/05/25, 08/01/26, 20/10/26 ; CNews HD Pros 22/04/26 (« Europe intergouvernementale », sans la dissolution) ; CNews 25/03/26 (« rupture avec l'Union européenne ») et 03/05/26 (« reconstruire une Europe légère », sans la dissolution), écartés au contrôle.
+- Savoie, éleveurs (26/08/25) ; Sud Radio 17/09/25 (primaire souverainiste) ; tribune du 18/06/26 ; communiqué du 22/07/26 ; Salon SME (13/10/26) ; Colombey (09/11/26) ; TV Libertés 20/11 et 20/12/26 (présentation d'émission, sans propos attribué précis) ; BFM TV 18/12/26 (budget de la justice : écarté au contrôle, non remis).
+- Comptés avec le programme (D00), rien ajouté : présentation du projet économique (12/11/26), Salon du Made in France (12/11/26), Salon des maires (27/11/26).
+
+### Non lisibles
+- Vidéos sans compte rendu écrit exploitable (titres seuls ou description générique) : RTL 09/06/25 et 27/11/26 ; TV Libertés 13/09/25 et 25/04/26 ; BFM TV 19/09/25, 30/09/25, 24/11/25, 26/03/26, 14/04/26, 08/09/26, 21/09/26, 15/10/26, 23/10/26, 16/11/26 ; RMC 21/11/25 et 19/05/26 ; LCI 22/12/26.
+- Pages Europe 1 et CNews : accès refusé le 29/12, non retentées.
+
+### Signalements (rien modifié)
+- Positions différentes du texte publié, non rattachées : électricité « au moins trente pourcents » (08/03/25) contre divisée par deux (pouvoir_achat-001) ; carburants 50 centimes avec accises (19 et 20/09/26) contre 40 (pouvoir_achat-002 ; 40 redits le 20/10) ; CDI d'un jeune exonéré « pendant un an » (20/10/26) contre trois mois (travail_retraites-003) ; aides sociales aux étrangers après 5 ans (08/03 et 20/09/25) contre suppression (immigration-009 ; suppression redite le 20/10/26) ; achats publics 50 puis 75 % (19/09/26) contre 50 puis 80 % (agriculture-006) ; Défense « 2,5 % du PIB » (13/03/25) contre 2,3 % (europe_international_defense-008) ; « sortir de l'OTAN » (19/09/26, texte) contre sortie du commandement intégré (europe_international_defense-006).
+- Mesures annoncées absentes de nos données : reconnaissance du vote blanc ; paiement de leur détention par les détenus ; suppression des syndicats politisés de magistrats ; plafonnement du cumul des aides sociales sous le SMIC ; référendum sur l'immigration (18/05/26) ; vote obligatoire pour bénéficier de la carte Vitale (08/03/25) ; loi anti-casseurs, suppression de Parcoursup, prison ferme des multirécidivistes, priorité aux étudiants français (20/10/26) ; prise en charge des intérêts des prêts agricoles (2,1 Md€), gazole non routier -10 centimes (19/11/26).
+- Rattachements partiels ou implicites, à relire : europe-002 (contribution seule le 08/03 et le 20/09/25, sortie seule ailleurs) ; europe-004 du 20/09/26 (conservé) ; economie-013 du 20/09/26 retiré au contrôle.
+
+### Contrôle indépendant du 30/12
+
+Sources relues. 104 rattachements confirmés sur 107 ; 3 retirés (D13 europe-002, D15 europe-003, D21 economie-013) ; 2 oublis ajoutés (D08 securite_justice-008 et pouvoir_achat-001). Descriptions de chaînes : retenues seulement si elles citent ou attribuent la mesure elle-même. Communiqué du 19/11 : signé de son nom.

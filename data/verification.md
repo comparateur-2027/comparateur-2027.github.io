@@ -152,6 +152,16 @@ Contrôle indépendant des 58 rattachements ajoutés le 30/12, sources relues.
 - Total : 21 prises de parole, 244 rattachements.
 - À noter : institutions_democratie-001 au 13/05 est une formulation plus étroite (référendum sur l'immigration et le pénal par l'article 11), conservée ; travail_retraites-011 au 22/09, borne d'exonération différente selon LCP (65 ans contre 63), conservé.
 
+## Prises de parole de Dominique de Villepin et Nicolas Dupont-Aignan
+
+Contrôle indépendant des rattachements ajoutés le 30/12 (35 et 107), sources relues.
+
+- Villepin : 32 confirmés ; 3 retirés (bourse citée par le journaliste d'après le programme ; liaison « chaque jour » au lieu de toutes les heures ; compte « jusqu'à 10 000 € » au lieu de quelques dizaines de milliers). Aucun oubli évident ajouté. Total : 12 prises de parole, 187 rattachements.
+- Dupont-Aignan : 104 confirmés ; 3 retirés (« rupture avec l'UE », trop général ; « Europe légère » sans la dissolution ; fausses cartes Vitale seulement comme argent « mal dépensé ») ; 2 ajoutés au 08/03/2025 (prisons, marché européen de l'électricité). Les clés du 25/03 et du 03/05/2026 sont supprimées. Total : 22 prises de parole, 277 rattachements.
+- PolitiqueMatin (Villepin, 23/11, 25/11, 13/12, 14/12) : service de presse en ligne reconnu (Economie Matin SAS), qui nomme l'émission et attribue les propos ; accepté, pas traité comme agrégateur. Aucune source première écrite trouvée.
+- Descriptions de vidéos : acceptées quand la chaîne cite le candidat ou lui attribue explicitement la mesure ; un thème évoqué ne suffit pas.
+- À trancher par l'éditeur : le schéma (section 3) demande que la presse « cite directement » le candidat, or les comptes rendus PolitiqueMatin ne donnent que des propos rapportés ; europe-002 (08/03/2025 et 20/09/2025) repose surtout sur la fin de la contribution, la sortie restant un dernier recours ; institutions-007 (Villepin) rattaché quand un ou deux des quatre conseils sont cités ; pouvoir_achat-002 (Villepin, 10/12) : le ratio est repris, le seuil d'effectif n'est pas clair.
+
 ---
 # Vérification du 2026-12-29
 

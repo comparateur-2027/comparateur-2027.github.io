@@ -291,3 +291,58 @@ pouvoir_achat-008 : chiffrage retiré (montant par enfant déjà dans le texte, 
 Après vérification indépendante (30/12) :
 
 - travail_retraites : ex-011 (requalification) fusionnée dans 010.
+
+## Prises de parole, 2026-12-30
+
+Liste dressée avant lecture des contenus (23 recherches web à ce stade). Période : du 20/11 au 30/12/2026. Dates à confirmer à la lecture.
+
+1. 20/11 : conférence de presse de candidature et présentation du programme (compte avec le programme, D00).
+2. 20/11 ou après : première réunion publique, Garges-lès-Gonesse.
+3. 23/11 : invité du 20 heures de France 2 et de franceinfo.
+4. 25/11 : BFMTV.
+5. 25/11 : interview à l'AP (D03).
+6. 01/12 : « Conversation française » (clé LCP existante).
+7. 02/12 : Saint-Médard-en-Jalles et Sciences Po Bordeaux.
+8. 04/12 : Grenoble (Secours populaire, débat à Grenoble EM).
+9. 05/12 : RTL, « Journal inattendu ».
+10. 10/12 : LCI, « Le Grand Entretien ».
+11. 10/12 : entretien écrit, La Semaine des Pyrénées.
+12. 13/12 : franceinfo.
+13. 14/12 : entretien à La Dépêche du Midi (Toulouse).
+14. 14/12 : LCI.
+15. 17/12 : LCP, « Brevet présidentiel » (D08).
+16. 18-19/12 : déplacement en Martinique.
+17. 28/12 : LCI.
+18. Date à établir : intervention sur France 2 (dividendes, manifestations).
+
+### Lecture et rattachements
+
+Recherche : 25 requêtes lancées (dont 2 refusées par l'outil pour domaines non accessibles). Lecture : outil de lecture web et curl ; aucun contournement. L'intervention « Les 4 Vérités » (France 2, ligne 18 de la liste) date du 5/11 (avant la candidature), écartée.
+
+Prises de parole nouvelles (8). Pour chaque mesure, les mots qui la prouvent.
+
+- D09, 23/11, France 2 et franceinfo (propos rapportés, PolitiqueMatin) : economie-001 « déficit public inférieur à 3 % en 2031 » ; economie-004 « rétablir un impôt sur la fortune inspiré de celui de 2016 » ; economie-005 « exonération jusqu'à un million d'euros » puis 50 % et 60 % ; travail_retraites-002 « régime à points dont les partenaires sociaux détermineraient la valeur » ; institutions-010 « réunir députés et sénateurs en Congrès après la présidentielle » ; institutions-011 « Si aucune majorité ne se dégageait, il dit qu'il dissoudrait ».
+- D10, 25/11, BFMTV (PolitiqueMatin) : pouvoir_achat-001 « transfert de cotisations vers la CSG pour relever les salaires nets » ; pouvoir_achat-003 « objectif de baisse de 15 % de la facture ».
+- D11, 02/12, Sciences Po Bordeaux (AFP, France 24) : economie-002 « marqueurs de son projet, comme l'abolition des niches fiscales ».
+- D12, 04/12, ICI Isère (franceinfo) : institutions-002 « abaisser le droit de vote à 16 ans » ; institutions-003 « si le vote blanc atteint 50% » ; education-013 « augmenter la dépense par élève d'environ 20% en dix ans » ; education-001 « revaloriser les métiers de l'enseignement d'au moins 10% ».
+- D13, 10/12, La Semaine des Pyrénées (verbatim) : economie-001 « loi organique de programmation pluriannuelle de réduction des déficits » ; economie-007 « création d'un grand fonds de souveraineté et de solidarité » ; education-011 « bourse d'autonomie, qui pourrait atteindre 400 € » ; education-008 « service public de l'orientation » ; pouvoir_achat-002 « sur trois euros de dividendes versés, un euro » ; travail_retraites-004 « ouverts à 30 % à la représentation des salariés » ; travail_retraites-006 « constitutionnalisant le dialogue social dans une charte sociale » ; institutions-002 « vote à 16 ans, organisé dans les lycées » ; institutions-003 « reconnaissance du vote blanc » ; institutions-007 « un conseil des territoires avec les présidents de région » ; institutions-008 « cinq grands chantiers présidentiels » ; securite_justice-008 « procureur général de la nation indépendant » ; logement-007 « taxe foncière rénovée, portant sur le terrain nu ».
+- D14, 13/12, franceinfo (PolitiqueMatin) : institutions-007 « s'appuyer sur ce secrétariat et un conseil des Outre-mer » ; autres_sujets-004 « trois postes de préfet maritime, en Martinique, à La Réunion et à Papeete ».
+- D15, 14/12, LCI (PolitiqueMatin) : economie-008 « régie directe à l'expiration des contrats autoroutiers ».
+- D16, 18-19/12, Martinique (La 1ère ; recoupé par RCI et Outremers360 ; compté une fois) : institutions-007 « un conseil des Outre-mer » ; autres_sujets-003 « lois de programmation sur quinze ans » ; autres_sujets-004 « préfet maritime à Fort-de-France ».
+
+Déjà comptées : D00 (avec la conférence de presse du 20/11), D03 (AP, relue : rien à ajouter), D08 (LCP 17/12, relu : rien à ajouter), LCP 01/12 (relu : rien à ajouter ; la « bourse » d'héritage est trop peu précise).
+
+Lues sans rattachement : réunion de Garges-lès-Gonesse (lejdf.fr) ; RTL 05/12 (PolitiqueMatin) ; LCI « Le Grand Entretien » 10/12 (PolitiqueMatin) ; LCI 28/12 (PolitiqueMatin, Cuba).
+
+Non lisibles : entretien à La Dépêche du Midi 14/12 (site refusé à l'outil, seul le chapeau est repris ailleurs) ; débat à Grenoble EM et visite du 04/12 (annonces seulement) ; entretien à France-Antilles 18/12 (extrait rapporté seulement) ; visite à Saint-Médard-en-Jalles (aucun propos sur une mesure lu).
+
+Signalements (rien ajouté ni modifié) :
+- Niches fiscales, 23/11 : réexamen d'un cinquième par an, une partie conservée ; le texte publié (economie-002) dit suppression de toutes en cinq ans. Non rattaché.
+- Compte à la naissance, 10/12 : « jusqu'à 10 000 € », contre « quelques dizaines de milliers d'euros » (pouvoir_achat-008). Non rattaché (contrôle).
+- Liaison préfecture et sous-préfectures, 10/12 : « chaque jour », contre toutes les heures (pouvoir_achat-007). Non rattaché (contrôle).
+- Outre-mer : secrétariat d'État aux Outre-mer (18/12, La 1ère) contre secrétariat général à l'Élysée (13/12).
+- Annonces absentes de nos données : majorité des trois cinquièmes pour modifier la trajectoire (23/11) ; garantie d'emploi ou de formation des jeunes (04/12, 10/12) ; Parcoursup en outil d'aide à la décision (04/12, 10/12) ; grande bourse nationale et régionale des stages, maisons des arts et des sciences, égalité femmes-hommes à l'article premier, déplacement mensuel du président en département, plans littoral et montagne (10/12) ; secrétariat général aux Outre-mer, fin de l'abattement de 10 % pour les retraités aisés (13/12) ; institut de recherche sur les sargasses, tarif résident aérien, statuts « à la carte » (18-19/12) ; convocation de l'ambassadeur des États-Unis (28/12).
+
+### Contrôle indépendant du 30/12
+
+Sources relues. 32 rattachements confirmés sur 35 ; 3 retirés : D12 education-011 (la bourse est citée par le journaliste d'après le programme, pas dite par le candidat), D13 pouvoir_achat-007 et 008 (fréquence et montant différents). D09, D10, D14, D15 (PolitiqueMatin, édité par Economie Matin SAS, service de presse en ligne reconnu) : propos rapportés et attribués, conservés ; une requête par émission, aucune source première écrite trouvée (Outremers360 recoupe le 13/12).

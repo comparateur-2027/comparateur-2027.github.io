@@ -10267,8 +10267,8 @@
       "date": "2026-12-15",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "priorite_campagne"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "dupont-aignan-economie_fiscalite-006",
@@ -10309,8 +10309,8 @@
       "date": "2026-12-15",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "priorite_campagne"
     },
     {
       "id": "dupont-aignan-economie_fiscalite-008",
@@ -10721,8 +10721,8 @@
       "date": "2026-12-15",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "priorite_campagne"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "dupont-aignan-travail_retraites-006",
@@ -10741,8 +10741,8 @@
       "date": "2026-12-15",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "priorite_campagne"
     },
     {
       "id": "dupont-aignan-travail_retraites-007",
@@ -11629,8 +11629,8 @@
         }
       ],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "priorite_campagne"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "dupont-aignan-securite_justice-002",
@@ -11671,8 +11671,8 @@
       "date": "2025-10-31",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "priorite_campagne"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "dupont-aignan-securite_justice-004",
@@ -11691,8 +11691,8 @@
       "date": "2025-10-31",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "priorite_campagne"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "dupont-aignan-securite_justice-005",
@@ -11931,8 +11931,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "priorite_campagne"
     },
     {
       "id": "dupont-aignan-securite_justice-017",
@@ -11951,8 +11951,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "priorite_campagne"
     },
     {
       "id": "dupont-aignan-securite_justice-018",
@@ -11991,8 +11991,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "priorite_campagne"
     },
     {
       "id": "dupont-aignan-securite_justice-019",
@@ -12131,8 +12131,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "priorite_campagne"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "dupont-aignan-immigration-006",
@@ -12151,8 +12151,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "priorite_campagne"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "dupont-aignan-immigration-007",
@@ -12235,8 +12235,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "priorite_campagne"
     },
     {
       "id": "dupont-aignan-immigration-011",
@@ -12255,8 +12255,8 @@
       "date": "2026-12-10",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "priorite_campagne"
     },
     {
       "id": "dupont-aignan-ecologie_energie-001",
@@ -47077,8 +47077,8 @@
       "date": "2026-11-20",
       "historique": [],
       "verifie": true,
-      "selection": "retenue",
-      "motif_selection": "priorite_campagne"
+      "selection": "reserve",
+      "motif_selection": "hors_selection"
     },
     {
       "id": "villepin-institutions_democratie-005",
@@ -48483,8 +48483,8 @@
       "date": "2026-11-20",
       "historique": [],
       "verifie": true,
-      "selection": "reserve",
-      "motif_selection": "hors_selection"
+      "selection": "retenue",
+      "motif_selection": "priorite_campagne"
     },
     {
       "id": "villepin-institutions_democratie-012",

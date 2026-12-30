@@ -4499,5 +4499,389 @@
       "date": "2026-12-30"
     },
     "precision_affichage": "La condition tirée du droit de l'Union porte sur la taxe réservée aux camions étrangers et sur la reprise sans indemnité."
+  },
+  {
+    "proposition": "dupont-aignan-economie_fiscalite-007",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Les droits de douane et les exigences imposées aux importations relèvent de l'Union ; le programme place la mesure dans le cadre d'une sortie de l'Union, après laquelle le niveau du texte dépendrait de règles que la mesure ne précise pas.",
+      "fondement": "TFUE, art. 31 et 207",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E207",
+      "archive_url": "http://web.archive.org/web/20251018092314/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E207",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Texte lu : TFUE, art. 31 et 207 (publications.europa.eu).",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "incompatible_en_l_etat",
+      "constat": "La mesure prévoit des contrôles et des droits de douane décidés par la France : les droits sur les produits de pays tiers sont fixés par l'Union ; entre États membres, les droits de douane sont interdits, comme les restrictions à l'importation, sauf exceptions telles que la protection de la santé. L'Union dispose de droits compensateurs contre les importations subventionnées, qu'elle seule institue.",
+      "fondement": "TFUE, art. 28, 31, 34, 36 et 207 ; règlement (UE) 2016/1037, art. 1er",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E028",
+      "archive_url": "http://web.archive.org/web/20250609115019/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E028",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : TFUE, art. 28, 31, 34, 36 et 207 ; règlement (UE) 2016/1037, art. 1er (publications.europa.eu).",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 88-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Texte lu : Constitution, art. 88-1. Pas de recherche ciblée de décision contraire.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "constat complété par les exceptions admises entre États membres, comme pour lisnard-economie_fiscalite-007 ; valeurs maintenues ; règle commune : une décision nationale seule, « Non, pas dans son état actuel », à la différence de glucksmann-economie_fiscalite-008, lisnard-economie_fiscalite-007 et mikolajczak-europe_international_defense-002, qui supposent un acte de l'Union ; annonce « oui » confirmée : la page relue place le protectionnisme « à l'occasion de la sortie de l'UE » dans l'énoncé même de cette mesure"
+    },
+    "date_analyse": "2026-12-30",
+    "annonce": {
+      "valeur": "oui",
+      "justification": "La page dit : « Déployer un protectionnisme intelligent et renégocier tous les accords de libre-échange à l'occasion de la sortie de l'UE », avant de détailler les contrôles et les droits compensateurs.",
+      "source_lue": true,
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "proposition": "dupont-aignan-securite_justice-016",
+    "vehicule": {
+      "valeur": "revision_constitutionnelle",
+      "constat": "La Constitution dispose que nul ne peut être condamné à la peine de mort : le rétablissement, même limité aux meurtres d'enfants, suppose de la réviser. La révision peut être soumise au référendum après un vote des deux assemblées ; l'article 11 ne mentionne pas le droit pénal.",
+      "fondement": "Constitution, art. 66-1, 89 et 11",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Texte lu : Constitution, art. 11, 66-1 et 89.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "incompatible_en_l_etat",
+      "constat": "La Charte des droits fondamentaux interdit la peine de mort, mais ne s'impose aux États membres que lorsqu'ils mettent en œuvre le droit de l'Union. Au-delà, le traité les oblige à respecter la dignité humaine et les droits de l'homme : la Cour de justice a jugé en 2026 que ces valeurs sont contraignantes et qu'elle peut en constater les violations manifestes et particulièrement graves. Aucun arrêt portant sur le rétablissement de la peine de mort par un État membre n'a été identifié.",
+      "fondement": "Charte des droits fondamentaux, art. 2, § 2, et 51, § 1 ; TUE, art. 2 et 7 ; CJUE, 21 avril 2026, Commission/Hongrie, C-769/22, points 524, 536, 550 et 551",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016P/TXT",
+      "archive_url": "https://web.archive.org/web/20260207183129/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016P%2FTXT",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : Charte, art. 2 et 51 ; TUE, art. 2 et 7 ; arrêt C-769/22, points 520 à 555 (publications.europa.eu). Hors mise en œuvre du droit de l'Union, la valeur repose sur l'art. 2 du TUE.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "L'article 11 ne mentionne pas le droit pénal, et son emploi pour modifier la Constitution est discuté ; le Conseil constitutionnel ne contrôle pas une loi adoptée par référendum. Après une révision, la France resterait liée par le deuxième protocole au Pacte sur les droits civils et politiques, en vigueur depuis 2008, dont le Conseil a relevé qu'il ne peut être dénoncé ; le protocole n° 13 à la Convention européenne des droits de l'homme peut l'être.",
+      "fondement": "Décision n° 2005-524/525 DC du 13 octobre 2005, cons. 6 et 7 ; décision n° 62-20 DC du 6 novembre 1962 ; Constitution, art. 11 et 55 ; décret n° 2008-37 du 10 janvier 2008",
+      "source_url": "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000017664764",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : décision 2005-524/525 DC (OpenLegi, texte intégral) ; décision 62-20 DC ; Constitution, art. 11 et 55 ; décret n° 2008-37 (OpenLegi : entrée en vigueur le 2 janvier 2008).",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "constat européen corrigé : la Charte ne s'applique que dans la mise en œuvre du droit de l'Union, et l'arrêt C-769/22 de 2026 sur le caractère contraignant des valeurs du traité est ajouté ; débat constitutionnel précisé (portée de l'article 11, engagements internationaux) ; valeurs maintenues ; annonce « non » : la page relue annonce un référendum sans parler de réviser la Constitution pour cette mesure, même traitement que dupont-aignan-institutions_democratie-003 (septennat) et melenchon-institutions_democratie-026"
+    },
+    "date_analyse": "2026-12-30",
+    "annonce": {
+      "valeur": "non",
+      "justification": "La page dit : « soumettre à référendum le rétablissement de la peine de mort pour les meurtres d'enfants », sans mentionner de révision de la Constitution ni de règle européenne pour cette mesure.",
+      "source_lue": true,
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "proposition": "dupont-aignan-securite_justice-017",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "La détermination des peines relève de la loi.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Texte lu : Constitution, art. 34.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Droit pénal national ; aucun texte de l'Union faisant obstacle n'a été identifié.",
+      "fondement": "Sans objet",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Le Conseil constitutionnel a jugé conformes des peines minimales en cas de récidive (2007) puis, pour les majeurs, pour des violences aggravées, notamment par la qualité de la victime (2011) : ces dernières visaient des délits punis d'au moins sept ans d'emprisonnement et la juridiction pouvait y déroger par décision motivée. Il les a censurées pour les mineurs jamais condamnés. Des peines minimales pour toute agression, ou que le juge ne pourrait pas écarter, n'ont pas fait l'objet d'une décision identifiée ; la mesure ne dit pas si le juge pourrait y déroger.",
+      "fondement": "Décision n° 2007-554 DC du 9 août 2007, cons. 9 à 14 ; décision n° 2011-625 DC du 10 mars 2011, cons. 20 à 27 ; DDHC, art. 8",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2011/2011625DC.htm",
+      "archive_url": "https://web.archive.org/web/20261022062705/https://www.conseil-constitutionnel.fr/decision/2011/2011625DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : décisions 2007-554 DC et 2011-625 DC (considérants cités) ; DDHC, art. 8.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "constat précisé : les peines minimales admises en 2011 couvraient déjà des violences aggravées par la qualité de la victime, mais seulement pour les délits punis d'au moins sept ans ; valeurs maintenues, mêmes réponses que philippe-securite_justice-002, philippe-securite_justice-013 et polony-securite_justice-001"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "dupont-aignan-securite_justice-021",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "L'atténuation des peines des mineurs est fixée par le code de la justice pénale des mineurs.",
+      "fondement": "Code de la justice pénale des mineurs, art. L. 121-5",
+      "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039087991",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Texte lu : CJPM, art. L. 121-5 (OpenLegi).",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "La directive sur les garanties procédurales s'applique à toute personne de moins de 18 ans suspecte ou poursuivie, sans incidence sur les règles nationales fixant l'âge de la responsabilité pénale ; la mesure ne précise pas si les mineurs de 16 et 17 ans perdraient aussi ces garanties de procédure.",
+      "fondement": "Directive (UE) 2016/800, art. 2, 3 et 12",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2016/800/oj",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Texte lu : directive (UE) 2016/800, art. 2, 3 et 12 (publications.europa.eu).",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "jurisprudence_contraire",
+      "constat": "L'atténuation de la responsabilité pénale des mineurs selon l'âge découle d'un principe de valeur constitutionnelle ; en 2025, le Conseil constitutionnel a censuré une disposition qui écartait par principe les règles d'atténuation des peines pour des mineurs de plus de 16 ans en récidive.",
+      "fondement": "Décision n° 2025-886 DC du 19 juin 2025, § 49 à 58 ; décision n° 2002-461 DC du 29 août 2002, cons. 26",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+      "archive_url": "http://web.archive.org/web/20261210065313/https://www.conseil-constitutionnel.fr/decision/2025/2025886DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : décision 2025-886 DC, § 49 à 58 ; décision 2002-461 DC, cons. 26.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "constats précisés ; valeurs maintenues ; même réponse constitutionnelle que attal-securite_justice-003 (excuse de minorité) ; différence sur le droit européen : cette dernière ne porte que sur les peines, alors qu'une majorité pénale à 16 ans peut aussi toucher la procédure, que la directive encadre jusqu'à 18 ans"
+    },
+    "date_analyse": "2026-12-30",
+    "annonce": {
+      "valeur": "non",
+      "justification": "La page dit : « Baisser la majorité pénale à 16 ans », sans mentionner de révision de la Constitution ni de décision du Conseil constitutionnel à surmonter.",
+      "source_lue": true,
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "proposition": "dupont-aignan-immigration-010",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "Les cas d'expulsion, les protections liées à la situation familiale et le retrait du titre de séjour relèvent de la loi.",
+      "fondement": "Constitution, art. 34 ; code de l'entrée et du séjour des étrangers et du droit d'asile, art. L. 631-3",
+      "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049050672",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : Constitution, art. 34 ; CESEDA, art. L. 631-3 (OpenLegi).",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "incompatible_en_l_etat",
+      "constat": "Pour les citoyens de l'Union et leur famille, des condamnations pénales ne suffisent pas à elles seules et la situation familiale doit être prise en compte ; pour les résidents de longue durée, une menace réelle et suffisamment grave est exigée. La directive « retour » impose aussi de tenir compte de la vie familiale, mais un État peut en exclure les retours résultant d'une sanction pénale ; un règlement la remplace le 17 octobre 2027. Une expulsion de tout étranger condamné, quelle que soit sa situation familiale, n'est pas compatible avec ces règles en l'état.",
+      "fondement": "Directive 2004/38/CE, art. 27, § 2, et 28 ; directive 2003/109/CE, art. 12 ; directive 2008/115/CE, art. 2, § 2, b), et 5 ; règlement (UE) 2026/2280, art. 2",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2004/38/oj",
+      "archive_url": "https://web.archive.org/web/20251228020038/https://eur-lex.europa.eu/eli/dir/2004/38/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : directive 2004/38/CE, art. 27 et 28 ; directive 2003/109/CE, art. 12 ; directive 2008/115/CE, art. 2 et 5 ; règlement (UE) 2026/2280, art. 2 et dispositions d'abrogation (publications.europa.eu).",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "La page parle d'une « double peine automatique ». Si la mesure est une peine, le Conseil constitutionnel a jugé contraire à l'individualisation des peines une peine appliquée de plein droit sans être prononcée par le juge ; si elle relève de la police administrative des étrangers, elle reste soumise au droit de mener une vie familiale normale.",
+      "fondement": "DDHC, art. 8 ; décision n° 2010-6/7 QPC du 11 juin 2010, cons. 4 et 5 ; décision n° 93-325 DC du 13 août 1993, cons. 2 et 3",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2010/20106_7QPC.htm",
+      "archive_url": "http://web.archive.org/web/20250316125059/https://www.conseil-constitutionnel.fr/decision/2010/20106_7QPC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : décision 2010-6/7 QPC ; décision 93-325 DC, cons. 2 et 3.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "constat européen corrigé : il repose d'abord sur les règles propres aux citoyens de l'Union et aux résidents de longue durée, car la directive « retour » permet d'exclure les retours résultant d'une sanction pénale ; valeurs maintenues, mêmes réponses que lepen-immigration-003 et retailleau-immigration-011 sur le droit européen ; différence avec philippe-immigration-006 (double peine), qui n'annonce pas d'automaticité ; annonce « non » confirmée par la page relue"
+    },
+    "date_analyse": "2026-12-30",
+    "annonce": {
+      "valeur": "non",
+      "justification": "La page dit : « Tout étranger condamné à une prison ferme sera expulsé dès sa sortie », sans mentionner pour cette mesure de révision de la Constitution ni de règle européenne à changer.",
+      "source_lue": true,
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "proposition": "dupont-aignan-immigration-011",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Le candidat annonce un référendum ; l'article 11 ne mentionne pas la nationalité, dont l'inclusion dans son champ est discutée, tandis que l'article 34 range la nationalité dans le domaine de la loi. La naturalisation, maintenue, existe déjà.",
+      "fondement": "Constitution, art. 11 et 34 ; code civil, art. 21-7",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : Constitution, art. 11 et 34 ; code civil, art. 21-7 (OpenLegi).",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "L'acquisition de la nationalité relève de la compétence des États membres.",
+      "fondement": "TFUE, art. 20",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Le Conseil constitutionnel a jugé en 2025 que les lois de 1889 et 1927 n'ont pas donné naissance à un principe garantissant sans restriction la nationalité par la naissance en France ; une suppression totale n'a pas été examinée. Il ne contrôle pas une loi adoptée par référendum.",
+      "fondement": "Décision n° 2025-881 DC du 7 mai 2025, cons. 9 et 10 ; décision n° 62-20 DC du 6 novembre 1962",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
+      "archive_url": "http://web.archive.org/web/20261106085012/https://www.conseil-constitutionnel.fr/decision/2025/2025881DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Textes lus : décision 2025-881 DC, cons. 8 à 10 ; décision 62-20 DC.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Le candidat n'annonce pas de délai pour cette mesure.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null,
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": "mêmes réponses que lepen-immigration-002 (même mesure) ; retailleau-immigration-001 et collovati-immigration-006 n'annoncent pas de référendum, d'où « Une loi »"
+    },
+    "date_analyse": "2026-12-30"
   }
 ]
