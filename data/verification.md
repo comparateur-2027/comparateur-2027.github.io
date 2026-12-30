@@ -65,6 +65,55 @@ Vérificateur distinct des rédacteurs. Périmètre : les 77 entrées ajoutées 
   - sans double compte : lepen `L-I1`, `L-I4`, `L-I5`, `L-I6` et leurs clés à adresse ; attal `D06` et `src-attal-europe_international_defense-004` ; glucksmann `G-PROG` et les clés du 09/11, `G-MEETING` et les comptes rendus du 06/12 ; melenchon `D03` et `D05`, `src-melenchon-…` (même conférence que D07) ; philippe `D16` et `src-philippe-…` ; lisnard, les deux clés du 10/12 et du 13/12.
 - Suite donnée par le coordinateur : les sept doubles comptes de Mélenchon (pouvoir_achat-001, 005 et 006, logement-008 et 009) et de Polony (ecologie_energie-004, europe_international_defense-001) sont retirés de la sélection. Aucun changement d'affichage.
 
+## Rédaction des propositions repérées
+
+Vérificateur distinct des rédacteurs. Périmètre : les 130 entrées rédigées depuis les lignes `id: null` (melenchon 47, villepin 35, attal 28, philippe 20), et les lignes fusionnée ou laissées par le rédacteur de Philippe.
+
+Sources relues : melenchon2027.fr dans le navigateur intégré (la requête directe reçoit une erreur 403) ; lafrancehumaniste.fr et edouardphilippe.fr en texte intégral par requête directe (le site de Philippe a ensuite répondu 403 à une seconde série de requêtes : non réessayé) ; livret d'Attal en PDF ; article d'Acteurs Publics du 18/11 dans le navigateur. Aucune adresse d'archive testée.
+
+| Candidat | Relues | Fusionnées (supprimées) | Ajoutées | Gardées (`verifie: true`) | Non vérifiées |
+|---|---|---|---|---|---|
+| melenchon | 47 | 3 | 0 | 44 | 0 |
+| villepin | 35 | 1 | 0 | 34 | 0 |
+| attal | 28 | 1 | 0 | 27 | 0 |
+| philippe | 20 | 0 | 3 | 23 | 0 |
+| **Total** | **130** | **5** | **3** | **128** | **0** |
+
+Les trois ajouts sont écrits par le vérificateur : personne d'autre ne les a relus.
+
+Second regard du 30 décembre 2026 (rédacteur de Philippe) sur ces trois ajouts : philippe-ecologie_energie-014, institutions_democratie-018 et -019 relus contre la page Énergie et l'article d'Acteurs Publics (citations directes du candidat pour 018 et 019) ; conformes, aucune correction. Recoupement signalé : le prix du carbone aux frontières figure aussi dans europe_international_defense-009.
+
+| Entrée (identifiants après renumérotation) | Décision et raison |
+|---|---|
+| melenchon-economie_fiscalite-014 | Fusion avec l'ex-015 (associations) : une seule mesure clé, « généraliser l'ESS et protéger le secteur associatif » |
+| melenchon-europe_international_defense-021 | Fusion avec l'ex-022 (CNUCED) : une seule mesure clé |
+| melenchon-institutions_democratie-024 | Fusion avec l'ex-025 (libre association des communes) : une seule mesure clé |
+| melenchon-travail_retraites-011 | Chiffre retiré : la page écrit « temps partiel contraint qui touche à 80 % des femmes », formule ambiguë qu'aucun autre passage n'éclaire |
+| melenchon-europe_international_defense-020 | Ajout de « le droit international et » |
+| villepin-travail_retraites-010 | Fusion avec l'ex-011 : revenu de transition et requalification forment la même proposition 158 (sécurité sociale professionnelle) |
+| villepin-economie_fiscalite-010 | Reformulée : le plan d'abord, l'objectif de 3 % du PIB ensuite ; les 5 Md€ sont annoncés pour le plan, et le chiffrage le dit |
+| villepin-securite_justice-011 | Ajout de la conséquence du dispositif : protection sous 24 h, logement sous 72 h |
+| villepin-institutions_democratie-012 | « un an de débat » retiré : autre proposition (chapitre 2, n° 17), déjà couverte par institutions_democratie-001 |
+| attal-agriculture-010 | Fusion avec l'ex-011 (haies) : même phrase, même objet ; « pas d'interdiction sans solution » reste séparé |
+| attal-securite_justice-015 | Ex-institutions_democratie-014 (police du maire) : même thème que philippe-securite_justice-010 |
+| attal-autres_sujets-007 | « patrimoine privé » précisé en « patrimoine culturel privé » (le livret dit « patrimoine historique privé » ; le mot « historique » est refusé par la fusion) |
+| philippe-education-012 | Méthodes et horaires retirés : déjà dans education-002 (statut d'école autonome) |
+| philippe-education-013 | Ex-travail_retraites-011 (apprentissage) : classé en `education` comme chez Polony et Mikolajczak ; travail_retraites-012 devient 011 |
+| philippe-ecologie_energie-014 | Recréée : « renforcer le prix du carbone aux frontières » est une priorité de la page énergie ; europe_international_defense-009 est un ensemble contre la concurrence chinoise, qui cite le même instrument |
+| philippe-institutions_democratie-018, 019 | Lignes laissées, désormais rédigées (statut de droit privé ; corps préfectoral) : introuvables sur les pages du programme consultées, citations directes dans Acteurs Publics du 18/11 (`presse_citation`, archive à faire) |
+
+Contrôles par script : JSON lisibles, identifiants uniques, inscrits dans la sélection sous leur thème, aucun nouveau trou de numérotation, plus aucune ligne `id: null` chez les quatre, entrées et lignes de sélection antérieures inchangées. Essai de `fusion.py` puis `selection.py` sur une copie : aucune des 128 entrées n'est « retenue » ; toutes vont en réserve.
+
+### Points non résolus
+- `data/programmes.json` non touché par le vérificateur : à reconstruire.
+- philippe-autres_sujets-010 (répit des aidants) laissé en `autres_sujets` (handicap) ; polony-sante-016 est en `sante`.
+- melenchon-economie_fiscalite-014 (ESS) en `economie_fiscalite` ; les mesures voisines de Mikolajczak et Glucksmann sont en `autres_sujets`.
+- attal-economie_fiscalite-012 (règlement européen sur l'IA) et villepin-institutions_democratie-013 (commission contre le racisme) : thèmes discutables, non déplacés.
+- melenchon-europe_international_defense-019 (ONU seul organe légitime) est proche de l'entrée publiée -015 (défendre l'ONU) ; gardées toutes deux.
+- attal-travail_retraites-012 : l'exemple des parents seuls (p. 52) et le nom « contrat rythme de vie » (p. 54) sont dans deux passages distincts.
+- Propositions vues dans les mêmes passages, sans ligne de repérage ni entrée : remboursement des psychologues (Attal, p. 48) ; responsabilité d'éditeur des plateformes (Villepin, proposition 29).
+
+
 ---
 # Vérification du 2026-12-29
 

@@ -6103,5 +6103,1296 @@
    "note": "fondement complété (art. R.* 341-1, qui cite les préfets) ; valeurs maintenues ; différence avec melenchon-institutions_democratie-014 : le gouverneur de la Banque de France a un mandat protégé, les préfets non"
   },
   "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "melenchon-economie_fiscalite-015",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Créer un pôle public bancaire et de l'assurance relève de la loi ; son périmètre n'est pas détaillé.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Les apports publics à des banques ou à des assureurs peuvent constituer des aides d'État selon leurs conditions, qui ne sont pas précisées.",
+   "fondement": "TFUE, art. 107",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE, art. 107 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "mêmes réponses que melenchon-ecologie_energie-010 (pôle public)"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-economie_fiscalite-016",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Changer les missions et le statut de la banque publique d'investissement relève de la loi.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Les interventions d'une banque publique en faveur d'entreprises peuvent constituer des aides d'État selon leurs conditions, qui ne sont pas précisées.",
+   "fondement": "TFUE, art. 107",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "TFUE, art. 107 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-travail_retraites-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Assurer la continuité de droits attachés à la personne et leur transfert d'un contrat à l'autre relève des principes du droit du travail.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "mêmes réponses que villepin-travail_retraites-010"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-pouvoir_achat-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi prévoit que l'allocation de soutien familial cesse d'être due quand le parent se remet en couple : la déconjugaliser suppose de la modifier, et la revalorisation relève des textes financiers et d'application.",
+   "fondement": "Code de la sécurité sociale, art. L523-2 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006743296",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code de la sécurité sociale, art. L523-2 ; Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-pouvoir_achat-011",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Modifie l'assiette de l'impôt sur le revenu (CGI).",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "mêmes réponses que attal-pouvoir_achat-003 (pensions alimentaires)"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-sante-012",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi définit les effets des catastrophes naturelles couverts par les assurances comme des dommages matériels : y inclure les épidémies suppose de la modifier.",
+   "fondement": "Code des assurances, art. L125-1 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055250325",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code des assurances, art. L125-1 ; Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-education-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi permet aux établissements de fixer des capacités d'accueil en master et de sélectionner à l'entrée : restaurer un droit à la poursuite d'études suppose de la modifier.",
+   "fondement": "Code de l'éducation, art. L612-6 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046774869",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code de l'éducation, art. L612-6 ; Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 ; Préambule de 1946, al. 13",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 ; Préambule de 1946, al. 13, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "mêmes réponses que melenchon-education-004 et glucksmann-education-007 (accès aux études supérieures)"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-education-011",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi rend l'association sportive obligatoire dans le second degré et en favorise seulement la création dans le premier degré : l'imposer dans toutes les écoles suppose de la modifier.",
+   "fondement": "Code de l'éducation, art. L552-2 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045293784",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code de l'éducation, art. L552-2 ; Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 72",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 72, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-education-012",
+  "vehicule": {
+   "valeur": "accord_international",
+   "constat": "Un institut de l'université des Nations unies est créé par les organes de cette université avec l'État d'accueil : la France ne peut pas le créer seule.",
+   "fondement": "Constitution, art. 53",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 53 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-immigration-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi interdit déjà de placer un mineur en rétention, y compris à Mayotte à partir du 1er janvier 2027. Mais une loi de 2025 y permettra, à partir du 1er juillet 2028, la rétention d'un étranger accompagné d'un mineur : l'abolir pour toutes les familles suppose une loi.",
+   "fondement": "Code de l'entrée et du séjour des étrangers et du droit d'asile, art. L741-5 ; loi n° 2025-797 du 11 août 2025, art. 14 ; loi n° 2024-42 du 26 janvier 2024, art. 86",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052079253",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Code de l'entrée et du séjour des étrangers et du droit d'asile, art. L741-5 ; loi n° 2025-797 du 11 août 2025, art. 14 ; loi n° 2024-42 du 26 janvier 2024, art. 86 : texte(s) lu(s) par la revue contradictoire le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive retour, puis le règlement qui la remplacera le 17 octobre 2027, n'admettent la rétention des familles avec mineurs qu'en dernier ressort : ne pas y recourir entre dans ce cadre.",
+   "fondement": "Directive 2008/115/CE, art. 17 ; règlement (UE) 2026/2280, art. 33",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2008/115/oj",
+   "archive_url": "https://web.archive.org/web/20250827150000/https://eur-lex.europa.eu/eli/dir/2008/115/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Directive 2008/115/CE, art. 17 ; règlement (UE) 2026/2280, art. 33 : texte(s) lu(s) par la revue contradictoire le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision faisant obstacle n'a été identifiée. En 2025, le Conseil constitutionnel a jugé conforme la loi qui permet, à Mayotte, la rétention d'étrangers accompagnés de mineurs ; il n'en fait pas une obligation.",
+   "fondement": "Décision n° 2025-894 DC du 7 août 2025, paragr. 94 à 113",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2025/2025894DC.htm",
+   "archive_url": "http://web.archive.org/web/20261105012329/https://www.conseil-constitutionnel.fr/decision/2025/2025894DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision n° 2025-894 DC du 7 août 2025, paragr. 94 à 113 : texte(s) lu(s) par la revue contradictoire le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat corrigé : à partir du 1er juillet 2028, une loi de 2025 permet de nouveau, à Mayotte, de placer en rétention un étranger accompagné d'un mineur ; « Une loi » maintenu, « Aucun : la règle existe déjà » ne convient pas puisque le droit en vigueur prévoit une évolution à écarter ; article du règlement européen sur les familles ajouté"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-immigration-013",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La mesure ne précise ni les publics, ni les services réunis dans le guichet : selon le cas, une organisation administrative ou une loi est nécessaire.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 37 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même réponse que attal-autres_sujets-003 (guichet unique dont le contenu n'est pas précisé)"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-ecologie_energie-011",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Structurer un service public du réemploi relève de la loi ; son organisation n'est pas détaillée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive sur les déchets demande aux États d'encourager le réemploi et les systèmes qui le favorisent, notamment pour les équipements électriques et électroniques, les textiles et les matériaux de construction : la mesure va dans ce sens.",
+   "fondement": "Directive 2008/98/CE, art. 9, § 1, d), dans sa rédaction issue de la directive (UE) 2018/851",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2018/851/oj",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Directive 2008/98/CE, art. 9, § 1, d), dans sa rédaction issue de la directive (UE) 2018/851 : texte(s) lu(s) par la revue contradictoire le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "droit de l'Union passé de « Pas concerné » à « Oui » : la directive sur les déchets demande aux États d'encourager les systèmes de réemploi ; classement maintenu"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-ecologie_energie-013",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Alimenter un fonds par une contribution sur les consommations polluantes relève des lois de finances.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La directive sur les lanceurs d'alerte admet des règles nationales plus favorables ; la compatibilité de la contribution et des aides dépend de leur assiette et de leurs bénéficiaires, non précisés.",
+   "fondement": "Directive (UE) 2019/1937, art. 25 ; TFUE, art. 107",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2019/1937/oj",
+   "archive_url": "https://web.archive.org/web/20251118070917/https://eur-lex.europa.eu/eli/dir/2019/1937/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive (UE) 2019/1937, art. 25 ; TFUE, art. 107 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-logement-010",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Créer des logements publics à loyer réduit suppose des financements publics ; des règles particulières d'attribution relèveraient de la loi.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "Les compensations publiques accordées pour le logement social, service d'intérêt économique général, sont admises sous conditions.",
+   "fondement": "Décision 2012/21/UE, art. 2, § 1, c)",
+   "source_url": "https://eur-lex.europa.eu/eli/dec/2012/21/oj",
+   "archive_url": "https://web.archive.org/web/20260418052039/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32012D0021",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Décision 2012/21/UE, art. 2, § 1, c) : texte(s) lu(s) par la revue contradictoire le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "droit de l'Union passé de « Pas concerné » à « Oui » : même réponse que melenchon-logement-002 et lepen-logement-005 (financement public de logements sociaux) ; classement maintenu"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-logement-011",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi fixe à 20 % des logements accessibles dans les bâtiments d'habitation collectifs neufs, les autres étant évolutifs : porter cette part à 100 % suppose de la modifier.",
+   "fondement": "Code de la construction et de l'habitation, art. L162-1 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041569527",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code de la construction et de l'habitation, art. L162-1 ; Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-logement-012",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Depuis le 1er juillet 2026, la loi exclut des aides au logement des étudiants étrangers non boursiers relevant de titres de séjour pour études : rétablir l'égalité d'accès suppose de la modifier.",
+   "fondement": "Code de la construction et de l'habitation, art. L822-2 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053548530",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code de la construction et de l'habitation, art. L822-2 ; Constitution, art. 34 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-agriculture-009",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Des contrats pluriannuels ouvrant droit à un accompagnement public supposent des crédits ; leurs modalités peuvent relever de textes d'application.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Des engagements agro-environnementaux sont prévus par la politique agricole commune ; un accompagnement hors de ce cadre relève des règles sur les aides d'État. Les modalités ne sont pas précisées.",
+   "fondement": "Règlement (UE) 2021/2115, art. 70 ; TFUE, art. 107",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2021/2115/oj",
+   "archive_url": "https://web.archive.org/web/20251107063129/https://eur-lex.europa.eu/eli/reg/2021/2115/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Règlement (UE) 2021/2115, art. 70 ; TFUE, art. 107 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "loi de finances, comme villepin-agriculture-003 : accompagnement public à financer"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-logement-013",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi fixe déjà un objectif d'absence d'artificialisation nette des sols en 2050 ; une protection généralisée du foncier agricole, forestier et naturel relève aussi de la loi (environnement, urbanisme, propriété).",
+   "fondement": "Loi n° 2021-1104 du 22 août 2021, art. 191 ; Constitution, art. 34",
+   "source_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043958152",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Loi n° 2021-1104 du 22 août 2021, art. 191 ; Constitution, art. 34 : texte(s) lu(s) par la revue contradictoire le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive sur la surveillance des sols demande aux États de réduire autant que possible la surface des sols artificialisés, sans porter atteinte à leur autonomie en matière d'aménagement du territoire : la mesure va dans ce sens.",
+   "fondement": "Directive (UE) 2025/2360, art. 12",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2025/2360/oj",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Directive (UE) 2025/2360, art. 12 : texte(s) lu(s) par la revue contradictoire le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "droit de l'Union passé de « Pas concerné » à « Oui » : la directive de 2025 sur les sols demande de limiter l'artificialisation ; lepen-logement-002 et retailleau-logement-005, qui suppriment cet objectif, restent « Cela dépend de détails non précisés » ; objectif déjà inscrit dans la loi ajouté au constat ; classement maintenu"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-025",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "Garantir des services publics à 15 ou 30 minutes de chaque habitation est un objectif de résultat qui mobilise des lois, des crédits et des décisions d'organisation non précisés.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 37 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 72",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 72, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même réponse que lisnard-education-008 : objectif de résultat dont les instruments ne sont pas indiqués"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-institutions_democratie-026",
+  "vehicule": {
+   "valeur": "revision_constitutionnelle",
+   "constat": "La Constitution réserve le vote aux nationaux français, sauf pour les élections municipales ouvertes aux seuls citoyens de l'Union : étendre le droit de vote local aux autres étrangers suppose de la réviser.",
+   "fondement": "Constitution, art. 3, 88-3 et 89",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 3, 88-3 et 89 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "jurisprudence_contraire",
+   "constat": "Le Conseil constitutionnel a jugé en 1992 contraire à la Constitution la stipulation d'un traité ouvrant le vote aux élections municipales à des non-Français ; la Constitution n'a ensuite été révisée que pour les citoyens de l'Union.",
+   "fondement": "Décision n° 92-308 DC du 9 avril 1992, cons. 21 à 27",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/9230/92308DC.htm",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Décision n° 92-308 DC du 9 avril 1992, cons. 21 à 27 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "révision et décision de 1992 retenues ensemble : la décision, relue, porte sur les élections municipales et les citoyens de l'Union, et la révision qui a suivi n'a ouvert le vote qu'à eux ; même traitement que dupont-aignan-immigration-006 ; annonce « non » confirmée : la page relue ne parle ni de révision ni d'Assemblée constituante pour cette mesure"
+  },
+  "date_analyse": "2026-12-30",
+  "annonce": {
+   "valeur": "non",
+   "justification": "Le programme propose d'« instituer le droit de vote des étrangers aux élections locales » sans le lier à une révision de la Constitution.",
+   "source_lue": true,
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "proposition": "melenchon-autres_sujets-008",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Une mission comprenant des parlementaires désignés en cette qualité suppose une disposition législative.",
+   "fondement": "Code électoral, art. LO145",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035587109",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code électoral, art. LO145 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucune règle de l'Union européenne directement applicable n'a été identifiée.",
+   "fondement": "Aucun texte de l'Union identifié comme applicable",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "une loi et non un décret, à la différence de villepin-economie_fiscalite-009 : la mission comprend des parlementaires désignés en cette qualité"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "melenchon-autres_sujets-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Un plan pour l'État relève du Gouvernement ; l'imposer aux collectivités territoriales et aux entreprises publiques relève de la loi.",
+   "fondement": "Constitution, art. 34 et 72",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 72 : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Les achats publics suivent les directives sur la commande publique ; la compatibilité dépend des critères retenus pour sortir des dépendances, non précisés.",
+   "fondement": "Directive 2014/24/UE",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2014/24/oj",
+   "archive_url": "https://web.archive.org/web/20220622042111/https://eur-lex.europa.eu/eli/dir/2014/24/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Directive 2014/24/UE : texte(s) lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 72",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 72, lu(s) le 2026-12-30 ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": null
+  },
+  "date_analyse": "2026-12-30"
  }
 ]

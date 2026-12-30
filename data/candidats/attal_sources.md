@@ -304,3 +304,43 @@ Texte précisé ; source remplacée par la fiche mesure (la page programme ne me
 Interventions D11 à D15 rattachées aux entrées antérieures que les comptes rendus reformulent (liste dans data/verification.md). D13 non rattachée à economie_fiscalite-011 (le compte rendu parle d'une loi de programmation sur dix ans) ; D15 non rattachée à ecologie_energie-001 (14 réacteurs, contre six EPR2 de plus).
 
 - 2026-12-30 : ajout institutions_democratie-011 (orientation) : coalition et contrat de gouvernement, livret n° 71, p. 68 ; ligne `id: null` remplie.
+
+## Rédaction du 2026-12-30
+
+Lignes `id: null` de la sélection (repérées le 21/12). Source lue : livret « Prenons un temps d'avance » (PDF, texte extrait en entier), même capture d'archive que les autres entrées ; `verifie: false`.
+
+| Proposition | Page lue | Décision |
+|---|---|---|
+| attal-economie_fiscalite-012 (mesure) | livret p. 32, n° 32 | ajout, ligne `id: null` remplie |
+| attal-economie_fiscalite-013 (mesure) | livret p. 33, n° 35 | ajout, ligne `id: null` remplie |
+| attal-travail_retraites-011 (mesure) | livret p. 52, n° 54 | ajout, ligne `id: null` remplie |
+| attal-travail_retraites-012 (mesure) | livret p. 52 et 54, n° 56 | ajout, ligne `id: null` remplie |
+| attal-sante-015 (orientation) | livret p. 48, n° 50 | ajout, ligne `id: null` remplie |
+| attal-sante-016 (mesure) | livret p. 48, n° 51 | ajout, ligne `id: null` remplie |
+| attal-education-011 (mesure) | livret p. 13, n° 1 | ajout, ligne `id: null` remplie |
+| attal-education-012 (mesure) | livret p. 13, n° 1 | ajout, ligne `id: null` remplie |
+| attal-securite_justice-011 (mesure) | livret p. 26, n° 22 | ajout, ligne `id: null` remplie |
+| attal-securite_justice-012 (mesure) | livret p. 27, n° 23 | ajout, ligne `id: null` remplie |
+| attal-securite_justice-013 (mesure) | livret p. 27, n° 23 | ajout, ligne `id: null` remplie |
+| attal-securite_justice-014 (orientation) | livret p. 27, n° 23 | ajout, ligne `id: null` remplie |
+| attal-ecologie_energie-016 (mesure) | livret p. 22, n° 17 | ajout, ligne `id: null` remplie |
+| attal-ecologie_energie-017 (orientation) | livret p. 22, n° 18 | ajout, ligne `id: null` remplie |
+| attal-agriculture-010 (orientation) | livret p. 40, n° 41 | ajout, ligne `id: null` remplie |
+| ex attal-agriculture-011 (fusionnée à la vérification) (orientation) | livret p. 40, n° 41 | ajout, ligne `id: null` remplie |
+| attal-agriculture-011 (orientation) | livret p. 40, n° 41 | ajout, ligne `id: null` remplie |
+| attal-agriculture-012 (mesure) | livret p. 40, n° 41 | ajout, ligne `id: null` remplie |
+| attal-europe_international_defense-013 (orientation) | livret p. 38, n° 39 | ajout, ligne `id: null` remplie |
+| attal-europe_international_defense-014 (mesure) | livret p. 38, n° 39 | ajout, ligne `id: null` remplie |
+| attal-europe_international_defense-015 (orientation) | livret p. 29, n° 27 | ajout, ligne `id: null` remplie |
+| attal-institutions_democratie-012 (mesure) | livret p. 68, n° 69 | ajout, ligne `id: null` remplie |
+| attal-institutions_democratie-013 (mesure) | livret p. 68, n° 69 | ajout, ligne `id: null` remplie |
+| attal-securite_justice-015 (orientation) | livret p. 68, n° 69 | ajout, ligne `id: null` remplie |
+| attal-autres_sujets-007 (mesure) | livret p. 43, n° 43 | ajout, ligne `id: null` remplie |
+| attal-autres_sujets-008 (mesure) | livret p. 46, n° 44 | ajout, ligne `id: null` remplie |
+| attal-education-013 (mesure) | livret p. 46, n° 44 | ajout, ligne `id: null` remplie ; thème passé de autres_sujets à education (comme les autres mesures sur les crèches) |
+| attal-education-014 (mesure) | livret p. 46, n° 44 | ajout, ligne `id: null` remplie ; thème passé de autres_sujets à education (comme les autres mesures sur les crèches) |
+
+Après vérification indépendante (30/12) :
+
+- agriculture : ex-011 (haies) fusionnée dans 010.
+- institutions_democratie-014 (police du maire) devient securite_justice-015.

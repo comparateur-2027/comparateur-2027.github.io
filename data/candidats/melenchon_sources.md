@@ -282,3 +282,55 @@ Entretien du 21/12/2026 relu en entier avec la consigne commune. Aucune recherch
 - Code pénal et trahison des intérêts de la nation : rappel du droit existant.
 - Fiscalité mondiale : exemple de cause commune, sans engagement distinct ; brevets sur les vaccins : position passée.
 - « Capitalisme profond », ennemis de l'État, « ce qui est bon pour tout le monde est bon pour nous » : généralités.
+
+## Rédaction du 2026-12-30
+
+Pages du livre en ligne lues le 30/12 (melenchon2027.fr/programme/livre/). 41 repères : 41 rédigés (six découpés en deux), 0 fusionné, 0 laissé.
+
+- une-economie-au-service-des-besoins/chapitre1, section « Faire la société de l’entraide : bâtir une économie de coopération » (repère economie_fiscalite 7) : rédigée, melenchon-economie_fiscalite-014 (orientation) ; ex melenchon-economie_fiscalite-015 (fusionnée à la vérification) (orientation).
+- une-economie-au-service-des-besoins/chapitre3, section « Pour des banques au service de l’intérêt général » (repère economie_fiscalite 9) : rédigée, melenchon-economie_fiscalite-015 (mesure) ; melenchon-economie_fiscalite-016 (mesure).
+- une-economie-au-service-des-besoins/chapitre3, section « Définanciariser l’économie réelle » (repère economie_fiscalite 10) : rédigée, melenchon-economie_fiscalite-017 (orientation).
+- mettre-en-securite-sociale/chapitre1, section « En finir avec la souffrance et la mort au travail » (repère travail_retraites 8) : rédigée, melenchon-travail_retraites-009 (orientation).
+- mettre-en-securite-sociale/chapitre1, section « Une Sécurité sociale professionnelle » (repère travail_retraites 9) : rédigée, melenchon-travail_retraites-010 (mesure).
+- mettre-en-securite-sociale/chapitre3, section « Atteindre l’égalité salariale » (repère travail_retraites 10) : rédigée, melenchon-travail_retraites-011 (orientation).
+- mettre-en-securite-sociale/chapitre2, section « Reconnaître toutes les familles » (repère pouvoir_achat 7) : rédigée, melenchon-pouvoir_achat-010 (mesure).
+- mettre-en-securite-sociale/chapitre2, section « Reconnaître toutes les familles » (repère pouvoir_achat 8) : rédigée, melenchon-pouvoir_achat-011 (mesure).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4, section « Se préparer à l’ère des pandémies » (repère sante 7) : rédigée, melenchon-sante-012 (mesure).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4, section « Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux » (repère sante 8) : rédigée, melenchon-sante-013 (orientation).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4, section « Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux » (repère sante 9) : rédigée, melenchon-sante-014 (orientation).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4, section « Santé mentale : rompre avec la logique néolibérale » (repère sante 10) : rédigée, melenchon-sante-015 (orientation).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2, section « Être une grande nation scientifique » (repère education 7) : rédigée, melenchon-education-009 (orientation).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2, section « Refonder et ouvrir l’enseignement supérieur » (repère education 8) : rédigée, melenchon-education-010 (mesure).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3, section « Éduquer par le sport et la culture » (repère education 9) : rédigée, melenchon-education-011 (mesure).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5, section « Forger une culture maritime humaniste » (repère education 10) : rédigée, melenchon-education-012 (mesure) ; aucune archive dans le dépôt.
+- fonder-la-6e-republique/chapitre2, section « Sortir de l’état d’urgence permanent » (repère securite_justice 8) : rédigée, melenchon-securite_justice-013 (orientation).
+- mettre-en-securite-sociale/chapitre2, section « Protéger les enfants » (repère immigration 6) : rédigée, melenchon-immigration-009 (orientation) ; melenchon-immigration-010 (mesure).
+- un-monde-ordonne/chapitre3, section « Pour une politique migratoire humaniste et réaliste » (repère immigration 9) : rédigée, melenchon-immigration-011 (orientation).
+- un-monde-ordonne/chapitre3, section « Pour une politique migratoire humaniste et réaliste » (repère immigration 10) : rédigée, melenchon-immigration-012 (orientation) ; melenchon-immigration-013 (mesure).
+- pour-une-bifurcation-ecologique-et-sociale/chapitre3, section « Consommer autrement, organiser une France « zéro déchet » » (repère ecologie_energie 8) : rédigée, melenchon-ecologie_energie-011 (mesure).
+- une-economie-au-service-des-besoins/chapitre1, section « Collectiviser les biens communs fondamentaux » (repère ecologie_energie 9) : rédigée, melenchon-ecologie_energie-012 (orientation).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1, section « Pollutions : désempoisonner le monde » (repère ecologie_energie 10) : rédigée, melenchon-ecologie_energie-013 (mesure).
+- mettre-en-securite-sociale/chapitre2, section « Faire face collectivement à la perte d’autonomie individuelle » (repère logement 5) : rédigée, melenchon-logement-010 (mesure).
+- mettre-en-securite-sociale/chapitre2, section « Lever les obstacles à l’autonomie des personnes en situation de handicap » (repère logement 6) : rédigée, melenchon-logement-011 (mesure).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2, section « Refonder et ouvrir l’enseignement supérieur » (repère logement 7) : rédigée, melenchon-logement-012 (mesure).
+- pour-une-bifurcation-ecologique-et-sociale/chapitre2, section « Investir pour lancer la bifurcation de notre économie » (repère agriculture 4) : rédigée, melenchon-agriculture-009 (mesure).
+- pour-une-bifurcation-ecologique-et-sociale/chapitre3, section « Souveraineté alimentaire et révolution agricole : pour une agriculture écologique et paysanne » (repère agriculture 7) : rédigée, melenchon-agriculture-010 (orientation).
+- pour-une-bifurcation-ecologique-et-sociale/chapitre3, section « Souveraineté alimentaire et révolution agricole : pour une agriculture écologique et paysanne » (repère agriculture 8) : rédigée, melenchon-agriculture-011 (orientation).
+- pour-une-bifurcation-ecologique-et-sociale/chapitre3, section « Souveraineté alimentaire et révolution agricole : pour une agriculture écologique et paysanne » (repère agriculture 10) : rédigée, melenchon-logement-013 (mesure) ; thème agriculture -> logement (même objet ZAN que chez la majorité des autres candidats).
+- un-monde-ordonne/chapitre2, section « Renforcer l’ONU pour faire vivre un monde ordonné » (repère europe_international_defense 7) : rédigée, melenchon-europe_international_defense-019 (orientation).
+- un-monde-ordonne/chapitre2, section « Agir pour le respect du droit international contre les guerres » (repère europe_international_defense 8) : rédigée, melenchon-europe_international_defense-020 (orientation).
+- un-monde-ordonne/chapitre3, section « Refuser le libre-échange, instaurer un protectionnisme écologique et la coopération économique entre les États » (repère europe_international_defense 9) : rédigée, melenchon-europe_international_defense-021 (orientation) ; ex melenchon-europe_international_defense-022 (fusionnée à la vérification) (orientation).
+- un-monde-ordonne/chapitre3, section « Les Outre-mer, fer de lance d’une diplomatie écologique altermondialiste » (repère europe_international_defense 10) : rédigée, melenchon-europe_international_defense-022 (orientation).
+- fonder-la-6e-republique/chapitre3, section « Une République affirmant le rôle central des communes » (repère institutions_democratie 8) : rédigée, melenchon-institutions_democratie-024 (orientation) ; ex melenchon-institutions_democratie-025 (fusionnée à la vérification) (orientation).
+- fonder-la-6e-republique/chapitre3, section « L’égalité des populations par la démocratie et les services publics » (repère institutions_democratie 9) : rédigée, melenchon-institutions_democratie-025 (mesure).
+- mettre-en-securite-sociale/chapitre4, section « Faire France de tout bois » (repère institutions_democratie 10) : rédigée, melenchon-institutions_democratie-026 (mesure).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7, section « Garantir la souveraineté numérique de la France » (repère autres_sujets 7) : rédigée, melenchon-autres_sujets-007 (orientation).
+- le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7, section « Mettre l’intelligence artificielle au service de l’émancipation collective » (repère autres_sujets 8) : rédigée, melenchon-autres_sujets-008 (mesure).
+- fonder-la-6e-republique/chapitre3, section « En finir avec l’abandon des Outre-mer » (repère autres_sujets 9) : rédigée, melenchon-autres_sujets-009 (orientation).
+- pour-une-bifurcation-ecologique-et-sociale/chapitre2, section « Investir pour lancer la bifurcation de notre économie » (repère autres_sujets 10) : rédigée, melenchon-autres_sujets-010 (mesure).
+
+Après vérification indépendante (30/12) :
+
+- economie_fiscalite : ex-015 (associations) fusionnée dans 014.
+- europe_international_defense : ex-022 (CNUCED) fusionnée dans 021.
+- institutions_democratie : ex-025 (libre association) fusionnée dans 024.

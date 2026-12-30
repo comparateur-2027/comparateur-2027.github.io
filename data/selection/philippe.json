@@ -165,14 +165,12 @@
     "position": 9
    },
    {
-    "id": null,
+    "id": "philippe-economie_fiscalite-013",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 10,
-    "texte": "Lancer le plan Horizon 2050 pour succéder à France 2030 : un euro public pour un euro privé.",
-    "source_url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle"
+    "position": 10
    },
    {
     "id": "philippe-economie_fiscalite-010",
@@ -267,15 +265,13 @@
     "position": 7
    },
    {
-    "id": null,
+    "id": "philippe-travail_retraites-010",
     "base": "priorite",
     "interventions": [
      "D00",
      "D06"
     ],
-    "position": 8,
-    "texte": "Confier la gestion du système de retraites aux partenaires sociaux une fois les retraites revenues à l'équilibre.",
-    "source_url": "https://www.edouardphilippe.fr/programme/retraites"
+    "position": 8
    },
    {
     "id": "philippe-travail_retraites-005",
@@ -286,14 +282,12 @@
     "position": 9
    },
    {
-    "id": null,
+    "id": "philippe-travail_retraites-011",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 10,
-    "texte": "Développer l'apprentissage.",
-    "source_url": "https://www.edouardphilippe.fr/programme/travail"
+    "position": 10.1
    },
    {
     "id": "philippe-travail_retraites-007",
@@ -368,14 +362,12 @@
     "position": 7
    },
    {
-    "id": null,
+    "id": "philippe-pouvoir_achat-009",
     "base": "aucune",
     "interventions": [
      "D00"
     ],
-    "position": 8,
-    "texte": "Supprimer les cotisations patronales au-delà de la 37e heure hebdomadaire.",
-    "source_url": "https://www.edouardphilippe.fr/programme/travail"
+    "position": 8
    }
   ],
   "sante": [
@@ -434,24 +426,28 @@
     "position": 6
    },
    {
-    "id": null,
+    "id": "philippe-sante-010",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 7,
-    "texte": "Investir plus pour la santé et remettre à l'équilibre l'Assurance maladie sans nouvel impôt.",
-    "source_url": "https://www.edouardphilippe.fr/programme/sante"
+    "position": 7
    },
    {
-    "id": null,
+    "id": "philippe-sante-011",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 8,
-    "texte": "Créer une équipe de soins primaires pluriprofessionnelle pour chaque Français.",
-    "source_url": "https://www.edouardphilippe.fr/programme/sante"
+    "position": 7.1
+   },
+   {
+    "id": "philippe-sante-012",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 8
    },
    {
     "id": "philippe-sante-005",
@@ -533,36 +529,38 @@
     "position": 7
    },
    {
-    "id": null,
+    "id": "philippe-education-010",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 8,
-    "texte": "Concentrer l'école primaire sur lire, écrire et compter.",
-    "source_url": "https://www.edouardphilippe.fr/programme/ecole"
+    "position": 8
    },
    {
-    "id": null,
+    "id": "philippe-education-011",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 9,
-    "texte": "Recréer des écoles normales pour former les professeurs.",
-    "source_url": "https://www.edouardphilippe.fr/programme/ecole"
+    "position": 9
    },
    {
-    "id": null,
+    "id": "philippe-education-012",
     "base": "annonce",
     "interventions": [
      "D00",
      "D08",
      "D16"
     ],
-    "position": 10,
-    "texte": "Donner aux chefs d'établissement un pouvoir de décision local (règles, horaires, participation au recrutement et à l'évaluation des enseignants).",
-    "source_url": "https://www.edouardphilippe.fr/programme/ecole"
+    "position": 10
+   },
+   {
+    "id": "philippe-education-013",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 10.1
    },
    {
     "id": "philippe-education-009",
@@ -647,14 +645,12 @@
     "position": 7
    },
    {
-    "id": null,
+    "id": "philippe-securite_justice-012",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 8,
-    "texte": "Appliquer aux casseurs les mêmes mesures de prévention que contre le terrorisme.",
-    "source_url": "https://www.edouardphilippe.fr/programme/securite"
+    "position": 8
    },
    {
     "id": "philippe-securite_justice-002",
@@ -666,14 +662,12 @@
     "position": 9
    },
    {
-    "id": null,
+    "id": "philippe-securite_justice-013",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 10,
-    "texte": "Instaurer des peines de prison courtes dès la première infraction.",
-    "source_url": "https://www.edouardphilippe.fr/programme/justice"
+    "position": 10
    },
    {
     "id": "philippe-securite_justice-003",
@@ -873,14 +867,12 @@
     "position": 6
    },
    {
-    "id": null,
+    "id": "philippe-ecologie_energie-014",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 7,
-    "texte": "Renforcer le prix du carbone aux frontières européennes et protéger les industries qui décarbonent.",
-    "source_url": "https://www.edouardphilippe.fr/programme/energie"
+    "position": 7
    },
    {
     "id": "philippe-ecologie_energie-005",
@@ -1004,26 +996,31 @@
     "position": 7
    },
    {
-    "id": null,
+    "id": "philippe-logement-009",
     "base": "annonce",
     "interventions": [
      "D00",
      "D19"
     ],
-    "position": 8,
-    "texte": "Supprimer l'impôt sur la fortune immobilière (IFI) sur les logements en location longue durée.",
-    "source_url": "https://www.edouardphilippe.fr/programme/logement"
+    "position": 8
    },
    {
-    "id": null,
+    "id": "philippe-logement-010",
     "base": "annonce",
     "interventions": [
      "D00",
      "D21"
     ],
-    "position": 9,
-    "texte": "Raccourcir les procédures pour impayés de loyer et sanctionner davantage les locataires de mauvaise foi.",
-    "source_url": "https://www.edouardphilippe.fr/programme/logement"
+    "position": 9
+   },
+   {
+    "id": "philippe-logement-011",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D21"
+    ],
+    "position": 9.1
    },
    {
     "id": "philippe-logement-005",
@@ -1087,14 +1084,12 @@
     "position": 6
    },
    {
-    "id": null,
+    "id": "philippe-agriculture-007",
     "base": "aucune",
     "interventions": [
      "D00"
     ],
-    "position": 7,
-    "texte": "Aider l'agriculture d'outre-mer à s'adapter au changement climatique (stockage de l'eau, nouvelles technologies).",
-    "source_url": "https://www.edouardphilippe.fr/programme/outre-mer"
+    "position": 7
    }
   ],
   "europe_international_defense": [
@@ -1165,14 +1160,12 @@
     "position": 8
    },
    {
-    "id": null,
+    "id": "philippe-europe_international_defense-018",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 9,
-    "texte": "Moderniser la dissuasion nucléaire.",
-    "source_url": "https://www.edouardphilippe.fr/programme/defense"
+    "position": 9
    },
    {
     "id": "philippe-europe_international_defense-007",
@@ -1275,24 +1268,20 @@
     "position": 3
    },
    {
-    "id": null,
+    "id": "philippe-institutions_democratie-018",
     "base": "aucune",
     "interventions": [
      "D00"
     ],
-    "position": 4,
-    "texte": "Réserver le statut de fonctionnaire aux missions régaliennes et à l'enseignement, et recruter les autres agents sous contrat de droit privé.",
-    "source_url": "https://www.edouardphilippe.fr/programme"
+    "position": 4
    },
    {
-    "id": null,
+    "id": "philippe-institutions_democratie-019",
     "base": "aucune",
     "interventions": [
      "D00"
     ],
-    "position": 5,
-    "texte": "Recréer un corps préfectoral doté d'un statut particulier.",
-    "source_url": "https://www.edouardphilippe.fr/programme"
+    "position": 5
    },
    {
     "id": "philippe-institutions_democratie-001",
@@ -1458,34 +1447,20 @@
     "position": 7
    },
    {
-    "id": null,
+    "id": "philippe-autres_sujets-009",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 8,
-    "texte": "Faire une loi sur l'école inclusive pour en finir avec les listes d'attente en IME.",
-    "source_url": "https://www.edouardphilippe.fr/programme/handicap"
+    "position": 8
    },
    {
-    "id": null,
+    "id": "philippe-autres_sujets-010",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 9,
-    "texte": "Créer une garantie nationale pour les aidants : 15 jours de répit par an pour les proches aidants les plus mobilisés.",
-    "source_url": "https://www.edouardphilippe.fr/programme/handicap"
-   },
-   {
-    "id": null,
-    "base": "priorite",
-    "interventions": [
-     "D00"
-    ],
-    "position": 10,
-    "texte": "Permettre le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi.",
-    "source_url": "https://www.edouardphilippe.fr/programme/handicap"
+    "position": 9
    },
    {
     "id": "philippe-autres_sujets-008",

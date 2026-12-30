@@ -277,3 +277,40 @@ Archivage à faire. Entrées nouvelles vérifiées le 29/12.
 - Supprimée, ex philippe-europe_international_defense-011 : peser plus tôt sur les normes européennes : généralité ; le refus de surtransposer est déjà repris.
 - Ajoutée (oubli) : philippe-institutions_democratie-017.
 - Ajoutée (oubli) : philippe-ecologie_energie-013.
+
+## Rédaction du 2026-12-30
+
+Pages du programme lues en direct le 30 décembre 2026 (archives : celles déjà citées dans le dépôt). Lignes `id: null` de `data/selection/philippe.json` :
+
+- economie_fiscalite, position 10 : page `/programme/intelligence-artificielle` ; rédigée : philippe-economie_fiscalite-013 (mesure).
+- travail_retraites, position 8 : page `/programme/retraites` ; rédigée : philippe-travail_retraites-010 (mesure).
+- travail_retraites, position 10 : page `/programme/travail` ; rédigée : philippe-education-013 (orientation).
+- pouvoir_achat, position 8 : page `/programme/travail` ; rédigée : philippe-pouvoir_achat-009 (mesure).
+- sante, position 7 : page `/programme/sante` ; rédigée : philippe-sante-010 (orientation), philippe-sante-011 (mesure).
+- sante, position 8 : page `/programme/sante` ; rédigée : philippe-sante-012 (mesure).
+- education, position 8 : page `/programme/ecole` ; rédigée : philippe-education-010 (orientation).
+- education, position 9 : page `/programme/ecole` ; rédigée : philippe-education-011 (mesure).
+- education, position 10 : page `/programme/ecole` ; rédigée : philippe-education-012 (mesure).
+- securite_justice, position 8 : page `/programme/securite` ; rédigée : philippe-securite_justice-012 (mesure).
+- securite_justice, position 10 : page `/programme/justice` ; rédigée : philippe-securite_justice-013 (mesure).
+- logement, position 8 : page `/programme/logement` ; rédigée : philippe-logement-009 (mesure).
+- logement, position 9 : page `/programme/logement` ; rédigée : philippe-logement-010 (orientation), philippe-logement-011 (orientation).
+- agriculture, position 7 : page `/programme/outre-mer` ; rédigée : philippe-agriculture-007 (orientation).
+- europe_international_defense, position 9 : page `/programme/defense` ; rédigée : philippe-europe_international_defense-018 (orientation).
+- autres_sujets, position 8 : page `/programme/handicap` ; rédigée : philippe-autres_sujets-009 (mesure).
+- autres_sujets, position 9 : page `/programme/handicap` ; rédigée : philippe-autres_sujets-010 (mesure).
+- autres_sujets, position 10 : page `/programme/handicap` ; rédigée : philippe-travail_retraites-011 (mesure).
+- ecologie_energie, position 7 (prix du carbone aux frontières) : page `/programme/energie` ; fusionnée avec philippe-europe_international_defense-009, qui contient la même mesure (mêmes base et intervention ; entrée inchangée). Ligne supprimée.
+- institutions_democratie, position 4 (statut de fonctionnaire limité) : page `/programme` et les pages thématiques ; mesure introuvable ; laissée en `id: null`.
+- institutions_democratie, position 5 (corps préfectoral) : mêmes pages ; introuvable ; laissée en `id: null`. Piste pour ces deux lignes, non ouverte : article d'Acteurs Publics du 18/11/2026 (D07 du corpus de sélection), distinct de la source indiquée sur la ligne.
+
+Classement :
+- Cumul AAH et travail : passé de `autres_sujets` à `travail_retraites`, comme polony-travail_retraites-006.
+- École inclusive et répit des aidants : maintenus en `autres_sujets` (handicap) ; les mesures proches d'autres candidats sont réparties entre plusieurs thèmes (dont `sante` pour polony-sante-016 et `education` pour polony-education-025).
+- Apprentissage : maintenu en `travail_retraites` (page « Travail et salaires »).
+
+Après vérification indépendante (30/12) :
+
+- travail_retraites-011 (apprentissage) devient education-013 ; travail_retraites-012 (AAH) devient 011.
+- ecologie_energie-014 recréée (prix du carbone aux frontières).
+- institutions_democratie-018 et 019 rédigées d'après Acteurs Publics du 18/11 (statut, corps préfectoral).

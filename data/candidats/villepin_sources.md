@@ -238,3 +238,56 @@ Les recherches ne filtrent pas par date et font surtout remonter la couverture d
 
 ### Vérification du 2026-12-30
 pouvoir_achat-008 : chiffrage retiré (montant par enfant déjà dans le texte, pas un coût). D08 rattachée aussi à institutions_democratie-002 (droit de vote à 16 ans).
+
+## Rédaction du 2026-12-30
+
+32 lignes `id: null` de la sélection rédigées, aucune laissée ni fusionnée. Pages lues en ligne sur lafrancehumaniste.fr avec l'outil de lecture web (rendu résumé de la page, pas le code source ; curl reçoit une erreur 403, archive.org une erreur 429). Chapitres 14, 18, 21 et 25 : aucune archive dans le dépôt, `archive_url` null.
+
+- economie_fiscalite, position 7 : mesures.html (proposition 18) -> villepin-economie_fiscalite-009 (mesure).
+- economie_fiscalite, position 9 : reussir-a-nouveau/chapitre-21.html (proposition 206) -> villepin-economie_fiscalite-010 (mesure).
+- economie_fiscalite, position 10 : economie.html (proposition 15) -> villepin-economie_fiscalite-011 (mesure).
+- travail_retraites, position 8 : justice-sociale.html (proposition 7) -> villepin-travail_retraites-010 (mesure).
+- travail_retraites, position 8.1 : reussir-a-nouveau/chapitre-16.html (proposition 158) -> ex villepin-travail_retraites-011 (fusionnée à la vérification) (mesure).
+- travail_retraites, position 9 : reussir-a-nouveau/chapitre-16.html (proposition 159) -> villepin-travail_retraites-011 (mesure).
+- travail_retraites, position 10 : reussir-a-nouveau/chapitre-16.html (proposition 160) -> villepin-travail_retraites-012 (mesure).
+- pouvoir_achat, position 7 : reussir-a-nouveau/chapitre-12.html (proposition 115) -> villepin-pouvoir_achat-009 (mesure).
+- sante, position 10 : reussir-a-nouveau/chapitre-15.html (proposition 145) -> villepin-sante-011 (mesure).
+- sante, position 10.1 : justice-sociale.html (proposition 17) -> villepin-sante-012 (mesure).
+- education, position 6 : reussir-a-nouveau/chapitre-18.html (proposition 184) -> villepin-education-012 (mesure).
+- education, position 7 : reussir-a-nouveau/chapitre-20.html (proposition 188) -> villepin-education-013 (mesure).
+- education, position 10 : reussir-a-nouveau/chapitre-20.html (proposition 190) -> villepin-education-014 (mesure).
+- securite_justice, position 7 : reussir-a-nouveau/chapitre-7.html (proposition 68) -> villepin-securite_justice-011 (mesure).
+- securite_justice, position 7.1 : reussir-a-nouveau/chapitre-7.html (proposition 68) -> villepin-securite_justice-012 (mesure).
+- securite_justice, position 9 : reussir-a-nouveau/chapitre-7.html (proposition 70) -> villepin-securite_justice-013 (mesure).
+- securite_justice, position 10 : reussir-a-nouveau/chapitre-7.html (proposition 71) -> villepin-securite_justice-014 (mesure).
+- ecologie_energie, position 9 : reussir-a-nouveau/chapitre-1.html (proposition 7) -> villepin-ecologie_energie-010 (mesure).
+- logement, position 9 : reussir-a-nouveau/chapitre-14.html (proposition 133) -> villepin-logement-009 (mesure).
+- logement, position 10 : reussir-a-nouveau/chapitre-25.html (proposition 253) -> villepin-logement-010 (mesure).
+- agriculture, position 2 : reussir-a-nouveau/chapitre-12.html (proposition 120) -> villepin-agriculture-008 (mesure).
+- agriculture, position 3 : reussir-a-nouveau/chapitre-12.html (proposition 121) -> villepin-agriculture-009 (mesure).
+- agriculture, position 4 : reussir-a-nouveau/chapitre-22.html (proposition 216) -> villepin-agriculture-010 (mesure).
+- agriculture, position 9 : reussir-a-nouveau/chapitre-22.html (proposition 224) -> villepin-agriculture-011 (mesure).
+- europe_international_defense, position 8 : reussir-a-nouveau/chapitre-6.html (proposition 51) -> villepin-europe_international_defense-009 (orientation).
+- europe_international_defense, position 9 : reussir-a-nouveau/chapitre-10.html (proposition 88) -> villepin-europe_international_defense-010 (mesure).
+- europe_international_defense, position 10 : reussir-a-nouveau/chapitre-10.html (proposition 89) -> villepin-europe_international_defense-011 (mesure).
+- institutions_democratie, position 7 : mesures.html (proposition 6) -> villepin-institutions_democratie-011 (mesure).
+- institutions_democratie, position 8 : mesures.html (proposition 16) -> villepin-institutions_democratie-012 (mesure).
+- institutions_democratie, position 9 : reussir-a-nouveau/chapitre-3.html (proposition 35) -> villepin-institutions_democratie-013 (mesure).
+- institutions_democratie, position 10 : reussir-a-nouveau/chapitre-5.html (proposition 49) -> villepin-institutions_democratie-014 (mesure).
+- autres_sujets, position 7 : justice-sociale.html (proposition 14) -> villepin-autres_sujets-008 (orientation).
+- autres_sujets, position 8 : institutions.html (proposition 11) -> villepin-autres_sujets-009 (mesure).
+- autres_sujets, position 9 : institutions.html (proposition 11) -> villepin-autres_sujets-010 (orientation).
+- autres_sujets, position 10 : reussir-a-nouveau/chapitre-3.html (proposition 29) -> villepin-autres_sujets-011 (mesure).
+
+Écarts avec le simple repérage :
+- Conférence permanente des finances publiques : absente du chapitre 5 ; lue dans mesures.html (proposition 18).
+- Crédit d'impôt recherche réservé à la France : absent du chapitre 21 (sa proposition 213 propose un CIR différencié à deux options, non rédigé) ; lu dans economie.html (proposition 15).
+- Dissolution au bout de cent jours et journée annuelle de référendums : absentes du chapitre 2 ; lues dans mesures.html (propositions 6 et 16 ; le débat d'un an vient de la proposition 17 du chapitre 2).
+- Santé mentale : le « repérage » vient de justice-sociale.html (proposition 17), pas du chapitre 15.
+- Sécurité sociale professionnelle : la durée de deux ans vient de justice-sociale.html (proposition 7).
+- Ligne violences (proposition 68 du chapitre 7) : deux mesures, évaluation du danger et repérage en suivi gynécologique ; la protection en 24 heures, présente dans la même proposition, n'était pas repérée et n'est pas rédigée.
+- ARCOM (proposition 29) : la responsabilité d'éditeur des plateformes, dans la même proposition, n'était pas repérée et n'est pas rédigée.
+
+Après vérification indépendante (30/12) :
+
+- travail_retraites : ex-011 (requalification) fusionnée dans 010.
