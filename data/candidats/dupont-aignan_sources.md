@@ -241,3 +241,13 @@ travail_retraites, pouvoir_achat, sante, education, securite_justice, immigratio
 
 ### Difficultés
 Plusieurs entretiens de la période n'existent qu'en vidéo ; la couverture repose sur un seul texte intégral.
+
+## Rattrapage du 2026-12-29
+
+- CNews 15/12 (intervention ajoutée) : descriptions écrites de CNews sur Dailymotion, avec citations. Péages (xc5pkau) rattaché à pouvoir_achat-009 ; « 10.000 euros à chaque naissance » (xc5pol6) rattaché à travail_retraites-008.
+- RIC : non rattaché. La description lue (xc5pi1e) parle de la « première mesure » sans nommer le RIC ; les pages cnews.fr et europe1.fr ont refusé l'accès (403), non contourné.
+- BFMTV 18/12 (intervention ajoutée) : page Orange, « Je propose un doublement du budget du ministère de la Justice », rattaché à securite_justice-019. Doute : le programme écrit de 10,1 à 15 milliards (+ 49 %).
+- Non ajouté (hors demande) : « Je veux interdire les syndicats politisés dans la magistrature » (xc5pn8m) ; le programme Justice propose de remplacer les syndicats de magistrats par des associations professionnelles, sans entrée au fichier.
+
+### Vérification du 2026-12-30
+D07 retirée de securite_justice-019 : « doublement » du budget n'est pas la mesure écrite (10,1 à 15 milliards). D06 rattachée aussi à europe_international_defense-002 (séquence xc5pije, sortie de l'UE).

@@ -287,3 +287,63 @@ Entretien du 18/12 relu en entier, question par question, à partir du texte loc
 ### Vérification du 29/12 (les identifiants ci-dessus sont les définitifs ; ceux ci-dessous, pour les suppressions, sont les anciens)
 - Supprimée, ex glucksmann-institutions_democratie-016 : « responsabilisation des acteurs sociaux » : formule sans objet précis.
 - Supprimée, ex glucksmann-europe_international_defense-013 : politiques commerciales : « il devrait y avoir », dit à propos de l'Allemagne, pas un engagement.
+
+## Rattrapage du 2026-12-29
+
+Cahier de Noël de campagne (cahierdenoel.glucks2027.fr) : fichier de contenu cahier.json (version modifiée le 23/12) lu en entier, articles et textes des jeux.
+
+**Date retenue : 2026-12-18.** Les pages WordPress datées du 17/12 sont des pages techniques (accueil, mentions légales, page d'exemple), pas le contenu. Parlons-politique (16/12) annonce la diffusion « pour vendredi » (18/12) ; LCP, le 18/12 à 18 h, parle encore d'un cahier « à dévoiler ». Ce qui a changé le 23/12 est inconnu.
+
+**Type** : `programme_officiel`. `programme_publie` et mode de sélection inchangés. **Priorités** : le cahier parle de « nos propositions » et mentionne « les trois mesures phares » (recette du tractage) sans les nommer ; les encadrés en chiffres et les accroches sont de la mise en avant. Aucune base « priorite ».
+
+**Archive** : l'interface d'archive.org a refusé les requêtes (429) ; « à archiver ».
+
+**Périmètre** : retenus les articles et les « répliques » du bingo (classées par la campagne sous « On convainc ») ; écartées les énigmes (rangées sous « On joue »), les blagues et les textes d'ambiance.
+
+### Ajouts (base entre parenthèses)
+- economie_fiscalite-007 (aucune) : Instaurer des droits de douane contre les produits chinois qui inondent le marché.
+- economie_fiscalite-008 (aucune) : Appliquer des mesures miroirs aux produits chinois qui inondent le marché.
+- economie_fiscalite-009 (aucune) : Taxer les yachts.
+- economie_fiscalite-010 (aucune) : Taxer les jets privés.
+- economie_fiscalite-011 (aucune) : Réserver des marchés publics aux intelligences artificielles européennes.
+- economie_fiscalite-012 (aucune) : Créer un fonds souverain pour l'intelligence artificielle.
+- travail_retraites-005 (annonce) : Adopter une loi intégrale sur la dignité des travailleurs, écrite avec les syndicats.
+- pouvoir_achat-007 (annonce) : Imposer une transparence totale sur les marges de l'agroalimentaire.
+- pouvoir_achat-008 (aucune) : Proposer 100 produits du quotidien à prix coûtant.
+- education-006 (aucune) : Ne supprimer aucun poste d'enseignant et utiliser la baisse du nombre d'élèves pour alléger les classes, d'abord en primaire.
+- education-007 (annonce) : Abroger Parcoursup et le remplacer par une orientation repensée avec les jeunes.
+- education-008 (aucune) : Remettre à plat la réforme Blanquer.
+- education-009 (aucune) : Garantir à chaque enfant un séjour collectif en colonie de vacances (« Colo pour tous »).
+- education-010 (annonce) : Porter à au moins 1 000 euros par mois la rémunération des stages de plus de deux mois.
+- securite_justice-004 (aucune) : Mener à son terme la loi intégrale contre les violences sexuelles, avec les moyens nécessaires à son application dans la police, la justice, l'école et au travail.
+- securite_justice-005 (aucune) : Renforcer Tracfin pour frapper au portefeuille les réseaux de trafic de drogue.
+- securite_justice-006 (aucune) : Augmenter le nombre d'enquêteurs contre les réseaux de trafic de drogue.
+- securite_justice-007 (aucune) : Affecter les policiers au terrain plutôt qu'aux formalités administratives.
+- europe_international_defense-018 (aucune) : Adopter une loi « Achetez européen » réservant une part de la commande publique aux producteurs européens.
+- europe_international_defense-019 (annonce) : Créer une « CECA de la tech et de l'IA » mettant en commun chercheurs, puissance de calcul et investissements.
+- institutions_democratie-017 (aucune) : Redéployer 100 000 agents auprès des usagers en utilisant l'intelligence artificielle contre la paperasse.
+- autres_sujets-002 (annonce) : Créer un réseau social européen.
+- autres_sujets-003 (aucune) : Sanctionner puis suspendre les plateformes qui laissent faire la désinformation, les appels à la haine et à la violence et la pédocriminalité.
+- autres_sujets-004 (aucune) : Interdire TikTok s'il continue de violer les lois.
+- autres_sujets-005 (aucune) : Mettre fin aux publicités ciblées qui exploitent les données personnelles et les conversations avec l'intelligence artificielle.
+- autres_sujets-006 (aucune) : Financer les associations sur plusieurs années.
+
+Bases « annonce » : dignité des travailleurs (citation directe, Euronews 06/12) ; marges (« loi de transparence sur les prix », citation directe, France 24 06/12 : rapprochement à vérifier) ; réseau social européen et CECA de la tech (rapportés sans citation par L-Post, 06/12) ; Parcoursup (TF1 26/10, citation dans L'Express Éducation) ; stages (annonce du 15/10, L'Express Éducation). Les autres ne sont attestées que dans le cahier pour les sources lues.
+
+### Reprises rattachées (intervention G-CAHIER)
+- pouvoir_achat-001, pouvoir_achat-002, pouvoir_achat-003, pouvoir_achat-004, economie_fiscalite-001, economie_fiscalite-002, economie_fiscalite-003, economie_fiscalite-006, education-001, education-002, education-003, education-004, travail_retraites-002, logement-001, ecologie_energie-001, ecologie_energie-004, ecologie_energie-005, europe_international_defense-001, autres_sujets-001.
+- Précisions du cahier non reportées dans les textes existants : hausse de salaire dès le 1er septembre 2027 ; contribution au-delà de 2 millions d'euros par héritier (economie_fiscalite-002) ; contribution climat au-delà de 100 millions d'euros de patrimoine (economie_fiscalite-001) ; superprofits sans mention de l'échelon européen (europe-001).
+
+### Écartées
+- Service civique obligatoire de dix mois : seulement dans une définition de mots croisés ; la source détaillée (livre de mai 2026) précède la candidature. Aucune réaffirmation trouvée. À arbitrer.
+- CSG progressive (réponse du QCM) ; proportionnelle et nucléaire (mots croisés) : jeux.
+- « Mieux intégrer » (immigration), « respect des associations », moins de paperasse pour les associations, viser « ceux qui échappent à l'impôt » : généralités.
+- Héritages sous 2 millions inchangés, pas de travail jusqu'à 70 ans, financement de chaque mesure, refus d'alliance avec LFI : conditions, principes ou stratégie.
+- Bilan au Parlement européen et « ce qui reste à gagner » : bilan, pas d'engagement explicite.
+- Hors cahier, repéré et non ajouté : « statut des mamans solo » (discours du 06/12, citation France 24), absent des données.
+
+### Sources lues ou refusées
+Parlons-politique 16/12, LCP 18/12, Public Sénat 18/12 et 06/12, Euronews 06/12 et 22/12, France 24 06/12, L-Post 06/12, LCP 06/12, L'Express Éducation (deux comparatifs). Times of Israel et Ouest-France : accès refusé, non contournés. L'Urne (résumé du replay, indépendant) : non retenu comme source.
+
+### Vérification du 2026-12-30
+education-006 réduite à la seule mesure sur les postes (l'allègement des classes est déjà education-002).

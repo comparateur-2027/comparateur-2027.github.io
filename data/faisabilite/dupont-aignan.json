@@ -4374,5 +4374,130 @@
       "note": "droit de l'Union passé de « indetermine » à « compatible » après lecture des règles applicables depuis le 1er novembre 2026 ; décision n° 2026-904 DC ajoutée ; texte nécessaire maintenu à « indetermine », la mesure ne précisant pas ses moyens"
     },
     "date_analyse": "2026-12-29"
+  },
+  {
+    "proposition": "dupont-aignan-travail_retraites-008",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "La dotation de l'État à chaque nouveau-né relève de la loi de finances ; la création du fonds public qui la gère relève aussi de la loi.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "pas_de_delai_annonce",
+      "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+      "fondement": "Sans objet (aucun délai annoncé)",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "revue_contradictoire": {
+      "accord": true,
+      "note": "mêmes réponses que villepin-pouvoir_achat-008 et attal-pouvoir_achat-002 (capital versé à la naissance) ; page relue, aucun délai annoncé"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "dupont-aignan-pouvoir_achat-009",
+    "vehicule": {
+      "valeur": "loi_ordinaire",
+      "constat": "La reprise des autoroutes concédées sans indemnité, la suppression des péages et la nouvelle taxe relèvent de la loi.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "incompatible_en_l_etat",
+      "constat": "La Cour de justice a jugé contraire au droit de l'Union une redevance routière compensée pour les seuls véhicules immatriculés dans le pays ; une taxe réservée aux camions étrangers vise de la même façon les transporteurs des autres États membres. Elle a aussi jugé contraire à la libre circulation des capitaux la suppression, sans indemnité, de droits détenus par des ressortissants d'autres États membres.",
+      "fondement": "CJUE, grande chambre, 18 juin 2019, Autriche c. Allemagne, C-591/17 ; CJUE, grande chambre, 21 mai 2019, Commission c. Hongrie, C-235/17, points 123 à 131",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62017CJ0591",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Dispositif de l'arrêt C-591/17 et points 124 à 131 et dispositif de C-235/17 lus le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "Le Conseil constitutionnel juge que la privation de propriété pour nécessité publique exige une juste et préalable indemnité ; il n'a pas été trouvé de décision sur la fin anticipée de concessions sans indemnité. D'un côté, le programme cite un avis du Conseil d'État de 2015 selon lequel une indemnisation ne serait pas nécessaire si les investissements étaient amortis et sans manque à gagner. De l'autre, un avis de 2023 relève que des bénéfices importants ne suffisent pas en principe à fonder une résiliation, et que les contrats les plus anciens contiennent des clauses de rachat prévoyant une indemnisation.",
+      "fondement": "Décision n° 81-132 DC du 16 janvier 1982, cons. 16 à 18 et 44 ; DDHC, art. 17 ; avis du Conseil d'État n° 407003 du 8 juin 2023, points 2, 23, 24 et 29",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+      "archive_url": "http://web.archive.org/web/20250113123928/https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « debattu » maintenue, constat complété. Textes lus : décision n° 81-132 DC, cons. 16 à 18 et 44 ; avis du Conseil d'État n° 407003 du 8 juin 2023, points 2, 23, 24 et 29, qui cite l'avis n° 389520 ; page du programme, qui cite aussi ce dernier. Motif : second avis du Conseil d'État, lu, ajouté.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "indetermine",
+      "constat": "La suppression des péages est annoncée à l'horizon 2030, avant le terme des concessions ; le calendrier dépend des textes à adopter et des contentieux éventuels.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "obstacle maintenu à « La question est débattue », avec un avis du Conseil d'État de 2023 ajouté ; différence avec arthaud-economie_fiscalite-004 (décision contraire) : celle-ci exproprie des actionnaires de leurs titres, alors que cette mesure met fin à des contrats de concession, cas non jugé ; droit de l'Union identique ; branco-economie_fiscalite-004 et melenchon-economie_fiscalite-011 n'annoncent pas d'absence d'indemnité"
+    },
+    "date_analyse": "2026-12-30",
+    "annonce": {
+      "valeur": "non",
+      "justification": "La page « Transport, automobilistes » propose une reprise sans indemnité et cite un avis du Conseil d'État, sans dire que la mesure passe par une révision de la Constitution ou un changement de règle européenne.",
+      "source_lue": true,
+      "date": "2026-12-30"
+    },
+    "precision_affichage": "La condition tirée du droit de l'Union porte sur la taxe réservée aux camions étrangers et sur la reprise sans indemnité."
   }
 ]

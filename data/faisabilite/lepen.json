@@ -4139,5 +4139,356 @@
    "note": "réponse passée de « On ne peut pas le dire » à « Aucun : la règle existe déjà » : aucune procédure de révocation n'existe et la mesure consiste à ne pas en créer"
   },
   "date_analyse": "2026-12-29"
+ },
+ {
+  "proposition": "lepen-europe_international_defense-017",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "L'accord de coopération signé le 16 février 2024 pour dix ans prévoit déjà la fourniture d'une assistance et d'équipements militaires, mais il ne suffit pas à lui seul : la poursuite de cette aide est décidée par le Gouvernement et suppose des crédits votés chaque année en loi de finances.",
+   "fondement": "Constitution, art. 20, 34 et 47 ; accord de coopération en matière de sécurité entre la France et l'Ukraine du 16 février 2024",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur modifiée (avant : « aucun_texte »). Textes lus : Constitution, art. 20, 34 et 47 ; accord du 16 février 2024 (elysee.fr). Motif : l'accord ne suffit pas à lui seul : la mesure suppose des décisions et des crédits renouvelés, ce que la définition de « aucun texte » exclut.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les livraisons bilatérales relèvent des États membres, dans le cadre des règles communes d'exportation d'armement ; aucun texte de l'Union faisant obstacle n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 15 et 20",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 15 et 20, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "réponse passée de « Aucun : la règle existe déjà » à « Une loi de finances » : l'aide suppose des décisions et des crédits renouvelés, comme pour glucksmann-education-006 (postes maintenus à chaque budget) ; lepen-europe_international_defense-002 et dupont-aignan-europe_international_defense-004, qui arrêtent une aide, restent sans texte déterminé car une part passe par le budget de l'Union"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "lepen-europe_international_defense-018",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "L'accord de coopération signé le 16 février 2024 pour dix ans prévoit déjà la poursuite de l'assistance humanitaire française, mais il ne suffit pas à lui seul : la poursuite de cette aide est décidée par le Gouvernement et suppose des crédits votés chaque année en loi de finances.",
+   "fondement": "Constitution, art. 20, 34 et 47 ; accord de coopération en matière de sécurité entre la France et l'Ukraine du 16 février 2024",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur modifiée (avant : « aucun_texte »). Textes lus : Constitution, art. 20, 34 et 47 ; accord du 16 février 2024 (elysee.fr). Motif : l'accord ne suffit pas à lui seul : la mesure suppose des décisions et des crédits renouvelés, ce que la définition de « aucun texte » exclut.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 20",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 20, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "réponse passée de « Aucun : la règle existe déjà » à « Une loi de finances » : l'aide suppose des décisions et des crédits renouvelés, comme pour glucksmann-education-006 (postes maintenus à chaque budget) ; lepen-europe_international_defense-002 et dupont-aignan-europe_international_defense-004, qui arrêtent une aide, restent sans texte déterminé car une part passe par le budget de l'Union"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "lepen-europe_international_defense-019",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "L'accord de coopération signé le 16 février 2024 pour dix ans prévoit déjà la formation des forces ukrainiennes, mais il ne suffit pas à lui seul : la poursuite de cette aide est décidée par le Gouvernement et suppose des crédits votés chaque année en loi de finances.",
+   "fondement": "Constitution, art. 20, 34 et 47 ; accord de coopération en matière de sécurité entre la France et l'Ukraine du 16 février 2024",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur modifiée (avant : « aucun_texte »). Textes lus : Constitution, art. 20, 34 et 47 ; accord du 16 février 2024 (elysee.fr). Motif : l'accord ne suffit pas à lui seul : la mesure suppose des décisions et des crédits renouvelés, ce que la définition de « aucun texte » exclut.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 15 et 20",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 15 et 20, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "réponse passée de « Aucun : la règle existe déjà » à « Une loi de finances » : l'aide suppose des décisions et des crédits renouvelés, comme pour glucksmann-education-006 (postes maintenus à chaque budget) ; lepen-europe_international_defense-002 et dupont-aignan-europe_international_defense-004, qui arrêtent une aide, restent sans texte déterminé car une part passe par le budget de l'Union"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "lepen-europe_international_defense-020",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La reconnaissance a été annoncée par le Président de la République devant l'Assemblée générale des Nations unies le 22 septembre 2025 ; la dénoncer relève aussi d'une décision de l'exécutif. Ni loi ni décret n'est identifié comme nécessaire, et aucun des articles lus ne fixe la forme de cet acte.",
+   "fondement": "Constitution, art. 5, 20 et 52",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : Constitution, art. 5, 20 et 52 ; article de LCP du 3 décembre 2026. Motif : la réponse affichée ne tient pas à une imprécision de la mesure.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "La reconnaissance d'un État relève des États membres ; aucun texte de l'Union faisant obstacle n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 5, 20 et 52",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 5, 20 et 52, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat précisé : l'absence de texte déterminé tient à la nature diplomatique de l'acte, non à une imprécision de la mesure ; même traitement que dupont-aignan-europe_international_defense-006 et villepin-europe_international_defense-003 ; « Aucun : la règle existe déjà » ne convient pas, car une décision est à prendre"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "lepen-pouvoir_achat-008",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Le tarif de l'accise sur le gaz est fixé par la loi (10,73 euros par mégawattheure du 1er août 2026 au 31 janvier 2027) ; annuler la hausse décidée pour 2018 suppose de le modifier en loi de finances.",
+   "fondement": "Code des impositions sur les biens et services, art. L. 312-36 ; Constitution, art. 34 et 47",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053592961",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur « loi_finances » maintenue, constat complété. Textes lus : Constitution, art. 34 et 47 ; code des impositions sur les biens et services, art. L. 312-36. Motif : article fixant le tarif en vigueur ajouté.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive sur la taxation de l'énergie fixe pour le gaz de chauffage des minima de 0,15 à 0,3 euro par gigajoule, soit au plus 1,08 euro par mégawattheure ; le tarif actuel, de 10,73 euros, en est éloigné, et la mesure annule une hausse sans supprimer la taxe.",
+   "fondement": "Directive 2003/96/CE, art. 4 et annexe I",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2003/96/oj",
+   "archive_url": "https://web.archive.org/web/20221006050030/https://eur-lex.europa.eu/eli/dir/2003/96/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur « compatible » maintenue, constat complété. Textes lus : directive 2003/96/CE, art. 4 et annexe I ; code des impositions sur les biens et services, art. L. 312-36. Motif : le constat s'appuyait sur un tarif antérieur à 2018 non relu.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La candidate demande d'annuler cette hausse « sans délai » ; le calendrier dépend de l'adoption d'une loi de finances, le cas échéant rectificative.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur modifiée (avant : « pas_de_delai_annonce »). Textes lus : message de la candidate du 11 décembre 2026 ; Constitution, art. 47. Motif : la source demande une annulation « sans délai ».",
+    "date": "2026-12-30"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "délai ajouté après relecture de la source, qui demande une annulation « sans délai » : même réponse que dupont-aignan-pouvoir_achat-005 (« immédiatement ») et glucksmann-pouvoir_achat-002 (« sans attendre ») ; tarif en vigueur ajouté, comparaison avec un tarif non relu retirée"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "lepen-pouvoir_achat-009",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'octroi de mer est un impôt institué par la loi ; en restreindre le champ relève de la loi, la compensation par l'État des lois de finances.",
+   "fondement": "Constitution, art. 34 et 72-2",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 72-2, lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La décision du Conseil autorise jusqu'au 31 décembre 2027 des exonérations ou réductions pour les produits locaux listés, dans la limite de 20 ou 30 points d'écart ; la mesure garde ce régime pour les produits importés qui concurrencent une production locale et supprime la taxation des autres. Son maintien après 2027 suppose une nouvelle décision du Conseil ; une prorogation jusqu'au 31 décembre 2030 a été proposée le 10 septembre 2026 et son adoption n'a pas été constatée à la date de l'analyse.",
+   "fondement": "TFUE, art. 349 ; décision (UE) 2021/991, art. 1er ; proposition COM(2026) 662",
+   "source_url": "https://eur-lex.europa.eu/eli/dec/2021/991/oj",
+   "archive_url": "https://web.archive.org/web/20251120184148/https://eur-lex.europa.eu/eli/dec/2021/991/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur « compatible » maintenue, constat complété. Textes lus : décision (UE) 2021/991, art. 1er ; proposition COM(2026) 662 du 10 septembre 2026. Motif : même information que polony-pouvoir_achat-004.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 72-2",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 72-2, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "proposition de prorogation jusqu'en 2030 ajoutée ; valeurs maintenues, mêmes réponses que polony-pouvoir_achat-004 (même mesure)"
+  },
+  "date_analyse": "2026-12-30"
  }
 ]

@@ -781,6 +781,14 @@
      "D00"
     ],
     "position": 27
+   },
+   {
+    "id": "polony-education-028",
+    "base": "priorite",
+    "interventions": [
+     "D00"
+    ],
+    "position": 29
    }
   ],
   "securite_justice": [
@@ -980,8 +988,7 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D05",
-     "D01"
+     "D05"
     ],
     "position": 5
    },
@@ -1230,8 +1237,7 @@
     "id": "polony-europe_international_defense-001",
     "base": "priorite",
     "interventions": [
-     "D00",
-     "D01"
+     "D00"
     ],
     "position": 1
    },

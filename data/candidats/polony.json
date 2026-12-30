@@ -2772,6 +2772,24 @@
    "date": "2026-12-06",
    "historique": [],
    "verifie": true
+  },
+  {
+   "id": "polony-education-028",
+   "candidat": "polony",
+   "theme_principal": "education",
+   "themes_secondaires": [],
+   "niveau": "mesure",
+   "texte": "Permettre d'obtenir les certifications nationales tout au long de la vie, pour atteindre plus tard un niveau non atteint à la fin de la scolarité obligatoire.",
+   "chiffrage": null,
+   "source_url": "https://www.npolony.fr/projet/ecole",
+   "archive_url": "https://web.archive.org/web/20261222134300/https://www.npolony.fr/projet/ecole",
+   "archive_note": null,
+   "source_titre": "Livre « École » du projet (version 5 du 21/12/2026), proposition 3",
+   "type_source": "programme_officiel",
+   "porte_parole": null,
+   "date": "2026-12-21",
+   "historique": [],
+   "verifie": true
   }
  ]
 }

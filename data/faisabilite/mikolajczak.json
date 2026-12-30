@@ -2645,5 +2645,1549 @@
       "note": "fondement complété par la décision n° 91-290 DC et un rapport du Sénat de 2009, qui limite le remplacement par la loi à une partie du territoire ; valeurs maintenues, même traitement que la suppression des régions"
     },
     "date_analyse": "2026-12-29"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-023",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Le niveau du déficit résulte des lois de finances et de financement de la sécurité sociale.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "La mesure réduit le déficit en direction de la valeur de référence de 3 % du PIB fixée par le droit de l'Union.",
+      "fondement": "TFUE, art. 126 ; règlement (UE) 2024/1263",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+      "archive_url": "https://web.archive.org/web/20250217003059/https://eur-lex.europa.eu/eli/reg/2024/1263/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Art. 126 TFUE et passages du règlement (UE) 2024/1263 sur la valeur de référence de 3 % lus le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "indetermine",
+      "constat": "Les budgets pour 2027 ont été adoptés le 18 décembre 2026, sous réserve de la décision du Conseil constitutionnel ; des lois rectificatives peuvent les modifier après l'élection, mais atteindre ce niveau dès 2027 dépend de leur date et de leurs effets sur une partie de l'année.",
+      "fondement": "Constitution, art. 47 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1 ; rapport du Sénat n° 284 (2026-2027) du 16 décembre 2026 ; adoption du 18 décembre 2026 connue par la presse (LégiFiscal, Toute l'Europe). Motif : la mesure annonce un résultat pour l'année et non l'adoption d'un texte ; attal-economie_fiscalite-001 et lepen-economie_fiscalite-006 (« Oui ») disposent de plusieurs budgets.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai maintenu à « On ne peut pas le dire », constat précisé : la mesure annonce un résultat pour l'année et non l'adoption d'un texte ; attal-economie_fiscalite-001 et lepen-economie_fiscalite-006 (« Oui ») disposent de plusieurs budgets"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-024",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les ressources des chambres de commerce reposent sur des taxes dont le plafond est fixé en loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; véhicule confirmé"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-025",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les dépenses de l'État et les ressources de ses opérateurs sont arrêtées en loi de finances ; les achats et mutualisations relèvent ensuite de la gestion.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-026",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Le calcul des allègements de cotisations relève de la loi de financement de la sécurité sociale et de ses textes d'application.",
+      "fondement": "Constitution, art. 34 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47-1, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de financement rectificative de la sécurité sociale peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47-1 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; véhicule confirmé : loi de financement de la sécurité sociale"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-027",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Une taxe sur l'exploitation des infrastructures de transport de longue distance existe déjà ; la relever relève de la loi de finances. Le budget pour 2027, adopté le 18 décembre 2026 et soumis au Conseil constitutionnel, contient un article qui en relève le barème : s'il est promulgué, la mesure reprise du projet serait déjà en vigueur.",
+      "fondement": "Constitution, art. 34 et 47 ; code des impositions sur les biens et services, art. L. 425-1 ; projet de loi de finances pour 2027, art. 22",
+      "source_url": "https://www.senat.fr/rap/r26-284/r26-2841.pdf",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « loi_finances » maintenue, constat complété. Textes lus : rapport du Sénat n° 284 (2026-2027) du 16 décembre 2026, sur l'art. 22 ; projet de loi de finances pour 2027 (Sénat, n° 155) ; Constitution, art. 34 et 47. Motif : mesure reprise d'un projet de loi définitivement adopté, non encore promulgué.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union faisant obstacle à une telle taxe n'a été identifié ; son assiette n'est pas précisée.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; constat complété : le budget pour 2027 adopté le 18 décembre 2026 contient déjà ce relèvement ; réponse à revoir après sa publication"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-028",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "La contribution exceptionnelle sur les grandes entreprises de transport maritime a été créée par la loi de finances pour 2025 ; la prolonger relève de la loi de finances. Le projet de loi de finances pour 2027 en prévoit l'affectation ; sa présence dans le texte adopté le 18 décembre 2026 n'a pas été vérifiée.",
+      "fondement": "Constitution, art. 34 et 47 ; loi n° 2025-127 du 14 février 2025, art. 50",
+      "source_url": "https://www.senat.fr/leg/pjl26-155.html",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « loi_finances » maintenue, constat complété. Textes lus : projet de loi de finances pour 2027 (Sénat, n° 155), tableau des taxes affectées, qui cite cet art. 50 ; Constitution, art. 34 et 47. Motif : texte d'origine de la contribution ajouté.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; texte d'origine de la contribution ajouté ; réponse à revoir après la publication du budget pour 2027"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-029",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Le plafond d'exonération des indemnités de rupture est fixé par la loi ; l'abaisser relève d'un texte financier. Le budget pour 2027, adopté le 18 décembre 2026 et soumis au Conseil constitutionnel, limite déjà l'exonération d'impôt sur le revenu à un plafond annuel de la sécurité sociale, pour les indemnités perçues à compter de 2026.",
+      "fondement": "Constitution, art. 34 et 47 ; projet de loi de finances pour 2027, texte adopté le 18 décembre 2026",
+      "source_url": "https://www.senat.fr/rap/r26-284/r26-2841.pdf",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « loi_finances » maintenue, constat complété. Textes lus : rapport du Sénat n° 284 (2026-2027) du 16 décembre 2026 ; Constitution, art. 34 et 47. Motif : mesure reprise d'un projet de loi définitivement adopté, non encore promulgué.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; constat complété : le budget pour 2027 adopté le 18 décembre 2026 contient déjà cette limitation pour l'impôt sur le revenu ; réponse à revoir après sa publication"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-030",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Une contribution sur la marge des raffineurs relève de la loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "L'Union a elle-même prévu une contribution temporaire d'au moins 33 % sur les bénéfices excédentaires du pétrole, du gaz, du charbon et du raffinage, pour les seuls exercices 2022 et 2023. Pour 2026, la fiscalité des entreprises relève des États, dans le respect des libertés de circulation ; aucun texte faisant obstacle à une contribution de 25 % appliquée sans distinction de nationalité n'a été identifié.",
+      "fondement": "Règlement (UE) 2022/1854, art. 14 à 18",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2022/1854/oj",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « sans_objet »). Textes lus : règlement (UE) 2022/1854, art. 14 à 18. Motif : contribution européenne de même objet ajoutée.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "debattu",
+      "constat": "D'un côté, le Conseil constitutionnel a admis en 2012 une contribution exceptionnelle des entreprises pétrolières calculée sur leurs stocks de l'année précédente, au regard de l'égalité devant les charges publiques. De l'autre, une loi ne peut modifier rétroactivement une règle qu'en poursuivant un but d'intérêt général suffisant, et la contribution serait votée après la fin de l'année 2026 sur laquelle elle porte ; ce cas n'a pas été jugé.",
+      "fondement": "Décisions n° 2012-654 DC du 9 août 2012, cons. 38 à 43, et n° 2013-685 DC du 29 décembre 2013, cons. 25 ; DDHC, art. 13 et 16",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2013/2013685DC.htm",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « debattu » maintenue, constat complété. Textes lus : décision n° 2012-654 DC, cons. 38 à 43 ; décision n° 2013-685 DC, cons. 25. Motif : décision sur une contribution pétrolière exceptionnelle ajoutée.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "indetermine",
+      "constat": "Une loi de finances rectificative peut être adoptée en 2027, mais la contribution porte sur une année close ; son calendrier dépend de l'éventuel contrôle de constitutionnalité.",
+      "fondement": "Constitution, art. 47 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : la mesure porte sur une année close, comme pour melenchon-economie_fiscalite-003, dont le calendrier dépend aussi du contrôle de constitutionnalité.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai maintenu à « On ne peut pas le dire », constat précisé : la mesure porte sur une année close, comme pour melenchon-economie_fiscalite-003, dont le calendrier dépend aussi du contrôle de constitutionnalité ; obstacle maintenu à « La question est débattue », avec la décision n° 2012-654 DC (contribution sur les stocks pétroliers, admise) ajoutée ; droit de l'Union passé de « Pas concerné » à « Oui » : un taux de 25 % se distingue de la confiscation prévue par arthaud-economie_fiscalite-003"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-031",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les tarifs de l'accise sur le gazole non routier sont fixés par la loi ; les relever relève de la loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "La directive fixe des niveaux minimaux de taxation ; mettre fin à des tarifs réduits relève la taxation au-dessus de ces niveaux.",
+      "fondement": "Directive 2003/96/CE, art. 4 et annexe I",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2003/96/oj",
+      "archive_url": "https://web.archive.org/web/20221006050030/https://eur-lex.europa.eu/eli/dir/2003/96/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Annexe I lue le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; même directive que lepen-pouvoir_achat-008"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-032",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "La taxe sur les acquisitions de titres de capital de sociétés françaises de plus d'un milliard d'euros est fixée par la loi, au taux de 0,4 % en 2026 ; la porter à 0,5 % relève de la loi de finances.",
+      "fondement": "Constitution, art. 34 et 47 ; code général des impôts, art. 235 ter ZD (version en vigueur jusqu'au 1er janvier 2027)",
+      "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053543343",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « loi_finances » maintenue, constat complété. Textes lus : code général des impôts, art. 235 ter ZD ; Constitution, art. 34 et 47. Motif : article fixant le taux ajouté.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "La Cour de justice a jugé que la libre circulation des capitaux ne s'oppose pas à une taxe nationale sur des transactions financières liées à des titres émis par des sociétés du pays, quel que soit le lieu de l'opération ou la résidence des parties. La mesure relève le taux d'une taxe existante de même nature, sans en changer l'assiette.",
+      "fondement": "CJUE, 30 avril 2020, Société Générale, C-565/18 ; TFUE, art. 63",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62018CJ0565",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « sans_objet »). Textes lus : CJUE, 30 avril 2020, Société Générale, C-565/18, dispositif ; TFUE, art. 63. Motif : la libre circulation des capitaux s'applique à cette taxe.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; droit de l'Union passé de « Pas concerné » à « Oui » : la libre circulation des capitaux s'applique, comme pour melenchon-economie_fiscalite-007, qui reste « Cela dépend de détails non précisés » car son assiette et son taux ne sont pas indiqués"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-033",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les règles d'amortissement des locations meublées relèvent de l'impôt sur le revenu, donc de la loi de finances. Le budget pour 2027, adopté le 18 décembre 2026 et soumis au Conseil constitutionnel, plafonne cet amortissement ; la mesure va plus loin en y mettant fin.",
+      "fondement": "Constitution, art. 34 et 47 ; projet de loi de finances pour 2027, art. 7, texte adopté le 18 décembre 2026",
+      "source_url": "https://www.senat.fr/rap/r26-284/r26-2841.pdf",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « loi_finances » maintenue, constat complété. Textes lus : rapport du Sénat n° 284 (2026-2027) du 16 décembre 2026, sur l'art. 7 ; Constitution, art. 34 et 47. Motif : réforme en cours du même régime.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; constat complété par la réforme adoptée le 18 décembre 2026, moins étendue que la mesure"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-034",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les abattements sur les plus-values immobilières sont fixés par la loi ; leur remplacement relève de la loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Le Conseil constitutionnel a censuré, pour les terrains à bâtir, la suppression des abattements sans prise en compte de l'érosion monétaire ; la mesure prévoit une correction de l'inflation.",
+      "fondement": "Décision n° 2013-685 DC du 29 décembre 2013, cons. 44 à 47 ; DDHC, art. 13",
+      "source_url": "https://www.conseil-constitutionnel.fr/decision/2013/2013685DC.htm",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Cons. 42 à 47 lus le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-035",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Le taux du prélèvement forfaitaire sur les dividendes est fixé par la loi ; le relever pour certains dividendes relève de la loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "La fiscalité directe des particuliers relève des États membres ; aucun texte de l'Union faisant obstacle n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-036",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "L'imposition des plus-values latentes au départ de France est déjà prévue par la loi, avec un sursis de paiement et un dégrèvement après deux ou cinq ans ; la rétablir dans une version plus étendue, que la source ne détaille pas, relève de la loi de finances.",
+      "fondement": "Code général des impôts, art. 167 bis ; Constitution, art. 34 et 47",
+      "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806379",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « loi_finances » maintenue, constat complété. Textes lus : code général des impôts, art. 167 bis ; Constitution, art. 34 et 47. Motif : régime en vigueur ajouté.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "La Cour de justice a jugé contraire à la liberté d'établissement l'ancien mécanisme français, qui imposait ces plus-values dès le départ. La loi actuelle prévoit un sursis de paiement en cas de départ vers un État de l'Union ; la mesure est compatible si elle le conserve, ce que la source ne remet pas en cause.",
+      "fondement": "CJUE, 11 mars 2004, de Lasteyrie du Saillant, C-9/02 ; code général des impôts, art. 167 bis, IV",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62002CJ0009",
+      "archive_url": null,
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « compatible » maintenue, constat complété. Textes lus : CJUE, C-9/02, dispositif ; code général des impôts, art. 167 bis. Motif : limite et droit en vigueur précisés.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année ; constat complété : cette imposition existe toujours, sous une forme allégée ; valeurs juridiques maintenues"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-economie_fiscalite-037",
+    "vehicule": {
+      "valeur": "indetermine",
+      "constat": "Une partie des contrôles relève de la gestion des caisses ; de nouveaux pouvoirs de croisement de données demanderaient un texte, non précisé.",
+      "fondement": "Constitution, art. 34 et 37",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 37, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "Le croisement de données reste soumis au règlement sur la protection des données ; aucune règle contraire à l'objet de la mesure n'a été identifiée.",
+      "fondement": "Règlement (UE) 2016/679, art. 6",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "archive_url": "https://web.archive.org/web/20261019223506/https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Art. 6 lu le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "indetermine",
+      "constat": "Atteindre ce taux de détection en 2027 dépend de l'organisation des contrôles et de textes éventuels, non précisés.",
+      "fondement": "Constitution, art. 47 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : la mesure annonce un résultat, comme attal-travail_retraites-006.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai maintenu à « On ne peut pas le dire », constat précisé : la mesure annonce un résultat, comme attal-travail_retraites-006 ; autres réponses identiques à dupont-aignan-economie_fiscalite-013 (fraude sociale)"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-013",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Une taxe sur la publicité est une imposition ; elle relève de la loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "La directive TVA laisse les États créer des taxes n'ayant pas le caractère de taxes sur le chiffre d'affaires et ne donnant pas lieu à des formalités aux frontières.",
+      "fondement": "Directive 2006/112/CE, art. 401",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj",
+      "archive_url": "https://web.archive.org/web/20260921212611/https://eur-lex.europa.eu/eli/dir/2006/112/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Art. 401 lu le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-sante-024",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les tarifs sont fixés par des décisions et accords propres à l'assurance maladie ; les économies pour 2027 s'inscrivent dans la loi de financement de la sécurité sociale.",
+      "fondement": "Constitution, art. 34 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47-1, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de financement rectificative de la sécurité sociale peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47-1 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-sante-025",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les prescriptions relèvent de référentiels et de textes d'application ; les économies pour 2027 s'inscrivent dans la loi de financement de la sécurité sociale.",
+      "fondement": "Constitution, art. 34 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47-1, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "indetermine",
+      "constat": "Un texte financier peut être adopté en 2027, mais les économies annoncées pour cette année dépendent de l'évolution des prescriptions et des référentiels.",
+      "fondement": "Constitution, art. 47 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : la mesure annonce un résultat qui dépend des pratiques de soins.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai maintenu à « On ne peut pas le dire », constat précisé : la mesure annonce un résultat qui dépend des pratiques de soins"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-sante-026",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "La réorganisation des achats et de la dette des établissements de santé relève de la loi et du règlement ; les économies pour 2027 s'inscrivent dans la loi de financement de la sécurité sociale.",
+      "fondement": "Constitution, art. 34 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47-1, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "compatible",
+      "constat": "La directive sur les marchés publics permet le recours à des achats centralisés.",
+      "fondement": "Directive 2014/24/UE, art. 37",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2014/24/oj",
+      "archive_url": "https://web.archive.org/web/20220622042111/https://eur-lex.europa.eu/eli/dir/2014/24/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Art. 37 lu le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "indetermine",
+      "constat": "Un texte financier peut être adopté en 2027, mais la réorganisation des achats et de la dette des établissements dépend de décisions dont le calendrier n'est pas précisé.",
+      "fondement": "Constitution, art. 47 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : la réorganisation dépend de décisions des établissements.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai maintenu à « On ne peut pas le dire », constat précisé : la réorganisation dépend de décisions des établissements"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-sante-027",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les dépenses nouvelles en faveur des personnes âgées isolées se votent dans les textes financiers.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-autres_sujets-004",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les crédits en faveur de l'économie sociale et des associations se votent en loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-014",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "La climatisation des bâtiments publics relève de crédits ouverts en loi de finances et de dotations aux collectivités gestionnaires.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "L'équipement en climatisation est à examiner au regard de la directive sur la performance énergétique des bâtiments ; la compatibilité n'a pas été établie.",
+      "fondement": "Directive (UE) 2024/1275",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1275/oj",
+      "archive_url": "https://web.archive.org/web/20251218025511/https://eur-lex.europa.eu/eli/dir/2024/1275/oj/fra",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Passages sur le chauffage et le refroidissement consultés le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 72-2",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 72-2, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "indetermine",
+      "constat": "Des crédits peuvent être ouverts en 2027 par une loi de finances rectificative ; le calendrier des travaux dans les bâtiments n'est pas précisé.",
+      "fondement": "Constitution, art. 47 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : la mesure suppose des travaux, comme le déploiement prévu par glucksmann-pouvoir_achat-003.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai maintenu à « On ne peut pas le dire », constat précisé : la mesure suppose des travaux, comme le déploiement prévu par glucksmann-pouvoir_achat-003 ; droit européen identique à lepen-education-006 (climatisation de bâtiments publics)"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-ecologie_energie-015",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les dépenses de protection en cas de canicule se votent dans les textes financiers, les collectivités gardant la gestion de leurs équipements.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-sante-028",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les crédits d'un plan pour les hôpitaux se votent dans les textes financiers ; son organisation relève du règlement.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-logement-003",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Le financement de travaux dans les logements sociaux relève de crédits votés en loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "sans_objet",
+      "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+      "fondement": "Aucun texte de l'Union identifié",
+      "source_url": null,
+      "archive_url": null,
+      "source_consultee": null,
+      "confirmation": {
+        "verdict": "sans_source",
+        "note": null
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "indetermine",
+      "constat": "Des crédits peuvent être ouverts en 2027 par une loi de finances rectificative ; le calendrier des travaux dans les logements n'est pas précisé.",
+      "fondement": "Constitution, art. 47 et 47-1",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : la mesure suppose des travaux, comme le déploiement prévu par glucksmann-pouvoir_achat-003.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai maintenu à « On ne peut pas le dire », constat précisé : la mesure suppose des travaux, comme le déploiement prévu par glucksmann-pouvoir_achat-003"
+    },
+    "date_analyse": "2026-12-30"
+  },
+  {
+    "proposition": "mikolajczak-autres_sujets-005",
+    "vehicule": {
+      "valeur": "loi_finances",
+      "constat": "Les investissements publics dans le calcul, la recherche et la cybersécurité se votent en loi de finances.",
+      "fondement": "Constitution, art. 34 et 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "droit_ue": {
+      "valeur": "indetermine",
+      "constat": "Un financement public d'infrastructures ou d'entreprises peut constituer une aide d'État selon ses conditions, non précisées.",
+      "fondement": "TFUE, art. 107",
+      "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Art. 107 TFUE lu le 2026-12-30.",
+        "date": "2026-12-30"
+      }
+    },
+    "obstacle_constitutionnel": {
+      "valeur": "aucun_identifie",
+      "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+      "fondement": "Constitution, art. 34",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "confirme",
+        "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+        "date": "2026-12-30"
+      }
+    },
+    "delai_annonce_compatible": {
+      "valeur": "oui",
+      "constat": "Le contre-budget porte sur l'année 2027, déjà commencée à l'élection : une loi de finances rectificative peut être adoptée dans l'année, sous réserve des délais d'examen de l'art. 47 ; le montant annoncé est calculé pour une année entière.",
+      "fondement": "Constitution, art. 47",
+      "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "source_consultee": true,
+      "confirmation": {
+        "verdict": "corrige_revue",
+        "note": "Revue contradictoire : valeur modifiée (avant : « indetermine »). Textes lus : contre-budget 2027 ; Constitution, art. 47 et 47-1. Motif : même traitement que les mesures d'autres candidats rattachées à 2027.",
+        "date": "2026-12-30"
+      }
+    },
+    "revue_contradictoire": {
+      "accord": false,
+      "note": "délai passé de « On ne peut pas le dire » à « Oui » : même réponse que attal-ecologie_energie-002 (« dès 2027 ») et melenchon-economie_fiscalite-002 (chiffrage rattaché à 2027), une loi rectificative pouvant être votée dans l'année"
+    },
+    "date_analyse": "2026-12-30"
   }
 ]

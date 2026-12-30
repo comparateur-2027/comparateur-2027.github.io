@@ -1,3 +1,71 @@
+# Vérification du 2026-12-30
+
+Vérificateur distinct des rédacteurs. Périmètre : les 77 entrées ajoutées au rattrapage des annonces signalées, la correction d'attal-pouvoir_achat-001, et les rattachements d'interventions.
+
+## Méthode
+- Chaque source relue en ligne (cahier.json, contre-budget, pages de campagne, messages sur X, articles) ; le livret d'Attal dans sa copie texte locale, le PDF étant identique à celui des rédacteurs.
+- Même barre que le 29/12 ; pour la presse, une citation directe (un titre de vidéo n'en est pas une).
+- Aucune adresse d'archive testée : archive.org répond « Too Many Requests ».
+- Contrôles par script : JSON lisibles, identifiants uniques et inscrits dans la sélection, nouveaux identifiants sans trou, entrées antérieures inchangées sauf attal-pouvoir_achat-001.
+
+| Candidat | Relues | Conformes | Corrigées | Supprimées | Non vérifiées | Gardées (`verifie: true`) |
+|---|---|---|---|---|---|---|
+| attal | 12 | 12 | 0 | 0 | 0 | 12 |
+| glucksmann | 26 | 25 | 1 | 0 | 0 | 26 |
+| mikolajczak | 26 | 25 | 1 | 0 | 0 | 26 |
+| lepen | 4 | 2 | 2 | 0 | 0 | 6 (dont 2 issues du découpage) |
+| polony | 4 | 1 | 0 | 3 | 0 | 1 |
+| retailleau | 3 | 3 | 0 | 0 | 0 | 3 |
+| lisnard | 1 | 1 | 0 | 0 | 0 | 1 |
+| villepin | 1 | 0 | 1 | 0 | 0 | 1 |
+| collovati | 1 | 1 | 0 | 0 | 0 | 1 |
+| **Total** | **78** | **70** | **5** | **3** | **0** | **77** |
+
+## Corrections et suppressions
+
+| Entrée | Décision |
+|---|---|
+| glucksmann-education-006 | réduite à « ne supprimer aucun poste » (l'allègement des classes est education-002) |
+| mikolajczak-ecologie_energie-014 | écoles « maternelles » et établissements pour personnes handicapées |
+| lepen-europe_international_defense-017 | trois mesures : 017 armes, 018 aide humanitaire, 019 formation |
+| lepen Palestine (ex 018, désormais 020) | condition ajoutée : reconnaissance réservée au moment où l'État ne sera plus aux mains du Hamas |
+| villepin-pouvoir_achat-008 | chiffrage retiré : montant par enfant, pas un coût |
+| polony-education-028 (Parcoursup), europe_international_defense-006 (Ukraine), -007 (désobéir) | supprimées : source = titre de vidéo ; interventions D18 à D20 retirées ; l'ancienne education-029 devient 028 |
+
+## Points tranchés
+- **Contre-budget de Mikolajczak** : accepté. Publié le 18/11, après le lancement de campagne, cité et signé « candidat à l'élection présidentielle », présenté comme « première pierre » ; 45 entrées publiées en viennent déjà. Il est borné à 2027 et renvoie les réformes au programme sur cinq ans : ce n'est pas un engagement de quinquennat. Les 25 ajouts sans citation sont en base « aucune » (réserve). Pas de doublon avec les 132 entrées antérieures.
+- **Cahier de Noël** : document de campagne. Les répliques du bingo qui énoncent une action sont gardées ; les jeux (mots croisés, QCM) et l'humour ne sont pas comptés.
+- **attal-pouvoir_achat-001** : la fiche de la mesure porte bien « sur les 3 000 premiers euros bruts de chaque salaire ». Formulation gardée : le livret p. 16 vise tous les salariés, et 270 € correspond à la CSG sur 3 000 € bruts. La p. 17 (« salaires inférieurs à 3 000 € ») a un autre périmètre.
+- **lisnard-travail_retraites-005 et -007** : pas d'`historique`. L'âge légal de 65 ans (22/11) et le choix de l'âge selon les cotisations (13/12, à propos de la part capitalisée) peuvent se cumuler ; aucune déclaration n'abandonne les 65 ans.
+
+## Rattachements
+- attal : D11 à pouvoir_achat-003, 004 ; D12 à education-001, 003, 008 ; D13 à economie_fiscalite-001, 002, 003, 007, ecologie_energie-001, 007, 008, europe_international_defense-004 ; D14 à europe_international_defense-005 ; D15 à education-001, 002, 003, 005, 010, ecologie_energie-008, 012, economie_fiscalite-003, 007, 009, 010, sante-001, travail_retraites-009, institutions_democratie-003, europe_international_defense-004, 009, 011, pouvoir_achat-008 et la « coalition des démocrates » (depuis rédigée : institutions_democratie-011).
+- lepen (15/12) : pouvoir_achat-001, economie_fiscalite-004, securite_justice-006.
+- dupont-aignan : D06 à europe_international_defense-002 ; D07 retirée de securite_justice-019.
+- villepin : D08 à institutions_democratie-002.
+
+## À trancher par l'éditeur
+- polony : accepter ou non une phrase d'elle reproduite en titre de vidéo (Parcoursup surtout) ; sinon transcription à chercher. Autre titre repéré, du 14/10 : aide à l'Ukraine conditionnée à des armes européennes.
+- dupont-aignan-securite_justice-019 : « doublement » du budget de la justice (18/12) contre 10,1 à 15 milliards au programme ; changement de position possible, entrée publiée non modifiée.
+- attal : 14 réacteurs (23/09, 10/10) contre « six EPR2 de plus » (ecologie_energie-001) ; loi sur dix ans le 23/09, cinq ans au livret.
+- mikolajczak : reprises du projet de loi de finances et mesures propres à 2026 ou 2027 (raffineurs 2026) à conserver ou non ; glucksmann-pouvoir_achat-007 (marges, `pouvoir_achat`) est proche de mikolajczak-agriculture-005 (`agriculture`).
+- glucksmann : service civique obligatoire de dix mois (définition de mots croisés) et CSG progressive (QCM) non retenus.
+- villepin-pouvoir_achat-008 recoupe peut-être economie_fiscalite-005 (comptes des nouveau-nés).
+- Restent à `verifie: false`, hors périmètre : retailleau-europe_international_defense-002, glucksmann-europe_international_defense-006.
+- `data/programmes.json` non touché : à reconstruire.
+
+
+## Contrôles complémentaires
+
+- **attal-institutions_democratie-011** : conforme au livret (proposition 71, p. 68) : texte, niveau `orientation`, thème. `verifie: true` ; le total ci-dessus passe à 79 relues et 78 gardées.
+- **franceinfo du 16/11** (Le Pen et l'ambassadeur d'Ukraine) : rattachements à europe_international_defense-002 et -018 maintenus. Ses propos sont rapportés d'après un communiqué du RN, qui les cite ; recevables pour compter une intervention. L'article dit « dans les prochains mois » et ne redit pas les six mois. Il mentionne aussi des « dons de matériel », non rattachés à -017 (livraison d'armes).
+- **LCP du 15/11** (`L-I8` et clé à adresse) : aucune entrée ne porte les deux, donc aucun double compte et pas de fusion.
+- **Autres clés en double, non modifiées** (clés de même date seulement) :
+  - avec double compte : melenchon `D07` et `D08` (conférence du 14/10 : pouvoir_achat-001, 005, 006) ; melenchon `D00` et `D01` (programme et sa parution : logement-008, 009) ; polony `D00` et `D01` (programme et meeting du 12/12 : ecologie_energie-004, europe_international_defense-001).
+  - sans double compte : lepen `L-I1`, `L-I4`, `L-I5`, `L-I6` et leurs clés à adresse ; attal `D06` et `src-attal-europe_international_defense-004` ; glucksmann `G-PROG` et les clés du 09/11, `G-MEETING` et les comptes rendus du 06/12 ; melenchon `D03` et `D05`, `src-melenchon-…` (même conférence que D07) ; philippe `D16` et `src-philippe-…` ; lisnard, les deux clés du 10/12 et du 13/12.
+- Suite donnée par le coordinateur : les sept doubles comptes de Mélenchon (pouvoir_achat-001, 005 et 006, logement-008 et 009) et de Polony (ecologie_energie-004, europe_international_defense-001) sont retirés de la sélection. Aucun changement d'affichage.
+
+---
 # Vérification du 2026-12-29
 
 Vérificateur distinct des relecteurs. Périmètre : les 103 entrées ajoutées depuis les entretiens du Grand Continent de Philippe (11/12), Retailleau (14/12), Glucksmann (18/12) et Le Pen (09/12), et les rattachements de ces entretiens à des entrées existantes.

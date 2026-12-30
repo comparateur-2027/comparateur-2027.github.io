@@ -154,3 +154,12 @@ Aucune mesure nouvelle sur les douze thèmes interrogés. Immigration : toujours
 ### À signaler (rien ajouté)
 - Objectif de déficit à 3,9 % du PIB en 2027 : présent dans le contre-budget du 18/11, avec une citation du candidat, mais absent des propositions recensées. Antérieur à la période.
 - Aucun indice de retrait ni de ralliement. La Croix décrit la candidature comme un « trinôme » avec les deux codirecteurs de campagne, Alexia de Montgolfier et Louis Brémaud.
+
+## Rattrapage du 2026-12-29
+
+- Déficit à 3,9 % du PIB en 2027 : ajoutée (base « annonce », citation signée du candidat dans le contre-budget).
+- Page https://parti-equinoxe.fr/contre-budget-2027/ lue en entier : 25 autres mesures absentes ajoutées (base « aucune », document seul) ; les reprises du projet de loi de finances sont indiquées dans le texte. Le total dépasse la limite d'environ 150 propositions notée plus haut ; la liste « non recensé » du contre-budget est désormais traitée.
+- Non retenu : réduction de la charge de la dette et effet sur l'activité (effets attendus, pas des mesures) ; hausse de la défense et autres postes déjà recensés. PDF de 48 pages non lu.
+
+### Vérification du 2026-12-30
+ecologie_energie-014 : liste des bâtiments complétée d'après la page. Document accepté comme publication de campagne signée par le candidat.

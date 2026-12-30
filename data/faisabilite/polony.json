@@ -3934,5 +3934,63 @@
    "note": null
   },
   "date_analyse": "2026-12-23"
+ },
+ {
+  "proposition": "polony-education-028",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Rendre les certifications nationales accessibles tout au long de la vie touche aux principes de l'enseignement et de la formation ; les modalités relèvent du règlement.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 37, lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation du système éducatif relève de la compétence nationale ; aucun texte de l'Union faisant obstacle n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même véhicule que polony-education-003, qui crée ces certifications ; livre relu, aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
  }
 ]

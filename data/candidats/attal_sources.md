@@ -266,3 +266,41 @@ Aucun indice de retrait ni de ralliement. Maintien confirmé le 14/12 (LCP) ; d�
 
 ### Difficultés
 Moteur peu efficace sur la semaine écoulée ; publications X et vidéo non consultées directement ; dépêches LCP de la période non trouvées.
+
+## Rattrapage du 2026-12-29
+
+Sources lues : page programme et fiches mesures d'attalpresident.fr, livret « Prenons un temps d'avance » (copie texte locale), articles du journal de campagne cités ci-dessous. Une recherche WebSearch (E85), sans résultat attribuable au candidat.
+
+### Annonces signalées
+| Annonce | Décision | Source lue | Raison |
+|---|---|---|---|
+| Pensions alimentaires versées dès la séparation | ajout pouvoir_achat-007 | livret p. 54, fiche mesure, article du 28/08 | mesure distincte de la défiscalisation (pouvoir_achat-003) |
+| Infertilité : recherche sur les causes | ajout sante-014 (orientation, base « aucune ») | livret p. 49, fiche mesure | hors des 74 engagements ; aucune citation du candidat lue sur la recherche |
+| Infertilité : « au cœur du débat » | écartée | fiche mesure, article Dos à Dos | généralité, sans engagement |
+| Boîtier E85 financé à moitié | ajout ecologie_energie-013 (base « annonce ») | fiche mesure, compte rendu du 23/09 | absent du livret |
+| Leasing social pour l'occasion | ajout pouvoir_achat-008 | livret p. 58, comptes rendus du 23/09 et du 25/09 | thème des autres mesures de leasing social |
+| Bonus pour l'électrique d'occasion | ajout ecologie_energie-014 | livret p. 58, comptes rendus des 23/09, 25/09 et 10/10 | thème de philippe-ecologie_energie-004 |
+| Voiture électrique à 10 000 € | ajout ecologie_energie-015 | livret p. 58, comptes rendus HEC et du 10/10 | le livret dit « française ou européenne » ; fiche mesure et comptes rendus disent « française » |
+| Travail le 1er mai et le dimanche | ajout travail_retraites-010 | livret p. 52 | ligne `id: null` remplie |
+| Loi de paix fiscale et normative | ajout economie_fiscalite-011 | livret p. 33, fiche mesure, articles des 27/08 et 28/10 | ligne remplie ; durée passée de dix ans (27/08, répétée le 28/10) à cinq ans (livret) : `historique` |
+| Maisons médicales adossées aux hôpitaux | ajout sante-013 | livret p. 48 | ligne remplie |
+| Sortie de la tarification à l'activité | ajout sante-012 | livret p. 48 | ligne remplie |
+| Remplacement de toutes les absences | ajout education-010 | livret p. 13, fiche mesure, comptes rendus du 25/08 et du 01/09 | engagement n° 2 |
+| GPA, « débat sans tabou » | écartée | article Dos à Dos | demande un débat et dit ne pas avoir « totalement la conviction » : pas de proposition ; absente du programme |
+
+### Correction de attal-pouvoir_achat-001 (précision, pas de changement de position)
+Termes lus :
+- fiche mesure (datée du 2/12) : « Supprimer la CSG sur les revenus d'activité, sur les 3 000 premiers euros bruts de chaque salaire : jusqu'à 270 euros nets de plus par mois dès l'été 2027. »
+- article du 26/12 (rédaction de la campagne) : « sur les 3 000 premiers euros bruts de chaque salaire » ;
+- livret p. 16 : « en supprimant la CSG sur les revenus d'activité » ; p. 17 : « La suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€. »
+Texte précisé ; source remplacée par la fiche mesure (la page programme ne mentionne pas le plafond). Doute : « salaires inférieurs à 3 000 € bruts » (livret p. 17) et « 3 000 premiers euros bruts de chaque salaire » (fiche) n'ont pas le même périmètre ; la fiche est retenue. `verifie` remis à false.
+
+### Réserves
+- Interventions comptées d'après les comptes rendus du site de campagne ; les entrées déjà publiées n'ont pas été recomptées sur ces mêmes comptes rendus (ex. pouvoir_achat-003 et 004, aussi annoncées le 28/08).
+- Archives : la Wayback Machine a répondu « 429 Too Many Requests » ; seul le livret a une capture connue, les autres nouvelles adresses sont « à archiver ».
+- Vus au passage, non ajoutés (hors liste) : suppression de la CVAE, leasing pour les travailleurs de première ligne, bornes de recharge.
+
+### Vérification du 2026-12-30
+Interventions D11 à D15 rattachées aux entrées antérieures que les comptes rendus reformulent (liste dans data/verification.md). D13 non rattachée à economie_fiscalite-011 (le compte rendu parle d'une loi de programmation sur dix ans) ; D15 non rattachée à ecologie_energie-001 (14 réacteurs, contre six EPR2 de plus).
+
+- 2026-12-30 : ajout institutions_democratie-011 (orientation) : coalition et contrat de gouvernement, livret n° 71, p. 68 ; ligne `id: null` remplie.

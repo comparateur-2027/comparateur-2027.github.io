@@ -57,6 +57,31 @@
    "date": "2026-12-26",
    "intervention": "Vidéo de Gabriel Attal sur le « droit au brut », publiée sur X le 26/12/2026",
    "url": "https://attalpresident.fr/actualites/gabriel-attal-video-fiche-de-paie-droit-au-brut"
+  },
+  "D11": {
+   "date": "2026-08-28",
+   "intervention": "Université d'été de la monoparentalité du 28/08/2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-annonce-ses-premieres-mesures-pour-les-familles-monoparentales-a-la-premiere-universite-d-ete"
+  },
+  "D12": {
+   "date": "2026-09-01",
+   "intervention": "JT de 20 h de France 2 du 01/09/2026",
+   "url": "https://attalpresident.fr/actualites/france-2-gabriel-attal-fait-de-l-ecole-une-priorite-pour-preparer-l-avenir-du-pays"
+  },
+  "D13": {
+   "date": "2026-09-23",
+   "intervention": "Présentation du plan de désendettement et du « Messmer II » du 23/09/2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-un-plan-de-desendettement-et-un-messmer-ii-pour-sortir-des-dependances-francaises"
+  },
+  "D14": {
+   "date": "2026-09-25",
+   "intervention": "Entretien sur RTL du 25/09/2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-sur-rtl-je-suis-candidat-pour-gagner-cette-election-presidentielle"
+  },
+  "D15": {
+   "date": "2026-10-10",
+   "intervention": "Meeting de Lyon du 10/10/2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france"
   }
  },
  "themes": {
@@ -65,7 +90,9 @@
     "id": "attal-economie_fiscalite-007",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13",
+     "D15"
     ],
     "position": 1
    },
@@ -89,7 +116,9 @@
     "id": "attal-economie_fiscalite-003",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13",
+     "D15"
     ],
     "position": 4
    },
@@ -97,7 +126,8 @@
     "id": "attal-economie_fiscalite-009",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D15"
     ],
     "position": 6
    },
@@ -105,7 +135,8 @@
     "id": "attal-economie_fiscalite-010",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D15"
     ],
     "position": 7
    },
@@ -120,14 +151,12 @@
     "source_url": "https://doc.attal.app/programme.pdf"
    },
    {
-    "id": null,
+    "id": "attal-economie_fiscalite-011",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 9,
-    "texte": "Adopter une loi de paix fiscale et normative sur cinq ans.",
-    "source_url": "https://doc.attal.app/programme.pdf"
+    "position": 9
    },
    {
     "id": null,
@@ -143,7 +172,8 @@
     "id": "attal-economie_fiscalite-001",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 109
    },
@@ -151,7 +181,8 @@
     "id": "attal-economie_fiscalite-002",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 110
    },
@@ -187,7 +218,8 @@
     "id": "attal-travail_retraites-009",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D15"
     ],
     "position": 3
    },
@@ -216,14 +248,12 @@
     "position": 7
    },
    {
-    "id": null,
+    "id": "attal-travail_retraites-010",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 8,
-    "texte": "Autoriser le travail le 1er mai et le dimanche, avec rémunération majorée et sur la base du volontariat.",
-    "source_url": "https://doc.attal.app/programme.pdf"
+    "position": 8
    },
    {
     "id": null,
@@ -293,17 +323,39 @@
     "id": "attal-pouvoir_achat-003",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D11"
     ],
     "position": 3
+   },
+   {
+    "id": "attal-pouvoir_achat-007",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D11"
+    ],
+    "position": 3.5
    },
    {
     "id": "attal-pouvoir_achat-004",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D11"
     ],
     "position": 4
+   },
+   {
+    "id": "attal-pouvoir_achat-008",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D13",
+     "D14",
+     "D15"
+    ],
+    "position": 4.5
    },
    {
     "id": "attal-pouvoir_achat-006",
@@ -343,7 +395,8 @@
     "id": "attal-sante-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D15"
     ],
     "position": 3
    },
@@ -372,14 +425,12 @@
     "position": 6
    },
    {
-    "id": null,
+    "id": "attal-sante-012",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 7,
-    "texte": "Sortir l'hôpital de la tarification à l'activité.",
-    "source_url": "https://doc.attal.app/programme.pdf"
+    "position": 7
    },
    {
     "id": null,
@@ -392,14 +443,12 @@
     "source_url": "https://doc.attal.app/programme.pdf"
    },
    {
-    "id": null,
+    "id": "attal-sante-013",
     "base": "priorite",
     "interventions": [
      "D00"
     ],
-    "position": 9,
-    "texte": "Désengorger les urgences par des maisons médicales adossées aux hôpitaux.",
-    "source_url": "https://doc.attal.app/programme.pdf"
+    "position": 9
    },
    {
     "id": null,
@@ -410,6 +459,14 @@
     "position": 10,
     "texte": "Garantir un bilan de santé mentale auprès d'un professionnel au moins deux fois avant 18 ans.",
     "source_url": "https://doc.attal.app/programme.pdf"
+   },
+   {
+    "id": "attal-sante-014",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 109
    },
    {
     "id": "attal-sante-002",
@@ -454,6 +511,17 @@
   ],
   "education": [
    {
+    "id": "attal-education-010",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D04",
+     "D12",
+     "D15"
+    ],
+    "position": 2.5
+   },
+   {
     "id": "attal-education-009",
     "base": "priorite",
     "interventions": [
@@ -468,7 +536,9 @@
      "D00",
      "D01",
      "D03",
-     "D04"
+     "D04",
+     "D12",
+     "D15"
     ],
     "position": 1
    },
@@ -478,7 +548,9 @@
     "interventions": [
      "D00",
      "D01",
-     "D04"
+     "D04",
+     "D12",
+     "D15"
     ],
     "position": 2
    },
@@ -497,7 +569,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D04"
+     "D04",
+     "D15"
     ],
     "position": 4
    },
@@ -506,7 +579,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D04"
+     "D04",
+     "D15"
     ],
     "position": 5
    },
@@ -515,7 +589,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D01"
+     "D01",
+     "D12"
     ],
     "position": 6
    },
@@ -760,7 +835,8 @@
     "id": "attal-ecologie_energie-007",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 1
    },
@@ -768,7 +844,9 @@
     "id": "attal-ecologie_energie-008",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13",
+     "D15"
     ],
     "position": 2
    },
@@ -800,7 +878,8 @@
     "id": "attal-ecologie_energie-012",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D15"
     ],
     "position": 7
    },
@@ -828,9 +907,40 @@
     "id": "attal-ecologie_energie-001",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D13"
     ],
     "position": 10
+   },
+   {
+    "id": "attal-ecologie_energie-015",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D03",
+     "D15"
+    ],
+    "position": 10.1
+   },
+   {
+    "id": "attal-ecologie_energie-014",
+    "base": "priorite",
+    "interventions": [
+     "D00",
+     "D13",
+     "D14",
+     "D15"
+    ],
+    "position": 10.2
+   },
+   {
+    "id": "attal-ecologie_energie-013",
+    "base": "annonce",
+    "interventions": [
+     "D00",
+     "D13"
+    ],
+    "position": 108
    },
    {
     "id": "attal-ecologie_energie-002",
@@ -1015,7 +1125,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D01"
+     "D01",
+     "D14"
     ],
     "position": 1
    },
@@ -1033,7 +1144,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D06"
+     "D06",
+     "D15"
     ],
     "position": 3
    },
@@ -1051,7 +1163,8 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D06"
+     "D06",
+     "D15"
     ],
     "position": 5
    },
@@ -1124,7 +1237,9 @@
     "id": "attal-europe_international_defense-004",
     "base": "annonce",
     "interventions": [
-     "src-attal-europe_international_defense-004"
+     "src-attal-europe_international_defense-004",
+     "D13",
+     "D15"
     ],
     "position": 112
    },
@@ -1235,14 +1350,13 @@
     "source_url": "https://doc.attal.app/programme.pdf"
    },
    {
-    "id": null,
+    "id": "attal-institutions_democratie-011",
     "base": "priorite",
     "interventions": [
-     "D00"
+     "D00",
+     "D15"
     ],
-    "position": 10,
-    "texte": "Former une coalition des démocrates, de la gauche sociale-démocrate à la droite républicaine, sur la base d'un contrat de gouvernement.",
-    "source_url": "https://doc.attal.app/programme.pdf"
+    "position": 10
    },
    {
     "id": "attal-institutions_democratie-002",
@@ -1256,7 +1370,8 @@
     "id": "attal-institutions_democratie-003",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D15"
     ],
     "position": 112
    },

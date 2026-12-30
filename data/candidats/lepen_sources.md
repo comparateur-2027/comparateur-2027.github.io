@@ -508,3 +508,39 @@ Entretien du 9 décembre 2026 relu en entier. Entrées nouvelles vérifiées le 
 - Supprimée, ex lepen-europe_international_defense-009 : renégocier « certains traités » : « il peut être utile », objet non désigné.
 - Supprimée, ex lepen-europe_international_defense-016 : conférences mondiales : « nous pourrions », sujets non désignés ; contenait un mot interdit.
 - Ajoutée (oubli) : lepen-institutions_democratie-022.
+
+## Rattrapage du 2026-12-29
+
+Recherche ciblée sur les annonces signalées. Aucune adresse d'archive relevée : archive.org a répondu « Too Many Requests » ; les ajouts sont à archiver.
+
+### 20/12, Ukraine (LCP) : ajoutée, lepen-europe_international_defense-017
+- Lu : message de la candidate sur X du 20/12 (https://x.com/MLP_officiel/status/2134597635260510414, texte obtenu par le service d'intégration publish.twitter.com ; fin du message tronquée par ce service). Lus aussi : echo24.cz, UNITED24 (lien vers la vidéo LCP https://www.youtube.com/watch?v=ztdltX8qHEI, non visionnée), Entrevue (sans citation directe). Article écrit de LCP non retrouvé.
+- Raison : citation directe de la candidate sur trois formes d'aide, découpées à la vérification en trois entrées (017 armes, 018 aide humanitaire, 019 formation).
+- Articulation avec europe_international_defense-002 (arrêt de l'aide financière six mois après l'élection) : complément, pas de changement enregistré (« pas l'intégralité de l'aide »). Aucun `historique`. À surveiller : les propos de novembre et décembre (aucun nouveau financement au-delà des engagements pris) ne reprennent pas le délai de six mois.
+
+### 03/12, reconnaissance de la Palestine : ajoutée, lepen-europe_international_defense-020
+- Lu : LCP, 03/12/2026, citation directe (« je dénoncerai la reconnaissance »).
+
+### 11/12, taxe sur le gaz : ajoutée, lepen-pouvoir_achat-008
+- Lu : message de la candidate sur X du 11/12 (https://x.com/MLP_officiel/status/2131382905330909257, texte complet par publish.twitter.com).
+- Le même message reprend la TVA à 5,5 % : intervention rattachée à lepen-pouvoir_achat-001.
+
+### 15/12, Réunion La 1ère, octroi de mer : ajoutée, lepen-pouvoir_achat-009
+- Lu : article de Réunion La 1ère (citations directes sur l'injustice et le financement des collectivités ; périmètre de la mesure et coût de 1,8 milliard rapportés par le média).
+- Formulation : limitation aux produits concurrençant la production locale, et non suppression totale. Même thème que les entrées sur l'octroi de mer d'autres candidats.
+- Non obtenus : linfo.re (402), zinfos974 (403), La Gazette France (accès refusé).
+- Repérés dans le même article, hors périmètre et non traités : opposition à la hausse du Smic ; suppression des aides publiques aux associations ; commémoration du 20 décembre.
+
+### 16/12, BFMTV : écartée
+- Lu : DH (AFP), 16/12 : citation directe sur la procédure judiciaire seulement, aucune mesure.
+
+### 17/12, vidéo de bilan de Mayotte : écartée
+- Aucun compte rendu écrit avec citation directe de cette vidéo retrouvé (les dépêches des 12-13/12 portent sur la visite elle-même).
+
+### Vérification du 2026-12-30
+L'entretien du 15/12 (Réunion La 1ère) rattaché aussi à pouvoir_achat-001, economie_fiscalite-004 et securite_justice-006. Palestine : condition sur le Hamas ajoutée au texte.
+
+## Contrôle aide à l'Ukraine, 2026-12-30
+- europe_international_defense-002 : même mesure, texte inchangé. Intervention du 16/11 rattachée (communiqué du RN cité par franceinfo : https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/marine-le-pen-reitere-aupres-de-l-ambassadeur-ukrainien-que-la-france-ne-pourrait-plus-aider-financierement-kiev-si-elle-est-elue_8285462.html). Le délai de six mois n'est ni redit ni retiré. L'article dit qu'elle l'a « répété » elle-même à l'ambassadeur : c'est sa parole, pas celle du parti. Elle y promet aussi l'aide humanitaire : intervention rattachée à europe_international_defense-018.
+- Message et entretien LCP du 20/12 non rattachés à -002 : pas d'arrêt de l'aide financière formulé mot pour mot dans le message ; propos sur les nouveaux financements lus seulement en traduction. x.com a répondu 402 : texte relu dans la copie obtenue auparavant par le service d'intégration.
+- europe_international_defense-001 : mesure non redite dans ces textes.

@@ -151,3 +151,8 @@ Les treize thèmes.
 - WebFetch a résumé la page de campagne au lieu d'en restituer le texte : elle a été téléchargée directement pour la comparaison.
 - Les vidéos du site n'ont pas de version écrite : non utilisées.
 - Aucun indice de retrait de candidature ou de ralliement.
+
+## Rattrapage du 2026-12-29
+
+- « État des lieux » des secteurs économiques et industriels (Métropole et outre-mer) : ajoutée (economie_fiscalite, orientation), passage lu en direct sur le site. Date retenue : 28/12, première lecture consignée.
+- Copie Wayback 20261207100632 : NON vérifiée, archive.org a refusé les requêtes (erreur 429, non contournée). Présence du passage au 07/12 à contrôler ; archive à faire.

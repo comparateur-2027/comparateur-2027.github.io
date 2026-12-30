@@ -356,3 +356,17 @@ Nouvelles entrées vérifiées le 29/12.
 - Ajoutée (oubli) : retailleau-institutions_democratie-017.
 - Ajoutée (oubli) : retailleau-institutions_democratie-018.
 - Ajoutée (oubli) : retailleau-europe_international_defense-006.
+
+## Rattrapage du 2026-12-29
+
+Recherche ciblée sur trois annonces signalées. Sources : pages du site de campagne, lues en entier.
+
+- **Quotas de la loi SRU : ajoutée** (retailleau-logement-007). Source directe : mesure n° 70 du site, « Mettre fin au quotas SRU » (mise à jour affichée : 12/09). Le site va au-delà de l'« assouplissement » écrit par la dépêche dhnet.be : fin du quota communal, objectifs par contrats territoriaux, maintenus en volume dans les zones tendues. La loi elle-même n'est pas dite abrogée.
+- **Statut du bailleur privé : ajoutée** (retailleau-logement-008). Source directe : mesure n° 68 du site (mise à jour du 11/09). L'entretien PAP.fr du 02/11 répond 403 et la recherche d'archive 429 : non lu, non rattaché.
+- **Successions des classes moyennes : ajoutée** (retailleau-economie_fiscalite-010, orientation). Source : FAQ du site, question Q7. Aucune page de mesure ni page thème contrôlée ne précise de barème ou de montant sur les successions.
+- Base « annonce » pour les trois, comme les autres pages du site. Archives : FAQ reprise des entrées existantes ; les deux pages de mesure sont « à archiver » (service de recherche Wayback en 429).
+
+Repéré en lisant, non ajouté (hors des annonces signalées) :
+- Mesure n° 65 « Débloquer la transmission entre générations » : pendant trois ans, dons exonérés jusqu'à 150 000 € par donateur pour un bénéficiaire de moins de 30 ans, 100 000 € avant 40 ans. Aucune entrée dans le fichier.
+- Même page que la mesure n° 70 : plus d'aides publiques ni d'avantages fiscaux pour de nouvelles opérations dans les territoires dépassant 30 % de logements sociaux.
+- **Couverture du site** : sur 150 adresses de mesure du plan du site, 93 n'apparaissent ni dans les données, ni dans la sélection, ni dans ce journal (dont des doublons possibles, et des mesures pouvant être couvertes par une autre source). Une revue complète est à prévoir.

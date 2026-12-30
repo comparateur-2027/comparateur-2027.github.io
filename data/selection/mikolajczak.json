@@ -112,6 +112,22 @@
      "D02"
     ],
     "position": 102
+   },
+   {
+    "id": "mikolajczak-autres_sujets-004",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 153
+   },
+   {
+    "id": "mikolajczak-autres_sujets-005",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 158
    }
   ],
   "ecologie_energie": [
@@ -210,6 +226,30 @@
      "D02"
     ],
     "position": 112
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-013",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 148
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-014",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 154
+   },
+   {
+    "id": "mikolajczak-ecologie_energie-015",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 155
    }
   ],
   "economie_fiscalite": [
@@ -388,6 +428,126 @@
      "D02"
     ],
     "position": 87
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-023",
+    "base": "annonce",
+    "interventions": [
+     "D02"
+    ],
+    "position": 133
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-024",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 134
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-025",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 135
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-026",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 136
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-027",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 137
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-028",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 138
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-029",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 139
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-030",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 140
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-031",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 141
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-032",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 142
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-033",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 143
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-034",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 144
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-035",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 145
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-036",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 146
+   },
+   {
+    "id": "mikolajczak-economie_fiscalite-037",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 147
    }
   ],
   "education": [
@@ -661,6 +821,14 @@
      "D02"
     ],
     "position": 113
+   },
+   {
+    "id": "mikolajczak-logement-003",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 157
    }
   ],
   "pouvoir_achat": [
@@ -889,6 +1057,46 @@
      "D02"
     ],
     "position": 99
+   },
+   {
+    "id": "mikolajczak-sante-024",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 149
+   },
+   {
+    "id": "mikolajczak-sante-025",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 150
+   },
+   {
+    "id": "mikolajczak-sante-026",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 151
+   },
+   {
+    "id": "mikolajczak-sante-027",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 152
+   },
+   {
+    "id": "mikolajczak-sante-028",
+    "base": "aucune",
+    "interventions": [
+     "D02"
+    ],
+    "position": 156
    }
   ],
   "securite_justice": [

@@ -161,7 +161,7 @@ Principe : **c'est le candidat qui choisit, on ne complète pas.** Même règle 
     { "id": "attal-sante-007", "base": "priorite | annonce | aucune", "interventions": ["D00", "D01"], "position": 3 },
     { "id": null, "texte": "Priorité repérée, pas encore rédigée", "source_url": "…", "base": "priorite", "interventions": ["D00"], "position": 8 } ] } }
 ```
-- `base` : `priorite` (désignée par la campagne), `annonce` (annoncée par le candidat), `aucune` (ni l'une ni l'autre : toujours en réserve).
+- `base` : `priorite` (désignée par la campagne), `annonce` (annoncée par le candidat), `aucune` (ni l'une ni l'autre : toujours en réserve en mode programme ; sans effet en mode provisoire).
 - `position` : ordre du programme ou de la source.
 - `id: null` : proposition repérée mais non rédigée. Si elle atteint le rang 6, le script affiche « à rédiger ».
 - Le rang n'est jamais écrit : il est recalculé à chaque passage.

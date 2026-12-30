@@ -229,6 +229,24 @@
       "verifie": true
     },
     {
+      "id": "lisnard-travail_retraites-007",
+      "candidat": "lisnard",
+      "theme_principal": "travail_retraites",
+      "themes_secondaires": [],
+      "niveau": "mesure",
+      "texte": "Porter l'âge légal de départ à la retraite à 65 ans, avec une durée de cotisation de 43,5 années.",
+      "chiffrage": null,
+      "source_url": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+      "archive_url": "https://web.archive.org/web/20261221083350/https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+      "archive_note": null,
+      "source_titre": "« David Lisnard sur BFMTV-Le Figaro : « Je veux faire le ménage au sommet de l'État » » (Grand Oral, 22/11/2026) – compte rendu publié par Nouvelle Énergie le 23/11/2026",
+      "type_source": "interview",
+      "porte_parole": null,
+      "date": "2026-11-22",
+      "historique": [],
+      "verifie": true
+    },
+    {
       "id": "lisnard-pouvoir_achat-001",
       "candidat": "lisnard",
       "theme_principal": "pouvoir_achat",

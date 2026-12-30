@@ -4679,5 +4679,590 @@
    "note": "valeurs confirmées, identiques à glucksmann-education-003."
   },
   "date_analyse": "2026-12-21"
+ },
+ {
+  "proposition": "attal-pouvoir_achat-007",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi met déjà en place le versement par l'organisme des prestations familiales des pensions fixées par un titre, sauf refus des deux parents ou décision du juge ; un versement automatique dès la séparation, avant tout titre, suppose de modifier ces règles.",
+   "fondement": "Code civil, art. 373-2-2 ; code de la sécurité sociale, art. L. 582-1",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044629469",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Code civil, art. 373-2-2, et code de la sécurité sociale, art. L. 582-1, lus le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "source relue (livret, p. 54, et fiche mesure) : « sans délai » vise le versement de la pension, non la date d'application de la mesure ; aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-pouvoir_achat-008",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Comme pour le leasing social déjà en place, l'extension à des véhicules d'occasion relève de textes réglementaires et des crédits ouverts en loi de finances.",
+   "fondement": "Constitution, art. 21 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution en vigueur lue le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Selon ses modalités, le dispositif peut constituer une aide d'État ; les modalités ne sont pas précisées.",
+   "fondement": "TFUE, art. 107",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 TFUE lu le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 37, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même texte et même réponse sur le droit européen que villepin-pouvoir_achat-005 (leasing social) ; glucksmann-pouvoir_achat-003 relève d'une loi de finances car elle annonce un volume chiffré à financer ; livret relu, aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-travail_retraites-010",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "La loi fait du 1er mai un jour férié et chômé, avec une indemnité égale au salaire pour les seules activités qui ne peuvent s'interrompre, et place en principe le repos hebdomadaire le dimanche ; étendre le travail volontaire suppose de modifier ces articles.",
+   "fondement": "Constitution, art. 34 ; code du travail, art. L. 3132-3, L. 3133-4 et L. 3133-6",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, et code du travail, art. L. 3132-3, L. 3133-4 et L. 3133-6, lus le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "compatible",
+   "constat": "La directive sur le temps de travail exige une période de repos hebdomadaire d'au moins 24 heures sans la fixer au dimanche.",
+   "fondement": "Directive 2003/88/CE, art. 5",
+   "source_url": "https://eur-lex.europa.eu/eli/dir/2003/88/oj",
+   "archive_url": "https://web.archive.org/web/20261005211215/https://eur-lex.europa.eu/eli/dir/2003/88/oj/fra",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 5 lu le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Le Conseil constitutionnel juge qu'il revient au législateur de concilier le repos hebdomadaire avec la liberté d'entreprendre ; aucune décision faisant obstacle à la mesure n'a été identifiée.",
+   "fondement": "Décision n° 2009-588 DC du 6 août 2009, cons. 3 ; Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2009/2009588DC.htm",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Cons. 3 lu le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "articles du code du travail relus : le 1er mai reste chômé hors activités ne pouvant s'interrompre, et la mesure va au-delà ; livret relu (p. 52), aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-economie_fiscalite-011",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "Une loi peut programmer des orientations sur cinq ans, mais un engagement de stabilité des impôts et des normes ne lie pas les lois adoptées ensuite.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "La loi annoncée porte aussi sur la stabilité des normes : le Conseil constitutionnel voit dans la transposition des directives une exigence constitutionnelle, et la source ne dit pas si les textes issus du droit de l'Union sont réservés.",
+   "fondement": "Constitution, art. 88-1 ; décision n° 2004-496 DC, cons. 7",
+   "source_url": "https://www.conseil-constitutionnel.fr/decision/2004/2004496DC.htm",
+   "archive_url": "https://web.archive.org/web/20250827120034/https://www.conseil-constitutionnel.fr/decision/2004/2004496DC.htm",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur modifiée (avant : « sans_objet »). Textes lus : livret du candidat, p. 33 ; motifs de philippe-economie_fiscalite-007 (Constitution, art. 88-1 ; décision n° 2004-496 DC, cons. 7). Motif : la loi annoncée porte aussi sur la stabilité des normes.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "indetermine",
+   "constat": "La stabilité annoncée sur cinq ans dépend des lois et des budgets votés chaque année.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "droit européen passé de « Pas concerné » à « Cela dépend de détails non précisés » : même réponse que philippe-economie_fiscalite-007, dupont-aignan-economie_fiscalite-005 et lisnard-economie_fiscalite-009, l'engagement portant sur toute norme ; véhicule maintenu à « Une loi », que le candidat annonce lui-même ; délai identique à attal-economie_fiscalite-004"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-sante-012",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Le mode de financement des hôpitaux pèse sur les dépenses de l'assurance maladie ; le modifier relève de la loi de financement de la sécurité sociale ou d'une loi ordinaire, avec des textes d'application.",
+   "fondement": "Constitution, art. 34 et 47-1",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47-1, lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "L'organisation et le financement des soins relèvent des États membres ; aucun texte de l'Union faisant obstacle n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "loi de financement ou loi ordinaire : les deux voies sont indiquées dans le constat ; livret relu (p. 48), aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-sante-013",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "L'ouverture de maisons médicales près des hôpitaux relève de l'organisation des soins, par des décisions et des textes réglementaires, et de crédits votés chaque année.",
+   "fondement": "Constitution, art. 21 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution en vigueur lue le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 37, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "livret relu (p. 48) : aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-education-010",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les obligations de service des enseignants et l'organisation du remplacement relèvent du règlement ; les postes supplémentaires éventuels, de la loi de finances.",
+   "fondement": "Constitution, art. 21 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution en vigueur lue le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 37, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "livret relu (p. 13) : aucun délai propre à la mesure"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-ecologie_energie-013",
+  "vehicule": {
+   "valeur": "loi_finances",
+   "constat": "Une prise en charge par l'État de la moitié du coût d'installation suppose des crédits votés en loi de finances et des textes d'application.",
+   "fondement": "Constitution, art. 34 et 47",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34 et 47, lu(s) le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union faisant obstacle à une aide versée aux particuliers n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "loi de finances et non décret, à la différence de attal-ecologie_energie-014 : l'aide est nouvelle et suppose l'ouverture de crédits ; page relue, aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-ecologie_energie-014",
+  "vehicule": {
+   "valeur": "reglementaire",
+   "constat": "Les aides à l'achat de véhicules sont fixées par des textes réglementaires, les crédits éventuels par la loi de finances.",
+   "fondement": "Constitution, art. 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution en vigueur lue le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Aucun texte de l'Union européenne faisant obstacle à la mesure n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "mêmes réponses que philippe-ecologie_energie-004 (même mesure) ; livret et fiche mesure relus, aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
+ },
+ {
+  "proposition": "attal-ecologie_energie-015",
+  "vehicule": {
+   "valeur": "indetermine",
+   "constat": "La fiche mesure évoque des conditions industrielles, budgétaires et fiscales sans les détailler : aide, fiscalité ou politique industrielle relèvent de textes différents.",
+   "fondement": "Constitution, art. 34 et 37",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "corrige_revue",
+    "note": "Revue contradictoire : valeur « indetermine » maintenue, constat complété. Textes lus : livret, p. 58, et fiche mesure du candidat ; Constitution, art. 34 et 37. Motif : la fiche mesure évoque des conditions sans les détailler.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "indetermine",
+   "constat": "Une aide liée à l'origine européenne du véhicule ou un soutien aux constructeurs relèverait notamment des aides d'État ; les modalités ne sont pas précisées.",
+   "fondement": "TFUE, art. 107",
+   "source_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "archive_url": "http://web.archive.org/web/20260301113807/https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E107",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. 107 TFUE lu le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": false,
+   "note": "constat complété par la fiche mesure ; valeurs maintenues ; sources relues, aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
  }
 ]

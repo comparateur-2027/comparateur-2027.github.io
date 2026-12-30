@@ -222,6 +222,16 @@
    "date": "2026-12-14",
    "intervention": "Le Grand Continent – entretien avec Bruno Retailleau (série « Doctrines françaises »)",
    "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
+  },
+  "2026-09-12 https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux": {
+   "date": "2026-09-12",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Mettre fin au quotas SRU, construire des logements sociaux selon les besoins locaux »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux"
+  },
+  "2026-09-11 https://www.avecretailleau.fr/projet/mesure/alleger-l-impot-sur-les-loyers": {
+   "date": "2026-09-11",
+   "intervention": "Site de campagne avecretailleau.fr – mesure « Assurer la rentabilité de l’investissement locatif pour relancer l’offre »",
+   "url": "https://www.avecretailleau.fr/projet/mesure/alleger-l-impot-sur-les-loyers"
   }
  },
  "themes": {
@@ -298,6 +308,14 @@
      "2026-12-14 https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/"
     ],
     "position": 9
+   },
+   {
+    "id": "retailleau-economie_fiscalite-010",
+    "base": "annonce",
+    "interventions": [
+     "2026-10-17 https://www.avecretailleau.fr/projet/faq"
+    ],
+    "position": 10
    }
   ],
   "travail_retraites": [
@@ -745,6 +763,22 @@
      "2026-09-12 https://www.avecretailleau.fr/projet/mesure/reduire-le-cout-du-credit-des-familles"
     ],
     "position": 6
+   },
+   {
+    "id": "retailleau-logement-007",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-12 https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux"
+    ],
+    "position": 7
+   },
+   {
+    "id": "retailleau-logement-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-09-11 https://www.avecretailleau.fr/projet/mesure/alleger-l-impot-sur-les-loyers"
+    ],
+    "position": 8
    }
   ],
   "agriculture": [

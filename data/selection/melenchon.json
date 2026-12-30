@@ -342,8 +342,7 @@
     "base": "priorite",
     "interventions": [
      "D00",
-     "D07",
-     "D08"
+     "D07"
     ],
     "position": 2
    },
@@ -404,8 +403,7 @@
     "base": "annonce",
     "interventions": [
      "D00",
-     "D07",
-     "D08"
+     "D07"
     ],
     "position": 9
    },
@@ -414,8 +412,7 @@
     "base": "annonce",
     "interventions": [
      "D00",
-     "D07",
-     "D08"
+     "D07"
     ],
     "position": 10
    },
@@ -1011,8 +1008,7 @@
     "base": "annonce",
     "interventions": [
      "D00",
-     "D07",
-     "D01"
+     "D07"
     ],
     "position": 3
    },
@@ -1020,8 +1016,7 @@
     "id": "melenchon-logement-009",
     "base": "annonce",
     "interventions": [
-     "D00",
-     "D01"
+     "D00"
     ],
     "position": 4
    },

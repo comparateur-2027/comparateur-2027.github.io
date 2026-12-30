@@ -230,3 +230,11 @@ Statut inchangé (`programme_publie = true`, daté du 20/11/2026). Aucun indice 
 
 ### Difficultés
 Les recherches ne filtrent pas par date et font surtout remonter la couverture du 20/11 ; aucune émission ou réunion de la semaine n'a pu être identifiée.
+
+## Rattrapage du 2026-12-29
+
+- Avance de 400 euros par mois pour les 18-25 ans : déjà présente (education-011, programme proposition 147), avec l'émission du 17/12 déjà rattachée (D08). Rien modifié.
+- Fonds par enfant : le Fonds France (economie_fiscalite-007) est recensé, pas la dotation par enfant. Ajoutée (pouvoir_achat, comme le versement à la naissance d'Attal), d'après l'article LCP du 17/12 relu (« quelques dizaines de milliers d'euros »). Doute : lien possible avec economie_fiscalite-005 (surplus des droits de succession versé sur des comptes des nouveau-nés, chapitre 1 du programme, sans montant ni fonds).
+
+### Vérification du 2026-12-30
+pouvoir_achat-008 : chiffrage retiré (montant par enfant déjà dans le texte, pas un coût). D08 rattachée aussi à institutions_democratie-002 (droit de vote à 16 ans).

@@ -2060,6 +2060,26 @@
       "date": "2026-11-20",
       "historique": [],
       "verifie": true
+    },
+    {
+      "id": "villepin-pouvoir_achat-008",
+      "candidat": "villepin",
+      "theme_principal": "pouvoir_achat",
+      "themes_secondaires": [
+        "economie_fiscalite"
+      ],
+      "niveau": "mesure",
+      "texte": "Attribuer à chaque enfant, dès la naissance, quelques dizaines de milliers d'euros au titre d'un fonds de souveraineté et de solidarité.",
+      "chiffrage": null,
+      "source_url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+      "archive_url": null,
+      "archive_note": "archive.org ne répondait pas le 30 décembre 2026 ; nouvel essai prévu",
+      "source_titre": "LCP (17/12/2026), compte rendu de l'émission « Brevet présidentiel »",
+      "type_source": "presse_citation",
+      "porte_parole": null,
+      "date": "2026-12-17",
+      "historique": [],
+      "verifie": true
     }
   ]
 }

@@ -3893,5 +3893,63 @@
    "source_lue": true,
    "date": "2026-12-29"
   }
+ },
+ {
+  "proposition": "lisnard-travail_retraites-007",
+  "vehicule": {
+   "valeur": "loi_ordinaire",
+   "constat": "L'âge d'ouverture des droits (64 ans au plus) et la durée d'assurance (172 trimestres au plus) sont fixés par la loi ; les porter à 65 ans et 43,5 annuités suppose de modifier ces articles.",
+   "fondement": "Code de la sécurité sociale, art. L. 161-17-2 et L. 161-17-3",
+   "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280889",
+   "archive_url": null,
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Art. L. 161-17-2 et L. 161-17-3 lus le 2026-12-30.",
+    "date": "2026-12-30"
+   }
+  },
+  "droit_ue": {
+   "valeur": "sans_objet",
+   "constat": "Les âges de départ à la retraite relèvent des États membres ; aucun texte de l'Union faisant obstacle n'a été identifié.",
+   "fondement": "Aucun texte de l'Union identifié",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "obstacle_constitutionnel": {
+   "valeur": "aucun_identifie",
+   "constat": "Aucune décision du Conseil constitutionnel faisant obstacle n'a été identifiée.",
+   "fondement": "Constitution, art. 34",
+   "source_url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "archive_url": "http://web.archive.org/web/20261219113155/https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "source_consultee": true,
+   "confirmation": {
+    "verdict": "confirme",
+    "note": "Constitution, art. 34, lu(s) ; l'absence de décision contraire ne se démontre pas par cette seule lecture.",
+    "date": "2026-12-30"
+   }
+  },
+  "delai_annonce_compatible": {
+   "valeur": "pas_de_delai_annonce",
+   "constat": "Aucun délai de mise en œuvre n'est annoncé pour cette mesure.",
+   "fondement": "Sans objet (aucun délai annoncé)",
+   "source_url": null,
+   "archive_url": null,
+   "source_consultee": null,
+   "confirmation": {
+    "verdict": "sans_source",
+    "note": null
+   }
+  },
+  "revue_contradictoire": {
+   "accord": true,
+   "note": "même véhicule que philippe-travail_retraites-001 (relèvement de l'âge légal) ; source relue, aucun délai annoncé"
+  },
+  "date_analyse": "2026-12-30"
  }
 ]

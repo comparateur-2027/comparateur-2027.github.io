@@ -162,3 +162,15 @@ Les treize thèmes.
 
 ### Difficultés
 Presse du 21 et 22/12 illisible par l'outil ; vidéos non visionnables ; les recherches ont surtout renvoyé des sites de synthèse et des documents sans lien. Aucun indice de retrait ou de ralliement ; la candidate revendique 324 promesses de parrainage.
+
+## Rattrapage du 2026-12-29
+
+Annonces signalées le 28/12. Correction de date : les séquences ne viennent pas toutes de l'émission du 20/12 (pages Orange lues, date de mise en ligne).
+- [Retirée le 30/12, titre de vidéo] « Désobéir » à l'Europe sur le pouvoir d'achat : ajoutée (europe_international_defense, orientation). Source : Grand Oral BFMTV – Le Figaro du 06/12, titre citant « qu'il faut désobéir ».
+- [Retirée le 30/12, titre de vidéo] Réformer Parcoursup sans le supprimer : ajoutée (education, orientation). Source : BFMTV du 21/10, « Je ne suis pas pour supprimer, mais réformer ».
+- [Retirée le 30/12, titre de vidéo] Continuer d'aider l'Ukraine : ajoutée (europe_international_defense, orientation). Source : BFMTV – RMC du 24/11. Réserve : la citation directe est « L'Ukraine est agressée » ; l'engagement est rapporté par le titre.
+- Certifications tout au long de la vie : ajoutée (education), d'après le livre « École » (proposition 3) lu sur le site de campagne ; le Short du 23/12 n'est pas compté.
+- Non compté : « imposer un rapport de force » avec l'UE (20/12), hors des annonces signalées.
+
+### Vérification du 2026-12-30
+Trois entrées retirées : la seule trace est un titre de vidéo, qui n'est pas une citation (interventions D18 à D20 retirées). L'ancienne education-029 devient education-028. À rétablir sur une transcription ou un texte de campagne.

@@ -294,6 +294,14 @@
      "D00"
     ],
     "position": 8
+   },
+   {
+    "id": "villepin-pouvoir_achat-008",
+    "base": "annonce",
+    "interventions": [
+     "D08"
+    ],
+    "position": 9
    }
   ],
   "sante": [
@@ -1147,7 +1155,8 @@
     "id": "villepin-institutions_democratie-002",
     "base": "aucune",
     "interventions": [
-     "D00"
+     "D00",
+     "D08"
     ],
     "position": 110
    },

@@ -122,6 +122,31 @@
    "date": "2026-10-14",
    "intervention": "Paris Match Belgique (Belga) – Marine Le Pen promet de couper l'aide à l'Ukraine (entretien VRT)",
    "url": "https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/"
+  },
+  "2026-12-20 https://x.com/MLP_officiel/status/2134597635260510414": {
+   "date": "2026-12-20",
+   "intervention": "Message de Marine Le Pen sur X sur l'aide à l'Ukraine (à la suite de l'entretien LCP), 20/12/2026",
+   "url": "https://x.com/MLP_officiel/status/2134597635260510414"
+  },
+  "2026-12-03 https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d": {
+   "date": "2026-12-03",
+   "intervention": "LCP – Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France de l'État de Palestine",
+   "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
+  },
+  "2026-12-11 https://x.com/MLP_officiel/status/2131382905330909257": {
+   "date": "2026-12-11",
+   "intervention": "Message de Marine Le Pen sur X sur la facture de gaz, 11/12/2026",
+   "url": "https://x.com/MLP_officiel/status/2131382905330909257"
+  },
+  "2026-12-15 https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html": {
+   "date": "2026-12-15",
+   "intervention": "Réunion La 1ère – Marine Le Pen invitée du JT (15/12/2026)",
+   "url": "https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html"
+  },
+  "2026-11-16 https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/marine-le-pen-reitere-aupres-de-l-ambassadeur-ukrainien-que-la-france-ne-pourrait-plus-aider-financierement-kiev-si-elle-est-elue_8285462.html": {
+   "date": "2026-11-16",
+   "intervention": "franceinfo – Rencontre de Marine Le Pen avec l'ambassadeur d'Ukraine, 16/11/2026",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/marine-le-pen-reitere-aupres-de-l-ambassadeur-ukrainien-que-la-france-ne-pourrait-plus-aider-financierement-kiev-si-elle-est-elue_8285462.html"
   }
  },
  "themes": {
@@ -173,7 +198,8 @@
     "id": "lepen-economie_fiscalite-004",
     "base": "annonce",
     "interventions": [
-     "L-I4"
+     "L-I4",
+     "2026-12-15 https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html"
     ],
     "position": 6
    },
@@ -285,7 +311,9 @@
     "base": "annonce",
     "interventions": [
      "L-I1",
-     "L-I4"
+     "L-I4",
+     "2026-12-11 https://x.com/MLP_officiel/status/2131382905330909257",
+     "2026-12-15 https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html"
     ],
     "position": 4
    },
@@ -312,6 +340,22 @@
      "L-I9"
     ],
     "position": 7
+   },
+   {
+    "id": "lepen-pouvoir_achat-008",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-11 https://x.com/MLP_officiel/status/2131382905330909257"
+    ],
+    "position": 8
+   },
+   {
+    "id": "lepen-pouvoir_achat-009",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-15 https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html"
+    ],
+    "position": 9
    }
   ],
   "sante": [
@@ -428,7 +472,8 @@
     "base": "annonce",
     "interventions": [
      "L-I1",
-     "L-I2"
+     "L-I2",
+     "2026-12-15 https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html"
     ],
     "position": 1
    },
@@ -702,7 +747,8 @@
     "id": "lepen-europe_international_defense-002",
     "base": "annonce",
     "interventions": [
-     "2026-10-14 https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/"
+     "2026-10-14 https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/",
+     "2026-11-16 https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/marine-le-pen-reitere-aupres-de-l-ambassadeur-ukrainien-que-la-france-ne-pourrait-plus-aider-financierement-kiev-si-elle-est-elue_8285462.html"
     ],
     "position": 2
    },
@@ -817,6 +863,39 @@
      "L-I10"
     ],
     "position": 18
+   },
+   {
+    "id": "lepen-europe_international_defense-017",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-20 https://x.com/MLP_officiel/status/2134597635260510414"
+    ],
+    "position": 19
+   },
+   {
+    "id": "lepen-europe_international_defense-018",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-20 https://x.com/MLP_officiel/status/2134597635260510414",
+     "2026-11-16 https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/marine-le-pen-reitere-aupres-de-l-ambassadeur-ukrainien-que-la-france-ne-pourrait-plus-aider-financierement-kiev-si-elle-est-elue_8285462.html"
+    ],
+    "position": 19.1
+   },
+   {
+    "id": "lepen-europe_international_defense-019",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-20 https://x.com/MLP_officiel/status/2134597635260510414"
+    ],
+    "position": 19.2
+   },
+   {
+    "id": "lepen-europe_international_defense-020",
+    "base": "annonce",
+    "interventions": [
+     "2026-12-03 https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
+    ],
+    "position": 20
    }
   ],
   "institutions_democratie": [

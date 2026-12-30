@@ -405,3 +405,16 @@ Relecture intégrale de l'entretien publié le 28/12 (texte local), pour trouver
 
 **Écarts de fidélité signalés (textes non modifiés)**
 - institutions-004 (« Élargir le recours au référendum, notamment sur l'immigration et l'organisation territoriale ») : l'entretien est plus précis (élargir l'article 11 à toute disposition législative ordinaire).
+
+## Rattrapage du 2026-12-29
+
+Recherche ciblée sur deux annonces signalées. Recherches web : retraites 1, SRU 4 (dont une au-delà de la limite indicative), plus des lectures directes du site du mouvement.
+
+- **Retraite à 65 ans et 43,5 annuités : ajoutée** (lisnard-travail_retraites-007). Source lue : compte rendu Nouvelle Énergie du Grand Oral BFMTV-Le Figaro du 22/11 (déjà source de travail_retraites-004), qui écrit qu'il propose « de porter l'âge légal de départ à 65 ans, avec 43 années et demie de cotisation ». Base « annonce ». Archive reprise de travail_retraites-004.
+- À examiner : travail_retraites-005 (âge de départ choisi en fonction des cotisations, meeting du 13/12) n'est pas traité comme un changement de position, faute de déclaration opposant les deux.
+- **Suppression des quotas de logements sociaux (loi SRU) : écartée**, aucune parole du candidat depuis sa candidature trouvée.
+  - 20 Minutes (24/12, lu) : mention sans citation.
+  - Public Sénat (26/11, lu) : propos de Sébastien Leroy, élu Nouvelle Énergie, non porte-parole désigné ; Lisnard n'est pas cité.
+  - Page programme du mouvement « Réussir une nouvelle ambition française » (https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/, lue) : elle propose « la suppression de l'article 55 de la loi SRU ». Page non datée, écartée par la règle déjà appliquée à ces pages (voir « Statut du programme ») ; le plan du site la donne modifiée le 27/12/2026, sans que l'objet de la modification soit connu. **À trancher par l'éditeur.**
+  - Entretiens du site datés de la campagne (16/04, 02/10 et autres) : pas de mention de la loi SRU dans les extraits contrôlés. La tribune « il faut remettre en cause les lois SRU… » du site date de novembre 2025, avant la candidature.
+  - Non lus : « Livre noir » (PDF sous /api/, exclu aux robots de cet assistant par robots.txt), SeLoger (403), Poligraph (429), Yahoo (404), direct vidéo du 21/12.

@@ -408,6 +408,14 @@
      "D00"
     ],
     "position": 210
+   },
+   {
+    "id": "collovati-economie_fiscalite-025",
+    "base": "aucune",
+    "interventions": [
+     "D00"
+    ],
+    "position": 211
    }
   ],
   "education": [
